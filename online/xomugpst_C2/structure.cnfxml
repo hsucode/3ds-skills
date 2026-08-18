@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomugpstxm0000.htm" reference = "yes" title = "Product Structure Interoperability">
+  <ITEM href = "xomugpstxm0100.htm" reference = "yes" title = "ENOVIA LCA Interoperability">
+   <ITEM href = "xomugpstxm0101.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Product Structure">
+    <ITEM href = "xomugpstxm0102.htm" reference = "yes" title = "Special Rules for Saving CATIA V5 Data into ENOVIA LCA"/>
+    <ITEM href = "xomugpstxm0106.htm" reference = "yes" title = "Unloading Components from the ENOVIA LCA toolbar or ENOVIA VPM Toolbar (Unload Branch)"/>
+    <ITEM href = "xomugpstxm0103.htm" reference = "yes" title = "Contextual Link Rules in CATIA V5 and ENOVIA LCA"/>
+    <ITEM href = "xomugpstxm0107.htm" reference = "yes" title = "Managing Shapes"/>
+    <ITEM href = "xomugpstxm0105.htm" reference = "yes" title = "Copying / Pasting an ENOVIA LCA Product on a File Product"/>
+   </ITEM>
+   <ITEM href = "xomugpstxm0104.htm" reference = "yes" title = "Work Breakdown Structure (WBS)"/>
+  </ITEM>
+  <ITEM href = "xomugpstxm0300.htm" reference = "yes" title = "ENOVIA VPM Interoperability">
+   <ITEM href = "xomugpstxm0303.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Product Structure">
+    <ITEM href = "xomugpstxm0304.htm" reference = "yes" title = "Contextual Link Rules in CATIA V5 and ENOVIA VPM"/>
+   </ITEM>
+   <ITEM href = "xomugpstxm0301.htm" reference = "yes" title = "Replacing a Reference to an Instance"/>
+   <ITEM href = "xomugpstxm0302.htm" reference = "yes" title = "Unloading References"/>
+  </ITEM>
+ </ITEM>
+</Root>

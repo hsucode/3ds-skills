@@ -1,0 +1,39 @@
+Language="VBSCRIPT"
+
+Sub CATMain()
+
+Dim partDocument1 As Document
+Set partDocument1 = CATIA.ActiveDocument
+
+Dim part1 As Part
+Set part1 = partDocument1.Part
+
+Dim shapeFactory1 As Factory
+Set shapeFactory1 = part1.ShapeFactory
+
+Dim reference1 As Reference
+Set reference1 = part1.CreateReferenceFromName("")
+
+Dim pad1 As Pad
+Set pad1 = shapeFactory1.AddNewPadFromRef(reference1, 20.000000)
+
+Dim bodies1 As Bodies
+Set bodies1 = part1.Bodies
+
+Dim body1 As Body
+Set body1 = bodies1.Item("PartBody")
+
+Dim sketches1 As Sketches
+Set sketches1 = body1.Sketches
+
+Dim sketch1 As Sketch
+Set sketch1 = sketches1.Item("Sketch.1")
+
+Dim reference2 As Reference
+Set reference2 = part1.CreateReferenceFromObject(sketch1)
+
+pad1.SetProfileElement reference2
+
+'part1.Update 
+
+End Sub

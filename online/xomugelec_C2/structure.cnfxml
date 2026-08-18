@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomugelecxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "xomugelecxm0100.htm" reference = "yes" title = "ENOVIA V5 Interoperability Using VPM Navigator">
+   <ITEM href = "xomugelecxm0101.htm" reference = "yes" title = "Working with Electrical Data"/>
+   <ITEM href = "xomugelecxm0102.htm" reference = "yes" title = "Optimal CATIA PLM Usability"/>
+   <ITEM href = "xomugelecxm0103.htm" reference = "yes" title = "Updating Bundle Segment-to-Support Link"/>
+  </ITEM>
+  <ITEM href = "xomugelecxm0200.htm" reference = "yes" title = "Using ENOVIA Catalog for Electrical Mapping"/>
+  <ITEM href = "xomugelecxm0400.htm" reference = "yes" title = "Using VPM V4 Catalogs for Electrical Mapping"/>
+  <ITEM href = "xomugelecxm0300.htm" reference = "yes" title = "Loading an iXF Document with VPM Navigator"/>
+ </ITEM>
+</Root>

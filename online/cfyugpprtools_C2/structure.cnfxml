@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugpprtoolsut0000.htm" reference = "yes" title = "Common PPR Tools Functionalities">
+  <ITEM href = "cfyugpprtoolsut0100.htm" reference = "yes" title = "Creating Resources"/>
+  <ITEM href = "cfyugpprtoolsut0101.htm" reference = "yes" title = "Replacing Resources"/>
+  <ITEM href = "cfyugpprtoolsut0160.htm" reference = "yes" title = "Copying Resources"/>
+  <ITEM href = "cfyugpprtoolsreplacingtopprd.htm" reference = "yes" title = "Replacing the Top Product Node"/>
+  <ITEM href = "cfyugpprtoolsut0112.htm" reference = "yes" title = "Reparenting Resources"/>
+  <ITEM href = "cfyugpprtoolsut0105.htm" reference = "yes" title = "Removing Products and Resources from the PPR Environment"/>
+  <ITEM href = "cfyugpprtoolsut0155.htm" reference = "yes" title = "Copying Processes and Resources"/>
+  <ITEM href = "cfyugpprtoolsut0110.htm" reference = "yes" title = "Reparenting Activities"/>
+  <ITEM href = "cfyugpprtoolsut0115.htm" reference = "yes" title = "Renumbering Activities"/>
+  <ITEM href = "cfyugpprtoolsut0120.htm" reference = "yes" title = "Checking the Process Model"/>
+  <ITEM href = "cfyugpprtoolsut0125.htm" reference = "yes" title = "Documenting a Process Plan"/>
+  <ITEM href = "cfyugpprtoolsut0130.htm" reference = "yes" title = "Recentering the PERT Chart on an Activity"/>
+  <ITEM href = "cfyugpprtoolsut0135.htm" reference = "yes" title = "Comparing a Modified Process"/>
+  <ITEM href = "cfyugpprtoolsut0150.htm" reference = "yes" title = "Comparing Manufacturing Assemblies"/>
+  <ITEM href = "cfyugpprtoolsut0140.htm" reference = "yes" title = "Selecting Parts with the Part Selection Window"/>
+  <ITEM href = "cfyugpprtoolsut0145.htm" reference = "yes" title = "Loading a Set of Selected Activities from a Project"/>
+  <ITEM href = "cfyugpprtoolsut0165.htm" reference = "yes" title = "Inserting AST"/>
+ </ITEM>
+</Root>

@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "kinugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "kinugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "kinugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "kinuggs0000.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "kinuggs01.htm" reference = "yes" title = "Designing a V5 Mechanism">
+   <ITEM href = "kinuggs02.htm" reference = "yes" title = "Entering the Workbench"/>
+   <ITEM href = "kinuggs03.htm" reference = "yes" title = "Creating a Mechanism and Revolute Joints"/>
+   <ITEM href = "kinuggs04.htm" reference = "yes" title = "Creating Cylindrical Joints"/>
+   <ITEM href = "kinuggs07.htm" reference = "yes" title = "Defining a Command"/>
+   <ITEM href = "kinuggs05.htm" reference = "yes" title = "Defining a Fixed Part"/>
+   <ITEM href = "kinuggs06.htm" reference = "yes" title = "Simulating"/>
+  </ITEM>
+  <ITEM href = "kinuggs10.htm" reference = "yes" title = "Using V4 Kinematics Data">
+   <ITEM href = "kinuggs11.htm" reference = "yes" title = "Entering the Workbench"/>
+   <ITEM href = "kinuggs13.htm" reference = "yes" title = "Browsing the Mechanism"/>
+   <ITEM href = "kinuggs14.htm" reference = "yes" title = "Simulating with Commands"/>
+   <ITEM href = "kinuggs15.htm" reference = "yes" title = "Simulating with Laws"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "kinugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "kinugbt0100.htm" reference = "yes" title = "Setting Up Your Session">
+   <ITEM href = "kinugbt0101.htm" reference = "yes" title = "Preparing CATIA Version 4"/>
+   <ITEM href = "kinugbt0103.htm" reference = "yes" title = "Converting V4 Kinematics Data into DMU Kinematics V5"/>
+   <ITEM href = "kinugbt0102.htm" reference = "yes" title = "Opening Version 5"/>
+  </ITEM>
+  <ITEM href = "kinugbt0500.htm" reference = "yes" title = "Designing a V5 mechanism">
+   <ITEM href = "kinugbt0506.htm" reference = "yes" title = "About Joints"/>
+   <ITEM href = "kinugbt0501.htm" reference = "yes" title = "Creating a Mechanism and Revolute Joints"/>
+   <ITEM href = "kinugbt0502.htm" reference = "yes" title = "Creating Joints"/>
+   <ITEM href = "kinugbt0505.htm" reference = "yes" title = "Editing Joints"/>
+   <ITEM href = "kinugbt0510.htm" reference = "yes" title = "Deleting Joints"/>
+   <ITEM href = "kinugbt0515.htm" reference = "yes" title = "Copying and Pasting a Mechanism"/>
+   <ITEM href = "kinugbt0511.htm" reference = "yes" title = "Defining Fixed Parts and Commands">
+    <ITEM href = "kinugbt0503.htm" reference = "yes" title = "Defining a Fixed Part"/>
+    <ITEM href = "kinugbt0504.htm" reference = "yes" title = "Defining Commands"/>
+   </ITEM>
+   <ITEM href = "kinugbt0512.htm" reference = "yes" title = "Editing Commands">
+    <ITEM href = "kinugbt0513.htm" reference = "yes" title = "Accessing Command Value Sense of Motion"/>
+    <ITEM href = "kinugbt0514.htm" reference = "yes" title = "Resetting Command Value to Zero"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "kinugbt0800.htm" reference = "yes" title = "Designing Joints">
+   <ITEM href = "kinugbt0801.htm" reference = "yes" title = "More about Joints and Constraints"/>
+   <ITEM href = "kinugbt0700.htm" reference = "yes" title = "Designing Lower Pair Joints">
+    <ITEM href = "kinugbt0701.htm" reference = "yes" title = "Creating Revolute Joints"/>
+    <ITEM href = "kinugbt0702.htm" reference = "yes" title = "Creating Prismatic Joints"/>
+    <ITEM href = "kinugbt0703.htm" reference = "yes" title = "Creating Cylindrical Joints"/>
+    <ITEM href = "kinugbt0705.htm" reference = "yes" title = "Creating Planar Joints"/>
+    <ITEM href = "kinugbt0709.htm" reference = "yes" title = "Creating Cable Joints"/>
+    <ITEM href = "kinugbt0607.htm" reference = "yes" title = "Creating Screw Joints"/>
+    <ITEM href = "kinugbt0704.htm" reference = "yes" title = "Creating Spherical Joints"/>
+    <ITEM href = "kinugbt0706.htm" reference = "yes" title = "Creating Rigid Joints"/>
+    <ITEM href = "kinugbt0605.htm" reference = "yes" title = "Creating Universal Joints"/>
+    <ITEM href = "kinugbt0707.htm" reference = "yes" title = "Creating Gear Joints"/>
+    <ITEM href = "kinugbt0708.htm" reference = "yes" title = "Creating Rack Joints"/>
+    <ITEM href = "kinugbt0606.htm" reference = "yes" title = "Creating CV Joints"/>
+   </ITEM>
+   <ITEM href = "kinugbt0710.htm" reference = "yes" title = "Creating Axis-based Joints"/>
+   <ITEM href = "kinugbt0711.htm" reference = "yes" title = "More About Resulting Constraints"/>
+   <ITEM href = "kinugbt0600.htm" reference = "yes" title = "Designing Higher Pair Joints">
+    <ITEM href = "kinugbt0601.htm" reference = "yes" title = "Creating Point Curve Joints"/>
+    <ITEM href = "kinugbt0604.htm" reference = "yes" title = "Creating Slide Curve Joints"/>
+    <ITEM href = "kinugbt0603.htm" reference = "yes" title = "Creating Roll Curve Joints"/>
+    <ITEM href = "kinugbt0602.htm" reference = "yes" title = "Creating Point Surface Joints"/>
+    <ITEM href = "kinugbt0611.htm" reference = "yes" title = "Editing Curve Joints - Introduction">
+     <ITEM href = "kinugbt0609.htm" reference = "yes" title = "Editing Point Curve Joints (modifying geometry position)"/>
+     <ITEM href = "kinugbt0612.htm" reference = "yes" title = "Editing Point Surface Joints (modifying joints definition)"/>
+     <ITEM href = "kinugbt0610.htm" reference = "yes" title = "Replacing Slide Curve Joint Specifications"/>
+     <ITEM href = "kinugbt0614.htm" reference = "yes" title = "Reconnecting Point Surface Joints After Geometry Modification"/>
+    </ITEM>
+    <ITEM href = "kinugbt0608.htm" reference = "yes" title = "Tips for Point and Curve Joints Creation"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "kinugbt0507.htm" reference = "yes" title = "Converting Constraints into Joints (Beginner's Mode)"/>
+  <ITEM href = "kinugbt0508.htm" reference = "yes" title = "Using the Update Command"/>
+  <ITEM href = "kinugbt0509.htm" reference = "yes" title = "Moving Constrained Components Using the Compass"/>
+  <ITEM href = "kinugbt0200.htm" reference = "yes" title = "Running Simulations">
+   <ITEM href = "kinugbt0201.htm" reference = "yes" title = "Simulating with Laws"/>
+   <ITEM href = "kinugbt0202.htm" reference = "yes" title = "Simulating with Commands"/>
+   <ITEM href = "kinugbt0203.htm" reference = "yes" title = "Simulating On Request"/>
+   <ITEM href = "kinugbt0205.htm" reference = "yes" title = "Leaving Simulation in Modified Position"/>
+   <ITEM href = "kinugbt0206.htm" reference = "yes" title = "Simulating After Having Moved Constrained Components"/>
+   <ITEM href = "kinugbt0207.htm" reference = "yes" title = "Simulating V5 Mechanisms Pointing External References"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "kinugat0000.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "kinugat1000.htm" reference = "yes" title = "Mechanism Design">
+   <ITEM href = "kinugat0500.htm" reference = "yes" title = "Creating Revolute Joints with Offset (Advanced Mode)"/>
+   <ITEM href = "kinugat0700.htm" reference = "yes" title = "Creating Revolute Joints (Centered Option)"/>
+   <ITEM href = "kinugbt1000.htm" reference = "yes" title = "Defining Laws in a V5 Mechanism">
+    <ITEM href = "kinugbt0204.htm" reference = "yes" title = "Defining Laws using Knowledgeware"/>
+    <ITEM href = "kinugbt1100.htm" reference = "yes" title = "Defining Laws using a 2D Curve"/>
+   </ITEM>
+   <ITEM href = "kinugat0400.htm" reference = "yes" title = "Converting Constraints into Joints (Advanced Mode)"/>
+   <ITEM href = "kinugat1100.htm" reference = "yes" title = "Trace">
+    <ITEM href = "kinugat0600.htm" reference = "yes" title = "Using the Trace Command"/>
+    <ITEM href = "kinugat0601.htm" reference = "yes" title = "Generating a Trace from a V5 Mechanism"/>
+    <ITEM href = "kinugat0602.htm" reference = "yes" title = "Generating a Trace from Lines"/>
+   </ITEM>
+   <ITEM href = "kinugat0103.htm" reference = "yes" title = "Setting Joint Limits"/>
+  </ITEM>
+  <ITEM href = "kinugat2000.htm" reference = "yes" title = "Mechanism Analysis">
+   <ITEM href = "kinugat0200.htm" reference = "yes" title = "Analyzing a Mechanism"/>
+   <ITEM href = "kinugat2200.htm" reference = "yes" title = "Sensors">
+    <ITEM href = "kinugat0105.htm" reference = "yes" title = "Using Sensors"/>
+    <ITEM href = "kinugat0107.htm" reference = "yes" title = "Creating Y=f(X) combined sensors curves"/>
+    <ITEM href = "kinugat0106.htm" reference = "yes" title = "Measuring Speeds and Accelerations"/>
+   </ITEM>
+   <ITEM href = "kinugat2400.htm" reference = "yes" title = "Plotting Instantaneous Vectors"/>
+   <ITEM href = "kinugat2100.htm" reference = "yes" title = "Other Analyses">
+    <ITEM href = "kinugat0101.htm" reference = "yes" title = "Calculating Distances"/>
+    <ITEM href = "kinugat0102.htm" reference = "yes" title = "Detecting Clashes in V4"/>
+    <ITEM href = "kinugat0108.htm" reference = "yes" title = "Detecting Clashes in V5"/>
+    <ITEM href = "kinugbt0301.htm" reference = "yes" title = "Detecting Clashes Automatically in V4"/>
+    <ITEM href = "kinugbt0305.htm" reference = "yes" title = "Detecting Clashes Automatically in V5"/>
+    <ITEM href = "kinugat0104.htm" reference = "yes" title = "Checking Joint Limits"/>
+   </ITEM>
+   <ITEM href = "kinugat2300.htm" reference = "yes" title = "Measures">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities">
+     <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween03.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities"/>
+     <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomize.htm" reference = "yes" title = "Customizing Measure Between"/>
+     <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween02.htm" reference = "yes" title = "Measuring Angles"/>
+     <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecursors.htm" reference = "yes" title = "Measure Cursors"/>
+     <ITEM href = "../cfyugmeasure_C2/cfyugmeasuredialogbox.htm" reference = "yes" title = "More about the Measure Between Dialog Box"/>
+    </ITEM>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitem.htm" reference = "yes" title = "Measuring Properties">
+     <ITEM href = "../cfyugmeasure_C2/cfyugmeasureproperties.htm" reference = "yes" title = "Measuring Properties"/>
+     <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomizeitem.htm" reference = "yes" title = "Customizing Measure Item"/>
+     <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitmedialogbox.htm" reference = "yes" title = "More about the Measure Item Dialog Box"/>
+    </ITEM>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "kinugat3000.htm" reference = "yes" title = "Digital Mockup Review">
+   <ITEM href = "kinugbt0300.htm" reference = "yes" title = "Reviewing Simulations">
+    <ITEM href = "kinugbt0302.htm" reference = "yes" title = "Recording Positions"/>
+    <ITEM href = "../cfyugsimu_C2/cfyugsimuut0306.htm" reference = "yes" title = "Replaying a Compiled Simulation"/>
+    <ITEM href = "kinugat0800.htm" reference = "yes" title = "Resetting a V5 Mechanism"/>
+    <ITEM href = "kinugbt0304.htm" reference = "yes" title = "Sequencing Mechanisms with Laws"/>
+   </ITEM>
+   <ITEM href = "kinugat0900.htm" reference = "yes" title = "Managing Kinematics Data in Sub-products">
+    <ITEM href = "kinugat0901.htm" reference = "yes" title = "Visualizing and Simulating Mechanisms in Sub-products"/>
+    <ITEM href = "kinugat0904.htm" reference = "yes" title = "More about Importing Mechanisms Dressup"/>
+    <ITEM href = "kinugat0902.htm" reference = "yes" title = "Importing a Mechanism and its Dressup"/>
+    <ITEM href = "kinugat0903.htm" reference = "yes" title = "Importing a Mechanism and its Dressup from a Skeleton Structure"/>
+    <ITEM href = "kinugat0905.htm" reference = "yes" title = "Retrieving a reference Product from an Imported Mechanism"/>
+   </ITEM>
+   <ITEM href = "kinugbt0400.htm" reference = "yes" title = "Managing the Mechanism Dressup"/>
+   <ITEM href = "kinugat0300.htm" reference = "yes" title = "Defining a Swept Volume">
+    <ITEM href = "kinugat0301.htm" reference = "yes" title = "Defining a Swept Volume"/>
+    <ITEM href = "kinugat0304.htm" reference = "yes" title = "Defining a Swept Volume from a Mechanism"/>
+    <ITEM href = "kinugat0302.htm" reference = "yes" title = "Defining a Swept Volume from a Moving Reference"/>
+    <ITEM href = "kinugat0303.htm" reference = "yes" title = "Filtering Swept volume Positions"/>
+    <ITEM href = "../cfyugdmu_C2/cfyugdmu0017.htm" reference = "yes" title = "More About Swept Volume"/>
+   </ITEM>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "kinugxm0000.htm" reference = "yes" title = "DMU Kinematics Simulator Interoperability">
+  <ITEM href = "../xomugkin_C2/xomugkinxm0100.htm" reference = "yes" title = "Working with ENOVIA LCA: Optimal PLM Usability for DMU Kinematics   Simulator"/>
+  <ITEM href = "../xomugkin_C2/xomugkinxm0200.htm" reference = "yes" title = "Working with ENOVIAVPM"/>
+ </ITEM>
+ <ITEM href = "kinugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "kinugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "kinugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "kinugwd1000.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "kinuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "kinugix.htm" reference = "yes" title = "Index"/>
+</Root>

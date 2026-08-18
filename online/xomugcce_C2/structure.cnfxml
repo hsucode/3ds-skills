@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomugccexm0000.htm" reference = "yes" title = "Component Catalog Editor Interoperability">
+  <ITEM href = "xomugccexm0100.htm" reference = "yes" title = "ENOVIA LCA Interoperability">
+   <ITEM href = "xomugccexm0101.htm" reference = "yes" title = "Saving a CATIA V5 Catalog in ENOVIA LCA"/>
+  </ITEM>
+  <ITEM href = "xomugccexm0300.htm" reference = "yes" title = "ENOVIA VPM Interoperability">
+   <ITEM href = "xomugccexom0301.htm" reference = "yes" title = "Managing Catalog Documents in ENOVIAVPM"/>
+  </ITEM>
+  <ITEM href = "xomugccexm0200.htm" reference = "yes" title = "VPM Navigator Interoperability">
+   <ITEM href = "xomugccexm0201.htm" reference = "yes" title = "Saving a CATIA V5 Catalog in ENOVIA LCA Using VPM Navigator"/>
+   <ITEM href = "xomugccexm0202.htm" reference = "yes" title = "Loading a CATIA V5 Catalog with VPM Navigator"/>
+  </ITEM>
+ </ITEM>
+</Root>

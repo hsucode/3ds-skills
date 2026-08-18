@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugsimactannotact.htm" reference = "yes" title = "Creating an Annotation Activity"/>
+ <ITEM href = "cfyugsimactma0300.htm" reference = "yes" title = "Handling Move Activities">
+  <ITEM href = "cfyugsimactma0301.htm" reference = "yes" title = "Creating Move Activities">
+   <ITEM href = "cfyugsimactma0303.htm" reference = "yes" title = "Creating Move Activities with Imported Tracks"/>
+  </ITEM>
+  <ITEM href = "cfyugsimactma0302.htm" reference = "yes" title = "Editing Move Activities">
+   <ITEM href = "cfyugsimactma0321.htm" reference = "yes" title = "About Track Definition Editing"/>
+  </ITEM>
+  <ITEM href = "cfyugsimactma0304.htm" reference = "yes" title = "Generating a Track Using Edges"/>
+  <ITEM href = "cfyugsimactma0305.htm" reference = "yes" title = "Copying\, Cutting\, and Pasting Move Trajectories"/>
+  <ITEM href = "cfyugsimactma0307.htm" reference = "yes" title = "Improving the Performance of Move Activity Creation"/>
+  <ITEM href = "cfyugsimactma0309.htm" reference = "yes" title = "Hiding or Showing Move Trajectories"/>
+  <ITEM href = "cfyugsimactma0311.htm" reference = "yes" title = "Using Bind Analysis"/>
+  <ITEM href = "cfyugsimactma0313.htm" reference = "yes" title = "About the Manipulation Toolbar"/>
+  <ITEM href = "cfyugsimactma0315.htm" reference = "yes" title = "About the Player Toolbar"/>
+  <ITEM href = "cfyugsimactma0317.htm" reference = "yes" title = "About Automatic Insert"/>
+ </ITEM>
+ <ITEM href = "cfyugsimactut0100.htm" reference = "yes" title = "Creating and Editing a Viewpoint Activity"/>
+ <ITEM href = "cfyugsimactut0105.htm" reference = "yes" title = "Creating a Visibility Activity"/>
+ <ITEM href = "cfyugsimactut0110.htm" reference = "yes" title = "Creating Text Message Activities"/>
+ <ITEM href = "cfyugsimactut0115.htm" reference = "yes" title = "Creating a Pause Activity"/>
+ <ITEM href = "cfyugsimactut0120.htm" reference = "yes" title = "Creating a Simulation Delay"/>
+ <ITEM href = "cfyugsimactut0130.htm" reference = "yes" title = "Creating a Device Move Activity">
+  <ITEM href = "cfyugsimactut0134.htm" reference = "yes" title = "About Motion Attributes"/>
+  <ITEM href = "cfyugsimactut0136.htm" reference = "yes" title = "Editing a Device Move Activity"/>
+ </ITEM>
+ <ITEM href = "cfyugsimactut0140.htm" reference = "yes" title = "Creating a Grab Activity"/>
+ <ITEM href = "cfyugsimactut0145.htm" reference = "yes" title = "Creating a Release Activity"/>
+ <ITEM href = "cfyugsimactut0150.htm" reference = "yes" title = "Creating a New Activity"/>
+ <ITEM href = "cfyugsimacthyplnk.htm" reference = "yes" title = "Adding Hyperlinks to the Simulation"/>
+ <ITEM href = "cfyugsimactut0155.htm" reference = "yes" title = "Editing Simulation Activities"/>
+</Root>

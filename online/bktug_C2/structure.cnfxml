@@ -1,0 +1,194 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bktugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "bktugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "bktugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "bktuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "bktugat0014.htm" reference = "yes" title = "Generating the User Workbench"/>
+  <ITEM href = "bktugat0027.htm" reference = "yes" title = "Using the User Workbench"/>
+ </ITEM>
+ <ITEM href = "bktugat0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "bktugat0084.htm" reference = "yes" title = "Defining an Application Workbench">
+   <ITEM href = "bktugat0013.htm" reference = "yes" title = "Working with technological Objects">
+    <ITEM href = "bktugat0012.htm" reference = "yes" title = "Creating a Technological Object"/>
+    <ITEM href = "bktugat0006.htm" reference = "yes" title = "Adding an Attribute to a Technological Object">
+     <ITEM href = "bktugat0008.htm" reference = "yes" title = "About the Add Attribute Dialog Box"/>
+    </ITEM>
+    <ITEM href = "bktugat0116.htm" reference = "yes" title = "Adding a Component to a Technological Object"/>
+    <ITEM href = "bktugat0091.htm" reference = "yes" title = "Generating a Report"/>
+   </ITEM>
+   <ITEM href = "bktugat0009.htm" reference = "yes" title = "Working with Behaviors">
+    <ITEM href = "bktugat0099.htm" reference = "yes" title = "Instantiating Behaviors"/>
+    <ITEM href = "bktugat0095.htm" reference = "yes" title = "Combining Behaviors"/>
+    <ITEM href = "bktugat0083.htm" reference = "yes" title = "Linking Behaviors Variables"/>
+    <ITEM href = "bktugat0016.htm" reference = "yes" title = "Working with Behaviors Patterns">
+     <ITEM href = "bktugat0107.htm" reference = "yes" title = "About Patterns"/>
+    </ITEM>
+   </ITEM>
+   <ITEM href = "bktugat0024.htm" reference = "yes" title = "Deploying a User Workbench">
+    <ITEM href = "bktugat0062.htm" reference = "yes" title = "Generating the Indirect Vision User Workbench"/>
+   </ITEM>
+   <ITEM href = "bktugat0102.htm" reference = "yes" title = "Working with a User Workbench"/>
+   <ITEM href = "bktugat0003.htm" reference = "yes" title = "Testing and Replaying the Process">
+    <ITEM href = "bktugat0045.htm" reference = "yes" title = "About the Operate Function..."/>
+    <ITEM href = "bktugat0001.htm" reference = "yes" title = "Fixing a problem"/>
+    <ITEM href = "bktugat0096.htm" reference = "yes" title = "Intervening When Instantiating Objects"/>
+    <ITEM href = "bktugat0097.htm" reference = "yes" title = "Exploiting the Messages Displayed when Executing Behaviors"/>
+    <ITEM href = "bktugat0105.htm" reference = "yes" title = "Managing Errors">
+     <ITEM href = "bktugat0100.htm" reference = "yes" title = "Using the Error Check Tool"/>
+    </ITEM>
+   </ITEM>
+   <ITEM href = "bktugat0129.htm" reference = "yes" title = "Others"/>
+  </ITEM>
+  <ITEM href = "bktugat0086.htm" reference = "yes" title = "Working with a User Workbench">
+   <ITEM href = "bktugat0078.htm" reference = "yes" title = "Getting Familiar with the End-User Workbench"/>
+   <ITEM href = "bktugat0076.htm" reference = "yes" title = "Executing Behaviors"/>
+   <ITEM href = "bktugat0077.htm" reference = "yes" title = "Editing Behaviors"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "bktugat0005.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "bktugat0073.htm" reference = "yes" title = "Knowledge Relations: Using the if...else Syntax"/>
+  <ITEM href = "bktugat0074.htm" reference = "yes" title = "Using a Sequential Combination to instantiate a User Feature"/>
+  <ITEM href = "bktugat0088.htm" reference = "yes" title = "Using the Insert Components behavior: Auto update mode"/>
+  <ITEM href = "bktugat0089.htm" reference = "yes" title = "Using the Propagate Execution behavior"/>
+  <ITEM href = "bktugat0090.htm" reference = "yes" title = "Using the Onxxx Behaviors"/>
+  <ITEM href = "bktugat0104.htm" reference = "yes" title = "Using the Knowledge Certify Behavior"/>
+  <ITEM href = "bktugat0106.htm" reference = "yes" title = "Using the Instantiate Template Behavior"/>
+  <ITEM href = "bktugat0108.htm" reference = "yes" title = "Designing a Table using the Generate Component Behavior"/>
+  <ITEM href = "bktugat0115.htm" reference = "yes" title = "Using the Loop Behavior"/>
+  <ITEM href = "bktugat0120.htm" reference = "yes" title = "Using the Call Behavior"/>
+  <ITEM href = "bktugat0118.htm" reference = "yes" title = "Using the Knowledge Language Behavior"/>
+  <ITEM href = "bktugat0126.htm" reference = "yes" title = "Using an ARM Catalog"/>
+  <ITEM href = "bktugat0121.htm" reference = "yes" title = "Defining Functions and Methods">
+   <ITEM href = "bktugat0122.htm" reference = "yes" title = "About Knowledgeware Functions and Methods"/>
+  </ITEM>
+  <ITEM href = "bktugat0004.htm" reference = "yes" title = "Use Cases">
+   <ITEM href = "bktugat0075.htm" reference = "yes" title = "Creating a User Workbench: Indirect Vision">
+    <ITEM href = "bktugat0079.htm" reference = "yes" title = "Before you start"/>
+    <ITEM href = "bktugat0092.htm" reference = "yes" title = "Setting up the Working Environment"/>
+    <ITEM href = "bktugat0015.htm" reference = "yes" title = "Creating Technological Objects"/>
+    <ITEM href = "bktugat0021.htm" reference = "yes" title = "Defining the Define Vehicle Data Combination for the IndirectVision object"/>
+    <ITEM href = "bktugat0019.htm" reference = "yes" title = "Defining the Define Driver Combination on the IndirectVision Object"/>
+    <ITEM href = "bktugat0093.htm" reference = "yes" title = "Defining a Compute optimal Mirror sequence for the Indirect Vision technological Type"/>
+    <ITEM href = "bktugat0034.htm" reference = "yes" title = "Defining a Generate Report Behavior on the Indirect Vision technological Type"/>
+    <ITEM href = "bktugat0039.htm" reference = "yes" title = "Defining a Generate Indirect Field of View for a planar Mirror Combination on the Driver technological Type"/>
+    <ITEM href = "bktugat0018.htm" reference = "yes" title = "Defining a Check Driver Position Behavior on the Driver technological Type"/>
+    <ITEM href = "bktugat0094.htm" reference = "yes" title = "Generating the User Workbench"/>
+   </ITEM>
+   <ITEM href = "bktugat0081.htm" reference = "yes" title = "Designing the external Mirror"/>
+   <ITEM href = "bktugat0022.htm" reference = "yes" title = "Computing the optimal Mirror"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "bktugat0117.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Business Process Knowledge Template"/>
+ <ITEM href = "bktugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "bktugwd0600.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "bktugwd0300.htm" reference = "yes" title = "Specification Tree Description"/>
+  <ITEM href = "bktugwd0400.htm" reference = "yes" title = "Interface Description"/>
+ </ITEM>
+ <ITEM href = "bktugcu0000.htm" reference = "yes" title = "Customizing"/>
+ <ITEM href = "bktugat0017.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "bktugat0023.htm" reference = "yes" title = "Reminder"/>
+  <ITEM href = "bktugat0128.htm" reference = "yes" title = "Administration Tasks: Using the Knowledge Directories Structure"/>
+ </ITEM>
+ <ITEM href = "bktugat0101.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "bktugat0124.htm" reference = "yes" title = "Behaviors">
+   <ITEM href = "bktugat0007.htm" reference = "yes" title = "Introducing the Structure Behaviors">
+    <ITEM href = "bktugat0031.htm" reference = "yes" title = "Logical Combination"/>
+    <ITEM href = "bktugat0032.htm" reference = "yes" title = "Sequence Combination"/>
+    <ITEM href = "bktugat0109.htm" reference = "yes" title = "Loop Behavior: Data Sheet"/>
+    <ITEM href = "bktugat0110.htm" reference = "yes" title = "Generate Components Behavior: Data Sheet"/>
+   </ITEM>
+   <ITEM href = "bktugat0119.htm" reference = "yes" title = "Call Behavior: Data Sheet"/>
+   <ITEM href = "bktugat0010.htm" reference = "yes" title = "Introducing the Infrastructure Behaviors">
+    <ITEM href = "bktugat0028.htm" reference = "yes" title = "Implementation Behaviors">
+     <ITEM href = "bktugat0041.htm" reference = "yes" title = "VBScript Behavior"/>
+     <ITEM href = "bktugat0044.htm" reference = "yes" title = "Command Behavior"/>
+     <ITEM href = "bktugat0042.htm" reference = "yes" title = "URL Behavior"/>
+     <ITEM href = "bktugat0043.htm" reference = "yes" title = "ActiveX URL Behavior"/>
+     <ITEM href = "bktugat0071.htm" reference = "yes" title = "System Behavior"/>
+    </ITEM>
+    <ITEM href = "bktugat0065.htm" reference = "yes" title = "IO Based Behaviors">
+     <ITEM href = "bktugat0066.htm" reference = "yes" title = "Link Input From Behavior"/>
+     <ITEM href = "bktugat0067.htm" reference = "yes" title = "Synchronize Parameters Behavior"/>
+    </ITEM>
+    <ITEM href = "bktugat0030.htm" reference = "yes" title = "Bind Behaviors">
+     <ITEM href = "bktugat0046.htm" reference = "yes" title = "Bind Object Behavior"/>
+     <ITEM href = "bktugat0048.htm" reference = "yes" title = "Bind Reference Behavior"/>
+     <ITEM href = "bktugat0047.htm" reference = "yes" title = "Bind Parameter Behavior"/>
+     <ITEM href = "bktugat0049.htm" reference = "yes" title = "Bind Instance Behavior"/>
+     <ITEM href = "bktugat0050.htm" reference = "yes" title = "Bind Type Behavior"/>
+     <ITEM href = "bktugat0025.htm" reference = "yes" title = "About the Bind Mechanism..."/>
+    </ITEM>
+    <ITEM href = "bktugat0111.htm" reference = "yes" title = "List Behaviors">
+     <ITEM href = "bktugat0113.htm" reference = "yes" title = "Add item Behavior: Data Sheet Behaviors"/>
+     <ITEM href = "bktugat0112.htm" reference = "yes" title = "Remove item Behavior: Data Sheet Behaviors"/>
+     <ITEM href = "bktugat0114.htm" reference = "yes" title = "Get item Behavior: Data Sheet Behaviors"/>
+    </ITEM>
+    <ITEM href = "bktugat0068.htm" reference = "yes" title = "Propagate Execution Behavior"/>
+    <ITEM href = "bktugat0069.htm" reference = "yes" title = "Information Behavior"/>
+    <ITEM href = "bktugat0070.htm" reference = "yes" title = "Add Type Behavior"/>
+   </ITEM>
+   <ITEM href = "bktugat0011.htm" reference = "yes" title = "Introducing the Event-based Behaviors">
+    <ITEM href = "bktugat0033.htm" reference = "yes" title = "On Done Behavior"/>
+    <ITEM href = "bktugat0036.htm" reference = "yes" title = "On Cancel Behavior"/>
+   </ITEM>
+   <ITEM href = "bktugat0026.htm" reference = "yes" title = "Introducing the Design Behaviors">
+    <ITEM href = "bktugat0037.htm" reference = "yes" title = "Reuse Behaviors">
+     <ITEM href = "bktugat0058.htm" reference = "yes" title = "Instantiate Template Behavior"/>
+     <ITEM href = "bktugat0057.htm" reference = "yes" title = "Create External Reference Behavior"/>
+     <ITEM href = "bktugat0056.htm" reference = "yes" title = "Copy/Paste Behavior"/>
+     <ITEM href = "bktugat0059.htm" reference = "yes" title = "KWScript Behavior"/>
+    </ITEM>
+    <ITEM href = "bktugat0038.htm" reference = "yes" title = "Document Behaviors">
+     <ITEM href = "bktugat0060.htm" reference = "yes" title = "Load Document Behavior"/>
+     <ITEM href = "bktugat0061.htm" reference = "yes" title = "Create New From Behavior"/>
+     <ITEM href = "bktugat0063.htm" reference = "yes" title = "FilterCatalog Behavior"/>
+    </ITEM>
+    <ITEM href = "bktugat0098.htm" reference = "yes" title = "Bind Behaviors">
+     <ITEM href = "bktugat0055.htm" reference = "yes" title = "Bind PowerCopy Behavior"/>
+     <ITEM href = "bktugat0054.htm" reference = "yes" title = "Bind UDF Behavior"/>
+     <ITEM href = "bktugat0053.htm" reference = "yes" title = "Bind Part Behavior"/>
+     <ITEM href = "bktugat0051.htm" reference = "yes" title = "Bind Publication Behavior"/>
+     <ITEM href = "bktugat0052.htm" reference = "yes" title = "Bind Product Instance Behavior"/>
+    </ITEM>
+    <ITEM href = "bktugat0064.htm" reference = "yes" title = "Display in Window Behavior"/>
+    <ITEM href = "bktugat0020.htm" reference = "yes" title = "Insert Components Behavior"/>
+    <ITEM href = "bktugat0040.htm" reference = "yes" title = "Knowledge Relations Behavior"/>
+    <ITEM href = "bktugat0103.htm" reference = "yes" title = "Knowledge Certify Behavior: Data Sheet"/>
+    <ITEM href = "bktugat0123.htm" reference = "yes" title = "KWA Language Behavior: Data Sheet"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "bktugat0125.htm" reference = "yes" title = "Knowledgeware Functions">
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0005.htm" reference = "yes" title = "Keywords"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0006.htm" reference = "yes" title = "Design Table Methods"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpOperators.htm" reference = "yes" title = "Operators"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrpointer.htm" reference = "yes" title = "Pointer Objects"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrpoint.htm" reference = "yes" title = "Point Constructors"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpEvaluate.htm" reference = "yes" title = "Law"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0010.htm" reference = "yes" title = "Search Functions"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrline.htm" reference = "yes" title = "Line Constructors"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrcircle.htm" reference = "yes" title = "Circle Constructors"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpString.htm" reference = "yes" title = "String Methods and Functions"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrdirection.htm" reference = "yes" title = "Direction Constructors"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0012.htm" reference = "yes" title = "Messages"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0013.htm" reference = "yes" title = "Macros"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0009.htm" reference = "yes" title = "Literal Type"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpList.htm" reference = "yes" title = "List"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrmeasures.htm" reference = "yes" title = "Measures"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrsurface.htm" reference = "yes" title = "Surface Constructors"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrwireframe.htm" reference = "yes" title = "Wireframe Constructors"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpPartMeasures.htm" reference = "yes" title = "Part Measures"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrplane.htm" reference = "yes" title = "Plane Constructors"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpAnalysisoperators.htm" reference = "yes" title = "Analysis Operators"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpabsoluteid.htm" reference = "yes" title = "Objects Methods and Attributes"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "bktugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "bktugmt0002.htm" reference = "yes" title = "Supported Objects by the Typing Commands"/>
+  <ITEM href = "bktugmt0001.htm" reference = "yes" title = "Working with Binds"/>
+ </ITEM>
+ <ITEM href = "bktuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "bktugix.htm" reference = "yes" title = "Index"/>
+</Root>

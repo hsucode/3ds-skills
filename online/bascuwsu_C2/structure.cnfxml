@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuwsu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "bascuwsu0500.htm" reference = "yes" title = "2D Graph"/>
+  <ITEM href = "bascuwsu0600.htm" reference = "yes" title = "Action Libraries"/>
+  <ITEM href = "bascuwsu1200.htm" reference = "yes" title = "Arc Welding"/>
+  <ITEM href = "bascuwsu0100.htm" reference = "yes" title = "Frames Visualization"/>
+  <ITEM href = "bascuwsu0800.htm" reference = "yes" title = "Graphic Reporting"/>
+  <ITEM href = "bascuwsu0400.htm" reference = "yes" title = "Offline Programming"/>
+  <ITEM href = "bascuwsu1100.htm" reference = "yes" title = "Production System Settings"/>
+  <ITEM href = "bascuwsu0900.htm" reference = "yes" title = "Reconcile"/>
+  <ITEM href = "bascuwsu1000.htm" reference = "yes" title = "Resource Layout"/>
+  <ITEM href = "bascuwsu0200.htm" reference = "yes" title = "Robot Task Display"/>
+  <ITEM href = "bascuwsu0700.htm" reference = "yes" title = "RRS"/>
+  <ITEM href = "bascuwsu0300.htm" reference = "yes" title = "Teach Dialog Settings"/>
+  <ITEM href = "bascuwsu1300.htm" reference = "yes" title = "Tool Selection Assistant"/>
+ </ITEM>
+</Root>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "rsougssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "rsougpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "rsougwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "rsouggs01.htm" reference = "yes" title = "Getting Started"/>
+ <ITEM href = "rsougbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "rsougbt0800.htm" reference = "yes" title = "Creating a Vectors Field from 2 Clouds of Points Files"/>
+  <ITEM href = "rsougbt0400.htm" reference = "yes" title = "Optimizing the Displacement"/>
+  <ITEM href = "rsougbt0900.htm" reference = "yes" title = "Applying a Transformation to a Vectors Field"/>
+  <ITEM href = "rsougbt0500.htm" reference = "yes" title = "Filtering the Vectors Field"/>
+  <ITEM href = "rsougbt0600.htm" reference = "yes" title = "Creating a Deformation Law"/>
+  <ITEM href = "rsougbt0100.htm" reference = "yes" title = "Digitized Morphing"/>
+  <ITEM href = "rsougbt0300.htm" reference = "yes" title = "Using a Limit Curve"/>
+  <ITEM href = "rsougbt0301.htm" reference = "yes" title = "Using a Symmetry Plane"/>
+  <ITEM href = "rsougbt0200.htm" reference = "yes" title = "Update Digitized Morphing"/>
+ </ITEM>
+ <ITEM href = "rsougwd0000.htm" reference = "yes" title = "Workbench Description"/>
+ <ITEM href = "rsougix.htm" reference = "yes" title = "Index"/>
+</Root>

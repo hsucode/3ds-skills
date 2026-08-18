@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "phsugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "phsugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "phsugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "phsuggs00.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "phsuggs01.htm" reference = "yes" title = "Entering the Photo Studio Workbench"/>
+  <ITEM href = "phsuggs02.htm" reference = "yes" title = "Loading Products"/>
+  <ITEM href = "phsuggs03.htm" reference = "yes" title = "Creating a Quick Render"/>
+ </ITEM>
+ <ITEM href = "phsugbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "phsugbt0100.htm" reference = "yes" title = "Camera Management">
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingcreatecamera.htm" reference = "yes" title = "Creating a Camera"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingknowledgewareparameters.htm" reference = "yes" title = "Using Knowledgeware Parameters"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingcameracommands.htm" reference = "yes" title = "Using the Camera Commands Toolbar"/>
+  </ITEM>
+  <ITEM href = "phsugbt0300.htm" reference = "yes" title = "Light Management">
+   <ITEM href = "phsugbt0301.htm" reference = "yes" title = "Creating a Light Source"/>
+   <ITEM href = "phsugbt0302.htm" reference = "yes" title = "Creating an Area Light Source"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderinglightcommands.htm" reference = "yes" title = "Using the Light Commands Toolbar"/>
+  </ITEM>
+  <ITEM href = "phsugbt0500.htm" reference = "yes" title = "Picture Management">
+   <ITEM href = "phsugbt0501.htm" reference = "yes" title = "Managing Picture Sequences"/>
+   <ITEM href = "phsugbt0503.htm" reference = "yes" title = "Saving Pictures"/>
+  </ITEM>
+  <ITEM href = "phsugbt0600.htm" reference = "yes" title = "Stickers">
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingapplystickers.htm" reference = "yes" title = "Applying Stickers"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingmodifystickers.htm" reference = "yes" title = "Modifying Stickers"/>
+  </ITEM>
+  <ITEM href = "phsugbt0700.htm" reference = "yes" title = "Animations">
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingcreateturntable.htm" reference = "yes" title = "Creating a Turntable"/>
+   <ITEM href = "phsugbt0701.htm" reference = "yes" title = "Defining Animation Parameters"/>
+   <ITEM href = "phsugbt0703.htm" reference = "yes" title = "Previewing and Rendering a Turntable"/>
+  </ITEM>
+  <ITEM href = "phsugbt0200.htm" reference = "yes" title = "Environment Management">
+   <ITEM href = "phsugbt0201.htm" reference = "yes" title = "Creating an Environment"/>
+   <ITEM href = "phsugbt0202.htm" reference = "yes" title = "Managing Environment Walls"/>
+   <ITEM href = "phsugbt0203.htm" reference = "yes" title = "Defining the Wallpaper"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingimportenvironment.htm" reference = "yes" title = "Importing an Environment"/>
+  </ITEM>
+  <ITEM href = "phsugbt1000.htm" reference = "yes" title = "Rendering Images"/>
+  <ITEM href = "phsugbt0400.htm" reference = "yes" title = "Shooting">
+   <ITEM href = "phsugbt0401.htm" reference = "yes" title = "Setting Image Frame and Quality Parameters"/>
+   <ITEM href = "phsugbt0402.htm" reference = "yes" title = "Setting Indirect Illumination Parameters"/>
+  </ITEM>
+  <ITEM href = "phsugbt0800.htm" reference = "yes" title = "Materials">
+   <ITEM href = "phsugbt0801.htm" reference = "yes" title = "Using Materials for Renderings"/>
+  </ITEM>
+  <ITEM href = "phsugbt0900.htm" reference = "yes" title = "Multi-View Configuration"/>
+ </ITEM>
+ <ITEM href = "phsugat0000.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "phsugat0100.htm" reference = "yes" title = "Scene Definition">
+   <ITEM href = "phsugat0101.htm" reference = "yes" title = "Defining a Scene"/>
+   <ITEM href = "phsugat0102.htm" reference = "yes" title = "Animating Scene Elements in a Simulation"/>
+  </ITEM>
+  <ITEM href = "phsugat0200.htm" reference = "yes" title = "Scene Tuning">
+   <ITEM href = "phsugat0201.htm" reference = "yes" title = "Tuning Light Sources for Rendering"/>
+   <ITEM href = "phsugat0202.htm" reference = "yes" title = "Tuning Materials for Rendering"/>
+  </ITEM>
+  <ITEM href = "phsugat0300.htm" reference = "yes" title = "Catalog Browsing">
+   <ITEM href = "phsugat0301.htm" reference = "yes" title = "Browsing the Scene Catalog"/>
+  </ITEM>
+  <ITEM href = "phsugat0401.htm" reference = "yes" title = "Interoperability with V4 Scene Elements"/>
+  <ITEM href = "phsugat0500.htm" reference = "yes" title = "Working with ENOVIA LCA: Optimal CATIA PLM Usability">
+   <ITEM href = "phsugat0501.htm" reference = "yes" title = "Saving Photo Studio Objects in ENOVIA LCA Using the DMU Review"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "phsugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "phsugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "phsugwd0201.htm" reference = "yes" title = "Photo Studio Toolbars"/>
+  <ITEM href = "phsugrc.htm" reference = "yes" title = "Quick Reference Card"/>
+ </ITEM>
+ <ITEM href = "phsugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuphs_C2/bascuphs0100.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "../bascuphs_C2/bascuphs0500.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuphs_C2/bascuphs0200.htm" reference = "yes" title = "Output"/>
+  <ITEM href = "../bascuphs_C2/bascuphs0400.htm" reference = "yes" title = "Satellites"/>
+  <ITEM href = "../bascuphs_C2/bascuphs0300.htm" reference = "yes" title = "Stickers"/>
+ </ITEM>
+ <ITEM href = "phsuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "phsugix.htm" reference = "yes" title = "Index"/>
+</Root>

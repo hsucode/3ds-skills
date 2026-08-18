@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "basstanalysis.htm" reference = "yes" title = "Analysis Symbol">
+  <ITEM href = "basstnodelement.htm" reference = "yes" title = "Nodes and Elements"/>
+  <ITEM href = "basstproperty.htm" reference = "yes" title = "Properties"/>
+  <ITEM href = "basstmodulation.htm" reference = "yes" title = "Modulation"/>
+  <ITEM href = "basstmaterial.htm" reference = "yes" title = "Materials"/>
+  <ITEM href = "basstgroup.htm" reference = "yes" title = "Groups"/>
+  <ITEM href = "basstanalysiscase.htm" reference = "yes" title = "Analysis Cases"/>
+ </ITEM>
+ <ITEM href = "basstsketcher.htm" reference = "yes" title = "Sketcher Specification Tree Icons"/>
+ <ITEM href = "basstdrawing.htm" reference = "yes" title = "CATDrawing Specification Tree Icons"/>
+ <ITEM href = "basstbody.htm" reference = "yes" title = "Part Design Specification Tree Icons"/>
+</Root>

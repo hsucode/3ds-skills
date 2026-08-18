@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuest0000.htm" reference = "yes" title = "Customizing for Analysis">
+  <ITEM href = "bascuest0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascuest0101.htm" reference = "yes" title = "Graphics"/>
+  <ITEM href = "bascuest0104.htm" reference = "yes" title = "Post Processing"/>
+  <ITEM href = "bascuest0102.htm" reference = "yes" title = "Quality"/>
+  <ITEM href = "bascuest0103.htm" reference = "yes" title = "External Storage"/>
+  <ITEM href = "bascuest0105.htm" reference = "yes" title = "Reporting"/>
+  <ITEM href = "bascuest0106.htm" reference = "yes" title = "Post Processing"/>
+ </ITEM>
+</Root>

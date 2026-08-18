@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuhbr0000.htm" reference = "yes" title = "Customizing for DELMIA Human Builder">
+  <ITEM href = "bascuhbr0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascuhbr0002.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "bascuhbr0003.htm" reference = "yes" title = "Vehicle Occupant Accommodation">
+   <ITEM href = "bascuhbr0013.htm" reference = "yes" title = "Adding a User Defined Method Based on Cascade"/>
+   <ITEM href = "bascuhbr0023.htm" reference = "yes" title = "Adding a User-Defined Method Based on Optimization Using Seat Back Angle"/>
+   <ITEM href = "bascuhbr0033.htm" reference = "yes" title = "Adding a User-Defined Method     Based on Optimization Using Thoracic and   Lumbar Angle"/>
+  </ITEM>
+ </ITEM>
+</Root>

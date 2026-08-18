@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugscene1000.htm" reference = "yes" title = "Managing Enhanced Scenes">
+  <ITEM href = "cfyugscene0001.htm" reference = "yes" title = "About Enhanced Scenes"/>
+  <ITEM href = "cfyugscene0002.htm" reference = "yes" title = "Creating an Enhanced Scene"/>
+  <ITEM href = "cfyugscene0012.htm" reference = "yes" title = "Generating an Enhanced Scene from an Old Scene"/>
+  <ITEM href = "cfyugscene0015.htm" reference = "yes" title = "Browsing Enhanced Scenes using the Scenes Browser"/>
+  <ITEM href = "cfyugscene0013.htm" reference = "yes" title = "Activating an Enhanced Scene"/>
+  <ITEM href = "cfyugscene0003.htm" reference = "yes" title = "Exploding an Assembly"/>
+  <ITEM href = "cfyugscene0004.htm" reference = "yes" title = "Overloading Product Position in Enhanced Scene Context"/>
+  <ITEM href = "cfyugscene0017.htm" reference = "yes" title = "Managing Attributes Overloads"/>
+  <ITEM href = "cfyugscene0005.htm" reference = "yes" title = "Adding\, Replacing and Deleting Components in the Assembly"/>
+  <ITEM href = "cfyugscene0006.htm" reference = "yes" title = "Checking Component Position"/>
+  <ITEM href = "cfyugscene0007.htm" reference = "yes" title = "Saving a Viewpoint in Enhanced Scene Context"/>
+  <ITEM href = "cfyugscene0008.htm" reference = "yes" title = "Creating an Enhanced Scene Macro"/>
+  <ITEM href = "cfyugscene0009.htm" reference = "yes" title = "Applying an Enhanced Scene Context to an Assembly"/>
+  <ITEM href = "cfyugscene0010.htm" reference = "yes" title = "Applying an Assembly Context to an Enhanced Scene"/>
+  <ITEM href = "cfyugscene0016.htm" reference = "yes" title = "Automating Enhanced Scene Context Application Using User-defined   Attributes"/>
+  <ITEM href = "cfyugscene0011.htm" reference = "yes" title = "Saving an Enhanced Scene in ENOVIAVPM"/>
+  <ITEM href = "cfyugscene0014.htm" reference = "yes" title = "Exiting Enhanced Scene Context"/>
+ </ITEM>
+</Root>

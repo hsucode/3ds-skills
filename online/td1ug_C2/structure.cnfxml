@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "td1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "td1ugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "td1ugwn.htm" reference = "yes" title = "What's New ?"/>
+ <ITEM href = "td1uggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "td1uggs08.htm" reference = "yes" title = "Before Performing the Getting Started Scenario"/>
+  <ITEM href = "td1uggs06.htm" reference = "yes" title = "Connecting to the SmarTeam Database"/>
+  <ITEM href = "td1uggs02.htm" reference = "yes" title = "Copying a Part Stored in the SmarTeam Database"/>
+  <ITEM href = "td1uggs07.htm" reference = "yes" title = "Editing the Copy in the Part Design Workbench"/>
+  <ITEM href = "td1uggs03.htm" reference = "yes" title = "Storing the New CATPart Document in the SmarTeam Vault"/>
+  <ITEM href = "td1uggs13.htm" reference = "yes" title = "Modifying a Checked In Assembly"/>
+  <ITEM href = "td1uggs15.htm" reference = "yes" title = "Working with Project-based Security"/>
+  <ITEM href = "td1uggs14.htm" reference = "yes" title = "Releasing the Modified Assembly"/>
+ </ITEM>
+ <ITEM href = "td1ugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "td1ugbt0400.htm" reference = "yes" title = "Finding and Working with Documents">
+   <ITEM href = "td1ugbt0410.htm" reference = "yes" title = "Finding/Browsing/Editing"/>
+   <ITEM href = "td1ugbt0460.htm" reference = "yes" title = "Viewing &quot;exactly as released&quot;"/>
+   <ITEM href = "td1ugat0200.htm" reference = "yes" title = "File > Open Integration"/>
+   <ITEM href = "td1ugbt0420.htm" reference = "yes" title = "Running a Predefined Search"/>
+   <ITEM href = "td1ugbt0450.htm" reference = "yes" title = "Finding Out Where a Document Is Used"/>
+   <ITEM href = "td1ugbt0470.htm" reference = "yes" title = "Showing Profile Cards"/>
+   <ITEM href = "td1ugat0600.htm" reference = "yes" title = "Duplicating an Existing Document"/>
+  </ITEM>
+  <ITEM href = "td1ugbt0700.htm" reference = "yes" title = "Managing CATIA Parts">
+   <ITEM href = "td1ugbt0710.htm" reference = "yes" title = "Checking Out a Part"/>
+   <ITEM href = "td1ugbt0720.htm" reference = "yes" title = "Saving a Part"/>
+   <ITEM href = "td1ugbt0725.htm" reference = "yes" title = "Available File Types"/>
+   <ITEM href = "td1ugbt0750.htm" reference = "yes" title = "Checking In a Part"/>
+   <ITEM href = "td1ugbt0760.htm" reference = "yes" title = "Releasing a Part"/>
+   <ITEM href = "td1ugbt0770.htm" reference = "yes" title = "Creating a New Release"/>
+   <ITEM href = "td1ugat0710.htm" reference = "yes" title = "Using Mapped Product Properties"/>
+  </ITEM>
+  <ITEM href = "td1ugbt0800.htm" reference = "yes" title = "Managing Assemblies">
+   <ITEM href = "td1ugbt0880.htm" reference = "yes" title = "Using Tools for Building Assemblies"/>
+   <ITEM href = "td1ugbt0810.htm" reference = "yes" title = "Building an Assembly"/>
+   <ITEM href = "td1ugbt0820.htm" reference = "yes" title = "Adding a New Assembly"/>
+   <ITEM href = "td1ugbt0830.htm" reference = "yes" title = "Saving an Assembly"/>
+   <ITEM href = "td1ugbt0840.htm" reference = "yes" title = "Managing the Revisions of a CATProduct Document"/>
+   <ITEM href = "td1ugbt0850.htm" reference = "yes" title = "Checking In a Product for the First Time"/>
+   <ITEM href = "td1ugbt0860.htm" reference = "yes" title = "Checking In/Checking Out/Releasing an Assembly"/>
+   <ITEM href = "td1ugbt0870.htm" reference = "yes" title = "Lifecycle Options"/>
+  </ITEM>
+  <ITEM href = "td1ugbt0900.htm" reference = "yes" title = "Managing Drawings">
+   <ITEM href = "td1ugbt0910.htm" reference = "yes" title = "Saving a Drawing"/>
+   <ITEM href = "td1ugbt0915.htm" reference = "yes" title = "Preventing the Saving of External Links"/>
+   <ITEM href = "td1ugbt0920.htm" reference = "yes" title = "Managing the Revisions of a Drawing"/>
+   <ITEM href = "td1ugbt0930.htm" reference = "yes" title = "Document Associations and Dependencies"/>
+   <ITEM href = "td1ugat0720.htm" reference = "yes" title = "Designing a Title Block"/>
+   <ITEM href = "td1ugat0750.htm" reference = "yes" title = "Displaying a CATIA Part SmarTeam Attribute in a Title Block"/>
+   <ITEM href = "td1ugat0760.htm" reference = "yes" title = "Designing the Revision Block"/>
+   <ITEM href = "td1ugat0740.htm" reference = "yes" title = "Displaying a CATIA Drawing SmarTeam Attribute in a Title Block"/>
+   <ITEM href = "td1ugat0770.htm" reference = "yes" title = "Creating a Drawing Document from a Template"/>
+   <ITEM href = "td1ugad1000.htm" reference = "yes" title = "Text ID Mapping"/>
+   <ITEM href = "td1ugad0321.htm" reference = "yes" title = "Configuring Title Block Text ID Mapping"/>
+  </ITEM>
+  <ITEM href = "td1ugbt0500.htm" reference = "yes" title = "Managing the Document Lifecycle"/>
+  <ITEM href = "td1ugbt1000.htm" reference = "yes" title = "Analyzing the Impacts of a Change"/>
+ </ITEM>
+ <ITEM href = "td1ugad0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "td1ugad0100.htm" reference = "yes" title = "Mandatory Settings">
+   <ITEM href = "td1ugad0110.htm" reference = "yes" title = "Document Localization Strategies"/>
+   <ITEM href = "td1ugad0120.htm" reference = "yes" title = "Enabling the Display of the SmarTeam File->Open User Interface"/>
+   <ITEM href = "td1ugad0130.htm" reference = "yes" title = "Lifecycle Rules for Copy File and Check Out Operations"/>
+  </ITEM>
+  <ITEM href = "td1ugcu0000.htm" reference = "yes" title = "Customizing">
+   <ITEM href = "td1ugcu0200.htm" reference = "yes" title = "Customizing SmarTeam Document Display Information"/>
+   <ITEM href = "td1ugcu0400.htm" reference = "yes" title = "Configuring the Links Display"/>
+   <ITEM href = "td1ugcu0450.htm" reference = "yes" title = "Computing Quantity According to Instance Activity"/>
+   <ITEM href = "td1ugcu0500.htm" reference = "yes" title = "System Variables for SmarTeam CATIA Integration"/>
+   <ITEM href = "td1ugcu1000.htm" reference = "yes" title = "SmarTeam CATIA Integration Settings"/>
+   <ITEM href = "td1ugcu0300.htm" reference = "yes" title = "Customizing the Open Dialog"/>
+   <ITEM href = "td1ugcu0600.htm" reference = "yes" title = "Customizing Bulk Loading"/>
+   <ITEM href = "td1ugcu0900.htm" reference = "yes" title = "Customizing Design Copy"/>
+   <ITEM href = "td1ugcu1500.htm" reference = "yes" title = "Enabling Design Release Operation from SmarTeam"/>
+   <ITEM href = "td1ugcu0100.htm" reference = "yes" title = "Using SmarTeam Scripts in a CATIA Session"/>
+   <ITEM href = "td1ugcu0700.htm" reference = "yes" title = "Removing Profile Cards Display"/>
+   <ITEM href = "td1ugcu0800.htm" reference = "yes" title = "Simplifying Lifecycle Operations"/>
+   <ITEM href = "td1ugcu1100.htm" reference = "yes" title = "Enabling 2D Preview for 2D Products"/>
+   <ITEM href = "td1ugcu1200.htm" reference = "yes" title = "Enabling 3DXML Format for CATProduct Documents"/>
+   <ITEM href = "td1ugcu1400.htm" reference = "yes" title = "Defining the Light Weight Mode for CATPart Documents"/>
+   <ITEM href = "td1ugcu1300.htm" reference = "yes" title = "Enabling Multi-Sheet CATDrawing Documents Preview"/>
+   <ITEM href = "td1ugcu1151.htm" reference = "yes" title = "Data Model Modification for Assembly Variants"/>
+   <ITEM href = "td1ugcu1600.htm" reference = "yes" title = "Customizing Modification of Settings"/>
+   <ITEM href = "td1ugad0150.htm" reference = "yes" title = "Enabling SmarTeam Global Refresh"/>
+   <ITEM href = "td1ugad0140.htm" reference = "yes" title = "Enabling Design Compare"/>
+  </ITEM>
+  <ITEM href = "td1ugad0200.htm" reference = "yes" title = "CATIA Workbenches Integration">
+   <ITEM href = "td1ugad0210.htm" reference = "yes" title = "Managing Catalogs"/>
+   <ITEM href = "td1ugad0220.htm" reference = "yes" title = "Creating and Saving a Catalog"/>
+   <ITEM href = "td1ugad0230.htm" reference = "yes" title = "Modifying a Catalog"/>
+   <ITEM href = "td1ugad0240.htm" reference = "yes" title = "Managing Sheet Metal Tables"/>
+   <ITEM href = "td1ugad0250.htm" reference = "yes" title = "Integrating CATIA Sheet Metal Tables"/>
+   <ITEM href = "td1ugad0260.htm" reference = "yes" title = "Saving/Displaying the Mass Attribute in SmarTeam"/>
+   <ITEM href = "td1ugad0270.htm" reference = "yes" title = "Managing CATAnalysis Documents"/>
+   <ITEM href = "td1ugad0350.htm" reference = "yes" title = "Integrating CATIA Equipment and Systems Engineering Workbenches"/>
+  </ITEM>
+  <ITEM href = "td1ugad0300.htm" reference = "yes" title = "Defining Property Mapping">
+   <ITEM href = "td1ugad0310.htm" reference = "yes" title = "Property Mapping Basics"/>
+   <ITEM href = "td1ugad0320.htm" reference = "yes" title = "Defining Property Mapping for the Title Block"/>
+   <ITEM href = "td1ugad0330.htm" reference = "yes" title = "Defining Property Mapping for the Revision Block"/>
+   <ITEM href = "td1ugad0340.htm" reference = "yes" title = "Defining Property Mapping for CATIA Products and CATIA Parts"/>
+  </ITEM>
+  <ITEM href = "td1ugad0400.htm" reference = "yes" title = "Recommendations">
+   <ITEM href = "td1ugad0420.htm" reference = "yes" title = "Lifecycle Settings"/>
+   <ITEM href = "td1ugad0430.htm" reference = "yes" title = "Lifecycle Rules Setup"/>
+   <ITEM href = "td1ugad0480.htm" reference = "yes" title = "Lifecycle Operations"/>
+   <ITEM href = "td1ugbt0861.htm" reference = "yes" title = "Releasing CATIA Parts\, Drawings and Assemblies"/>
+   <ITEM href = "td1ugad0440.htm" reference = "yes" title = "Reviewing Lifecycle Rules for CATIA Links"/>
+   <ITEM href = "td1ugad0520.htm" reference = "yes" title = "Managing Contextual Links"/>
+   <ITEM href = "td1ugad0450.htm" reference = "yes" title = "Last Public Revision Setting"/>
+   <ITEM href = "td1ugad0470.htm" reference = "yes" title = "Override Previous Revision"/>
+   <ITEM href = "td1ugad0460.htm" reference = "yes" title = "Link to Parents of Previous Revision"/>
+   <ITEM href = "td1ugat0800.htm" reference = "yes" title = "Rules for Overwriting Local Files"/>
+   <ITEM href = "td1ugad0490.htm" reference = "yes" title = "File Naming"/>
+   <ITEM href = "td1ugad0500.htm" reference = "yes" title = "Data Model Considerations: Defining Classes"/>
+   <ITEM href = "td1ugad0510.htm" reference = "yes" title = "Data Model Considerations: Defining Attributes"/>
+  </ITEM>
+  <ITEM href = "td1ugad0600.htm" reference = "yes" title = "Importing CATIA Data Inside SmarTeam"/>
+  <ITEM href = "td1ugad1100.htm" reference = "yes" title = "Using 3D Live Functionalities"/>
+ </ITEM>
+ <ITEM href = "td1ugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "td1ugmt0200.htm" reference = "yes" title = "Concurrent Engineering">
+   <ITEM href = "td1ugmt0210.htm" reference = "yes" title = "Tools For Working in a Concurrent Engineering Environment"/>
+   <ITEM href = "td1ugmt0209.htm" reference = "yes" title = "Global Refresh">
+    <ITEM href = "td1ugmt0221.htm" reference = "yes" title = "SmarTeam Global Refresh"/>
+    <ITEM href = "td1ugmt0220.htm" reference = "yes" title = "CATIA Global Refresh"/>
+   </ITEM>
+   <ITEM href = "td1ugmt0530.htm" reference = "yes" title = "Keeping the Integrity of Vaulted CATIA Documents"/>
+   <ITEM href = "td1ugbt0730.htm" reference = "yes" title = "Design Compare">
+    <ITEM href = "td1ugbt0731.htm" reference = "yes" title = "Part and Product Comparison"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "td1ugbt1009.htm" reference = "yes" title = "Managing Large Assemblies">
+   <ITEM href = "td1ugbt1008.htm" reference = "yes" title = "Using Work In Progress (WIP) Assembly">
+    <ITEM href = "td1ugbt1020.htm" reference = "yes" title = "Creating Work In Progress (WIP) Assembly"/>
+    <ITEM href = "td1ugbt1021.htm" reference = "yes" title = "Managing WIP Documents"/>
+    <ITEM href = "td1ugbt1022.htm" reference = "yes" title = "Synchronizing Large Assembly"/>
+   </ITEM>
+   <ITEM href = "td1ugbt1010.htm" reference = "yes" title = "Using Manage Representation for Large Assemblies"/>
+  </ITEM>
+  <ITEM href = "td1ugmt0300.htm" reference = "yes" title = "Enriched Decision Support with All V5 Links"/>
+  <ITEM href = "td1ugad0800.htm" reference = "yes" title = "Managing Multiple CATIA Environments"/>
+  <ITEM href = "td1ugad0850.htm" reference = "yes" title = "Toolbar / Menu Customization"/>
+  <ITEM href = "td1ugad0900.htm" reference = "yes" title = "Automatic Launch Connection"/>
+  <ITEM href = "td1ugad0950.htm" reference = "yes" title = "Modification to Read-Only Documents"/>
+  <ITEM href = "td1ugad0960.htm" reference = "yes" title = "Save Documents"/>
+  <ITEM href = "td1ugad1001.htm" reference = "yes" title = "Mapping Text ID"/>
+  <ITEM href = "td1ugmt0500.htm" reference = "yes" title = "CATIA Workbenches Integration">
+   <ITEM href = "td1ugmt0110.htm" reference = "yes" title = "Accessing CATIA Catalogs"/>
+   <ITEM href = "td1ugmt0510.htm" reference = "yes" title = "Accessing Sheet Metal Bend Tables"/>
+   <ITEM href = "td1ugmt0540.htm" reference = "yes" title = "Creating a Mass Parameter in the Generative Sheet Metal Workbench"/>
+   <ITEM href = "td1ugmt0520.htm" reference = "yes" title = "Handling CATAnalysis Documents"/>
+  </ITEM>
+  <ITEM href = "td1ugmt0600.htm" reference = "yes" title = "The User Working Area"/>
+  <ITEM href = "td1ugmt0700.htm" reference = "yes" title = "Support of DMU Scenarios">
+   <ITEM href = "td1ugmt0710.htm" reference = "yes" title = "Support of DMU Review Process"/>
+   <ITEM href = "td1ugmt0720.htm" reference = "yes" title = "Support of DMU Batches: Creating the TEAM PDM URL Command for End Users"/>
+   <ITEM href = "td1ugmt0730.htm" reference = "yes" title = "Support of DMU Batches: Using the TEAM PDM URL Command"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "td1ugad0970.htm" reference = "yes" title = "User Interface"/>
+ <ITEM href = "td1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "td1ugwd0100.htm" reference = "yes" title = "SmarTeam Menu"/>
+  <ITEM href = "td1ugwd0200.htm" reference = "yes" title = "SmarTeam Toolbar"/>
+  <ITEM href = "td1ugwd0300.htm" reference = "yes" title = "SmarTeam Collaboration Toolbar"/>
+ </ITEM>
+ <ITEM href = "td1uggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "td1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

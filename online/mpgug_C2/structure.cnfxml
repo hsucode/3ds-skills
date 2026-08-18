@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "mpgugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "mpgugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "mpgugwn.htm" reference = "yes" title = "What's New ?"/>
+ <ITEM href = "mpguggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "mpguggs02.htm" reference = "yes" title = "Setting the Options"/>
+  <ITEM href = "mpguggs03.htm" reference = "yes" title = "Selecting the Geometry"/>
+  <ITEM href = "mpguggs04.htm" reference = "yes" title = "Optimizing the Power Machining"/>
+ </ITEM>
+ <ITEM href = "mpgugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "../cfyugtpe_C2/cfyugtpepowermachcent.htm" reference = "yes" title = "Power Machining: Center"/>
+  <ITEM href = "../cfyugtpe_C2/cfyugtpepowermachside.htm" reference = "yes" title = "Power Machining: Side"/>
+  <ITEM href = "../cfyugtpe_C2/cfyugtpemultipocketsflankconnt.htm" reference = "yes" title = "Multi-Pockets Flank Contouring"/>
+ </ITEM>
+ <ITEM href = "mpgugwd0000.htm" reference = "yes" title = "Workbench Description"/>
+ <ITEM href = "mpgugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "mpgugrf0100.htm" reference = "yes" title = "Power Machining Parameters"/>
+  <ITEM href = "mpgugrf0200.htm" reference = "yes" title = "Multi-Pockets Flank Contouring Parameters"/>
+ </ITEM>
+ <ITEM href = "mpguggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "mpgugix.htm" reference = "yes" title = "Index"/>
+</Root>

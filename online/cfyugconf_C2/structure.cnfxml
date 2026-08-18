@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugconf1000.htm" reference = "yes" title = "Conferencing">
+  <ITEM href = "cfyugconf0001.htm" reference = "yes" title = "Initializing a Conference on UNIX using the Backbone Driver"/>
+  <ITEM href = "cfyugconf0002.htm" reference = "yes" title = "Initializing a Conference on Windows using the Backbone Driver"/>
+  <ITEM href = "cfyugconf0003.htm" reference = "yes" title = "Initializing a Conference on Windows using the NetMeeting Driver"/>
+  <ITEM href = "cfyugconf0015.htm" reference = "yes" title = "Launching a Conference as Host"/>
+  <ITEM href = "cfyugconf0016.htm" reference = "yes" title = "Joining a Conference as Guest"/>
+  <ITEM href = "cfyugconf0004.htm" reference = "yes" title = "Leading a Conference"/>
+  <ITEM href = "cfyugconf0006.htm" reference = "yes" title = "Sharing Documents with other Conference Members"/>
+  <ITEM href = "cfyugconf0007.htm" reference = "yes" title = "Transferring Files"/>
+  <ITEM href = "cfyugconf0010.htm" reference = "yes" title = "Sending Messages to other Conference Members"/>
+  <ITEM href = "cfyugconf0009.htm" reference = "yes" title = "Customizing Conference Options"/>
+  <ITEM href = "cfyugconf0008.htm" reference = "yes" title = "Consulting Conference History"/>
+  <ITEM href = "cfyugconf0011.htm" reference = "yes" title = "Leaving a Conference"/>
+ </ITEM>
+</Root>

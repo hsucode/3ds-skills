@@ -1,0 +1,305 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "prtugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "prtugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "prtugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "prtuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "prtuggs02.htm" reference = "yes" title = "Entering the Part Design Workbench"/>
+  <ITEM href = "prtuggs04.htm" reference = "yes" title = "Creating a Pad"/>
+  <ITEM href = "prtuggs05.htm" reference = "yes" title = "Drafting a Face"/>
+  <ITEM href = "prtuggs06.htm" reference = "yes" title = "Filleting an Edge"/>
+  <ITEM href = "prtuggs07.htm" reference = "yes" title = "Editing the Pad"/>
+  <ITEM href = "prtuggs08.htm" reference = "yes" title = "Mirroring the Part"/>
+  <ITEM href = "prtuggs09.htm" reference = "yes" title = "Sketching a Circle from a Face"/>
+  <ITEM href = "prtuggs10.htm" reference = "yes" title = "Creating a Pocket"/>
+  <ITEM href = "prtuggs11.htm" reference = "yes" title = "Shelling the Part"/>
+ </ITEM>
+ <ITEM href = "prtugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "prtugbt0100.htm" reference = "yes" title = "Opening a New CATPart Document"/>
+  <ITEM href = "prtugbt0500.htm" reference = "yes" title = "Sketch-Based Features">
+   <ITEM href = "prtugbt0501.htm" reference = "yes" title = "Creating Pads"/>
+   <ITEM href = "prtugbt0523.htm" reference = "yes" title = "Using the Sub-Elements of a Sketch"/>
+   <ITEM href = "prtugbt0510.htm" reference = "yes" title = "Creating Up to Next Pads"/>
+   <ITEM href = "prtugbt0511.htm" reference = "yes" title = "Creating Up to Last Pads"/>
+   <ITEM href = "prtugbt0512.htm" reference = "yes" title = "Creating Up to Plane Pads"/>
+   <ITEM href = "prtugbt0513.htm" reference = "yes" title = "Creating Up to Surface Pads"/>
+   <ITEM href = "prtugbt0527.htm" reference = "yes" title = "Creating Pads or Pockets from Surfaces"/>
+   <ITEM href = "prtugbt0514.htm" reference = "yes" title = "Creating Pads Not Normal to Sketch Planes"/>
+   <ITEM href = "prtugbt0524.htm" reference = "yes" title = "Creating Multi-Pads"/>
+   <ITEM href = "prtugbt0520.htm" reference = "yes" title = "Creating Drafted Filleted Pads"/>
+   <ITEM href = "prtugbt0502.htm" reference = "yes" title = "Creating Pockets"/>
+   <ITEM href = "prtugbt0525.htm" reference = "yes" title = "Creating Multi-Length Pockets"/>
+   <ITEM href = "prtugbt0521.htm" reference = "yes" title = "Creating Drafted Filleted Pockets"/>
+   <ITEM href = "prtugbt0526.htm" reference = "yes" title = "Creating Thin Solids"/>
+   <ITEM href = "prtugbt0504.htm" reference = "yes" title = "Creating Shafts"/>
+   <ITEM href = "prtugbt0505.htm" reference = "yes" title = "Creating Grooves"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthole1.htm" reference = "yes" title = "Creating Holes"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtMultiHole.htm" reference = "yes" title = "Creating MultiHoles"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthole4.htm" reference = "yes" title = "Creating Holes on Non-planar Surfaces"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthole2.htm" reference = "yes" title = "Locating Holes"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthole3.htm" reference = "yes" title = "Creating Threaded Holes"/>
+   <ITEM href = "prtugbt0507.htm" reference = "yes" title = "Creating Ribs"/>
+   <ITEM href = "prtugbt0509.htm" reference = "yes" title = "Trimming Ribs and Slots"/>
+   <ITEM href = "prtugbt0508.htm" reference = "yes" title = "Creating Slots"/>
+   <ITEM href = "prtugbt0506.htm" reference = "yes" title = "Creating Stiffeners"/>
+   <ITEM href = "prtugbt0518.htm" reference = "yes" title = "Creating Multi-sections Solids"/>
+   <ITEM href = "prtugbt0519.htm" reference = "yes" title = "Creating Removed Multi-sections Solids"/>
+   <ITEM href = "prtugbt0528.htm" reference = "yes" title = "Creating Solid Combines"/>
+   <ITEM href = "prtugbt0529.htm" reference = "yes" title = "How Sketches are Located in the Specification Tree"/>
+  </ITEM>
+  <ITEM href = "prtugbt0600.htm" reference = "yes" title = "Dress-Up Features">
+   <ITEM href = "prtugbt0606.htm" reference = "yes" title = "Creating Edge Fillets"/>
+   <ITEM href = "prtugbt0609.htm" reference = "yes" title = "Creating Variable Radius Fillets"/>
+   <ITEM href = "prtugbt0614.htm" reference = "yes" title = "Reshaping Corners"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtfacefacefillet.htm" reference = "yes" title = "Creating Face-Face Fillets"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtchordalfillet.htm" reference = "yes" title = "Creating Chordal Fillets"/>
+   <ITEM href = "prtugbt0610.htm" reference = "yes" title = "Creating Tritangent Fillets"/>
+   <ITEM href = "prtugbt0602.htm" reference = "yes" title = "Creating Chamfers"/>
+   <ITEM href = "prtugbt0612.htm" reference = "yes" title = "Creating Basic Drafts"/>
+   <ITEM href = "prtugbt0617.htm" reference = "yes" title = "Creating Advanced Drafts"/>
+   <ITEM href = "prtugbt0618.htm" reference = "yes" title = "Creating Variable Angle Drafts"/>
+   <ITEM href = "prtugbt0603.htm" reference = "yes" title = "Creating Drafts with Parting Elements"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtreflect.htm" reference = "yes" title = "Creating Drafts from Reflect Lines"/>
+   <ITEM href = "prtugbt0604.htm" reference = "yes" title = "Creating Shells"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtthickness.htm" reference = "yes" title = "Creating Thicknesses"/>
+   <ITEM href = "prtugbt0616.htm" reference = "yes" title = "Creating Threads and Taps"/>
+   <ITEM href = "prtugbt0619.htm" reference = "yes" title = "Creating Remove Face Features"/>
+   <ITEM href = "prtugbt0715.htm" reference = "yes" title = "Creating Replace Face Features"/>
+   <ITEM href = "prtugbt0716.htm" reference = "yes" title = "Creating a Blend Corner"/>
+  </ITEM>
+  <ITEM href = "prtugbt1200.htm" reference = "yes" title = "Surface-Based Features">
+   <ITEM href = "prtugbt0706.htm" reference = "yes" title = "Creating Splits"/>
+   <ITEM href = "prtugbt0710.htm" reference = "yes" title = "Creating Thick Surfaces"/>
+   <ITEM href = "prtugbt0709.htm" reference = "yes" title = "Creating Close Surface Features"/>
+   <ITEM href = "prtugbt0708.htm" reference = "yes" title = "Creating Sew Surfaces"/>
+  </ITEM>
+  <ITEM href = "prtugbt0700.htm" reference = "yes" title = "Transformation Features">
+   <ITEM href = "prtugbt0713.htm" reference = "yes" title = "Creating Translations"/>
+   <ITEM href = "prtugbt0712.htm" reference = "yes" title = "Creating Rotations"/>
+   <ITEM href = "prtugbt0714.htm" reference = "yes" title = "Creating Symmetries"/>
+   <ITEM href = "../cfyug_C2/cfyugaxistoaxis.htm" reference = "yes" title = "Transforming Elements"/>
+   <ITEM href = "prtugbt0704.htm" reference = "yes" title = "Creating Mirrors"/>
+   <ITEM href = "prtugbt0701.htm" reference = "yes" title = "Creating Rectangular Patterns"/>
+   <ITEM href = "prtugbt0702.htm" reference = "yes" title = "Creating Circular Patterns"/>
+   <ITEM href = "prtugbt0703.htm" reference = "yes" title = "Creating User Patterns"/>
+   <ITEM href = "prtugbt0711.htm" reference = "yes" title = "Exploding Patterns"/>
+   <ITEM href = "prtugbt0707.htm" reference = "yes" title = "Creating Scalings"/>
+   <ITEM href = "../cfyug_C2/cfyugaffinity.htm" reference = "yes" title = "Transforming Geometry by Affinity"/>
+  </ITEM>
+  <ITEM href = "prtugbt1600.htm" reference = "yes" title = "Reference Elements">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+  </ITEM>
+  <ITEM href = "prtugbt1800.htm" reference = "yes" title = "Using Surfaces and Curves">
+   <ITEM href = "../cfyug_C2/cfyugjoin.htm" reference = "yes" title = "Joining Surfaces or Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugextrapolsurfaces.htm" reference = "yes" title = "Extrapolating Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugextract.htm" reference = "yes" title = "Extracting Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugintersections.htm" reference = "yes" title = "Creating Intersections"/>
+   <ITEM href = "../cfyug_C2/cfyugprojections.htm" reference = "yes" title = "Creating Projections"/>
+   <ITEM href = "../cfyug_C2/cfyugboundary.htm" reference = "yes" title = "Creating Boundary Curves"/>
+  </ITEM>
+  <ITEM href = "prtugbt0900.htm" reference = "yes" title = "Modifying Parts">
+   <ITEM href = "prtugbt0901.htm" reference = "yes" title = "Editing parts\, bodies\, features"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtupdate.htm" reference = "yes" title = "Updating Parts"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtdelete.htm" reference = "yes" title = "Deleting Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugupgrade.htm" reference = "yes" title = "Upgrading Features"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtdeleteunref.htm" reference = "yes" title = "Deleting Unreferenced Elements"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtdeletebool.htm" reference = "yes" title = "Deleting Boolean Operations Performed within OGSs"/>
+   <ITEM href = "../cfyug_C2/cfyugdeactivate.htm" reference = "yes" title = "Deactivating Elements"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtreorder.htm" reference = "yes" title = "Reordering Features"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtreorder1.htm" reference = "yes" title = "Reordering Sketch-based Features"/>
+  </ITEM>
+  <ITEM href = "prtugbt1100.htm" reference = "yes" title = "Setting Constraints">
+   <ITEM href = "prtugbt1102.htm" reference = "yes" title = "Setting 3D Constraints"/>
+   <ITEM href = "prtugbt1101.htm" reference = "yes" title = "Setting constraints"/>
+   <ITEM href = "prtugbt1103.htm" reference = "yes" title = "Modifying Constraints"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtmean.htm" reference = "yes" title = "Computing Mean Dimensions"/>
+  </ITEM>
+  <ITEM href = "prtugbt1500.htm" reference = "yes" title = "Replacing Elements">
+   <ITEM href = "prtugbt1501.htm" reference = "yes" title = "Replacing Surface"/>
+   <ITEM href = "prtugbt1502.htm" reference = "yes" title = "Replacing Bodies"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtchangesketchsupport.htm" reference = "yes" title = "Changing a Sketch Support"/>
+  </ITEM>
+  <ITEM href = "prtugbt0800.htm" reference = "yes" title = "Displaying and Editing Properties">
+   <ITEM href = "prtugbt0804.htm" reference = "yes" title = "About Version Management"/>
+   <ITEM href = "prtugbt0801.htm" reference = "yes" title = "Displaying and Editing the Part Properties"/>
+   <ITEM href = "prtugbt0802.htm" reference = "yes" title = "Displaying and Editing Bodies Properties"/>
+   <ITEM href = "prtugbt0803.htm" reference = "yes" title = "Displaying and Editing Features Properties"/>
+  </ITEM>
+  <ITEM href = "../cfyugprt_C2/cfyugpreditparameter.htm" reference = "yes" title = "Displaying and Editing Parameters"/>
+  <ITEM href = "prtugbt1700.htm" reference = "yes" title = "Creating Annotations">
+   <ITEM href = "prtugfdt0100.htm" reference = "yes" title = "Annotation Associativity">
+    <ITEM href = "../cfyugfdt_C2/cfyugfdtut0602.htm" reference = "yes" title = "Querying 3D Annotations"/>
+    <ITEM href = "../cfyugfdt_C2/cfyugfdtut0603.htm" reference = "yes" title = "Updating Annotations After Replacing Geometry"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "prtugat0100.htm" reference = "yes" title = "Handling Parts">
+   <ITEM href = "prtugat0101.htm" reference = "yes" title = "Handling Parts in a Multi-Document Environment"/>
+   <ITEM href = "prtugat0102.htm" reference = "yes" title = "Creating Technological Results"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtinherit_colors.htm" reference = "yes" title = "About Colors Assigned to Imported Geometry"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtdynamicsectioning.htm" reference = "yes" title = "About Dynamic Sectioning Using Section Plane"/>
+  </ITEM>
+  <ITEM href = "prtugbt1900.htm" reference = "yes" title = "Hybrid Design">
+   <ITEM href = "prtugbt1901.htm" reference = "yes" title = "Creating Bodies (Hybrid Design)"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthybrid_design08.htm" reference = "yes" title = "Creating Features"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthybrid_design09.htm" reference = "yes" title = "Location of Operating Bodies in Boolean Operations"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthybrid_design03.htm" reference = "yes" title = "Visualization"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthybrid_design07.htm" reference = "yes" title = "How to Integrate the Surface World into Solid Modeling"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthybrid_design05.htm" reference = "yes" title = "Graphic Properties (Hybrid Design)"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthybrid_design02.htm" reference = "yes" title = "Deactivating Your Hybrid Design Environment"/>
+  </ITEM>
+  <ITEM href = "prtugbt1000.htm" reference = "yes" title = "Associating Bodies">
+   <ITEM href = "../cfyugprt_C2/cfyugprtinsert_body.htm" reference = "yes" title = "Inserting a New Body"/>
+   <ITEM href = "../cfyug_C2/cfyuginsert.htm" reference = "yes" title = "Inserting a Body into an Ordered Geometrical Set"/>
+   <ITEM href = "../cfyug_C2/cfyuggeomsets.htm" reference = "yes" title = "Managing Geometrical Sets"/>
+   <ITEM href = "../cfyug_C2/cfyugorderedgeomsets.htm" reference = "yes" title = "Managing Ordered Geometrical Sets"/>
+   <ITEM href = "prtugbt1010.htm" reference = "yes" title = "Inserting Features into a New Body"/>
+   <ITEM href = "prtugbt1002.htm" reference = "yes" title = "Assembling Bodies"/>
+   <ITEM href = "prtugbt1003.htm" reference = "yes" title = "Intersecting Bodies"/>
+   <ITEM href = "prtugbt1004.htm" reference = "yes" title = "Adding Bodies"/>
+   <ITEM href = "prtugbt1005.htm" reference = "yes" title = "Removing Bodies"/>
+   <ITEM href = "prtugbt1006.htm" reference = "yes" title = "Trimming Bodies"/>
+   <ITEM href = "prtugbt1008.htm" reference = "yes" title = "Remove Lump"/>
+   <ITEM href = "prtugbt1009.htm" reference = "yes" title = "Changing a Boolean Operation Into Another One"/>
+   <ITEM href = "prtugbt2001.htm" reference = "yes" title = "Editing Copy/Paste Body Link"/>
+  </ITEM>
+  <ITEM href = "prtugbt1400.htm" reference = "yes" title = "Using Tools">
+   <ITEM href = "prtugbt1402.htm" reference = "yes" title = "Editing a List of Elements"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtdefine.htm" reference = "yes" title = "Defining Current Objects"/>
+   <ITEM href = "../cfyug_C2/cfyugscan.htm" reference = "yes" title = "Scanning the Part and Defining In Work Objects"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0306.htm" reference = "yes" title = "Performing a Draft Analysis"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0301.htm" reference = "yes" title = "Performing a Surface Curvature Analysis"/>
+   <ITEM href = "prtugbt1405.htm" reference = "yes" title = "Analyzing Taps and Threads"/>
+   <ITEM href = "../cfyugprt_C2/cfyugint0025.htm" reference = "yes" title = "About Analyzing Wall Thicknesses"/>
+   <ITEM href = "../cfyugprt_C2/cfyugint0026.htm" reference = "yes" title = "Analyzing Wall Thicknesses"/>
+   <ITEM href = "../prtug_C2/prtugbt2002.htm" reference = "yes" title = "Analyzing Holes"/>
+   <ITEM href = "../prtug_C2/prtugbt2003.htm" reference = "yes" title = "Analyzing Patterns"/>
+   <ITEM href = "../cfyug_C2/cfyugdatum.htm" reference = "yes" title = "Creating Datums"/>
+   <ITEM href = "../cfyug_C2/cfyugisolate.htm" reference = "yes" title = "Isolating Geometric Elements"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingapplymaterial.htm" reference = "yes" title = "Applying a Material"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtparent.htm" reference = "yes" title = "Displaying Parents and Children"/>
+   <ITEM href = "../cfyug_C2/cfyugaxissystem.htm" reference = "yes" title = "Defining An Axis System"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtpublish.htm" reference = "yes" title = "Publishing Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugsupport.htm" reference = "yes" title = "Working With a Support"/>
+   <ITEM href = "../cfyug_C2/cfyug2Dmode.htm" reference = "yes" title = "Managing the Background Visualization"/>
+  </ITEM>
+  <ITEM href = "prtugbt2000.htm" reference = "yes" title = "Measuring Elements">
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween.htm" reference = "yes" title = "Measuring Distances and Angles">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween03.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomize.htm" reference = "yes" title = "Customizing Measure Between"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween02.htm" reference = "yes" title = "Measuring Angles"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecursors.htm" reference = "yes" title = "Measure Cursors"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasuredialogbox.htm" reference = "yes" title = "More about the Measure Between Dialog Box"/>
+   </ITEM>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitem.htm" reference = "yes" title = "Measuring Properties">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureproperties.htm" reference = "yes" title = "Measuring Properties"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomizeitem.htm" reference = "yes" title = "Customizing Measure Item"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitmedialogbox.htm" reference = "yes" title = "More about the Measure Item Dialog Box"/>
+   </ITEM>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia01.htm" reference = "yes" title = "Measurnig Inertia">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia2D.htm" reference = "yes" title = "Measuring 2D Inertia"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia10.htm" reference = "yes" title = "Exporting Measure Inertia Results"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia09.htm" reference = "yes" title = "Notations Used"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia07.htm" reference = "yes" title = "Inertia Equivalents"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia08.htm" reference = "yes" title = "Principal Axes"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia03.htm" reference = "yes" title = "Inertia Matrix with respect to the Origin O"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia04.htm" reference = "yes" title = "Inertia Matrix with respect to a Point P"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia05.htm" reference = "yes" title = "Inertia Matrix with respect to an Axis System"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia06.htm" reference = "yes" title = "Moment of Inertia about an Axis"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia02.htm" reference = "yes" title = "3D Inertia Properties of a Surface"/>
+   </ITEM>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureassociative.htm" reference = "yes" title = "Updating Measures"/>
+  </ITEM>
+  <ITEM href = "prtugat0200.htm" reference = "yes" title = "Using PowerCopies">
+   <ITEM href = "prtugat0201.htm" reference = "yes" title = "Creating PowerCopies"/>
+   <ITEM href = "prtugat0202.htm" reference = "yes" title = "Instantiating PowerCopies"/>
+   <ITEM href = "prtugat0203.htm" reference = "yes" title = "Saving PowerCopies into a Catalog"/>
+   <ITEM href = "../cfyug_C2/cfyugPC01.htm" reference = "yes" title = "Instantiating Power Copies Using Step By Step Instantiation"/>
+   <ITEM href = "../cfyug_C2/cfyugPC02.htm" reference = "yes" title = "Instantiating Power Copies Using Part Comparison Instantiation"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktpwc0001.htm" reference = "yes" title = "Instantiating a Power Copy From a VB Macro"/>
+  </ITEM>
+  <ITEM href = "prtugat0400.htm" reference = "yes" title = "Reusing your Design">
+   <ITEM href = "prtugat0401.htm" reference = "yes" title = "Cutting\, Copying\, Pasting"/>
+  </ITEM>
+  <ITEM href = "../cfyugprt_C2/cfyugprtoptimize.htm" reference = "yes" title = "Optimizing Part Design Application"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktudf0000.htm" reference = "yes" title = "Managing User-Defined Features">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0009.htm" reference = "yes" title = "About User Features"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudfat0006.htm" reference = "yes" title = "About the User Feature Definition Window"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0004.htm" reference = "yes" title = "Creating a User Feature">
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudfat0001.htm" reference = "yes" title = "Creating a User Feature"/>
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudf0015.htm" reference = "yes" title = "About NLS User Features"/>
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudf0001.htm" reference = "yes" title = "Creating a NLS User Feature"/>
+   </ITEM>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudfat0002.htm" reference = "yes" title = "Saving a User Feature in a Catalog"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0003.htm" reference = "yes" title = "Instantiating a User Feature">
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudfat0004.htm" reference = "yes" title = "Instantiating a User Feature From a Catalog\, From a Document\, From a Selection"/>
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudf0002.htm" reference = "yes" title = "Instantiating a User Feature From a VB Macro"/>
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudf0012.htm" reference = "yes" title = "Instantiating a User Feature Using the Knowledge Pattern"/>
+   </ITEM>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0014.htm" reference = "yes" title = "Modifying a User Feature"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0013.htm" reference = "yes" title = "Debugging a User Feature"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0016.htm" reference = "yes" title = "Using the Parent/Children Debug Command"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0005.htm" reference = "yes" title = "Assigning a Type to a User Feature"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0006.htm" reference = "yes" title = "Referencing User Features in Search Operations"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0007.htm" reference = "yes" title = "User Features: Useful Tips"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0008.htm" reference = "yes" title = "User Features: Limitations"/>
+  </ITEM>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0000.htm" reference = "yes" title = "Managing Part and Assembly Templates">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0006.htm" reference = "yes" title = "About Part and Assembly Templates"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0046.htm" reference = "yes" title = "About the Document Template Definition Window"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0042.htm" reference = "yes" title = "Creating a Part Template"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0043.htm" reference = "yes" title = "Creating a Document Template Containing Meta Inputs"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0047.htm" reference = "yes" title = "Instantiating a Part Template"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0004.htm" reference = "yes" title = "Adding an External Document to a Document Template"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0044.htm" reference = "yes" title = "Instantiating a Document Template Containing Meta Inputs"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0005.htm" reference = "yes" title = "Document Templates: Methodology"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0007.htm" reference = "yes" title = "Document Templates: Limitations"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "prtugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "prtugwd0101.htm" reference = "yes" title = "Part Design Menu Bar"/>
+  <ITEM href = "prtugwd0201.htm" reference = "yes" title = "Sketch-Based Features Toolbar"/>
+  <ITEM href = "prtugwd0203.htm" reference = "yes" title = "Dress-Up Features Toolbar"/>
+  <ITEM href = "prtugwd0205.htm" reference = "yes" title = "Surface-Based Features Toolbar"/>
+  <ITEM href = "prtugwd0204.htm" reference = "yes" title = "Transformation Features Toolbar"/>
+  <ITEM href = "prtugwd0210.htm" reference = "yes" title = "Reference Elements Toolbar"/>
+  <ITEM href = "prtugwd0206.htm" reference = "yes" title = "Boolean Operations Toolbar"/>
+  <ITEM href = "prtugwd0208.htm" reference = "yes" title = "Sketcher Toolbar"/>
+  <ITEM href = "prtugwd0202.htm" reference = "yes" title = "Constraints Toolbar"/>
+  <ITEM href = "prtugwd0212.htm" reference = "yes" title = "Analysis Toolbar"/>
+  <ITEM href = "prtugwd0211.htm" reference = "yes" title = "Annotations Toolbar"/>
+  <ITEM href = "prtugwd0213.htm" reference = "yes" title = "Tools Toolbar"/>
+  <ITEM href = "prtugwd0214.htm" reference = "yes" title = "Insert Toolbar"/>
+  <ITEM href = "prtugwd0215.htm" reference = "yes" title = "Measure Toolbar"/>
+  <ITEM href = "../basst_C2/basstbody.htm" reference = "yes" title = "Part Design Specification Tree Icons"/>
+  <ITEM href = "../cfyugprt_C2/cfyugprtsymbol2.htm" reference = "yes" title = "Miscellaneous Symbols"/>
+  <ITEM href = "../cfyugprt_C2/cfyugprtsymbol4.htm" reference = "yes" title = "Symbols Reflecting Incidents in the Geometry Building"/>
+  <ITEM href = "../cfyugprt_C2/cfyugprtsymbol6.htm" reference = "yes" title = "Referenced Geometry"/>
+ </ITEM>
+ <ITEM href = "prtugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuprt_C2/bascuprt0100.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "../bascuprt_C2/bascuprt0200.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuprt_C2/bascuprt0400.htm" reference = "yes" title = "Part Document"/>
+  <ITEM href = "../bascufdt_C2/bascufdtinf0100.htm" reference = "yes" title = "Tolerancing"/>
+  <ITEM href = "../bascufdt_C2/bascufdtinf0200.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "../bascufdt_C2/bascufdtinf0300.htm" reference = "yes" title = "Manipulators"/>
+  <ITEM href = "../bascufdt_C2/bascufdt0800.htm" reference = "yes" title = "View/Annotation Plane"/>
+  <ITEM href = "../bascuprt_C2/bascuprt0600.htm" reference = "yes" title = "Customizing Standards for Default Graphic Attributes"/>
+ </ITEM>
+ <ITEM href = "prtugadm0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "../cfyugprt_C2/cfyugint0027.htm" reference = "yes" title = "Creating Thread Standards"/>
+  <ITEM href = "../cfyugprt_C2/cfyugint0028.htm" reference = "yes" title = "Creating Hole Standards"/>
+  <ITEM href = "../cfyugprt_C2/cfyugint0029.htm" reference = "yes" title = "Thread Standards Management"/>
+  <ITEM href = "../cfyugprt_C2/cfyugint0030.htm" reference = "yes" title = "Migrating Thread Standards Files to XML"/>
+ </ITEM>
+ <ITEM href = "prtugfq0000.htm" reference = "yes" title = "Frequently Asked Questions">
+  <ITEM href = "prtugfq0100.htm" reference = "yes" title = "Draft Features"/>
+  <ITEM href = "../cfyugprt_C2/cfyugprt_fq_fillet.htm" reference = "yes" title = "Edge Fillets"/>
+ </ITEM>
+ <ITEM href = "prtuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "prtugix.htm" reference = "yes" title = "Index"/>
+ <ITEM href = "default.htm" reference = "yes" title = "Home Page"/>
+</Root>

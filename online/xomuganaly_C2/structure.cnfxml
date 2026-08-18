@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomuganalyxm0000.htm" reference = "yes" title = "Analysis Application Interoperability">
+  <ITEM href = "xomuganalyxm0100.htm" reference = "yes" title = "Working with Analysis Data Using VPM Navigator">
+   <ITEM href = "xomuganalyxm0101.htm" reference = "yes" title = "Storing Analysis Data in ENOVIA"/>
+   <ITEM href = "xomuganalyxm0102.htm" reference = "yes" title = "Data Mapping"/>
+   <ITEM href = "xomuganalyxm0103.htm" reference = "yes" title = "Analysis Impact Graph"/>
+   <ITEM href = "xomuganalyxm0104.htm" reference = "yes" title = "Synchronizing Analysis Documents with Versioned Parts or Products"/>
+  </ITEM>
+  <ITEM href = "xomuganalyxm0200.htm" reference = "yes" title = "ENOVIAVPM / CATIA V5 Analysis Integration"/>
+ </ITEM>
+</Root>

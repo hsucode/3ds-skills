@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dssugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dssugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "dssugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "dssuggs00.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "dssuggs01.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "dssuggs02.htm" reference = "yes" title = "Importing a Polygonal Mesh"/>
+  <ITEM href = "dssuggs03.htm" reference = "yes" title = "Decimating a Polygonal Mesh"/>
+ </ITEM>
+ <ITEM href = "dssugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dssugbt0100.htm" reference = "yes" title = "Input / Output">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscloudimport.htm" reference = "yes" title = "ImportingOne Digit File"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscloudimportmultiple.htm" reference = "yes" title = "Importing Several Digit Files"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsexport.htm" reference = "yes" title = "Exporting Clouds of Points or Meshes"/>
+  </ITEM>
+  <ITEM href = "dssugbt0300.htm" reference = "yes" title = "Selecting Components">
+   <ITEM href = "dssugbt0310.htm" reference = "yes" title = "Selecting With a Brush"/>
+   <ITEM href = "dssugbt0360.htm" reference = "yes" title = "Selecting With a Box Trap"/>
+   <ITEM href = "dssugbt0320.htm" reference = "yes" title = "Selecting With Curves"/>
+   <ITEM href = "dssugbt0350.htm" reference = "yes" title = "Selecting Holes"/>
+   <ITEM href = "dssugbt0330.htm" reference = "yes" title = "Selecting With Flood"/>
+   <ITEM href = "dssugbt0340.htm" reference = "yes" title = "Inverting the Selection"/>
+   <ITEM href = "dssugbt0380.htm" reference = "yes" title = "Selecting Using the Activate Command"/>
+   <ITEM href = "dssugbt0370.htm" reference = "yes" title = "Selecting Using the Activate All Command"/>
+  </ITEM>
+  <ITEM href = "dssugbt0200.htm" reference = "yes" title = "Creating">
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0202.htm" reference = "yes" title = "Creating Associative 3D Curves"/>
+   <ITEM href = "dssugbt0210.htm" reference = "yes" title = "Creating Paint Curves"/>
+   <ITEM href = "dssugbt0220.htm" reference = "yes" title = "Generating Meshes"/>
+   <ITEM href = "dssugbt0230.htm" reference = "yes" title = "Tessellating"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsfuzzyoffset.htm" reference = "yes" title = "Creating a Rough Offset"/>
+   <ITEM href = "dssugbt0250.htm" reference = "yes" title = "Performing Boolean Operations"/>
+  </ITEM>
+  <ITEM href = "dssugbt0400.htm" reference = "yes" title = "Editing">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsdecimate.htm" reference = "yes" title = "Decimating Meshes"/>
+   <ITEM href = "dssugbt0420.htm" reference = "yes" title = "Refining"/>
+   <ITEM href = "dssugbt0430.htm" reference = "yes" title = "Smoothing"/>
+   <ITEM href = "dssugbt0410.htm" reference = "yes" title = "Smoothing With a Brush"/>
+   <ITEM href = "dssugbt0440.htm" reference = "yes" title = "Deleting Triangles"/>
+   <ITEM href = "dssugbt0450.htm" reference = "yes" title = "Extracting Triangles"/>
+   <ITEM href = "dssugbt0460.htm" reference = "yes" title = "Copying Triangles"/>
+   <ITEM href = "dssugbt0470.htm" reference = "yes" title = "Slicing"/>
+   <ITEM href = "dssugbt0480.htm" reference = "yes" title = "Intersecting Meshes"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshstrimsplit.htm" reference = "yes" title = "Trimming or Splitting a Mesh"/>
+   <ITEM href = "dssugbt0490.htm" reference = "yes" title = "Stitching"/>
+  </ITEM>
+  <ITEM href = "dssugbt0500.htm" reference = "yes" title = "Modeling">
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0600.htm" reference = "yes" title = "Using Control Points">
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0601.htm" reference = "yes" title = "Selecting Control Points"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0610.htm" reference = "yes" title = "Editing Control Points"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0611.htm" reference = "yes" title = "Editing Geometry Orders"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0602.htm" reference = "yes" title = "Using Control Points Support"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0603.htm" reference = "yes" title = "Using Control Points Diffusion Laws"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0604.htm" reference = "yes" title = "Using Control Points Cross Diffusion Laws"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0605.htm" reference = "yes" title = "Harmonizing the Control Points"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0606.htm" reference = "yes" title = "Smoothing Surfaces"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0609.htm" reference = "yes" title = "Smoothing Curves"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0607.htm" reference = "yes" title = "Symmetrizing the Control Points"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0608.htm" reference = "yes" title = "Projecting the Control Points"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0612.htm" reference = "yes" title = "Creating Delta Analysis"/>
+   </ITEM>
+   <ITEM href = "dssugbt0510.htm" reference = "yes" title = "Projecting Curves"/>
+   <ITEM href = "dssugbt0570.htm" reference = "yes" title = "Extracting Curves"/>
+   <ITEM href = "dssugbt0520.htm" reference = "yes" title = "Sculpting Curves"/>
+   <ITEM href = "dssugbt0530.htm" reference = "yes" title = "Embossing"/>
+   <ITEM href = "dssugbt0560.htm" reference = "yes" title = "Pushing / Pulling a Mesh"/>
+   <ITEM href = "dssugbt0540.htm" reference = "yes" title = "Sculpting Surfaces"/>
+   <ITEM href = "dssugbt0590.htm" reference = "yes" title = "Creating Sharp Edges"/>
+   <ITEM href = "dssugbt0550.htm" reference = "yes" title = "Deforming Meshes">
+    <ITEM href = "dssugbt0551.htm" reference = "yes" title = "Modeling Using a Grid"/>
+    <ITEM href = "dssugbt0552.htm" reference = "yes" title = "Modeling Using an Interactive Grid"/>
+    <ITEM href = "dssugbt0553.htm" reference = "yes" title = "Morphing Meshes"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "dssugbt0900.htm" reference = "yes" title = "Terrain Modeling">
+   <ITEM href = "dssugbt0901.htm" reference = "yes" title = "Enriching Meshes"/>
+   <ITEM href = "dssugbt0902.htm" reference = "yes" title = "Creating a Mesh on Contour Lines"/>
+   <ITEM href = "dssugbt0903.htm" reference = "yes" title = "Creating Contour Maps"/>
+   <ITEM href = "dssugbt0904.htm" reference = "yes" title = "Slicing a Mesh into Several Sections"/>
+   <ITEM href = "dssugbt0905.htm" reference = "yes" title = "Performing a Mesh Intersection"/>
+   <ITEM href = "dssugbt0906.htm" reference = "yes" title = "Creating an Excavation Surface"/>
+   <ITEM href = "dssugbt0907.htm" reference = "yes" title = "Inserting Break Lines"/>
+  </ITEM>
+  <ITEM href = "dssugbt0600.htm" reference = "yes" title = "Analyzing">
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0309.htm" reference = "yes" title = "Analyzing Using Isophotes"/>
+   <ITEM href = "dssugbt0610.htm" reference = "yes" title = "Analyzing Using Curvature"/>
+  </ITEM>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsclouddisplayoptions.htm" reference = "yes" title = "Applying Graphic Properties"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsmodifycellproperties.htm" reference = "yes" title = "Modifying Cells Properties"/>
+  <ITEM href = "dssugbt0700.htm" reference = "yes" title = "Interoperability with Wireframe">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugcircle3D.htm" reference = "yes" title = "Creating Circles"/>
+  </ITEM>
+  <ITEM href = "dssugbt0800.htm" reference = "yes" title = "Generic Tools">
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0101.htm" reference = "yes" title = "Managing the Compass"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "dssugxm0000.htm" reference = "yes" title = "Shape Sculptor Interoperability">
+  <ITEM href = "../xomugdss_C2/xomugdssxm0000.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Shape Sculptor"/>
+ </ITEM>
+ <ITEM href = "dssugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "dssugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "dssugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsproperties.htm" reference = "yes" title = "Properties"/>
+ </ITEM>
+ <ITEM href = "dssugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascudse_C2/bascudse0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascudse_C2/bascudse0200.htm" reference = "yes" title = "Display Modes"/>
+  <ITEM href = "../bascudss_C2/bascudss0000.htm" reference = "yes" title = "Parameters"/>
+ </ITEM>
+ <ITEM href = "dssugad0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsZLevelgvs.htm" reference = "yes" title = "Setting GVS Parameters for Contour Maps"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsMeshDraftinggvs.htm" reference = "yes" title = "Setting GVS Parameters for Mesh Drawings"/>
+ </ITEM>
+ <ITEM href = "dssugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscloudimportparameters.htm" reference = "yes" title = "Parameters for the Import of Digit Files"/>
+ </ITEM>
+ <ITEM href = "dssugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "dssugmt0100.htm" reference = "yes" title = "Creating a Drawing from a Contour  Map"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshdrawing.htm" reference = "yes" title = "Creating a Drawing from Meshes"/>
+ </ITEM>
+ <ITEM href = "dssugix.htm" reference = "yes" title = "Index"/>
+</Root>

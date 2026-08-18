@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascumtd0000.htm" reference = "yes" title = "Mold Tooling Design">
+  <ITEM href = "bascumtd0100.htm" reference = "yes" title = "Catalogs"/>
+  <ITEM href = "bascumtd0300.htm" reference = "yes" title = "Add/Remove"/>
+  <ITEM href = "bascumtd0200.htm" reference = "yes" title = "Component"/>
+  <ITEM href = "bascumtd0500.htm" reference = "yes" title = "Miscellaneous"/>
+  <ITEM href = "bascumtd0400.htm" reference = "yes" title = "Split"/>
+  <ITEM href = "bascumtd0600.htm" reference = "yes" title = "Viewer Mapping"/>
+ </ITEM>
+</Root>

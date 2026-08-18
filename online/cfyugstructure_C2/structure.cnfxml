@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugstructurecache.htm" reference = "yes" title = "Working with a Cache System"/>
+ <ITEM href = "cfyugstructuregraphicreplacement.htm" reference = "yes" title = "Using Generative View Styles"/>
+ <ITEM href = "cfyugstructuremultilineview.htm" reference = "yes" title = "Creating a Multiline Logical View"/>
+ <ITEM href = "cfyugstructuregvseditor.htm" reference = "yes" title = "About GVS Editor"/>
+ <ITEM href = "cfyugstructurereferenceplanesystem.htm" reference = "yes" title = "Graphic Replacement for Reference Plane Systems"/>
+ <ITEM href = "cfyugstructuregvsstiffener.htm" reference = "yes" title = "Graphic Replacement for Stiffeners"/>
+ <ITEM href = "cfyugstructuregvsscallop.htm" reference = "yes" title = "Graphic Replacement for Scallops"/>
+ <ITEM href = "cfyugstructuregvsbeam.htm" reference = "yes" title = "Graphic Replacement for Beams"/>
+ <ITEM href = "cfyugstructuregvsplate.htm" reference = "yes" title = "Graphic Replacement for Plates"/>
+ <ITEM href = "cfyugstructuregvsopening.htm" reference = "yes" title = "Graphic Replacement for Openings"/>
+ <ITEM href = "cfyugstructuregvsconnection.htm" reference = "yes" title = "Graphic Replacement for Connections"/>
+ <ITEM href = "cfyugstructuregvsslot.htm" reference = "yes" title = "Graphic Replacement for Slots"/>
+ <ITEM href = "cfyugstructuregvsnearfarside.htm" reference = "yes" title = "Near Side and Far Side View Types"/>
+ <ITEM href = "cfyugstructuregvstextstyle.htm" reference = "yes" title = "Annotation Text Style"/>
+ <ITEM href = "cfyugstructuregengrid.htm" reference = "yes" title = "Using Generative View Styles"/>
+ <ITEM href = "cfyugstructureoptions.htm" reference = "yes" title = "Generating Grid Visualization"/>
+ <ITEM href = "cfyugstructureshell.htm" reference = "yes" title = "Generating Shell Expansion Drawings"/>
+ <ITEM href = "cfyugstructuregrid.htm" reference = "yes" title = "Creating a Grid"/>
+ <ITEM href = "cfyugstructuresplit.htm" reference = "yes" title = "Splitting Plates and Shapes"/>
+ <ITEM href = "cfyugstructuremerge.htm" reference = "yes" title = "Merging Plates and Shapes"/>
+ <ITEM href = "cfyugstructuremoldedconv.htm" reference = "yes" title = "Defining Molded Conventions"/>
+ <ITEM href = "cfyugstructureprjparams.htm" reference = "yes" title = "Defining Project Parameters"/>
+ <ITEM href = "cfyugstructurereferencehull.htm" reference = "yes" title = "Project Reference Hull"/>
+ <ITEM href = "cfyugstructurereferenceplane.htm" reference = "yes" title = "Project Reference Planes"/>
+ <ITEM href = "cfyugstructuresection.htm" reference = "yes" title = "Making Up a List of Sections"/>
+ <ITEM href = "cfyugstructuresectionnamechar.htm" reference = "yes" title = "Naming Section Characteristics"/>
+ <ITEM href = "cfyugstructuresectionuser.htm" reference = "yes" title = "Managing User Sections">
+  <ITEM href = "cfyugstructuresectionprofile.htm" reference = "yes" title = "Sketching Profiles for User Sections"/>
+  <ITEM href = "cfyugstructuresectionanchor.htm" reference = "yes" title = "Defining Anchor Points for User Sections"/>
+  <ITEM href = "cfyugstructuresectionparametric.htm" reference = "yes" title = "Creating and Completing Parametric Section Catalogs"/>
+  <ITEM href = "cfyugstructuresectionparam.htm" reference = "yes" title = "Section Parameters Explained"/>
+ </ITEM>
+ <ITEM href = "cfyugstructureobjrelation.htm" reference = "yes" title = "Object Relationships"/>
+ <ITEM href = "cfyugstructuresettings.htm" reference = "yes" title = "Managing Structure Settings via a VB Macro"/>
+ <ITEM href = "cfyugstructurecustdview.htm" reference = "yes" title = "Customizing Standard Views"/>
+ <ITEM href = "cfyugstructureplanesystemgrid.htm" reference = "yes" title = "Creating a Plane System Grid"/>
+ <ITEM href = "cfyugstructurescallop.htm" reference = "yes" title = "Creating Scallops"/>
+ <ITEM href = "cfyugstructureeditscallop.htm" reference = "yes" title = "Editing and Deleting Scallops"/>
+ <ITEM href = "cfyugstructureabtadvancedcopy.htm" reference = "yes" title = "About Advanced Copy"/>
+ <ITEM href = "cfyugstructurecreateadvancedcopy.htm" reference = "yes" title = "Creating Advanced Copy"/>
+ <ITEM href = "cfyugstructurescalloponaxis.htm" reference = "yes" title = "Creating Scallop on Axis"/>
+</Root>

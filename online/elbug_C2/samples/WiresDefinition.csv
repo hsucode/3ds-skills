@@ -1,0 +1,16 @@
+PartNumber,Filename,Color,Family,Diameter,Section,Bend Radius,Icon,Mass
+PN-AMP-0012A,Wire01.CATProduct,Red,Power wires,5.1mm,20.42mm2,10mm,I_ResolvedElecWire.bmp,0.2
+PN-AMP-3403B,Wire02.CATProduct,Green,Power wires,5.2mm,21.23mm2,10mm,I_ResolvedElecWire.bmp,0.256
+PN-AMP-8923X,Wire03.CATProduct,Black,Power wires,5.3mm,22.05mm2,10mm,I_ResolvedElecWire.bmp,0.32
+PN-WAR-1480P,Wire04.CATProduct,Yellow,Power wires,5.6mm,24.62mm2,10mm,I_ResolvedElecWire.bmp,0.12
+PN-LOP-1673V,Wire05.CATProduct,Blue,Power wires,7mm,38.48mm2,14mm,I_ResolvedElecWire.bmp,0.08
+VN-PLE-2318F,Wire06.CATProduct,Purple,Video wires,3mm,7.07mm2,6mm,I_ResolvedElecWire.bmp,
+VN-VGY-2387L,Wire07.CATProduct,Black,Video wires,2mm,3.14mm2,6mm,I_ResolvedElecWire.bmp,
+VN-AWD-4820S,Wire08.CATProduct,White,Video wires,1mm,0.7853mm2,6mm,I_ResolvedElecWire.bmp,
+VN-QSC-9877V,Wire09.CATProduct,Blue/Red,Video wires,1.5mm,1.77mm2,6mm,I_ResolvedElecWire.bmp,
+VN-PLM-9955Q,Wire10.CATProduct,Green/Yellow,Video wires,2.5mm,4.91mm2,6mm,I_ResolvedElecWire.bmp,
+SN-SCR-2349O,Wire11.CATProduct,Purple,Shielding wires,3.7mm,1mm2,3mm,I_ResolvedElecWire.bmp,
+SN-SCR-7627T,Wire12.CATProduct,Black,Shielding wires,2.8mm,2mm2,4mm,I_ResolvedElecWire.bmp,
+SN-SCR-4050H,Wire13.CATProduct,White,Shielding wires,4.15mm,3mm2,6mm,I_ResolvedElecWire.bmp,
+SN-SCR-3197W,Wire14.CATProduct,Blue/Brown,Shielding wires,6.3mm,4mm2,8mm,I_ResolvedElecWire.bmp,
+SN-SCR-9933B,Wire15.CATProduct,Green/Yellow,Shielding wires,5.9mm,5mm2,10mm,I_ResolvedElecWire.bmp,

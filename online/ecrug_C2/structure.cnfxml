@@ -1,0 +1,168 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "ecrugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "ecrugpr01.htm" reference = "yes" title = "Preface">
+  <ITEM href = "ecrugpr02.htm" reference = "yes" title = "Using This Guide"/>
+ </ITEM>
+ <ITEM href = "ecrugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "ecruggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "ecrugbt0500.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "ecruggs08.htm" reference = "yes" title = "Placing a Hanger"/>
+  <ITEM href = "ecruggs09.htm" reference = "yes" title = "Routing a Loft Through Hangers"/>
+  <ITEM href = "../ucfug_C2/ucfugbt2002.htm" reference = "yes" title = "Detecting Clash in Parts Placement"/>
+  <ITEM href = "ecruggs02.htm" reference = "yes" title = "Querying Cables with ENOVIA V5"/>
+  <ITEM href = "ecruggs03.htm" reference = "yes" title = "Routing Cables with ENOVIA V5"/>
+  <ITEM href = "../ucfug_C2/ucfuggs10.htm" reference = "yes" title = "Changing the Current Axis"/>
+  <ITEM href = "../ucfug_C2/ucfuggs12.htm" reference = "yes" title = "Saving Documents"/>
+  <ITEM href = "../ucfug_C2/ucfuggs14.htm" reference = "yes" title = "Updating Documents"/>
+  <ITEM href = "../ucfug_C2/ucfuggs15.htm" reference = "yes" title = "Using the Step Input Box and Construction Elements"/>
+ </ITEM>
+ <ITEM href = "ecrugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "ecrugbt1100.htm" reference = "yes" title = "Schematic Driven Design">
+   <ITEM href = "../ucfug_C2/ucfugat1101.htm" reference = "yes" title = "Placing Parts Using a Schematic"/>
+  </ITEM>
+  <ITEM href = "ecrugbt1000.htm" reference = "yes" title = "Creating Cableways">
+   <ITEM href = "ecrugbt1001.htm" reference = "yes" title = "Creating a Lofted Pathway"/>
+   <ITEM href = "ecrugbt1002.htm" reference = "yes" title = "Creating a Path Reservation on an Area"/>
+  </ITEM>
+  <ITEM href = "ecrugbt1700.htm" reference = "yes" title = "Manipulating Objects">
+   <ITEM href = "../ucfug_C2/ucfugbt1701.htm" reference = "yes" title = "Aligning Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1705.htm" reference = "yes" title = "Distributing Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt5102.htm" reference = "yes" title = "Making an Element Active"/>
+   <ITEM href = "ecrugbt1715.htm" reference = "yes" title = "Mirroring Objects"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1703.htm" reference = "yes" title = "Snap Resources Together"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1707.htm" reference = "yes" title = "Quick Snap Resources"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1706.htm" reference = "yes" title = "Using Offset Planes and Advanced Offset Planes"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1708.htm" reference = "yes" title = "Analyzing Object Information and Attributes"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1709.htm" reference = "yes" title = "Disabling/Enabling Manipulation Handles"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1710.htm" reference = "yes" title = "Using Quick Translate to Move Objects"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1714.htm" reference = "yes" title = "Activating the Product or Parent"/>
+  </ITEM>
+  <ITEM href = "ecrugbt1800.htm" reference = "yes" title = "Query/Modify Properties">
+   <ITEM href = "../ucfug_C2/ucfugbt1801.htm" reference = "yes" title = "Edit or Display Properties of an Object"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1806.htm" reference = "yes" title = "Changing the Display Order of Properties"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1802.htm" reference = "yes" title = "Filter Shown Properties of an Object"/>
+  </ITEM>
+  <ITEM href = "ecrugat0100.htm" reference = "yes" title = "Routing Tasks">
+   <ITEM href = "../ucfug_C2/ucfugbt1401.htm" reference = "yes" title = "Routing a Run"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1412.htm" reference = "yes" title = "Routing with Defined Nodes"/>
+   <ITEM href = "ecrugat0105.htm" reference = "yes" title = "Break Run at a Branch"/>
+   <ITEM href = "../ucfug_C2/ucfugat0104.htm" reference = "yes" title = "Route a Run Along a Spline"/>
+   <ITEM href = "../ucfug_C2/ucfugat0103.htm" reference = "yes" title = "Routing at an Offset of a Routable"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1406.htm" reference = "yes" title = "Route a Run Within a Pathway"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1612.htm" reference = "yes" title = "Create an Offset Connection Between Segments"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1101.htm" reference = "yes" title = "Connecting Routables"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1102.htm" reference = "yes" title = "Disconnecting Routables"/>
+  </ITEM>
+  <ITEM href = "ecrugat0300.htm" reference = "yes" title = "Routing Cables">
+   <ITEM href = "ecrugat0301.htm" reference = "yes" title = "Viewing Associations Between Cableways and Equipment"/>
+   <ITEM href = "ecrugat0302.htm" reference = "yes" title = "Routing Schematic Cables Manually"/>
+   <ITEM href = "ecrugat0303.htm" reference = "yes" title = "Routing Schematic Cables Automatically"/>
+  </ITEM>
+  <ITEM href = "ecrugat0400.htm" reference = "yes" title = "Routing Cables with ENOVIA V5">
+   <ITEM href = "ecrugat0401.htm" reference = "yes" title = "Querying Cables in the ENOVIA Database"/>
+   <ITEM href = "ecrugat0404.htm" reference = "yes" title = "Loading Cable Data from the ENOVIA Database"/>
+   <ITEM href = "ecrugat0402.htm" reference = "yes" title = "Routing Cables from the Database"/>
+   <ITEM href = "ecrugat0416.htm" reference = "yes" title = "Changing the Status of a Partial Route"/>
+   <ITEM href = "ecrugat0405.htm" reference = "yes" title = "Displaying Light Network Object Labels"/>
+   <ITEM href = "ecrugat0417.htm" reference = "yes" title = "Loading Work Packages from the Light Network"/>
+   <ITEM href = "ecrugat0403.htm" reference = "yes" title = "Analyzing Cable Routes"/>
+   <ITEM href = "ecrugat0414.htm" reference = "yes" title = "Analyzing Light Network Objects"/>
+   <ITEM href = "ecrugat0406.htm" reference = "yes" title = "Adjusting the Cable Length of From and To Equipment"/>
+   <ITEM href = "ecrugat0407.htm" reference = "yes" title = "Recommending a Specific Path"/>
+   <ITEM href = "ecrugat0413.htm" reference = "yes" title = "Forbidding a Specific Path"/>
+   <ITEM href = "ecrugat0408.htm" reference = "yes" title = "Querying Cables Routed Through a Specific Network Object"/>
+   <ITEM href = "ecrugat0409.htm" reference = "yes" title = "Validating a Cable Route"/>
+   <ITEM href = "ecrugat0410.htm" reference = "yes" title = "Deleting a Cable Route or Parts of a Route"/>
+   <ITEM href = "ecrugat0411.htm" reference = "yes" title = "Allowing Cable Routes to Violate Routing Rules"/>
+   <ITEM href = "ecrugat0415.htm" reference = "yes" title = "Overriding Violations of Routing Rules"/>
+   <ITEM href = "ecrugat0412.htm" reference = "yes" title = "Locking and Unlocking Cable Routes"/>
+  </ITEM>
+  <ITEM href = "ecrugat1500.htm" reference = "yes" title = "Creating and Modifying Connectors">
+   <ITEM href = "../ucfug_C2/ucfugat1501.htm" reference = "yes" title = "Create Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1502.htm" reference = "yes" title = "Use the Compass to Manipulate Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1503.htm" reference = "yes" title = "Modifying or Deleting Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1504.htm" reference = "yes" title = "Creating Duplicate Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1505.htm" reference = "yes" title = "Using the Plane Manipulator"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1713.htm" reference = "yes" title = "Hide/Show Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1508.htm" reference = "yes" title = "Customizing 2D and 3D Connector Names"/>
+  </ITEM>
+  <ITEM href = "ecrugbt1200.htm" reference = "yes" title = "Connecting Elements">
+   <ITEM href = "ecrugbt1201.htm" reference = "yes" title = "Connecting Cableways to Equipment"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1105.htm" reference = "yes" title = "Connections Between Work Packages"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1106.htm" reference = "yes" title = "Managing Publications"/>
+   <ITEM href = "ecrugbt0200.htm" reference = "yes" title = "Checking Links"/>
+   <ITEM href = "ecrugbt0300.htm" reference = "yes" title = "Placing Schematic Component"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1107.htm" reference = "yes" title = "Managing Document Links"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1108.htm" reference = "yes" title = "Understanding Connection Types"/>
+  </ITEM>
+  <ITEM href = "ecrugbt2400.htm" reference = "yes" title = "The Copy/Paste Functions">
+   <ITEM href = "../ucfug_C2/ucfugbt2401.htm" reference = "yes" title = "Using the Copy/Paste Function"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2402.htm" reference = "yes" title = "Using Translate: Connector to Connector"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2403.htm" reference = "yes" title = "Using Translate: Connector and a Distance"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2404.htm" reference = "yes" title = "Using Translate: Compass Z and Distance"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2405.htm" reference = "yes" title = "Using Translate: Point to Point"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2406.htm" reference = "yes" title = "Mirror Copied Runs"/>
+  </ITEM>
+  <ITEM href = "ecrugbt3000.htm" reference = "yes" title = "Using ENOVIA">
+   <ITEM href = "../ucfug_C2/ucfugbt3001.htm" reference = "yes" title = "Creating a Product"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3002.htm" reference = "yes" title = "Importing a Product"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3005.htm" reference = "yes" title = "Using Work Packages"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3006.htm" reference = "yes" title = "Saving a Work Package"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3007.htm" reference = "yes" title = "Organizing Work Packages"/>
+  </ITEM>
+  <ITEM href = "ecrugat0600.htm" reference = "yes" title = "Using Knowledgeware Checks">
+   <ITEM href = "../ucfug_C2/ucfugat0607.htm" reference = "yes" title = "Using Knowledgeware Packages"/>
+   <ITEM href = "../ucfug_C2/ucfugat0601.htm" reference = "yes" title = "Importing Checks from Knowledgeware"/>
+   <ITEM href = "../ucfug_C2/ucfugat0602.htm" reference = "yes" title = "(3D) Opening a Sample Document"/>
+   <ITEM href = "../ucfug_C2/ucfugat0603.htm" reference = "yes" title = "Checking a Document for Design Errors"/>
+   <ITEM href = "../ucfug_C2/ucfugat0609.htm" reference = "yes" title = "Exposing Knowledgeware Objects from Multiple CATfct Files"/>
+  </ITEM>
+  <ITEM href = "ecrugat0500.htm" reference = "yes" title = "Design Validation">
+   <ITEM href = "../ucfug_C2/ucfugat0301.htm" reference = "yes" title = "Using the Design Validation Tool"/>
+   <ITEM href = "../ucfug_C2/ucfugat0302.htm" reference = "yes" title = "Design Validation - Enovia Requirements"/>
+   <ITEM href = "../ucfug_C2/ucfugat0303.htm" reference = "yes" title = "Validation Checks Explained"/>
+   <ITEM href = "../ucfug_C2/ucfugat0304.htm" reference = "yes" title = "Impacted Documents Explained"/>
+  </ITEM>
+  <ITEM href = "ecrugat1200.htm" reference = "yes" title = "Penetration Management Usage"/>
+  <ITEM href = "ecrugat1400.htm" reference = "yes" title = "Computed Attributes">
+   <ITEM href = "../ucfug_C2/ucfugat1401.htm" reference = "yes" title = "Electrical"/>
+   <ITEM href = "../ucfug_C2/ucfugat1404.htm" reference = "yes" title = "Plant Ship"/>
+   <ITEM href = "../ucfug_C2/ucfugat1420.htm" reference = "yes" title = "Managing Knowledgeware Expressions"/>
+  </ITEM>
+  <ITEM href = "ecrugbt1900.htm" reference = "yes" title = "Project Resource Management">
+   <ITEM href = "../ucfug_C2/ucfugcu0701.htm" reference = "yes" title = "Using the PRM Command"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0703.htm" reference = "yes" title = "Understanding Project Resource Management"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0702.htm" reference = "yes" title = "Checking a PRM file for Errors"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0704.htm" reference = "yes" title = "Organizing Resources in PRM File"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0705.htm" reference = "yes" title = "List of PRM Resources and Flags"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "ecrugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "ecrugwd0101.htm" reference = "yes" title = "Cableway Routing Toolbar"/>
+  <ITEM href = "ecrugwd0102.htm" reference = "yes" title = "General Environment Toolbar"/>
+  <ITEM href = "ecrugwd0103.htm" reference = "yes" title = "General Design Toolbar"/>
+  <ITEM href = "ecrugwd0104.htm" reference = "yes" title = "Systems Space Reservation Toolbar"/>
+ </ITEM>
+ <ITEM href = "ecrugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuecr_C2/bascuecr0000.htm" reference = "yes" title = "Customizing Settings">
+   <ITEM href = "../bascuecr_C2/bascuecr0100.htm" reference = "yes" title = "Electrical Cableway Routing Tab"/>
+  </ITEM>
+  <ITEM href = "ecrugcu0200.htm" reference = "yes" title = "Creating Custom Reports">
+   <ITEM href = "../ucfug_C2/ucfugcu0203.htm" reference = "yes" title = "Defining the Report Format"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0204.htm" reference = "yes" title = "Generating a Report"/>
+  </ITEM>
+  <ITEM href = "ecrugcu0500.htm" reference = "yes" title = "Feature Dictionary: Creating Object Classes and Attributes"/>
+  <ITEM href = "ecrugcu1600.htm" reference = "yes" title = "Creating File-Based Design Rules"/>
+  <ITEM href = "ecrugcu1700.htm" reference = "yes" title = "Cache Mode">
+   <ITEM href = "../ucfug_C2/ucfugcu1701.htm" reference = "yes" title = "Working in Cache Mode"/>
+  </ITEM>
+  <ITEM href = "ecrugcu4000.htm" reference = "yes" title = "Working With ENOVIA">
+   <ITEM href = "../ucfug_C2/ucfugcu4001.htm" reference = "yes" title = "Setup for Enovia"/>
+   <ITEM href = "../ucfug_C2/ucfugcu4005.htm" reference = "yes" title = "Using Catalogs"/>
+   <ITEM href = "../ucfug_C2/ucfugcu4007.htm" reference = "yes" title = "Resources That Must be Placed in ENOVIA"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "ecruggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "ecrugix.htm" reference = "yes" title = "Index"/>
+</Root>

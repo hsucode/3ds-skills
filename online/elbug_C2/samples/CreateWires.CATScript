@@ -1,0 +1,34 @@
+'
+' Wires reference creation and basic storage in a catalog
+'
+
+Language="VBSCRIPT"
+
+Sub CATMain()
+
+  '
+  ' Definition of input data
+  '
+  ' WARNING: Define the absolute path of the inputs (csv file and catalog)
+  '
+  csvFile = "c:\Temp\WiresDefinition.csv"
+  catalogfile = "c:\Temp\CatalogOfWires.catalog"
+
+  '
+  ' Open the catalog
+  '
+  Dim Catalog As Document
+  Set Catalog = CATIA.Documents.Open(catalogfile)
+
+  '
+  ' Get the "ElectricalLibrary" workbench
+  '
+  Dim Wkb As Workbench
+  Set Wkb = Catalog.GetWorkbench("ElectricalLibrary")
+
+  '
+  ' Create the wires references and store them in the catalog
+  '
+  Wkb.CreateWiresIntoCatalog csvFile, catalogfile
+
+End Sub

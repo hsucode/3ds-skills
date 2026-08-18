@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugmfghubut0000.htm" reference = "yes" title = "Using the Manufacturing Hub">
+  <ITEM href = "cfyugmfghubut0100.htm" reference = "yes" title = "Manufacturing Hub Configuration and Requirements">
+   <ITEM href = "cfyugmfghubut0110.htm" reference = "yes" title = "Version Requirements"/>
+   <ITEM href = "cfyugmfghubut0120.htm" reference = "yes" title = "Client Setup"/>
+   <ITEM href = "cfyugmfghubut0130.htm" reference = "yes" title = "Setup for Multiple Clients">
+    <ITEM href = "cfyugmfghubut0131.htm" reference = "yes" title = "PPR Server: DCOM Setup"/>
+    <ITEM href = "cfyugmfghubut0132.htm" reference = "yes" title = "PPR Client: Registry Setup"/>
+    <ITEM href = "cfyugmfghubut0133.htm" reference = "yes" title = "DPM Client: DCOM Setup"/>
+    <ITEM href = "cfyugmfghubut0134.htm" reference = "yes" title = "Installing Multiple PPR Servers"/>
+   </ITEM>
+   <ITEM href = "cfyugmfghubut0140.htm" reference = "yes" title = "Requirements for Oracle Users"/>
+   <ITEM href = "cfyugmfghubut0150.htm" reference = "yes" title = "Upgrading Legacy Detailing Data"/>
+  </ITEM>
+  <ITEM href = "cfyugmfghubut0200.htm" reference = "yes" title = "Overview of Process Engineer - DPM Integration">
+   <ITEM href = "cfyugmfghubut0210.htm" reference = "yes" title = "What is Loaded from the Manufacturing Hub into DPM"/>
+   <ITEM href = "cfyugmfghubut0220.htm" reference = "yes" title = "What gets Locked when a Process is Loaded"/>
+   <ITEM href = "cfyugmfghubut0230.htm" reference = "yes" title = "Loading Locators and Fasteners"/>
+   <ITEM href = "cfyugmfghubut0240.htm" reference = "yes" title = "Supported Process Relationship Types"/>
+   <ITEM href = "cfyugmfghubut0250.htm" reference = "yes" title = "Attribute Mapping"/>
+   <ITEM href = "cfyugmfghubut0260.htm" reference = "yes" title = "Determining the Graphical Representation of Imported Objects"/>
+   <ITEM href = "cfyugmfghubut0270.htm" reference = "yes" title = "What is Saved Back to the Manufacturing Hub"/>
+   <ITEM href = "cfyugmfghubut2700.htm" reference = "yes" title = "Validation Pattern For Property Pages"/>
+  </ITEM>
+  <ITEM href = "cfyugmfghubut0300.htm" reference = "yes" title = "Retrieving Objects from the Manufacturing Hub">
+   <ITEM href = "cfyugmfghubut0310.htm" reference = "yes" title = "Loading a PPR from a Project">
+    <ITEM href = "cfyugmfghubut0311.htm" reference = "yes" title = "Selecting a Project from the Manufacturing Hub"/>
+    <ITEM href = "cfyugmfghubut0312.htm" reference = "yes" title = "Applying Filters"/>
+    <ITEM href = "cfyugmfghubut0313.htm" reference = "yes" title = "Change Management Control and Planning States"/>
+    <ITEM href = "cfyugmfghubut0314.htm" reference = "yes" title = "Browsing the Project"/>
+    <ITEM href = "cfyugmfghubut0315.htm" reference = "yes" title = "Selecting the BOM"/>
+   </ITEM>
+   <ITEM href = "cfyugmfghubut0320.htm" reference = "yes" title = "Loading a PPR from a Search Result"/>
+   <ITEM href = "cfyugmfghubut0330.htm" reference = "yes" title = "Loading Multiple PPRs in a Single DPM Session"/>
+   <ITEM href = "cfyugmfghubut0350.htm" reference = "yes" title = "Loading Products from other Processes"/>
+   <ITEM href = "cfyugmfghubut0360.htm" reference = "yes" title = "Loading the Manufacturing Context"/>
+   <ITEM href = "cfyugmfghubut0365.htm" reference = "yes" title = "Loading and Saving the Volumetric Context"/>
+   <ITEM href = "cfyugmfghubut0366.htm" reference = "yes" title = "Loading User Context"/>
+   <ITEM href = "cfyugmfghubut0370.htm" reference = "yes" title = "Opening a Project in Read Only or Partial Read Only Mode"/>
+   <ITEM href = "cfyugmfghubut0380.htm" reference = "yes" title = "Engineering Hub Integration"/>
+   <ITEM href = "cfyugmfghubut0390.htm" reference = "yes" title = "Inserting a Product\, Resource\, Manufacturing Assembly or Manufacturing Kit from the Project"/>
+   <ITEM href = "cfyugmfghubut0395.htm" reference = "yes" title = "Inserting a Work System Component"/>
+  </ITEM>
+  <ITEM href = "cfyugmfghubut0400.htm" reference = "yes" title = "Removing Products and Resources"/>
+  <ITEM href = "cfyugmfghubut0500.htm" reference = "yes" title = "Deleting Detailing Data"/>
+  <ITEM href = "cfyugmfghubut0600.htm" reference = "yes" title = "Viewing and Editing Current Manufacturing Hub Session Data">
+   <ITEM href = "cfyugmfghubut0610.htm" reference = "yes" title = "Changing the Modification Statement"/>
+  </ITEM>
+  <ITEM href = "cfyugmfghubut2600.htm" reference = "yes" title = "Batch Utility to Compute Manufacturing Context"/>
+  <ITEM href = "cfyugmfghubut0700.htm" reference = "yes" title = "Viewing and Modifying Manufacturing Hub Attributes"/>
+  <ITEM href = "cfyugmfghubut0800.htm" reference = "yes" title = "Viewing Modified Parts"/>
+  <ITEM href = "cfyugmfghubut0900.htm" reference = "yes" title = "Changing Manufacturing Context Appearance"/>
+  <ITEM href = "cfyugmfghubut1000.htm" reference = "yes" title = "Saving a Project">
+   <ITEM href = "cfyugmfghubut1010.htm" reference = "yes" title = "Saving with Detailing Data"/>
+   <ITEM href = "cfyugmfghubut1020.htm" reference = "yes" title = "Saving without Detailing Data"/>
+   <ITEM href = "cfyugmfghubut1030.htm" reference = "yes" title = "Creating a PackNGo Dataset"/>
+   <ITEM href = "cfyugmfghubut1040.htm" reference = "yes" title = "Creating a Quick Access Link"/>
+  </ITEM>
+  <ITEM href = "cfyugmfghubut1100.htm" reference = "yes" title = "Version and Alternative Management">
+   <ITEM href = "cfyugmfghubut1110.htm" reference = "yes" title = "Creating New Versions and Alternatives"/>
+   <ITEM href = "cfyugmfghubut1120.htm" reference = "yes" title = "Creating a New Copy of a Process"/>
+   <ITEM href = "cfyugmfghubut1130.htm" reference = "yes" title = "Change Order Management"/>
+  </ITEM>
+  <ITEM href = "cfyugmfghubut1200.htm" reference = "yes" title = "Copying Processes and Resources">
+   <ITEM href = "cfyugmfghubut1210.htm" reference = "yes" title = "Copying Standard Processes from the Project Library"/>
+   <ITEM href = "cfyugmfghubut1220.htm" reference = "yes" title = "Inserting Processes\, Resources and Manufacturing Assemblies from Templates"/>
+   <ITEM href = "cfyugmfghubut1230.htm" reference = "yes" title = "Copying Standard Resources from the Project Library"/>
+  </ITEM>
+  <ITEM href = "cfyugmfghubut1800.htm" reference = "yes" title = "Using the Manufacturing Hub Search Command">
+   <ITEM href = "cfyugmfghubut1810.htm" reference = "yes" title = "Search for a Product\, Resource or Work Station Component"/>
+   <ITEM href = "cfyugmfghubut1820.htm" reference = "yes" title = "Saving and Loading Search Criteria"/>
+  </ITEM>
+  <ITEM href = "cfyugmfghubut1300.htm" reference = "yes" title = "Editing User Attributes Defined in Process Engineer"/>
+  <ITEM href = "cfyugmfghubut1400.htm" reference = "yes" title = "Hyperlinks and Process Engineer Attachments"/>
+  <ITEM href = "cfyugmfghubut1500.htm" reference = "yes" title = "Creating a New Manufacturing Hub Resource"/>
+  <ITEM href = "cfyugmfghubut1600.htm" reference = "yes" title = "Creating and Marking Alternative Resources"/>
+  <ITEM href = "cfyugmfghubut1700.htm" reference = "yes" title = "Viewing and Changing Alternative Filters"/>
+  <ITEM href = "cfyugmfghubut1900.htm" reference = "yes" title = "Using a Security Overlay"/>
+  <ITEM href = "cfyugmfghubut2000.htm" reference = "yes" title = "Starting Process and Resource Definition from a Process Engineer Session"/>
+  <ITEM href = "cfyugmfghubut2100.htm" reference = "yes" title = "Lock Management and User Rights">
+   <ITEM href = "cfyugmfghubut2110.htm" reference = "yes" title = "Lock Management">
+    <ITEM href = "cfyugmfghubut2111.htm" reference = "yes" title = "DPM Lock Behavior"/>
+    <ITEM href = "cfyugmfghubut2112.htm" reference = "yes" title = "Displaying the Edit Status of Read-Only Objects"/>
+    <ITEM href = "cfyugmfghubut2113.htm" reference = "yes" title = "Viewing a List of All Locked PPR Objects"/>
+    <ITEM href = "cfyugmfghubut2114.htm" reference = "yes" title = "Unlocking Selected Objects"/>
+   </ITEM>
+   <ITEM href = "cfyugmfghubut2120.htm" reference = "yes" title = "User Rights"/>
+  </ITEM>
+  <ITEM href = "cfyugmfghubut2200.htm" reference = "yes" title = "Error Logging"/>
+  <ITEM href = "cfyugmfghubut2300.htm" reference = "yes" title = "Accessing Non-geometric VPM and ENOVIA Data"/>
+  <ITEM href = "cfyugmfghubut2400.htm" reference = "yes" title = "Collaborative Simulation"/>
+  <ITEM href = "cfyugmfghubut2500.htm" reference = "yes" title = "Verifying Detailing Data Integrity"/>
+ </ITEM>
+</Root>

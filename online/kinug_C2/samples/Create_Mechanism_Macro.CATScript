@@ -1,0 +1,58 @@
+Language="VBSCRIPT"
+' Description: Test Macro for Kinematics
+'***************************************
+' Purpose: This macro is a sample of
+'          creating a mechanism in a 
+'          product document
+'***************************************
+Sub CATMain()
+
+' Find the workbench
+Dim TheKinWorkbench As Workbench
+Set TheKinWorkbench = CATIA.ActiveDocument.GetWorkbench ( "KinematicsWorkbench" )
+
+' Retrieve the Mechanisms collection
+Dim TheMechanisms As Mechanisms
+Set TheMechanisms = TheKinWorkbench.Mechanisms
+
+' Create a new empty mechanism
+Dim NewMechanism As Mechanism
+Set NewMechanism = TheMechanisms.Add()
+Msgbox "Mechanism created!"
+
+' define the fixed part
+Dim RootProduct As AnyObject
+Set RootProduct = CATIA.ActiveDocument.Product
+Dim ProductToFix As Product
+Set ProductToFix = RootProduct.Products.Item(1)
+NewMechanism.FixedPart = ProductToFix
+Msgbox "Fixed part defined!"
+
+'create a cylindrical joint: get handle on the geometric elements involved
+Dim Reference1 As Reference
+Set Reference1 = RootProduct.CreateReferenceFromName  ( "Product1/Part.1/!Line.1" ) 
+Dim Reference2 As Reference
+Set Reference2 = RootProduct.CreateReferenceFromName  ( "Product1/Part.2/!Line.1" ) 
+
+Dim var1(1)
+Set var1(0) = Reference1
+Set var1(1) = Reference2
+
+Dim NewJoint as Joint
+Set NewJoint = NewMechanism.AddJoint("CATKinCylindricalJoint",var1)
+
+' set and read limit values. Cylindrical joint has 2 parameters, and both may be limited.
+NewJoint.LowerLimit1 = -44
+NewJoint.UpperLimit2 = 75
+
+Msgbox "Joint created!"
+Msgbox "Lower limit is : "+Cstr(NewJoint.LowerLimit1) + "    Upper limit is :" + Cstr(NewJoint.UpperLimit2) 
+
+Dim NewCommand1 as MechanismCommand
+Dim NewCommand2 as MechanismCommand
+Set NewCommand1 = NewMechanism.AddCommand("CATKinLengthCmd",NewJoint)
+Set NewCommand2 = NewMechanism.AddCommand("CATKinAngleCmd",NewJoint)
+
+Msgbox " Mechanism "+NewMechanism.Name +" can be simulated  "
+
+End Sub

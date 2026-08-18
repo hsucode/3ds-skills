@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuec10000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "bascuec10001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascuec10002.htm" reference = "yes" title = "Harness Flattening"/>
+  <ITEM href = "bascuec10003.htm" reference = "yes" title = "Harness Management"/>
+  <ITEM href = "bascuec10004.htm" reference = "yes" title = "Wire Routing"/>
+ </ITEM>
+</Root>

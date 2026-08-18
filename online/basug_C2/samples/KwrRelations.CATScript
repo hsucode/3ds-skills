@@ -1,0 +1,43 @@
+
+Sub CATMain()
+
+' Retrieve your active document - CATIA is your application 
+' You get the active document by using the ActiveDocument property
+' on your application object
+Dim myDoc As Document 
+Set myDoc = CATIA.ActiveDocument 
+
+' Check whether the document is a CATPart
+' Analyse the pathname of the document 
+' If the extension .CATPart is not found, a message is displayed
+' but you exit the procedure
+' InStrRev is a standard VB function
+Dim strPartName, strCATPart, myPos
+strPartName = myDoc.Name 
+if (InStrRev(strPartName,".CATPart",-1) = 0)_
+then MsgBox("Your document should be a .CATPart") : Exit Sub 
+
+' Retrieve the collection object which contains
+' all the document relations
+' Activate all the relations
+' Display the relation names in a message box
+' Note: Statements below could not be applied to a CATProduct 
+Dim strRel0 As String
+Dim strRel1 As String
+strRel1 = "Here is the list of relations" & vbCrLf & strRel0
+Dim myRelCol As Relations
+Set myRelCol = myDoc.Part.Relations
+For Each myRel in myRelCol
+myRel.Activate()
+strRel1 = strRel1 & vbCrLf & myRel.Name
+Next
+Msgbox strRel1 
+
+' Make the configuration 4 active
+Dim des1 As Relation
+For Each myRel in myRelCol
+   if myRel.Name  = "DesignTable.1"_
+   then Set des1 = myRelCol.Item("DesignTable.1"): des1.Configuration = 4 
+ Next
+CATIA.ActiveDocument.Part.Update
+End Sub 

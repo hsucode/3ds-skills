@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "pfdugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "pfdugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "../../../ICONS/icons.doc/src/conventions.htm"/>
+ </ITEM>
+ <ITEM href = "pfdugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "pfduggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "pfduggs03.htm" reference = "yes" title = "Creating and Editing a Component"/>
+  <ITEM href = "pfduggs00.htm" reference = "yes" title = "Creating a Graph from a Sample"/>
+  <ITEM href = "pfduggs02.htm" reference = "yes" title = "Creating and Moving an Action"/>
+ </ITEM>
+ <ITEM href = "pfdugat0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "pfdugbt04.htm" reference = "yes" title = "Creating Actions Groups"/>
+  <ITEM href = "pfdugbt05.htm" reference = "yes" title = "Creating a System"/>
+  <ITEM href = "pfdugbt03.htm" reference = "yes" title = "Creating a Variant"/>
+  <ITEM href = "pfdugbt01.htm" reference = "yes" title = "Linking a Product to a Component"/>
+  <ITEM href = "pfdugbt02.htm" reference = "yes" title = "Linking a Script to a Component">
+   <ITEM href = "pfdugbt07.htm" reference = "yes" title = "Working with the Edit associations of the Functional Element"/>
+  </ITEM>
+  <ITEM href = "pfdugbt09.htm" reference = "yes" title = "Creating and Instantiating a PowerCopy"/>
+ </ITEM>
+ <ITEM href = "pfdugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "pfdugwd0100.htm" reference = "yes" title = "Product Functional Definition Menu Bar "/>
+  <ITEM href = "pfdugwd0200.htm" reference = "yes" title = "Toolbars "/>
+ </ITEM>
+ <ITEM href = "pfdugcu0000.htm" reference = "yes" title = "Customizing"/>
+ <ITEM href = "pfdugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dmrugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dmrugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "dmrugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "dmrugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dmrugbt0100.htm" reference = "yes" title = "Building a Simulation">
+   <ITEM href = "dmrugbt0101.htm" reference = "yes" title = "Creating a New Activity"/>
+   <ITEM href = "../cfyugsimact_C2/cfyugsimactut0100.htm" reference = "yes" title = "Creating and Editing a Viewpoint Activity"/>
+   <ITEM href = "../cfyugsimact_C2/cfyugsimactut0105.htm" reference = "yes" title = "Creating a Visibility Activity"/>
+   <ITEM href = "../cfyugsimact_C2/cfyugsimactut0110.htm" reference = "yes" title = "Creating Text Message Activities"/>
+   <ITEM href = "../cfyugsimact_C2/cfyugsimactut0115.htm" reference = "yes" title = "Creating a Pause Activity"/>
+   <ITEM href = "../cfyugsimact_C2/cfyugsimactut0120.htm" reference = "yes" title = "Creating a Simulation Delay"/>
+   <ITEM href = "../cfyugsimact_C2/cfyugsimactut0130.htm" reference = "yes" title = "Creating a Device Move Activity">
+    <ITEM href = "../cfyugsimact_C2/cfyugsimactut0134.htm" reference = "yes" title = "About Motion Attributes"/>
+    <ITEM href = "../cfyugsimact_C2/cfyugsimactut0136.htm" reference = "yes" title = "Editing a Device Move Activity"/>
+   </ITEM>
+   <ITEM href = "../cfyugsimact_C2/cfyugsimactut0140.htm" reference = "yes" title = "Creating a Grab Activity"/>
+   <ITEM href = "../cfyugsimact_C2/cfyugsimactut0145.htm" reference = "yes" title = "Creating a Release Activity"/>
+   <ITEM href = "../cfyugsimact_C2/cfyugsimactut0155.htm" reference = "yes" title = "Editing Simulation Activities"/>
+  </ITEM>
+  <ITEM href = "dmrugbt0300.htm" reference = "yes" title = "Analyzing Components of Simulations">
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween.htm" reference = "yes" title = "Measuring Between">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween03.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomize.htm" reference = "yes" title = "Customizing Measure Between"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween02.htm" reference = "yes" title = "Measuring Angles"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecursors.htm" reference = "yes" title = "Measure Cursors"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasuredialogbox.htm" reference = "yes" title = "More about the Measure Between Dialog Box"/>
+   </ITEM>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitem.htm" reference = "yes" title = "Measuring Properties">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureproperties.htm" reference = "yes" title = "Measuring Properties"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomizeitem.htm" reference = "yes" title = "Customizing Measure Item"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitmedialogbox.htm" reference = "yes" title = "More about the Measure Item Dialog Box"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "../cfyugprcsim_C2/cfyugprcsimtp300.htm" reference = "yes" title = "Modifying Simulations">
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0300.htm" reference = "yes" title = "Saving and Restoring the Initial State"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0310.htm" reference = "yes" title = "Updating Cycle Times"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0315.htm" reference = "yes" title = "Using Automatic Synchronization"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0320.htm" reference = "yes" title = "Compiling a Simulation into a Replay">
+    <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0324.htm" reference = "yes" title = "About Retain Initial State"/>
+   </ITEM>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0323.htm" reference = "yes" title = "Compiling a Video Simulation"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0325.htm" reference = "yes" title = "Turning On/Off Design Model Updates"/>
+  </ITEM>
+  <ITEM href = "../cfyugprcsim_C2/cfyugprcsimtp200.htm" reference = "yes" title = "Running Simulations">
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0200.htm" reference = "yes" title = "Viewing a Simulation"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0205.htm" reference = "yes" title = "Viewing Information Boxes during Simulations"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0210.htm" reference = "yes" title = "Using Activity Filtering and Other Options for a Specific Simulation"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0220.htm" reference = "yes" title = "Running the Simulation in Real Time"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0215.htm" reference = "yes" title = "Using Activity Options"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0225.htm" reference = "yes" title = "Using Visualization Options"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0240.htm" reference = "yes" title = "Using Instant Replay"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0230.htm" reference = "yes" title = "Observing Other Process Views with a Simulation"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0235.htm" reference = "yes" title = "Simulating Processes with Tasks Assigned to Resources"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0245.htm" reference = "yes" title = "About Resource Simulation"/>
+  </ITEM>
+  <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0100.htm" reference = "yes" title = "Adding Analysis">
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0105.htm" reference = "yes" title = "Creating a Clash (Interference) Check"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0110.htm" reference = "yes" title = "Creating a Distance Check"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0115.htm" reference = "yes" title = "Creating a Band Analysis Check"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0120.htm" reference = "yes" title = "Selecting the Analysis Configuration">
+    <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0121.htm" reference = "yes" title = "Configuring Analysis Objects"/>
+    <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0122.htm" reference = "yes" title = "Configuring Device Settings"/>
+    <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0123.htm" reference = "yes" title = "Configuring Robot Settings"/>
+    <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0124.htm" reference = "yes" title = "Configuring IO Settings"/>
+   </ITEM>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0125.htm" reference = "yes" title = "Setting Analysis Mode"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0130.htm" reference = "yes" title = "Setting Automatic Clash Detection"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0135.htm" reference = "yes" title = "Viewing Analysis Data"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0140.htm" reference = "yes" title = "About Check Clash Options"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0145.htm" reference = "yes" title = "Exporting Analysis Results to a File"/>
+  </ITEM>
+  <ITEM href = "dmrugbt0700.htm" reference = "yes" title = "Using Simulation Analysis Data">
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0200.htm" reference = "yes" title = "Controlling Visualization Settings"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0205.htm" reference = "yes" title = "Using Data Readout"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0220.htm" reference = "yes" title = "Using Simulation Trace"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0215.htm" reference = "yes" title = "Managing Message Windows"/>
+  </ITEM>
+  <ITEM href = "dmrugbt0800.htm" reference = "yes" title = "Using Object Layout Commands">
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotattelem.htm" reference = "yes" title = "Attaching Elements"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotalgnobj.htm" reference = "yes" title = "Aligning Objects"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotdstrbelm.htm" reference = "yes" title = "Distributing Elements"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotqcktrns.htm" reference = "yes" title = "Moving Objects with Quick Translate"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotsnpres.htm" reference = "yes" title = "Snapping Resources"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotsnp3pt.htm" reference = "yes" title = "Snapping Using 3 Points"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotplygncen.htm" reference = "yes" title = "Snapping to the Center of a Polygon"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotsnpsurf.htm" reference = "yes" title = "Snapping to a Surface"/>
+  </ITEM>
+  <ITEM href = "dmrugbt1000.htm" reference = "yes" title = "Controlling the Process Environment">
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimut0400.htm" reference = "yes" title = "Choosing a Selection Mode"/>
+   <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0112.htm" reference = "yes" title = "Seeing Distance Analysis Outside of Simulations"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotchgax.htm" reference = "yes" title = "Changing the Current Axis"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotcattmnt.htm" reference = "yes" title = "Seeing Attachments"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotoffstpln.htm" reference = "yes" title = "Using Offset Planes and Advanced Offset Planes"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotmpltnh.htm" reference = "yes" title = "Using the Manipulation Handle"/>
+   <ITEM href = "../cfyuglyot_C2/cfyuglyotstpbx.htm" reference = "yes" title = "Using the Step Input Box and Construction Elements"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimworldcoord.htm" reference = "yes" title = "Seeing the World Coordinate System"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimrefframes.htm" reference = "yes" title = "Seeing Reference Frames"/>
+   <ITEM href = "../cfyugprcsim_C2/cfyugprcsimasmconstr.htm" reference = "yes" title = "Seeing Assembly Constraints"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "dmrugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "dmrugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "dmrugwd0200.htm" reference = "yes" title = "Simulation Toolbars"/>
+  <ITEM href = "dmrugwd0300.htm" reference = "yes" title = "Analysis Tools Toolbar"/>
+  <ITEM href = "dmrugwd0400.htm" reference = "yes" title = "Simulation Analysis Toolbars"/>
+  <ITEM href = "dmrugwd0500.htm" reference = "yes" title = "Simulation Activity Creation Toolbars"/>
+  <ITEM href = "dmrugwd0600.htm" reference = "yes" title = "Layout Tools Toolbars"/>
+  <ITEM href = "dmrugwd0700.htm" reference = "yes" title = "Select Toolbars"/>
+  <ITEM href = "dmrugwd0800.htm" reference = "yes" title = "Environment Tools Toolbars"/>
+ </ITEM>
+ <ITEM href = "dmrugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascudmr_C2/bascudmr0100.htm" reference = "yes" title = "Simulation"/>
+  <ITEM href = "../bascudmr_C2/bascudmr0200.htm" reference = "yes" title = "Analysis"/>
+  <ITEM href = "../bascudmr_C2/bascudmr0300.htm" reference = "yes" title = "Device Analysis"/>
+  <ITEM href = "../bascudmr_C2/bascudmr0400.htm" reference = "yes" title = "Robot Analysis"/>
+  <ITEM href = "../bascudmr_C2/bascudmr0500.htm" reference = "yes" title = "IO Analysis"/>
+  <ITEM href = "../bascudmr_C2/bascudmr0600.htm" reference = "yes" title = "Simulation Trace"/>
+  <ITEM href = "../bascugen_C2/bascudisplay0300.htm" reference = "yes" title = "Performances"/>
+  <ITEM href = "../bascugen_C2/bascuparameasure0500.htm" reference = "yes" title = "Measure Tools"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0300.htm" reference = "yes" title = "DMU Clash"/>
+ </ITEM>
+ <ITEM href = "dmruggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "dmrugix.htm" reference = "yes" title = "Index"/>
+</Root>

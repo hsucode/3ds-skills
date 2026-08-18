@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "amgugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "amgugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "amgugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "amguggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "amguggs02.htm" reference = "yes" title = "Enter the Workbench and Setup the Part Operation"/>
+  <ITEM href = "amguggs05.htm" reference = "yes" title = "Create a Roughing Operation"/>
+  <ITEM href = "amguggs07.htm" reference = "yes" title = "Create an Isoparametric Machining Operation"/>
+  <ITEM href = "amguggs08.htm" reference = "yes" title = "Create a Multi-Axis Flank Contouring Operation"/>
+  <ITEM href = "amguggs10.htm" reference = "yes" title = "Generate NC Code"/>
+ </ITEM>
+ <ITEM href = "amgugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "amgugbt0600.htm" reference = "yes" title = "Drilling Operations"/>
+  <ITEM href = "amgugbt0100.htm" reference = "yes" title = "2.5-axis Milling Operations"/>
+  <ITEM href = "amgugbt0700.htm" reference = "yes" title = "3-axis Milling Operations">
+   <ITEM href = "amgugbt1000.htm" reference = "yes" title = "Cavities Roughing"/>
+  </ITEM>
+  <ITEM href = "amgugbt0800.htm" reference = "yes" title = "Multi-Axis Milling Operations">
+   <ITEM href = "amgugbt0801.htm" reference = "yes" title = "Multi-Axis Flank Contouring: Tanto Fan"/>
+   <ITEM href = "amgugbt0802.htm" reference = "yes" title = "Multi-Axis Flank Contouring: Combin Tanto"/>
+   <ITEM href = "amgugbt0803.htm" reference = "yes" title = "Multi-Axis Flank Contouring: Local Modifications"/>
+   <ITEM href = "amgugbt0804.htm" reference = "yes" title = "Multi-Axis Flank Contouring: Non Adjacent Drives"/>
+   <ITEM href = "amgugbt0805.htm" reference = "yes" title = "Multi-Axis Helix Machining: Lead and Tilt"/>
+   <ITEM href = "amgugbt0806.htm" reference = "yes" title = "Multi-Axis Helix Machining: Interpolation"/>
+  </ITEM>
+  <ITEM href = "amgugbt0900.htm" reference = "yes" title = "Advanced Operations">
+   <ITEM href = "amgugbt0901.htm" reference = "yes" title = "Stiffener">
+    <ITEM href = "../smgug_C2/smgugbt0216.htm" reference = "yes" title = "Advanced Finishing Machining"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "amgugbt0300.htm" reference = "yes" title = "Auxiliary Operations"/>
+  <ITEM href = "amgugbt0500.htm" reference = "yes" title = "Part Operations\, Manufacturing Programs and Machining Processes"/>
+  <ITEM href = "amgugbt0200.htm" reference = "yes" title = "NC Manufacturing Entities"/>
+  <ITEM href = "amgugbt0400.htm" reference = "yes" title = "Verification\, Simulation and Program Output"/>
+  <ITEM href = "../cfyugtpe_C2/cfyugtpetop.htm" reference = "yes" title = "Managing Tool Paths">
+   <ITEM href = "../cfyugtpe_C2/cfyugtpepacktoolpath.htm" reference = "yes" title = "Packing a Tool Path"/>
+   <ITEM href = "../cfyugtpe_C2/cfyugtpeV4NCmill.htm" reference = "yes" title = "Editing V4 NCMill Operations"/>
+   <ITEM href = "../cfyugtpe_C2/cfyugtpeeditor.htm" reference = "yes" title = "Editing Tool Paths">
+    <ITEM href = "../cfyugtpe_C2/cfyugtpeeditpoint.htm" reference = "yes" title = "Editing a Point"/>
+    <ITEM href = "../cfyugtpe_C2/cfyugtpeeditarea.htm" reference = "yes" title = "Editing an Area"/>
+    <ITEM href = "../cfyugtpe_C2/cfyugtpeeditfeedrate.htm" reference = "yes" title = "Editing the Feedrate"/>
+    <ITEM href = "../cfyugtpe_C2/cfyugtpeInsertPPWord.htm" reference = "yes" title = "Inserting PP Words"/>
+    <ITEM href = "../cfyugtpe_C2/cfyugtpeeditPPWord.htm" reference = "yes" title = "Editing PP Words"/>
+    <ITEM href = "../cfyugtpe_C2/cfyugtpetransfo.htm" reference = "yes" title = "Performing Transformations"/>
+    <ITEM href = "../cfyugtpe_C2/cfyugtpereversetoolpath.htm" reference = "yes" title = "Reversing a Tool Path"/>
+    <ITEM href = "../cfyugtpe_C2/cfyugtpeconnecttoolpath.htm" reference = "yes" title = "Connecting Tool Paths"/>
+    <ITEM href = "../cfyugtpe_C2/cfyugtpeapproachretract.htm" reference = "yes" title = "Modifying Approaches and Retracts in Tool Paths"/>
+   </ITEM>
+   <ITEM href = "../cfyugtpe_C2/cfyugtpesplitcollision.htm" reference = "yes" title = "Splitting on Collision Points"/>
+   <ITEM href = "../cfyugtpe_C2/cfyugtpecheckholder.htm" reference = "yes" title = "Checking Tool Holder Collision"/>
+   <ITEM href = "../cfyugtpe_C2/cfyugtpecreategeom.htm" reference = "yes" title = "Creating Geometries"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "amgugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "amgugwd0100.htm" reference = "yes" title = "Menu Bar">
+   <ITEM href = "amgugwd0101.htm" reference = "yes" title = "Insert > Machining Operations"/>
+   <ITEM href = "amgugwd0102.htm" reference = "yes" title = "Insert > Multi-Pockets Operations"/>
+   <ITEM href = "amgugwd0103.htm" reference = "yes" title = "Insert > Machining Features"/>
+   <ITEM href = "amgugwd0104.htm" reference = "yes" title = "Insert > Probing Operations"/>
+  </ITEM>
+  <ITEM href = "amgugwd0001.htm" reference = "yes" title = "Advanced Machining toolbars">
+   <ITEM href = "amgugwd0200.htm" reference = "yes" title = "Machining Operations toolbar"/>
+  </ITEM>
+  <ITEM href = "amgugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "amgugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascumfg_C2/bascumfg0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0002.htm" reference = "yes" title = "Resources"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0003.htm" reference = "yes" title = "Operation"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0004.htm" reference = "yes" title = "Output"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0005.htm" reference = "yes" title = "Program"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0006.htm" reference = "yes" title = "Photo/Video"/>
+ </ITEM>
+ <ITEM href = "amgugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "amgugrf0100.htm" reference = "yes" title = "Multi-Axis Flank Contouring Operations"/>
+  <ITEM href = "amgugrf0200.htm" reference = "yes" title = "Multi-Axis Helix Machining"/>
+  <ITEM href = "amgugrf0300.htm" reference = "yes" title = "Cavities Roughing"/>
+  <ITEM href = "amgugrf0400.htm" reference = "yes" title = "Stiffener"/>
+  <ITEM href = "../cfyugtpe_C2/cfyugtpeparameters.htm" reference = "yes" title = "Tool Path Editor Parameters"/>
+ </ITEM>
+ <ITEM href = "amgugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "amgugmt0100.htm" reference = "yes" title = "Collision-Free Multi-Axis Helix Machining"/>
+ </ITEM>
+ <ITEM href = "amguggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "amgugix.htm" reference = "yes" title = "Index"/>
+</Root>

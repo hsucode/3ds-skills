@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugsimanlut0100.htm" reference = "yes" title = "Adding Analysis to Simulations">
+  <ITEM href = "cfyugsimanlut0105.htm" reference = "yes" title = "Creating a Clash (Interference) Check"/>
+  <ITEM href = "cfyugsimanlut0110.htm" reference = "yes" title = "Creating a Distance Check"/>
+  <ITEM href = "cfyugsimanlut0115.htm" reference = "yes" title = "Creating a Band Analysis Check"/>
+  <ITEM href = "cfyugsimanlut0120.htm" reference = "yes" title = "Selecting the Analysis Configuration">
+   <ITEM href = "cfyugsimanlut0121.htm" reference = "yes" title = "Configuring Analysis Objects"/>
+   <ITEM href = "cfyugsimanlut0122.htm" reference = "yes" title = "Configuring Device Settings"/>
+   <ITEM href = "cfyugsimanlut0123.htm" reference = "yes" title = "Configuring Robot Settings"/>
+   <ITEM href = "cfyugsimanlut0124.htm" reference = "yes" title = "Configuring IO Settings"/>
+  </ITEM>
+  <ITEM href = "cfyugsimanlut0125.htm" reference = "yes" title = "Setting Analysis Mode"/>
+  <ITEM href = "cfyugsimanlut0130.htm" reference = "yes" title = "Setting Automatic Clash Detection"/>
+  <ITEM href = "cfyugsimanlut0135.htm" reference = "yes" title = "Viewing Analysis Data"/>
+  <ITEM href = "cfyugsimanlut0140.htm" reference = "yes" title = "About Check Clash Options"/>
+  <ITEM href = "cfyugsimanlut0145.htm" reference = "yes" title = "Exporting Analysis Results to a File"/>
+ </ITEM>
+ <ITEM href = "cfyugsimanlut0200.htm" reference = "yes" title = "Controlling Visualization Settings"/>
+ <ITEM href = "cfyugsimanlut0205.htm" reference = "yes" title = "Using Data Readout"/>
+ <ITEM href = "cfyugsimanlut0210.htm" reference = "yes" title = "Using Data Readout with Sensors"/>
+ <ITEM href = "cfyugsimanlut0220.htm" reference = "yes" title = "Using Simulation Trace"/>
+ <ITEM href = "cfyugsimanlut0215.htm" reference = "yes" title = "Managing Message Windows"/>
+ <ITEM href = "cfyugsimanlut0112.htm" reference = "yes" title = "Seeing Distance Analysis Outside of Simulations"/>
+</Root>

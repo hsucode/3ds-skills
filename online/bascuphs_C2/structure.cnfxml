@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuphs0000.htm" reference = "yes" title = "Photo Studio">
+  <ITEM href = "bascuphs0100.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "bascuphs0500.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascuphs0200.htm" reference = "yes" title = "Output"/>
+  <ITEM href = "bascuphs0400.htm" reference = "yes" title = "Satellites"/>
+  <ITEM href = "bascuphs0300.htm" reference = "yes" title = "Stickers"/>
+ </ITEM>
+</Root>

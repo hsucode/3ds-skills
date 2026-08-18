@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascucollab0000.htm" reference = "yes" title = "Customizing VPM Instant Collaboration">
+  <ITEM href = "bascucollab0100.htm" reference = "yes" title = "Network"/>
+  <ITEM href = "bascucollab0200.htm" reference = "yes" title = "Identification"/>
+  <ITEM href = "bascucollab0300.htm" reference = "yes" title = "Connectivity"/>
+  <ITEM href = "bascucollab0400.htm" reference = "yes" title = "Collaborative Design"/>
+ </ITEM>
+</Root>

@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugdr1701.htm" reference = "yes" title = "Reordering Sheets or Views"/>
+ <ITEM href = "cfyugdr1703.htm" reference = "yes" title = "Analyzing Sketches"/>
+ <ITEM href = "cfyugdr1707.htm" reference = "yes" title = "Upgrading Geometry in Views"/>
+ <ITEM href = "cfyugdr1704.htm" reference = "yes" title = "Large and Small Scale in Drafting and 2D Layout"/>
+ <ITEM href = "cfyugdr0600.htm" reference = "yes" title = "Dimensions">
+  <ITEM href = "cfyugdr0699.htm" reference = "yes" title = "Before You Begin"/>
+  <ITEM href = "cfyugdr0602.htm" reference = "yes" title = "Creating Dimensions"/>
+  <ITEM href = "cfyugdr0605.htm" reference = "yes" title = "Creating Half-Dimensions"/>
+  <ITEM href = "cfyugdr0620.htm" reference = "yes" title = "Creating Explicit Dimensions"/>
+  <ITEM href = "cfyugdr0618.htm" reference = "yes" title = "Creating/Modifying Angle Dimensions"/>
+  <ITEM href = "cfyugdr0633.htm" reference = "yes" title = "Creating Fillet Radius Dimensions"/>
+  <ITEM href = "cfyugdr0617.htm" reference = "yes" title = "Creating Chamfer Dimensions"/>
+  <ITEM href = "cfyugdr0623.htm" reference = "yes" title = "Creating Thread Dimensions"/>
+  <ITEM href = "cfyugdr0606.htm" reference = "yes" title = "Creating/Modifying Coordinate Dimensions"/>
+  <ITEM href = "cfyugdr0622.htm" reference = "yes" title = "Creating a Hole Dimension Table"/>
+  <ITEM href = "cfyugdr0624.htm" reference = "yes" title = "Creating a Points Coordinates Table"/>
+  <ITEM href = "cfyugdr0625.htm" reference = "yes" title = "Creating/Modifying Curvature Radius Dimensions"/>
+  <ITEM href = "cfyugdr0627.htm" reference = "yes" title = "Creating Overall Curve Dimensions"/>
+  <ITEM href = "cfyugdr0628.htm" reference = "yes" title = "Creating Curvilinear Length Dimensions"/>
+  <ITEM href = "cfyugdr0631.htm" reference = "yes" title = "Creating Partial Curvilinear Length Dimensions"/>
+  <ITEM href = "cfyugdr0629.htm" reference = "yes" title = "Creating Dimensions along a Reference Direction"/>
+  <ITEM href = "cfyugdr0630.htm" reference = "yes" title = "Creating Dimensions between Intersection Points"/>
+  <ITEM href = "cfyugdr0612.htm" reference = "yes" title = "Creating Dimensions between an Element and a View Axis"/>
+  <ITEM href = "cfyugdr0634.htm" reference = "yes" title = "Creating Minimum Distance Dimensions"/>
+  <ITEM href = "cfyugdr0601.htm" reference = "yes" title = "Clipping Dimensions"/>
+  <ITEM href = "cfyugdr0604.htm" reference = "yes" title = "Modifying the Dimension Type"/>
+  <ITEM href = "cfyugdr0626.htm" reference = "yes" title = "Re-routing Dimensions"/>
+  <ITEM href = "cfyugdr0621.htm" reference = "yes" title = "Interrupting Extension Lines"/>
+  <ITEM href = "cfyugdr0603.htm" reference = "yes" title = "Modifying the Dimension Line Location"/>
+  <ITEM href = "cfyugdr0609.htm" reference = "yes" title = "Modifying the Dimension Value Text Position"/>
+  <ITEM href = "cfyugdr0610.htm" reference = "yes" title = "Specifying the Dimension Value Position"/>
+  <ITEM href = "cfyugdr0611.htm" reference = "yes" title = "Adding Text Before/After the Dimension Value"/>
+  <ITEM href = "cfyugdr0613.htm" reference = "yes" title = "Modifying the Dimensions Overrun/Blanking"/>
+  <ITEM href = "cfyugdr0608.htm" reference = "yes" title = "Lining up Dimensions (Free Space)"/>
+  <ITEM href = "cfyugdr0615.htm" reference = "yes" title = "Lining up Dimensions (Reference)"/>
+  <ITEM href = "cfyugdr0706.htm" reference = "yes" title = "Creating a Datum Feature"/>
+  <ITEM href = "cfyugdr0724.htm" reference = "yes" title = "Modifying a Datum Feature"/>
+  <ITEM href = "cfyugdr0704.htm" reference = "yes" title = "Creating a Geometrical Tolerance"/>
+  <ITEM href = "cfyugdr0721.htm" reference = "yes" title = "Modifying Geometrical Tolerances"/>
+  <ITEM href = "cfyugdr0720.htm" reference = "yes" title = "Copying Geometrical Tolerances"/>
+  <ITEM href = "cfyugdr1102.htm" reference = "yes" title = "Creating Driving Dimensions"/>
+  <ITEM href = "cfyugdr0635.htm" reference = "yes" title = "Scaling a Dimension"/>
+ </ITEM>
+ <ITEM href = "cfyugdr1600.htm" reference = "yes" title = "Dimension Systems">
+  <ITEM href = "cfyugdr1601.htm" reference = "yes" title = "Before You Begin"/>
+  <ITEM href = "cfyugdr0632.htm" reference = "yes" title = "Creating Chained Dimension Systems"/>
+  <ITEM href = "cfyugdr0616.htm" reference = "yes" title = "Creating Cumulated Dimension Systems"/>
+  <ITEM href = "cfyugdr0619.htm" reference = "yes" title = "Creating Stacked Dimension Systems"/>
+  <ITEM href = "cfyugdr1602.htm" reference = "yes" title = "Modifying a Dimension System"/>
+  <ITEM href = "cfyugdr1603.htm" reference = "yes" title = "Lining Up Dimension Systems"/>
+  <ITEM href = "cfyugdr1604.htm" reference = "yes" title = "Working with Dimension Systems"/>
+ </ITEM>
+ <ITEM href = "cfyugdrannotations0700.htm" reference = "yes" title = "Annotations">
+  <ITEM href = "cfyugdrannotations0601.htm" reference = "yes" title = "Before You Begin"/>
+  <ITEM href = "cfyugdrannotations0709.htm" reference = "yes" title = "Creating a Free Text"/>
+  <ITEM href = "cfyugdrannotations0715.htm" reference = "yes" title = "Creating an Associated Text"/>
+  <ITEM href = "cfyugdrannotations0717.htm" reference = "yes" title = "Making an Existing Annotation Associative"/>
+  <ITEM href = "cfyugdrannotations0703.htm" reference = "yes" title = "Creating a Text With a Leader"/>
+  <ITEM href = "cfyugdrannotations0737.htm" reference = "yes" title = "Blanking Annotations"/>
+  <ITEM href = "cfyugdrannotations0707.htm" reference = "yes" title = "Adding a Leader to an Existing Annotation"/>
+  <ITEM href = "cfyugdrannotations0711.htm" reference = "yes" title = "Handling Annotation Leaders"/>
+  <ITEM href = "cfyugdrannotations0607.htm" reference = "yes" title = "Adding Frames or Sub-Frames"/>
+  <ITEM href = "cfyugdrannotations0719.htm" reference = "yes" title = "Replicating Text and Attribute"/>
+  <ITEM href = "cfyugdrannotations0725.htm" reference = "yes" title = "Copying Graphic Properties"/>
+  <ITEM href = "cfyugdrannotations0708.htm" reference = "yes" title = "Creating a Datum Target"/>
+  <ITEM href = "cfyugdrannotations0723.htm" reference = "yes" title = "Modifying a Datum Target"/>
+  <ITEM href = "cfyugdrannotations0710.htm" reference = "yes" title = "Creating a Balloon"/>
+  <ITEM href = "cfyugdrannotations0730.htm" reference = "yes" title = "Creating Associative Balloons on Generated Product Views"/>
+  <ITEM href = "cfyugdrannotations0722.htm" reference = "yes" title = "Modifying a Balloon"/>
+  <ITEM href = "cfyugdrannotations0712.htm" reference = "yes" title = "Creating a Roughness Symbol"/>
+  <ITEM href = "cfyugdrannotations0731.htm" reference = "yes" title = "Annotating the Edges of Undefined Shapes"/>
+  <ITEM href = "cfyugdrannotations0727.htm" reference = "yes" title = "Creating a Geometry Weld"/>
+  <ITEM href = "cfyugdrannotations0726.htm" reference = "yes" title = "Creating a Welding Symbol"/>
+  <ITEM href = "cfyugdrannotations0729.htm" reference = "yes" title = "Modifying Annotation Positioning"/>
+  <ITEM href = "cfyugdrannotations0736.htm" reference = "yes" title = "Creating/Modifying a Table"/>
+  <ITEM href = "cfyugdrannotations0714.htm" reference = "yes" title = "Finding and Replacing Text"/>
+  <ITEM href = "cfyugdrannotations0614.htm" reference = "yes" title = "Performing an Advanced Search"/>
+  <ITEM href = "cfyugdrannotations0734.htm" reference = "yes" title = "Querying Annotation Links"/>
+  <ITEM href = "cfyugdrannotations0103.htm" reference = "yes" title = "Adding Attribute Links to Text"/>
+ </ITEM>
+ <ITEM href = "cfyugdrdressup0800.htm" reference = "yes" title = "Dress-Up Elements">
+  <ITEM href = "cfyugdrdressup0801.htm" reference = "yes" title = "Creating Center Lines (No Reference)"/>
+  <ITEM href = "cfyugdrdressup0802.htm" reference = "yes" title = "Modifying Center Lines or Axis Lines"/>
+  <ITEM href = "cfyugdrdressup0803.htm" reference = "yes" title = "Creating Threads (No Reference)"/>
+  <ITEM href = "cfyugdrdressup0804.htm" reference = "yes" title = "Creating Axis Lines"/>
+  <ITEM href = "cfyugdrdressup0805.htm" reference = "yes" title = "Creating Center Lines (Reference)"/>
+  <ITEM href = "cfyugdrdressup0806.htm" reference = "yes" title = "Creating an Area Fill"/>
+  <ITEM href = "cfyugdrdressup0810.htm" reference = "yes" title = "Modifying an Area Fill"/>
+  <ITEM href = "cfyugdrdressup0807.htm" reference = "yes" title = "Creating Threads (Reference)"/>
+  <ITEM href = "cfyugdrdressup0808.htm" reference = "yes" title = "Creating Arrows"/>
+  <ITEM href = "cfyugdrdressup0809.htm" reference = "yes" title = "Creating Axis Lines and Center Lines"/>
+ </ITEM>
+ <ITEM href = "cfyugdrfeatdim00.htm" reference = "yes" title = "Technological Feature Dimensions">
+  <ITEM href = "cfyugdrfeatdim01.htm" reference = "yes" title = "Before You Begin"/>
+  <ITEM href = "cfyugdrfeatdim02.htm" reference = "yes" title = "Creating Inter-Technological Feature Dimensions"/>
+  <ITEM href = "cfyugdrfeatdim03.htm" reference = "yes" title = "Creating Intra-Technological Feature Dimensions"/>
+ </ITEM>
+ <ITEM href = "cfyugdrtexttemplate00.htm" reference = "yes" title = "Text Templates">
+  <ITEM href = "cfyugdrtexttemplate01.htm" reference = "yes" title = "Creating Text Templates"/>
+  <ITEM href = "cfyugdrtexttemplate02.htm" reference = "yes" title = "Storing Text Templates in a Catalog"/>
+  <ITEM href = "cfyugdrtexttemplate03.htm" reference = "yes" title = "Annotating Drawings Using Text Templates"/>
+ </ITEM>
+ <ITEM href = "cfyugdr1000.htm" reference = "yes" title = "Properties">
+  <ITEM href = "cfyugdr1013.htm" reference = "yes" title = "Editing Sheet Properties"/>
+  <ITEM href = "cfyugdr1012.htm" reference = "yes" title = "Editing View Properties"/>
+  <ITEM href = "cfyugdr1001.htm" reference = "yes" title = "Editing 2D Geometry Feature Properties"/>
+  <ITEM href = "cfyugdr1002.htm" reference = "yes" title = "Editing 2D Element Graphic Properties"/>
+  <ITEM href = "cfyugdr1006.htm" reference = "yes" title = "Editing Pattern Properties"/>
+  <ITEM href = "cfyugdr1003.htm" reference = "yes" title = "Editing Annotation Font Properties"/>
+  <ITEM href = "cfyugdr1005.htm" reference = "yes" title = "Editing Text Properties"/>
+  <ITEM href = "cfyugdr1015.htm" reference = "yes" title = "Editing Picture Properties"/>
+  <ITEM href = "cfyugdr1017.htm" reference = "yes" title = "Editing Arrow Properties"/>
+  <ITEM href = "cfyugdr1007.htm" reference = "yes" title = "Editing Dimension Text Properties"/>
+  <ITEM href = "cfyugdr1014.htm" reference = "yes" title = "Editing Dimension Font Properties"/>
+  <ITEM href = "cfyugdr1004.htm" reference = "yes" title = "Editing Dimension Value Properties"/>
+  <ITEM href = "cfyugdr1009.htm" reference = "yes" title = "Editing Dimension Tolerance Properties"/>
+  <ITEM href = "cfyugdr1008.htm" reference = "yes" title = "Editing Dimension Extension Line Properties"/>
+  <ITEM href = "cfyugdr1010.htm" reference = "yes" title = "Editing Dimension Line Properties"/>
+  <ITEM href = "cfyugdr1016.htm" reference = "yes" title = "Editing Dimension System Properties"/>
+  <ITEM href = "cfyugdr1011.htm" reference = "yes" title = "Editing 2D Component Instance Properties"/>
+ </ITEM>
+ <ITEM href = "cfyugdr0900.htm" reference = "yes" title = "Print">
+  <ITEM href = "cfyugdr0901.htm" reference = "yes" title = "Printing a Sheet"/>
+  <ITEM href = "cfyugdr0903.htm" reference = "yes" title = "Printing using a Clipping Operator"/>
+ </ITEM>
+ <ITEM href = "cfyugdr1400.htm" reference = "yes" title = "Images">
+  <ITEM href = "cfyugdr1401.htm" reference = "yes" title = "Inserting Images (Raster or Vector)"/>
+  <ITEM href = "cfyugdr1402.htm" reference = "yes" title = "Editing Raster Images"/>
+ </ITEM>
+ <ITEM href = "cfyugdrgenerativeviewstyles0000.htm" reference = "yes" title = "Generative View Styles">
+  <ITEM href = "cfyugdrgenerativeviewstyles0010.htm" reference = "yes" title = "Creating a View Using Generative View Styles"/>
+  <ITEM href = "cfyugdrgenerativeviewstyles0020.htm" reference = "yes" title = "Switching a View to Another Generative View Style"/>
+  <ITEM href = "cfyugdrgenerativeviewstyles0030.htm" reference = "yes" title = "Applying the Generative Style of a View to Another View"/>
+  <ITEM href = "cfyugdrgenerativeviewstyles0040.htm" reference = "yes" title = "Applying a Generative View Style to a View"/>
+ </ITEM>
+ <ITEM href = "cfyugdrsa0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "cfyugdrsa0100.htm" reference = "yes" title = "Before You Begin"/>
+  <ITEM href = "cfyugdrsa0200.htm" reference = "yes" title = "Administering Standards and Generative View Styles"/>
+  <ITEM href = "cfyugdrsa0300.htm" reference = "yes" title = "Upgrading Standard Files from Previous Releases"/>
+  <ITEM href = "cfyugdrsa0400.htm" reference = "yes" title = "Setting Standard Parameters and Styles">
+   <ITEM href = "cfyugdrsa0401.htm" reference = "yes" title = "Before You Begin"/>
+   <ITEM href = "cfyugdrsa0600.htm" reference = "yes" title = "Setting Standard Parameters">
+    <ITEM href = "cfyugdrsa0601.htm" reference = "yes" title = "About Standard Parameters"/>
+    <ITEM href = "cfyugdrsa0402.htm" reference = "yes" title = "General Parameters"/>
+    <ITEM href = "cfyugdrsa0403.htm" reference = "yes" title = "Dress-Up parameters"/>
+    <ITEM href = "cfyugdrsa0404.htm" reference = "yes" title = "Dimension Parameters"/>
+    <ITEM href = "cfyugdrsa0405.htm" reference = "yes" title = "Dimension Tolerance Formats"/>
+    <ITEM href = "cfyugdrsa0406.htm" reference = "yes" title = "Dimension Value Formats"/>
+    <ITEM href = "cfyugdrsa0407.htm" reference = "yes" title = "Pre-defined Formats for Tolerance and Dimension Values"/>
+    <ITEM href = "cfyugdrsa0408.htm" reference = "yes" title = "Annotation Parameters"/>
+    <ITEM href = "cfyugdrsa0409.htm" reference = "yes" title = "Frame Definition"/>
+    <ITEM href = "cfyugdrsa0410.htm" reference = "yes" title = "View Generation Definition"/>
+    <ITEM href = "cfyugdrsa0411.htm" reference = "yes" title = "Line Thicknesses Definition"/>
+    <ITEM href = "cfyugdrsa0412.htm" reference = "yes" title = "Pre-defined Styles Definition"/>
+    <ITEM href = "cfyugdrsa0413.htm" reference = "yes" title = "Pattern Definition"/>
+    <ITEM href = "cfyugdrsa0414.htm" reference = "yes" title = "Line Type Definition"/>
+    <ITEM href = "cfyugdrsa0415.htm" reference = "yes" title = "Sheet Format Definition"/>
+    <ITEM href = "cfyugdrsa0416.htm" reference = "yes" title = "Layout Views Customization"/>
+    <ITEM href = "cfyugdrsa0417.htm" reference = "yes" title = "Engineering Symbols"/>
+   </ITEM>
+   <ITEM href = "cfyugdrsa0500.htm" reference = "yes" title = "Setting Standard Styles">
+    <ITEM href = "cfyugdrsa0501.htm" reference = "yes" title = "About Styles"/>
+    <ITEM href = "cfyugdrsa0502.htm" reference = "yes" title = "Geometry Styles"/>
+    <ITEM href = "cfyugdrsa0503.htm" reference = "yes" title = "Annotation Styles"/>
+    <ITEM href = "cfyugdrsa0504.htm" reference = "yes" title = "Dimension Styles"/>
+    <ITEM href = "cfyugdrsa0505.htm" reference = "yes" title = "Dress-up and Dress-up Symbols Styles"/>
+    <ITEM href = "cfyugdrsa0506.htm" reference = "yes" title = "View Callout Styles"/>
+    <ITEM href = "cfyugdrsa0507.htm" reference = "yes" title = "Sheet Styles"/>
+    <ITEM href = "cfyugdrsa0508.htm" reference = "yes" title = "Dimension System Styles"/>
+   </ITEM>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cfyugdr1101.htm" reference = "yes" title = "Creating Constraints via a Dialog Box"/>
+ <ITEM href = "cfyugdr1103.htm" reference = "yes" title = "Creating Constraints via SmartPick"/>
+ <ITEM href = "cfyugdr1105.htm" reference = "yes" title = "Creating Quick Constraints"/>
+</Root>

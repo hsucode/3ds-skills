@@ -1,0 +1,17 @@
+Language="VBSCRIPT"
+
+Sub CATMain()
+
+ChapterName ="NewChapter"
+InputFile="E:\users\Catalogs\PartWithDT.CATPart"
+
+Dim Catalog As Document
+set Catalog=CATIA.Documents.Add("CatalogDocument")
+
+Catalog.CreateChapterFromDesignTable ChapterName, InputFile
+
+Catalog.SaveAs ("E:\users\Catalogs\ResolvedDescription_Result.catalog")
+
+Catalog.Close
+
+End Sub

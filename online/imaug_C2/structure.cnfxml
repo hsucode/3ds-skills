@@ -1,0 +1,153 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "imaugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "imaugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "imaugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "imauggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "imauggs03.htm" reference = "yes" title = "Working With The Imagine and Shape Product"/>
+  <ITEM href = "imauggs02.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "imauggs04.htm" reference = "yes" title = "Designing a Stylistic Chair">
+   <ITEM href = "imauggs05.htm" reference = "yes" title = "Creating The Main Shape Of The Chair"/>
+   <ITEM href = "imauggs06.htm" reference = "yes" title = "Creating The Leg Of The Chair"/>
+   <ITEM href = "imauggs07.htm" reference = "yes" title = "Creating The Foot Of The Chair"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "imaugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "imaugbt2400.htm" reference = "yes" title = "Using Cyclic Toolbar and Menu Toolbar"/>
+  <ITEM href = "imaugbt1300.htm" reference = "yes" title = "Displaying Textual Help"/>
+  <ITEM href = "imaugbt3250.htm" reference = "yes" title = "Creating Primitives">
+   <ITEM href = "imaugbt0200.htm" reference = "yes" title = "Creating a Curve"/>
+   <ITEM href = "imaugbt0100.htm" reference = "yes" title = "Creating Closed Primitives">
+    <ITEM href = "imaugbt0110.htm" reference = "yes" title = "Creating a Sphere"/>
+    <ITEM href = "imaugbt0120.htm" reference = "yes" title = "Creating a Cylinder"/>
+    <ITEM href = "imaugbt0130.htm" reference = "yes" title = "Creating a Box"/>
+    <ITEM href = "imaugbt0140.htm" reference = "yes" title = "Creating a Pyramid"/>
+    <ITEM href = "imaugbt0150.htm" reference = "yes" title = "Creating a Torus"/>
+    <ITEM href = "imaugbt0170.htm" reference = "yes" title = "Creating a Densified Sphere"/>
+    <ITEM href = "imaugbt0180.htm" reference = "yes" title = "Creating a Densified Cylinder"/>
+    <ITEM href = "imaugbt0190.htm" reference = "yes" title = "Creating a Densified Torus"/>
+    <ITEM href = "imaugbt2100.htm" reference = "yes" title = "Creating a Surface Using Revolve"/>
+    <ITEM href = "imaugbt2200.htm" reference = "yes" title = "Creating a Surface Using Extrude"/>
+    <ITEM href = "imaugbt3200.htm" reference = "yes" title = "Defining a Primitive Profile"/>
+   </ITEM>
+   <ITEM href = "imaugbt1100.htm" reference = "yes" title = "Creating Open Primitives">
+    <ITEM href = "imaugbt1110.htm" reference = "yes" title = "Creating a Rectangle"/>
+    <ITEM href = "imaugbt1120.htm" reference = "yes" title = "Creating a Circle"/>
+    <ITEM href = "imaugbt1130.htm" reference = "yes" title = "Creating a Triangle"/>
+    <ITEM href = "imaugbt1140.htm" reference = "yes" title = "Creating a Ring"/>
+    <ITEM href = "imaugbt1141.htm" reference = "yes" title = "Creating a Densified Circle"/>
+    <ITEM href = "imaugbt1142.htm" reference = "yes" title = "Creating a Densified Ring"/>
+   </ITEM>
+   <ITEM href = "imaugbt1200.htm" reference = "yes" title = "Creating Advanced Primitives"/>
+   <ITEM href = "imaugbt1160.htm" reference = "yes" title = "Creating a Net Surface"/>
+   <ITEM href = "imaugbt1170.htm" reference = "yes" title = "Drawing a Mesh"/>
+   <ITEM href = "imaugbt1180.htm" reference = "yes" title = "Creating a Stripped Surface"/>
+   <ITEM href = "imaugbt3020.htm" reference = "yes" title = "Importing and Exporting Meshes">
+    <ITEM href = "imaugbt3000.htm" reference = "yes" title = "Importing Meshes"/>
+    <ITEM href = "imaugbt3010.htm" reference = "yes" title = "Exporting Meshes"/>
+   </ITEM>
+   <ITEM href = "imaugbt3300.htm" reference = "yes" title = "Mapping an Image on a Subdivision Surface"/>
+  </ITEM>
+  <ITEM href = "imaugbt0300.htm" reference = "yes" title = "Modifying and Deforming Surfaces">
+   <ITEM href = "imaugbt0350.htm" reference = "yes" title = "Managing the Compass"/>
+   <ITEM href = "imaugbt0351.htm" reference = "yes" title = "Creating Elements Using the Compass"/>
+   <ITEM href = "imaugbt1310.htm" reference = "yes" title = "Displaying Compass Coordinate"/>
+   <ITEM href = "imaugbt0310.htm" reference = "yes" title = "Translating a Surface"/>
+   <ITEM href = "imaugbt0390.htm" reference = "yes" title = "Moving Along Normals"/>
+   <ITEM href = "imaugbt2800.htm" reference = "yes" title = "Moving Along Edges"/>
+   <ITEM href = "imaugbt0320.htm" reference = "yes" title = "Rotating a Surface"/>
+   <ITEM href = "imaugbt0330.htm" reference = "yes" title = "Scaling a Surface"/>
+   <ITEM href = "imaugbt0340.htm" reference = "yes" title = "Modifying the Weight of Vertices or Edges"/>
+   <ITEM href = "imaugbt0380.htm" reference = "yes" title = "Picking Elements"/>
+   <ITEM href = "imaugbt0381.htm" reference = "yes" title = "Propagating the Selection"/>
+   <ITEM href = "imaugbt0360.htm" reference = "yes" title = "Using Edition for Modification"/>
+   <ITEM href = "imaugbt0370.htm" reference = "yes" title = "Selecting Elements"/>
+   <ITEM href = "imaugbt0301.htm" reference = "yes" title = "Setting the Attenuation Factor for a Surface"/>
+   <ITEM href = "imaugbt2900.htm" reference = "yes" title = "Hiding the Mesh"/>
+   <ITEM href = "imaugbt2910.htm" reference = "yes" title = "Defining Manipulation Laws"/>
+   <ITEM href = "imaugbt0392.htm" reference = "yes" title = "Drafting a Subdivision Surface"/>
+   <ITEM href = "imaugbt0391.htm" reference = "yes" title = "Selecting Multiple Surfaces"/>
+   <ITEM href = "imaugbt0394.htm" reference = "yes" title = "Fitting a Subdivision Surface on Another Support"/>
+   <ITEM href = "imaugbt0497.htm" reference = "yes" title = "Smoothing a Base Mesh"/>
+   <ITEM href = "imaugbt7000.htm" reference = "yes" title = "Morphing Meshes"/>
+   <ITEM href = "imaugbt7001.htm" reference = "yes" title = "Harmonizing Base Meshes"/>
+   <ITEM href = "imaugbt0498.htm" reference = "yes" title = "Locking the Base Mesh"/>
+   <ITEM href = "imaugbt0499.htm" reference = "yes" title = "Snapping Vertices from a Subdivision Surface to Another One"/>
+   <ITEM href = "imaugbt0393.htm" reference = "yes" title = "Applying Modifications on a Subdivision Surface"/>
+   <ITEM href = "imaugbt1000.htm" reference = "yes" title = "Aligning Vertices"/>
+   <ITEM href = "imaugbt1700.htm" reference = "yes" title = "Dimensioning Subdivisions"/>
+   <ITEM href = "imaugbt2700.htm" reference = "yes" title = "Applying a Modification"/>
+   <ITEM href = "imaugbt7000.htm" reference = "yes" title = "Morphing Meshes"/>
+   <ITEM href = "imaugbt7001.htm" reference = "yes" title = "Harmonizing Base Meshes"/>
+  </ITEM>
+  <ITEM href = "imaugbt0400.htm" reference = "yes" title = "Modifying and Deforming Curves">
+   <ITEM href = "imaugbt0410.htm" reference = "yes" title = "Refining a Curve"/>
+   <ITEM href = "imaugbt0420.htm" reference = "yes" title = "Manipulating a Curve"/>
+   <ITEM href = "imaugbt0430.htm" reference = "yes" title = "Smoothing a Curve"/>
+   <ITEM href = "imaugbt0470.htm" reference = "yes" title = "Defining the Working Area"/>
+   <ITEM href = "imaugbt0440.htm" reference = "yes" title = "Defining a Fillet"/>
+   <ITEM href = "imaugbt0450.htm" reference = "yes" title = "Erasing a Part of the Curve"/>
+   <ITEM href = "imaugbt0460.htm" reference = "yes" title = "Keeping the Curve on a Plane"/>
+   <ITEM href = "imaugbt0461.htm" reference = "yes" title = "Sketching a Curve on a Surface"/>
+   <ITEM href = "imaugbt0462.htm" reference = "yes" title = "Switching to the View Plane"/>
+   <ITEM href = "imaugbt0480.htm" reference = "yes" title = "Defining the Curve Characteristics"/>
+   <ITEM href = "imaugbt0490.htm" reference = "yes" title = "Displaying The Transformations Icons">
+    <ITEM href = "imaugbt0491.htm" reference = "yes" title = "Managing the Compass"/>
+    <ITEM href = "imaugbt0492.htm" reference = "yes" title = "Translating a Curve"/>
+    <ITEM href = "imaugbt0493.htm" reference = "yes" title = "Rotating a Curve"/>
+    <ITEM href = "imaugbt0494.htm" reference = "yes" title = "Scaling a Curve"/>
+    <ITEM href = "imaugbt0495.htm" reference = "yes" title = "Using the Edition Panel for Curve"/>
+    <ITEM href = "imaugbt0496.htm" reference = "yes" title = "Setting the Attenuation Factor for a Curve"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "imaugbt2000.htm" reference = "yes" title = "Moving Surfaces and Curves Using the 3D Compass">
+   <ITEM href = "../basug_C2/basugbt0803.htm" reference = "yes" title = "Manipulating Objects Using the Mouse and Compass"/>
+   <ITEM href = "../basug_C2/basugbt0804.htm" reference = "yes" title = "Manipulating Objects Using the Edit... Command"/>
+  </ITEM>
+  <ITEM href = "imaugbt4000.htm" reference = "yes" title = "Styling Surfaces">
+   <ITEM href = "imaugbt3100.htm" reference = "yes" title = "Modifying the Mesh"/>
+   <ITEM href = "imaugbt2300.htm" reference = "yes" title = "Merging Subdivision Surfaces"/>
+   <ITEM href = "imaugbt0500.htm" reference = "yes" title = "Extruding Faces and Edges"/>
+   <ITEM href = "imaugbt0510.htm" reference = "yes" title = "Extruding Edges Using Directions"/>
+   <ITEM href = "imaugbt0600.htm" reference = "yes" title = "Cutting Faces"/>
+   <ITEM href = "imaugbt0700.htm" reference = "yes" title = "Subdividing Faces"/>
+   <ITEM href = "imaugbt3210.htm" reference = "yes" title = "Creating a Bevel"/>
+   <ITEM href = "imaugbt0800.htm" reference = "yes" title = "Erasing Faces and Edges"/>
+   <ITEM href = "imaugbt3230.htm" reference = "yes" title = "Inverting the Normal of a Subdivision Surface"/>
+   <ITEM href = "imaugbt2600.htm" reference = "yes" title = "Cutting a Subdivision Surface by a Plane"/>
+   <ITEM href = "imaugbt3400.htm" reference = "yes" title = "Cutting a Subdivision Surface by an Edge"/>
+  </ITEM>
+  <ITEM href = "imaugbt5000.htm" reference = "yes" title = "Performing Operations on Surfaces">
+   <ITEM href = "imaugbt0900.htm" reference = "yes" title = "Associating Elements"/>
+   <ITEM href = "imaugbt2501.htm" reference = "yes" title = "Creating Geometric Elements from Surface Elements"/>
+   <ITEM href = "imaugbt1400.htm" reference = "yes" title = "Defining The Working Zone"/>
+   <ITEM href = "imaugbt1500.htm" reference = "yes" title = "Performing a Symmetry"/>
+   <ITEM href = "imaugbt1510.htm" reference = "yes" title = "Defining Symmetry Zones"/>
+   <ITEM href = "imaugbt1520.htm" reference = "yes" title = "Defining Symmetry using a Plane"/>
+   <ITEM href = "imaugbt3220.htm" reference = "yes" title = "Managing Character Lines"/>
+   <ITEM href = "imaugbt9000.htm" reference = "yes" title = "Defining the Color of Elements"/>
+   <ITEM href = "imaugbt3222.htm" reference = "yes" title = "Creating a Matching Constraint"/>
+   <ITEM href = "imaugbt2500.htm" reference = "yes" title = "Managing Subdivision Instances"/>
+  </ITEM>
+  <ITEM href = "imaugbtManipulatingObject.htm" reference = "yes" title = "Manipulating an Object"/>
+  <ITEM href = "imaugbt4100.htm" reference = "yes" title = "Managing the Visualization and the Selection of Elements"/>
+  <ITEM href = "../cfyugima_C2/cfyugima1200.htm" reference = "yes" title = "Managing Views"/>
+  <ITEM href = "imaugbt1600.htm" reference = "yes" title = "Performing Shape Operations"/>
+  <ITEM href = "imaugbt1900.htm" reference = "yes" title = "Migrating Pre-R18 Features"/>
+ </ITEM>
+ <ITEM href = "imaugxm0000.htm" reference = "yes" title = "Imagine and Shape Interoperability">
+  <ITEM href = "../xomugima_C2/xomugimaxm0000.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Imagine and Shape"/>
+ </ITEM>
+ <ITEM href = "imaugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "imaugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "imaugwd0200.htm" reference = "yes" title = "Toolbars"/>
+ </ITEM>
+ <ITEM href = "imaugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuima_C2/bascuima0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuima_C2/bascuima0200.htm" reference = "yes" title = "Display"/>
+ </ITEM>
+ <ITEM href = "imauggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "imaugix.htm" reference = "yes" title = "Index"/>
+</Root>

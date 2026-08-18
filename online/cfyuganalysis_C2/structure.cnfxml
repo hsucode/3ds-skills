@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyuganalysisedition.htm" reference = "yes" title = "Image Edition"/>
+ <ITEM href = "cfyuganalysisadvedition.htm" reference = "yes" title = "Advanced Edition for Images and Local Sensors"/>
+ <ITEM href = "cfyuganalysiscurrentcase.htm" reference = "yes" title = "Changing a Current Analysis Case"/>
+ <ITEM href = "cfyuganalysismpfilter.htm" reference = "yes" title = "Filtering Mesh Parts"/>
+ <ITEM href = "cfyuganalysisgeomfilter.htm" reference = "yes" title = "Filtering Geometries"/>
+ <ITEM href = "cfyuganalysissensor.htm" reference = "yes" title = "Integration with Product Engineering Optimization"/>
+ <ITEM href = "cfyuganalysisorder.htm" reference = "yes" title = "Reordering Analysis Children"/>
+ <ITEM href = "cfyuganalysisimport.htm" reference = "yes" title = "Importing Finite Element Data from a V4 Model"/>
+ <ITEM href = "cfyuganalysis3dmeshpart.htm" reference = "yes" title = "Creating Octree 3D Mesh Parts"/>
+ <ITEM href = "cfyuganalysis2dmeshpart.htm" reference = "yes" title = "Creating Octree 2D Mesh Parts"/>
+ <ITEM href = "cfyuganalysis1dmeshpart.htm" reference = "yes" title = "Creating 1D Mesh Parts"/>
+</Root>

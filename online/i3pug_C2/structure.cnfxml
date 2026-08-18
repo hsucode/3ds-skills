@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "i3pugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "i3pugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "i3pugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "i3pugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "i3pugut0100.htm" reference = "yes" title = "Product Structure">
+   <ITEM href = "../pstug_C2/pstugbt0334.htm" reference = "yes" title = "Entering the Product Structure Workbench"/>
+   <ITEM href = "../pstug_C2/pstugbt0345.htm" reference = "yes" title = "About Modified Status When Editing a CATProduct"/>
+   <ITEM href = "../pstug_C2/pstugbt0329.htm" reference = "yes" title = "Selecting Products Only"/>
+   <ITEM href = "../pstug_C2/pstugbt0331.htm" reference = "yes" title = "Selection Modes"/>
+   <ITEM href = "../pstug_C2/pstugbt0302.htm" reference = "yes" title = "Inserting a New Component"/>
+   <ITEM href = "../pstug_C2/pstugbt0303.htm" reference = "yes" title = "Inserting a New Part"/>
+   <ITEM href = "../pstug_C2/pstugbt0311.htm" reference = "yes" title = "Inserting a New Product"/>
+   <ITEM href = "../pstug_C2/pstugbt0304.htm" reference = "yes" title = "Inserting Existing Components"/>
+   <ITEM href = "../pstug_C2/pstugbt0321.htm" reference = "yes" title = "Inserting CATPart or CATProduct Documents From a Catalog"/>
+   <ITEM href = "../pstug_C2/pstugbt0315.htm" reference = "yes" title = "Loading Components"/>
+   <ITEM href = "../pstug_C2/pstugbt0305.htm" reference = "yes" title = "Unloading Components"/>
+   <ITEM href = "../pstug_C2/pstugbt0318.htm" reference = "yes" title = "Using The Selective Load">
+    <ITEM href = "../pstug_C2/pstugbt0339.htm" reference = "yes" title = "Specifying the Depth Level when opening Product Structure"/>
+   </ITEM>
+   <ITEM href = "../pstug_C2/pstugbt0316.htm" reference = "yes" title = "Setting Up The Design Mode"/>
+   <ITEM href = "../pstug_C2/pstugbt0309.htm" reference = "yes" title = "Setting Up The Visualization Mode"/>
+   <ITEM href = "../pstug_C2/pstugbt0312.htm" reference = "yes" title = "Deactivating / Activating a Node"/>
+   <ITEM href = "../pstug_C2/pstugbt0313.htm" reference = "yes" title = "Deactivating / Activating a Terminal Node">
+    <ITEM href = "../pstug_C2/pstugbt0338.htm" reference = "yes" title = "Activating a Terminal Node with a Progress Bar"/>
+   </ITEM>
+   <ITEM href = "../pstug_C2/pstugbt0310.htm" reference = "yes" title = "Managing Representations"/>
+   <ITEM href = "../pstug_C2/pstugbt0317.htm" reference = "yes" title = "Reordering the Tree"/>
+   <ITEM href = "../pstug_C2/pstugbt0323.htm" reference = "yes" title = "Isolating a Part"/>
+   <ITEM href = "../pstug_C2/pstugbt0330.htm" reference = "yes" title = "Deactivating / Activating a Component"/>
+   <ITEM href = "../pstug_C2/pstugbt0325.htm" reference = "yes" title = "Defining Contextual Links">
+    <ITEM href = "../pstug_C2/pstugbt0336.htm" reference = "yes" title = "Defining Contextual Links"/>
+   </ITEM>
+   <ITEM href = "../pstug_C2/pstugbt0320.htm" reference = "yes" title = "Using Flexible Sub-Products"/>
+   <ITEM href = "../pstug_C2/pstugbt0333.htm" reference = "yes" title = "Moving the Components of a Sub-Product in the Parent Product"/>
+   <ITEM href = "../pstug_C2/pstugbt0332.htm" reference = "yes" title = "Applying Overload Position on Reference During &quot;Rigidification&quot; Command"/>
+   <ITEM href = "../pstug_C2/pstugbt0342.htm" reference = "yes" title = "Reusing Your Product Structure">
+    <ITEM href = "../pstug_C2/pstugbt0343.htm" reference = "yes" title = "Cutting\, Copying\, Pasting Objects"/>
+    <ITEM href = "../pstug_C2/pstugbt0344.htm" reference = "yes" title = "Paste Special"/>
+   </ITEM>
+   <ITEM href = "../pstug_C2/pstugbt0308.htm" reference = "yes" title = "Replacing a Component">
+    <ITEM href = "../pstug_C2/pstugbt0322.htm" reference = "yes" title = "Replacing on a Specific Instance or All Instances"/>
+   </ITEM>
+   <ITEM href = "../pstug_C2/pstugbt0306.htm" reference = "yes" title = "Editing Components"/>
+   <ITEM href = "../pstug_C2/pstugbt0307.htm" reference = "yes" title = "Modifying Component Properties"/>
+   <ITEM href = "../pstug_C2/pstugbt0341.htm" reference = "yes" title = "Managing Graphic Properties in Products"/>
+   <ITEM href = "../pstug_C2/pstugbt0301.htm" reference = "yes" title = "Naming or Renaming a product"/>
+   <ITEM href = "../pstug_C2/pstugbt0319.htm" reference = "yes" title = "Generating Numbering"/>
+   <ITEM href = "../cfyugpst_C2/cfyugpst0100.htm" reference = "yes" title = "Displaying the Bill of Material (BOM)"/>
+   <ITEM href = "../pstug_C2/pstugbt0328.htm" reference = "yes" title = "Managing the Bill of Material (BOM)"/>
+   <ITEM href = "../pstug_C2/pstugbt0326.htm" reference = "yes" title = "Capability Not To Take into Account A Component in BOM Extraction"/>
+   <ITEM href = "../pstug_C2/pstugbt0324.htm" reference = "yes" title = "Searching on BOM Attributes"/>
+   <ITEM href = "../pstug_C2/pstugbt0327.htm" reference = "yes" title = "Managing a Resource thanks to Resource Modeler"/>
+  </ITEM>
+  <ITEM href = "i3pugut0200.htm" reference = "yes" title = "Interactive Drafting">
+   <ITEM href = "../cfyugdr_C2/cfyugdr0102.htm" reference = "yes" title = "Importing From Files"/>
+  </ITEM>
+  <ITEM href = "i3pugut0300.htm" reference = "yes" title = "IGES and STEP Interfaces"/>
+  <ITEM href = "i3pugut0400.htm" reference = "yes" title = "DMU Navigator\, DMU Dimensioning and Tolerancing Review"/>
+  <ITEM href = "i3pugut0500.htm" reference = "yes" title = "Wireframe and Surface">
+   <ITEM href = "../cfyug_C2/cfyugaxissystem.htm" reference = "yes" title = "Defining an Axis System"/>
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugmultiple.htm" reference = "yes" title = "Creating Multiple Points and Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugaxis.htm" reference = "yes" title = "Creating an Axis"/>
+   <ITEM href = "../wfsug_C2/wfsugbt0122.htm" reference = "yes" title = "Creating Polylines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+   <ITEM href = "../wfsug_C2/wfsugbt0119.htm" reference = "yes" title = "Creating Planes Between Other Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugcircle3D.htm" reference = "yes" title = "Creating Circles"/>
+   <ITEM href = "../cfyug_C2/cfyugprojections.htm" reference = "yes" title = "Creating Projections"/>
+   <ITEM href = "../cfyug_C2/cfyugintersections.htm" reference = "yes" title = "Creating Intersections"/>
+   <ITEM href = "../wfsug_C2/wfsugbt0102.htm" reference = "yes" title = "Creating Splines"/>
+   <ITEM href = "../cfyug_C2/cfyugextrude.htm" reference = "yes" title = "Creating Extruded Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugrevolution.htm" reference = "yes" title = "Creating Revolution Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugsphere.htm" reference = "yes" title = "Creating Spherical Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugcylinder.htm" reference = "yes" title = "Creating Cylindrical Surfaces"/>
+   <ITEM href = "../wfsug_C2/wfsugbt0204.htm" reference = "yes" title = "Creating Offset Surfaces"/>
+   <ITEM href = "../wfsug_C2/wfsugbt0206.htm" reference = "yes" title = "Creating Filling Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugboundary.htm" reference = "yes" title = "Creating Boundaries"/>
+   <ITEM href = "../cfyug_C2/cfyugextract.htm" reference = "yes" title = "Extracting Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugrotateGSD.htm" reference = "yes" title = "Rotating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugtranslateGSD.htm" reference = "yes" title = "Translating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugsymmetryGSD.htm" reference = "yes" title = "Performing a Symmetry on Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugscaling.htm" reference = "yes" title = "Transforming Geometry by Scaling"/>
+   <ITEM href = "../cfyug_C2/cfyugaffinity.htm" reference = "yes" title = "Transforming Geometry by Affinity"/>
+   <ITEM href = "../cfyug_C2/cfyugaxistoaxis.htm" reference = "yes" title = "Transforming Elements From an Axis to Another"/>
+  </ITEM>
+  <ITEM href = "i3pugut0600.htm" reference = "yes" title = "V4 Integration"/>
+ </ITEM>
+ <ITEM href = "i3pugwd0000.htm" reference = "yes" title = "Workbench Description"/>
+ <ITEM href = "i3pugix.htm" reference = "yes" title = "Index"/>
+</Root>

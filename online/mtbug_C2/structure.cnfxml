@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "mtbugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "mtbugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "mtbugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "mtbuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "mtbuggs02.htm" reference = "yes" title = "Accessing NC Machine Tool Builder"/>
+  <ITEM href = "mtbuggs03.htm" reference = "yes" title = "Assembling V5 Components to Build a Machine"/>
+  <ITEM href = "mtbuggs06.htm" reference = "yes" title = "Creating a V5 Machine"/>
+  <ITEM href = "mtbuggs04.htm" reference = "yes" title = "Configuring V5 to Load D5 Devices"/>
+  <ITEM href = "mtbuggs05.htm" reference = "yes" title = "Loading a D5 Machine"/>
+ </ITEM>
+ <ITEM href = "mtbugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "mtbugut0200.htm" reference = "yes" title = "Defining Machine Kinematics">
+   <ITEM href = "mtbugut0210.htm" reference = "yes" title = "Defining Machine Kinematics Using V5 Data">
+    <ITEM href = "mtbugut0215.htm" reference = "yes" title = "Defining Rigid Joints"/>
+   </ITEM>
+   <ITEM href = "mtbugut0220.htm" reference = "yes" title = "Defining Machine Kinematics Using Mechanism Dressup"/>
+   <ITEM href = "mtbugut0230.htm" reference = "yes" title = "Defining Machine Kinematics Using Construction Entities"/>
+  </ITEM>
+  <ITEM href = "mtbugut0300.htm" reference = "yes" title = "Defining Machine Attributes">
+   <ITEM href = "mtbugut0310.htm" reference = "yes" title = "Defining Tool and Work-piece Mount Points"/>
+   <ITEM href = "mtbugut0320.htm" reference = "yes" title = "Defining Travel Limits"/>
+   <ITEM href = "mtbugut0330.htm" reference = "yes" title = "Defining Home Positions for a V5 Mechanism"/>
+   <ITEM href = "mtbugut0340.htm" reference = "yes" title = "Defining Machine Axis Names"/>
+   <ITEM href = "mtbugut0350.htm" reference = "yes" title = "Defining Tool Change Position"/>
+   <ITEM href = "mtbugut0370.htm" reference = "yes" title = "Defining Head Change Position"/>
+   <ITEM href = "mtbugut0360.htm" reference = "yes" title = "Setting Speed and Acceleration for Joints"/>
+  </ITEM>
+  <ITEM href = "mtbugut0400.htm" reference = "yes" title = "Jogging a Mechanism">
+   <ITEM href = "mtbugut0410.htm" reference = "yes" title = "About the Jog Dialog Box"/>
+   <ITEM href = "mtbugut0420.htm" reference = "yes" title = "Jogging a Machine for Inverse Kinematics Validation"/>
+   <ITEM href = "mtbugut0430.htm" reference = "yes" title = "Jogging with Direct Manipulation"/>
+   <ITEM href = "mtbugut0440.htm" reference = "yes" title = "Jogging with Home Positions"/>
+  </ITEM>
+  <ITEM href = "mtbugut0500.htm" reference = "yes" title = "Analyzing a Mechanism"/>
+  <ITEM href = "mtbugut0700.htm" reference = "yes" title = "Defining Machines with Interchangeable Heads"/>
+  <ITEM href = "mtbugut0600.htm" reference = "yes" title = "Creating a Mill-Turn Machine"/>
+ </ITEM>
+ <ITEM href = "mtbugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "mtbugwd0100.htm" reference = "yes" title = "NC Machine Tool Builder Menu Bar"/>
+  <ITEM href = "mtbugwd0200.htm" reference = "yes" title = "Machine Building Toolbar"/>
+  <ITEM href = "mtbugwd0300.htm" reference = "yes" title = "Import DELMIA D5 Component Toolbar"/>
+  <ITEM href = "mtbugwd0400.htm" reference = "yes" title = "Device Attributes Toolbar"/>
+  <ITEM href = "mtbugwd0500.htm" reference = "yes" title = "Device Analysis Toolbar"/>
+  <ITEM href = "mtbugwd0700.htm" reference = "yes" title = "Component Management Toolbar"/>
+  <ITEM href = "mtbugwd0600.htm" reference = "yes" title = "Frames of Interest Toolbar"/>
+ </ITEM>
+ <ITEM href = "mtbugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuddl_C2/bascuddl0100.htm" reference = "yes" title = "DELMIA D5"/>
+ </ITEM>
+ <ITEM href = "mtbugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "mtbugrf0100.htm" reference = "yes" title = "About Creating Joints"/>
+  <ITEM href = "mtbugrf0200.htm" reference = "yes" title = "About the Update Positions Command"/>
+  <ITEM href = "mtbugrf0400.htm" reference = "yes" title = "Creating a V5 Mechanism"/>
+  <ITEM href = "mtbugrf0300.htm" reference = "yes" title = "Measure Commands">
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween03.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomize.htm" reference = "yes" title = "Customizing Measure Between"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween02.htm" reference = "yes" title = "Measuring Angles"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecursors.htm" reference = "yes" title = "Measure Cursors"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasuredialogbox.htm" reference = "yes" title = "More about the Measure Between Dialog Box"/>
+   </ITEM>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitem.htm" reference = "yes" title = "Measuring Properties">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureproperties.htm" reference = "yes" title = "Measuring Properties"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomizeitem.htm" reference = "yes" title = "Customizing Measure Item"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitmedialogbox.htm" reference = "yes" title = "More about the Measure Item Dialog Box"/>
+   </ITEM>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "mtbuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "mtbugix.htm" reference = "yes" title = "Index"/>
+</Root>

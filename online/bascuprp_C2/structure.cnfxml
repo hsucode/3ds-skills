@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuprp0000.htm" reference = "yes" title = "Digital Process for Manufacturing">
+  <ITEM href = "bascuprp0100.htm" reference = "yes" title = "Tree"/>
+  <ITEM href = "bascuprp0200.htm" reference = "yes" title = "Libraries"/>
+  <ITEM href = "bascuprp0900.htm" reference = "yes" title = "Compare Tool"/>
+  <ITEM href = "bascuprp0300.htm" reference = "yes" title = "Gantt Chart"/>
+  <ITEM href = "bascuprp0500.htm" reference = "yes" title = "Manufacturing Hub"/>
+  <ITEM href = "bascuprp0800.htm" reference = "yes" title = "MBOM"/>
+  <ITEM href = "bascuprp1000.htm" reference = "yes" title = "Part Consumption"/>
+  <ITEM href = "bascuprp0400.htm" reference = "yes" title = "PERT Chart"/>
+  <ITEM href = "bascuprp1200.htm" reference = "yes" title = "PPR Navigator"/>
+  <ITEM href = "bascuprp0700.htm" reference = "yes" title = "Product Flow Editor"/>
+  <ITEM href = "bascuprp1100.htm" reference = "yes" title = "State Management"/>
+  <ITEM href = "bascuprp0600.htm" reference = "yes" title = "Verification"/>
+ </ITEM>
+</Root>

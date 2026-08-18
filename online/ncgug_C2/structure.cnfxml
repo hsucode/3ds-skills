@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "ncgugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "ncgugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "ncgugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "ncguggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "ncguggs05.htm" reference = "yes" title = "Reviewing NC Manufacturing Data"/>
+ </ITEM>
+ <ITEM href = "ncgugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "ncgugbt0100.htm" reference = "yes" title = "Browse V5 Manufacturing CATProcess"/>
+  <ITEM href = "ncgugbt0200.htm" reference = "yes" title = "Browse V4 NC Mill Model"/>
+  <ITEM href = "ncgugbt0500.htm" reference = "yes" title = "Associate APT File to NC Mill Program"/>
+  <ITEM href = "ncgugbt1200.htm" reference = "yes" title = "Browse V4 NC Mill Operation"/>
+  <ITEM href = "ncgugbt0300.htm" reference = "yes" title = "Browse V4 NC Lathe Model"/>
+  <ITEM href = "ncgugbt1300.htm" reference = "yes" title = "Browse V4 NC Lathe Operation"/>
+  <ITEM href = "ncgugbt0700.htm" reference = "yes" title = "Associate APT File to NC Lathe Program"/>
+  <ITEM href = "ncgugbt0400.htm" reference = "yes" title = "Import NC Data"/>
+  <ITEM href = "ncgugbt0600.htm" reference = "yes" title = "Replay and Simulate Tool Path"/>
+  <ITEM href = "ncgugbt0800.htm" reference = "yes" title = "Output NC Data"/>
+  <ITEM href = "ncgugbt0900.htm" reference = "yes" title = "Generate Documentation"/>
+  <ITEM href = "ncgugbt1000.htm" reference = "yes" title = "Edit Tool Path"/>
+ </ITEM>
+ <ITEM href = "ncgugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "ncgugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "ncgugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "ncgugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascumfg_C2/bascumfg0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0002.htm" reference = "yes" title = "Resources"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0003.htm" reference = "yes" title = "Operation"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0004.htm" reference = "yes" title = "Output"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0005.htm" reference = "yes" title = "Program"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0006.htm" reference = "yes" title = "Photo/Video"/>
+ </ITEM>
+ <ITEM href = "ncgugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "ncgugrf0100.htm" reference = "yes" title = "NC Review of Copy/Index/Tracut Operations"/>
+ </ITEM>
+ <ITEM href = "ncgugmt0000.htm" reference = "yes" title = "Methodology"/>
+ <ITEM href = "ncguggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "ncgugix.htm" reference = "yes" title = "Index"/>
+</Root>

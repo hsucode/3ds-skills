@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugpktudf0010.htm" reference = "yes" title = "About The Insert Object Dialog Box"/>
+ <ITEM href = "cfyugpktudf0011.htm" reference = "yes" title = "Interactive Templates Quick Reference"/>
+ <ITEM href = "cfyugpktpwc0001.htm" reference = "yes" title = "Instantiating a Power Copy From a VB Macro"/>
+ <ITEM href = "cfyugpktudf0000.htm" reference = "yes" title = "Managing User Defined Features">
+  <ITEM href = "cfyugpktudf0009.htm" reference = "yes" title = "About User Features"/>
+  <ITEM href = "cfyugpktudfat0006.htm" reference = "yes" title = "About the User Feature Definition Window"/>
+  <ITEM href = "cfyugpktudf0004.htm" reference = "yes" title = "Creating a User Feature">
+   <ITEM href = "cfyugpktudfat0001.htm" reference = "yes" title = "Creating a User Feature"/>
+   <ITEM href = "cfyugpktudf0015.htm" reference = "yes" title = "About NLS User Features"/>
+   <ITEM href = "cfyugpktudf0001.htm" reference = "yes" title = "Creating a NLS User Feature"/>
+  </ITEM>
+  <ITEM href = "cfyugpktudfat0002.htm" reference = "yes" title = "Saving a User Feature in a Catalog"/>
+  <ITEM href = "cfyugpktudf0003.htm" reference = "yes" title = "Instantiating a User Feature">
+   <ITEM href = "cfyugpktudfat0004.htm" reference = "yes" title = "Instantiating a User Feature From a Catalog\, From a Document\, From a Selection"/>
+   <ITEM href = "cfyugpktudf0002.htm" reference = "yes" title = "Instantiating a User Feature From a VB Macro"/>
+   <ITEM href = "cfyugpktudf0012.htm" reference = "yes" title = "Instantiating a User Feature Using the Knowledge Pattern"/>
+  </ITEM>
+  <ITEM href = "cfyugpktudf0014.htm" reference = "yes" title = "Modifying a User Feature"/>
+  <ITEM href = "cfyugpktudf0013.htm" reference = "yes" title = "Debugging a User Feature"/>
+  <ITEM href = "cfyugpktudf0016.htm" reference = "yes" title = "Using the Parent/Children Debug Command"/>
+  <ITEM href = "cfyugpktudf0005.htm" reference = "yes" title = "Assigning a Type to a User Feature"/>
+  <ITEM href = "cfyugpktudf0006.htm" reference = "yes" title = "Referencing User Features in Search Operations"/>
+  <ITEM href = "cfyugpktudf0007.htm" reference = "yes" title = "User Features: Useful Tips"/>
+  <ITEM href = "cfyugpktudf0008.htm" reference = "yes" title = "User Features: Limitations"/>
+ </ITEM>
+ <ITEM href = "cfyugpktdoctemplate0000.htm" reference = "yes" title = "Managing Part and Assembly Templates">
+  <ITEM href = "cfyugpktdoctemplate0006.htm" reference = "yes" title = "About Part and Assembly Templates"/>
+  <ITEM href = "cfyugpktattemplate0046.htm" reference = "yes" title = "About the Document Template Definition Window"/>
+  <ITEM href = "cfyugpktattemplate0042.htm" reference = "yes" title = "Creating a Part Template"/>
+  <ITEM href = "cfyugpktattemplate0043.htm" reference = "yes" title = "Creating a Document Template Containing Meta Inputs"/>
+  <ITEM href = "cfyugpktattemplate0047.htm" reference = "yes" title = "Instantiating a Part Template"/>
+  <ITEM href = "cfyugpktdoctemplate0004.htm" reference = "yes" title = "Adding an External Document to a Document Template"/>
+  <ITEM href = "cfyugpktattemplate0044.htm" reference = "yes" title = "Instantiating a Document Template Containing Meta Inputs"/>
+  <ITEM href = "cfyugpktdoctemplate0005.htm" reference = "yes" title = "Document Templates: Methodology"/>
+  <ITEM href = "cfyugpktdoctemplate0007.htm" reference = "yes" title = "Document Templates: Limitations"/>
+ </ITEM>
+ <ITEM href = "cfyugpktScriptpartsharedpackage.htm" reference = "yes" title = "Part Shared Package">
+  <ITEM href = "cfyugpktScpConstantEdgeFillet.htm" reference = "yes" title = "Fillet Object"/>
+  <ITEM href = "cfyugpktScpFillet.htm" reference = "yes" title = "Constant Edge Fillet Object"/>
+  <ITEM href = "cfyugpktScpPattern.htm" reference = "yes" title = "Pattern Object"/>
+ </ITEM>
+ <ITEM href = "cfyugpktScriptStandardpackage.htm" reference = "yes" title = "Standard Package"/>
+ <ITEM href = "cfyugpktScriptMechanical.htm" reference = "yes" title = "Part Design Package"/>
+ <ITEM href = "cfyugpktScriptMechanicalModeler.htm" reference = "yes" title = "Mechanical Modeler Package"/>
+ <ITEM href = "cfyugpktScriptGSDPackage.htm" reference = "yes" title = "GSD Package"/>
+ <ITEM href = "cfyugpktScriptGSDSharedPackage.htm" reference = "yes" title = "GSD Shared Package"/>
+ <ITEM href = "cfyugpktScriptKnowledgeware.htm" reference = "yes" title = "Knowledge Expert Package"/>
+ <ITEM href = "cfyugpktgsmcircletypes.htm" reference = "yes" title = "GSMCircle Object"/>
+ <ITEM href = "cfyugpktgsmlinetypes.htm" reference = "yes" title = "GSMLine Object"/>
+ <ITEM href = "cfyugpktgsmplanetypes.htm" reference = "yes" title = "GSMPlane Object"/>
+ <ITEM href = "cfyugpktgsmpointtypes.htm" reference = "yes" title = "GSMPoint Object"/>
+ <ITEM href = "cfyugpktmt0001.htm" reference = "yes" title = "Instantiating a User Feature From a Macro"/>
+ <ITEM href = "cfyugpktmt0002.htm" reference = "yes" title = "Defining an Object Type Based on a User-Defined Feature"/>
+ <ITEM href = "cfyugpktmt0003.htm" reference = "yes" title = "Controlling the Orientation of User Feature Inputs"/>
+ <ITEM href = "cfyugpktmt0004.htm" reference = "yes" title = "Creating a NLS User Feature"/>
+ <ITEM href = "cfyugpktmt0005.htm" reference = "yes" title = "Instantiating a PowerCopy From a Macro"/>
+ <ITEM href = "cfyugpktfq0001.htm" reference = "yes" title = "Frequently Asked Questions: User Features"/>
+ <ITEM href = "cfyugpktfq0002.htm" reference = "yes" title = "Frequently Asked Questions: PowerCopies"/>
+</Root>

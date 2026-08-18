@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "ec1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "ec1ugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "ec1ugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "ec1ugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "ec1ugut0100.htm" reference = "yes" title = "Using Electrical 3D Design &amp; Documentation">
+   <ITEM href = "ec1ugut0101.htm" reference = "yes" title = "Entering the Electrical 3D Design Assembly Workbench"/>
+   <ITEM href = "ec1ugut0102.htm" reference = "yes" title = "Entering the Electrical 3D Design Part Workbench"/>
+  </ITEM>
+  <ITEM href = "ec1ugut0200.htm" reference = "yes" title = "Defining Electrical Devices">
+   <ITEM href = "ec1ugut0201.htm" reference = "yes" title = "Defining an Equipment"/>
+   <ITEM href = "ec1ugut0202.htm" reference = "yes" title = "Defining an Electrical Connector"/>
+  </ITEM>
+  <ITEM href = "ec1ugut0300.htm" reference = "yes" title = "Defining Electrical Connection Points">
+   <ITEM href = "ec1ugut0301.htm" reference = "yes" title = "Defining a Cavity"/>
+   <ITEM href = "ec1ugut0302.htm" reference = "yes" title = "Defining a Termination"/>
+   <ITEM href = "ec1ugut0303.htm" reference = "yes" title = "Defining a Connector Connection Point"/>
+   <ITEM href = "ec1ugut0304.htm" reference = "yes" title = "Defining a Bundle Connection Point"/>
+   <ITEM href = "ec1ugut0305.htm" reference = "yes" title = "Defining a Cavity Connection Point"/>
+  </ITEM>
+  <ITEM href = "ec1ugut0400.htm" reference = "yes" title = "Creating Supports"/>
+  <ITEM href = "ec1ugut0500.htm" reference = "yes" title = "Connecting/Disconnecting Devices">
+   <ITEM href = "ec1ugut0501.htm" reference = "yes" title = "Connecting Electrical Devices"/>
+   <ITEM href = "../cfyugelec_C2/cfyugeleccomponenttocomponentconnection.htm" reference = "yes" title = "More about Component to Component Connection"/>
+   <ITEM href = "ec1ugut0502.htm" reference = "yes" title = "Disconnecting Electrical Devices"/>
+  </ITEM>
+  <ITEM href = "ec1ugut1900.htm" reference = "yes" title = "Using Catalogs">
+   <ITEM href = "ec1ugut1910.htm" reference = "yes" title = "Connecting Devices by Drag &amp; Drop at Placement"/>
+   <ITEM href = "ec1ugut1920.htm" reference = "yes" title = "Using Smart Placement from Catalog"/>
+  </ITEM>
+  <ITEM href = "ec1ugut0600.htm" reference = "yes" title = "Creating a Geometrical Bundle"/>
+  <ITEM href = "ec1ugut0700.htm" reference = "yes" title = "Creating Bundle Segments">
+   <ITEM href = "ec1ugut0701.htm" reference = "yes" title = "Defining Bundle Segment Parameters"/>
+   <ITEM href = "ec1ugut0702.htm" reference = "yes" title = "Routing Bundle Segments"/>
+   <ITEM href = "ec1ugut0703.htm" reference = "yes" title = "Splitting Bundle Segments"/>
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+  </ITEM>
+  <ITEM href = "ec1ugut0800.htm" reference = "yes" title = "Creating an Electrical Bundle"/>
+  <ITEM href = "ec1ugut0900.htm" reference = "yes" title = "Selecting External Data Systems"/>
+  <ITEM href = "ec1ugut1000.htm" reference = "yes" title = "Routing Wires from External Data"/>
+  <ITEM href = "ec1ugut1100.htm" reference = "yes" title = "Managing Links from External Data"/>
+  <ITEM href = "ec1ugut2000.htm" reference = "yes" title = "Viewing Related Objects"/>
+  <ITEM href = "ec1ugut1200.htm" reference = "yes" title = "Defining the Harness Flattening Parameters"/>
+  <ITEM href = "ec1ugut1300.htm" reference = "yes" title = "Extracting 3D Data"/>
+  <ITEM href = "ec1ugut1400.htm" reference = "yes" title = "Flattening the Harness"/>
+  <ITEM href = "ec1ugut1500.htm" reference = "yes" title = "Rotating Bundle Segments">
+   <ITEM href = "ec1ugut1510.htm" reference = "yes" title = "Rotating Bundle Segments About One End"/>
+   <ITEM href = "ec1ugut1520.htm" reference = "yes" title = "Rotating Bundle Segments About an Intermediate Point"/>
+  </ITEM>
+  <ITEM href = "ec1ugut1600.htm" reference = "yes" title = "Scaling Bundle Segments"/>
+  <ITEM href = "ec1ugut1700.htm" reference = "yes" title = "Synchronizing the Environment">
+   <ITEM href = "ec1ugut1710.htm" reference = "yes" title = "Generating the HTML Report during the Synchronization"/>
+  </ITEM>
+  <ITEM href = "ec1ugut1800.htm" reference = "yes" title = "Using the Drawing Capabilities">
+   <ITEM href = "ec1ugut1802.htm" reference = "yes" title = "Customizing a Drawing View"/>
+   <ITEM href = "ec1ugut1810.htm" reference = "yes" title = "Generating a Drawing"/>
+   <ITEM href = "ec1ugut1801.htm" reference = "yes" title = "Creating Wire Annotations"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrfeatdim03.htm" reference = "yes" title = "Creating Intra-Technological Feature Dimensions"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrtexttemplate01.htm" reference = "yes" title = "Creating Text Templates"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrtexttemplate02.htm" reference = "yes" title = "Storing Text Templates in a Catalog"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrtexttemplate03.htm" reference = "yes" title = "Annotating Drawings Using Text Templates"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugelecreport0203.htm" reference = "yes" title = "Defining the Report Format"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecreport0204.htm" reference = "yes" title = "Generating a Report"/>
+ </ITEM>
+ <ITEM href = "ec1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "ec1ugwd0200.htm" reference = "yes" title = "Assembly Toolbars"/>
+  <ITEM href = "ec1ugwd0210.htm" reference = "yes" title = "Part Toolbars"/>
+ </ITEM>
+ <ITEM href = "ec1ugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "ec1ugcu0300.htm" reference = "yes" title = "Electrical Process Interfacing"/>
+  <ITEM href = "../bascuec1_C2/bascuec10001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuec1_C2/bascuec10002.htm" reference = "yes" title = "Harness Flattening"/>
+  <ITEM href = "../bascuec1_C2/bascuec10003.htm" reference = "yes" title = "Harness Management"/>
+  <ITEM href = "../bascuec1_C2/bascuec10004.htm" reference = "yes" title = "Wire Routing"/>
+  <ITEM href = "ec1ugcu0100.htm" reference = "yes" title = "Part Infrastructure for Electrical 3D Design"/>
+  <ITEM href = "ec1ugcu0200.htm" reference = "yes" title = "Drafting for Electrical 3D Design"/>
+  <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata10.htm" reference = "yes" title = "Electrical Data Exchange Format">
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata11.htm" reference = "yes" title = "Describing the iXF Electrical Schema"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata12.htm" reference = "yes" title = "Considering the iXF Schema in Greater Depth"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "ec1uggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "ec1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

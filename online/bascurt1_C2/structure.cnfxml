@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascurt10400.htm" reference = "yes" title = "Shading Display"/>
+ <ITEM href = "bascurt10101.htm" reference = "yes" title = "Material"/>
+ <ITEM href = "bascurt10000.htm" reference = "yes" title = "Real Time Rendering">
+  <ITEM href = "bascurt10300.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "bascurt10302.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascurt10301.htm" reference = "yes" title = "Stickers"/>
+ </ITEM>
+</Root>

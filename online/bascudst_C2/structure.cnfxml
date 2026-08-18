@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascudst0000.htm" reference = "yes" title = "DPM Structure Lofting">
+  <ITEM href = "bascudst0100.htm" reference = "yes" title = "Activities"/>
+  <ITEM href = "bascudst0200.htm" reference = "yes" title = "Features"/>
+  <ITEM href = "bascudst0300.htm" reference = "yes" title = "Templates"/>
+ </ITEM>
+</Root>

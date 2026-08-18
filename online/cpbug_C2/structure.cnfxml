@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cpbugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cpbugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "cpbugwn.htm" reference = "yes" title = "What's New? "/>
+ <ITEM href = "cpbugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "../cpdug_C2/cpdugut1601.htm" reference = "yes" title = "Defining the Composites Parameters"/>
+  <ITEM href = "../cpdug_C2/cpdugut0121.htm" reference = "yes" title = "Defining a Contour"/>
+  <ITEM href = "cpbugut0300.htm" reference = "yes" title = "Creating Plies">
+   <ITEM href = "../cpdug_C2/cpdugut0203.htm" reference = "yes" title = "Defining a Plies Group"/>
+   <ITEM href = "cpbugut0900.htm" reference = "yes" title = "Creating Plies for Braiding"/>
+  </ITEM>
+  <ITEM href = "cpbugut0200.htm" reference = "yes" title = "Creating a Producilility for Braiding"/>
+  <ITEM href = "../cfyugcpd_C2/cfyugproducibilityinspection.htm" reference = "yes" title = "Inspecting the Producilility"/>
+  <ITEM href = "cpbugut0100.htm" reference = "yes" title = "Generating a Braiding Surface"/>
+  <ITEM href = "cpbugut0400.htm" reference = "yes" title = "Reviewing">
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdonthefly.htm" reference = "yes" title = "Displaying Information on the Fly"/>
+   <ITEM href = "../cfyugcpd_C2/cfyStackMgt00.htm" reference = "yes" title = "Using the Stacking Management">
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt01.htm" reference = "yes" title = "Using the Stacking Management 2D Viewer and Options"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt08.htm" reference = "yes" title = "Selecting Plies in Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt09.htm" reference = "yes" title = "Selecting Cores in Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt02.htm" reference = "yes" title = "Displaying Information in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt03.htm" reference = "yes" title = "Filtering Rows the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt04.htm" reference = "yes" title = "Editing Rows the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt05.htm" reference = "yes" title = "Performing Cut/Copy/Paste in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt11.htm" reference = "yes" title = "Moving Rows in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt06.htm" reference = "yes" title = "Previewing Entities in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt07.htm" reference = "yes" title = "Using the Stacking Management in Selection Mode"/>
+   </ITEM>
+   <ITEM href = "../cpdug_C2/cpdugut0216.htm" reference = "yes" title = "Checking Contours"/>
+   <ITEM href = "../cpdug_C2/cpdugut0340.htm" reference = "yes" title = "Creating Multiple Core Samplings"/>
+   <ITEM href = "../cpdug_C2/cpdugut1615.htm" reference = "yes" title = "Previewing the Rosette"/>
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdfiberdirection.htm" reference = "yes" title = "Displaying the Fiber Direction"/>
+  </ITEM>
+  <ITEM href = "cpbugut0600.htm" reference = "yes" title = "Creating Wireframe Elements">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugcircle3D.htm" reference = "yes" title = "Creating Circles"/>
+  </ITEM>
+  <ITEM href = "cpbugut0700.htm" reference = "yes" title = "Creating Surfaces">
+   <ITEM href = "../cfyug_C2/cfyugbt0325.htm" reference = "yes" title = "Smoothing Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugjoin.htm" reference = "yes" title = "Joining Surfaces or Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugbt0321.htm" reference = "yes" title = "Healing Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugbt0328.htm" reference = "yes" title = "Simplifying Surfaces"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cpbugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "cpbugwd0101.htm" reference = "yes" title = "Composites Braiding Menu Bar"/>
+  <ITEM href = "cpbugwd0201.htm" reference = "yes" title = "Composites Braiding Toolbars"/>
+ </ITEM>
+ <ITEM href = "cpbugcu0000.htm" reference = "yes" title = "Customizing"/>
+ <ITEM href = "cpbuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "cpbugix.htm" reference = "yes" title = "Index"/>
+</Root>

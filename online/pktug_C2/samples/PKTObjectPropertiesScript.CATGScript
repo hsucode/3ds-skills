@@ -1,0 +1,51 @@
+myLineDocument isa CATPart
+{
+ 	myPart isa Part
+ 	{
+ 		OBody isa OpenBodyFeature
+ 		{
+			Po1 isa GSMPoint
+			{
+				PointType = 0;
+				TypeObject isa GSMPointCoord
+				{
+					X = 50mm;
+					Y = 100mm;
+					Z = 150mm;
+				}
+			}
+			Po2 isa GSMPoint
+			{
+				PointType = 0;
+				TypeObject isa GSMPointCoord
+				{
+					X = 50mm;
+					Y = 0mm;
+					Z = 150mm;
+				}
+			}
+			L isa GSMLine
+			{
+				LineType = 0;
+				TypeObject isa GSMLinePtPt
+				{
+					FirstPoint =  object: ..\..\Po1;
+					SecondPoint = object: ..\..\Po2;
+				}
+			}
+			L2 isa GSMLine 
+				{
+					LineType = 4;
+                                                                                TypeObject isa GSMLineNormal
+                                                                                           {
+                                                                                               Start = 2mm;
+                                                                                               End = 20 mm;
+                                                                                              RefPoint = object: ..\..\Po1;
+					RefSkin = object : ..\..\..\`xy-plane`;
+}}
+				}
+			}
+		}  	
+
+
+

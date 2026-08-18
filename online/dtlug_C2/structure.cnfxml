@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dtlugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dtlugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "dtlugwn.htm" reference = "yes" title = "What's New"/>
+ <ITEM href = "dtlugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dtlugbt0100.htm" reference = "yes" title = "Requirements"/>
+  <ITEM href = "dtlugbt0200.htm" reference = "yes" title = "Methodologies and Advice"/>
+  <ITEM href = "dtlugbt0300.htm" reference = "yes" title = "Initializing the Environment"/>
+  <ITEM href = "dtlugbt0400.htm" reference = "yes" title = "Importing STEP Data">
+   <ITEM href = "dtlugbt0401.htm" reference = "yes" title = "Importing Part or Assembly Files Interactively"/>
+  </ITEM>
+  <ITEM href = "dtlugbt0500.htm" reference = "yes" title = "Translating Files from the Command Line"/>
+  <ITEM href = "dtlugbt0600.htm" reference = "yes" title = "Improved Associativity Support on Multi-CAD Data"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxsnap.htm" reference = "yes" title = "Snapping Imported Components"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxcheckupdate.htm" reference = "yes" title = "Checking and Updating the Status of Assemblies"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxremovelink.htm" reference = "yes" title = "Removing MultiCAD Links"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxreplacelink.htm" reference = "yes" title = "Replacing MultiCAD Links"/>
+  <ITEM href = "../cfyugcax_C2/cfyugtroubleshooting.htm" reference = "yes" title = "Trouble Shooting"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxreport.htm" reference = "yes" title = "About Report and Error Files"/>
+ </ITEM>
+ <ITEM href = "dtlugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascugen_C2/bascucompatibility0700.htm" reference = "yes" title = "External Formats"/>
+  <ITEM href = "../bascuitf_C2/bascuitf0100.htm" reference = "yes" title = "STEP"/>
+ </ITEM>
+ <ITEM href = "dtlugix.htm" reference = "yes" title = "Index"/>
+</Root>

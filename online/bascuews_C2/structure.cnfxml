@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuews0000.htm" reference = "yes" title = "Customizing VPM Navigator">
+  <ITEM href = "bascuews0100.htm" reference = "yes" title = "Customizing ENOVIA V5 VPM Logon"/>
+  <ITEM href = "bascuews0500.htm" reference = "yes" title = "Customizing ENOVIA V5 VPM Options"/>
+  <ITEM href = "bascuews0400.htm" reference = "yes" title = "Customizing VPM Impact Graph Properties"/>
+  <ITEM href = "bascuews0200.htm" reference = "yes" title = "Customizing VPM Search"/>
+  <ITEM href = "bascuews0300.htm" reference = "yes" title = "Customizing VPM Navigator"/>
+  <ITEM href = "bascuews0600.htm" reference = "yes" title = "Customizing Product View Result"/>
+ </ITEM>
+</Root>

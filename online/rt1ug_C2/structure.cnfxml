@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "rt1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "rt1ugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "rt1ugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "rt1uggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "rt1uggs02.htm" reference = "yes" title = "Applying Materials"/>
+  <ITEM href = "rt1uggs03.htm" reference = "yes" title = "Modifying Mapped Material"/>
+ </ITEM>
+ <ITEM href = "rt1ugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "rt1ugbt0900.htm" reference = "yes" title = "Material Library">
+   <ITEM href = "rt1ugbt0901.htm" reference = "yes" title = "Opening the Material Library Workbench"/>
+   <ITEM href = "rt1ugbt0902.htm" reference = "yes" title = "Creating a Material Library"/>
+   <ITEM href = "rt1ugbt0903.htm" reference = "yes" title = "Sorting Materials"/>
+   <ITEM href = "rt1ugbt0906.htm" reference = "yes" title = "Aligning Icons"/>
+   <ITEM href = "rt1ugbt0904.htm" reference = "yes" title = "Sending Material Texture Images"/>
+   <ITEM href = "rt1ugbt0905.htm" reference = "yes" title = "Interoperability with V4 Textures"/>
+  </ITEM>
+  <ITEM href = "rt1ugbt0100.htm" reference = "yes" title = "Materials">
+   <ITEM href = "rt1ugbt0112.htm" reference = "yes" title = "Before You Start"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingapplymaterial.htm" reference = "yes" title = "Applying a Material"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingapplymaterialconcepts.htm" reference = "yes" title = "More About the Material Library"/>
+   <ITEM href = "rt1ugbt0101.htm" reference = "yes" title = "Modifying Lighting Properties"/>
+   <ITEM href = "rt1ugbt0102.htm" reference = "yes" title = "Modifying Texture Properties"/>
+   <ITEM href = "rt1ugbt0107.htm" reference = "yes" title = "Copying Material Rendering Parameters"/>
+   <ITEM href = "rt1ugbt0113.htm" reference = "yes" title = "Replacing a Material library by another one"/>
+   <ITEM href = "rt1ugbt0110.htm" reference = "yes" title = "Replacing a Link to a Material"/>
+   <ITEM href = "rt1ugbt0103.htm" reference = "yes" title = "Finding Materials"/>
+   <ITEM href = "rt1ugbt0104.htm" reference = "yes" title = "Copying and Pasting Materials"/>
+   <ITEM href = "rt1ugbt0105.htm" reference = "yes" title = "Using Knowledge Advisor"/>
+   <ITEM href = "rt1ugbt0106.htm" reference = "yes" title = "Defining Reflection Settings"/>
+   <ITEM href = "rt1ugbt0111.htm" reference = "yes" title = "Activating/Deactivating Material Reflections"/>
+   <ITEM href = "rt1ugbt0108.htm" reference = "yes" title = "Setting Priority Between a Part and a Product"/>
+  </ITEM>
+  <ITEM href = "rt1ugbt0200.htm" reference = "yes" title = "Cameras">
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingcreatecamera.htm" reference = "yes" title = "Creating a Camera"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingknowledgewareparameters.htm" reference = "yes" title = "About Knowledgeware Parameters"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingcameracommands.htm" reference = "yes" title = "About the Camera Commands Toolbar"/>
+  </ITEM>
+  <ITEM href = "rt1ugbt0907.htm" reference = "yes" title = "Variant Management">
+   <ITEM href = "rt1ugbt0908.htm" reference = "yes" title = "Managing a Variant"/>
+   <ITEM href = "rt1ugbt0909.htm" reference = "yes" title = "Browsing a Variant"/>
+  </ITEM>
+  <ITEM href = "rt1ugbt0800.htm" reference = "yes" title = "Viewing Objects">
+   <ITEM href = "rt1ugbt0801.htm" reference = "yes" title = "Editing the View Angle"/>
+  </ITEM>
+  <ITEM href = "rt1ugbt0300.htm" reference = "yes" title = "Light Sources">
+   <ITEM href = "rt1ugbt0301.htm" reference = "yes" title = "Creating a Light Source"/>
+   <ITEM href = "rt1ugbt0304.htm" reference = "yes" title = "Adjusting Light Source Parameters"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderinglightcommands.htm" reference = "yes" title = "About the Light Commands Toolbar"/>
+   <ITEM href = "rt1ugbt0302.htm" reference = "yes" title = "Creating Real Time Shadows"/>
+   <ITEM href = "rt1ugbt0303.htm" reference = "yes" title = "Creating Object-to-Object Shadows"/>
+  </ITEM>
+  <ITEM href = "rt1ugbt0600.htm" reference = "yes" title = "Stickers">
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingapplystickers.htm" reference = "yes" title = "Applying Stickers"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingmodifystickers.htm" reference = "yes" title = "Modifying Stickers"/>
+  </ITEM>
+  <ITEM href = "rt1ugbt1000.htm" reference = "yes" title = "Shadow Stickers">
+   <ITEM href = "rt1ugbt1001.htm" reference = "yes" title = "Applying Shadow Stickers"/>
+  </ITEM>
+  <ITEM href = "rt1ugbt0400.htm" reference = "yes" title = "Animations">
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingcreateturntable.htm" reference = "yes" title = "Creating a Turntable"/>
+   <ITEM href = "rt1ugbt0403.htm" reference = "yes" title = "Creating a Simulation"/>
+   <ITEM href = "rt1ugbt0402.htm" reference = "yes" title = "Animating Scene Elements in a Simulation"/>
+   <ITEM href = "rt1ugbt0404.htm" reference = "yes" title = "Running Simulations"/>
+   <ITEM href = "rt1ugbt0405.htm" reference = "yes" title = "Generating a Video"/>
+  </ITEM>
+  <ITEM href = "rt1ugbt0500.htm" reference = "yes" title = "Environments">
+   <ITEM href = "rt1ugbt0501.htm" reference = "yes" title = "Creating a Standard Environment"/>
+   <ITEM href = "rt1ugbt0507.htm" reference = "yes" title = "Creating a One-Face Sphere Environment"/>
+   <ITEM href = "rt1ugbt0502.htm" reference = "yes" title = "Managing Environment Walls"/>
+   <ITEM href = "rt1ugbt0503.htm" reference = "yes" title = "Defining the Wallpaper"/>
+   <ITEM href = "rt1ugbt0508.htm" reference = "yes" title = "Displaying Environment Reflections"/>
+   <ITEM href = "rt1ugbt0504.htm" reference = "yes" title = "Generating an Environment Image"/>
+   <ITEM href = "rt1ugbt0505.htm" reference = "yes" title = "Displaying Environment Reflections"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingimportenvironment.htm" reference = "yes" title = "Importing an Environment"/>
+  </ITEM>
+  <ITEM href = "rt1ug3dxml.htm" reference = "yes" title = "Applying a Car Paint Material"/>
+  <ITEM href = "rt1ugbt0700.htm" reference = "yes" title = "Browsing the Scene Catalog"/>
+  <ITEM href = "rt1ugat0200.htm" reference = "yes" title = "Virtual Reality"/>
+  <ITEM href = "rt1ugat0500.htm" reference = "yes" title = "Working with ENOVIA LCA: Optimal CATIA PLM Usability"/>
+ </ITEM>
+ <ITEM href = "rt1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "rt1ugwd0100.htm" reference = "yes" title = "Real Time Rendering 1">
+   <ITEM href = "rt1ugwd0101.htm" reference = "yes" title = "Menu Bar"/>
+   <ITEM href = "rt1ugwd0201.htm" reference = "yes" title = "Material Library Toolbars"/>
+   <ITEM href = "rt1ugrc.htm" reference = "yes" title = "Quick Reference Card"/>
+  </ITEM>
+  <ITEM href = "rt1ugwd0300.htm" reference = "yes" title = "Real Time Rendering 2">
+   <ITEM href = "rt1ugwd0304.htm" reference = "yes" title = "Menu Bar"/>
+   <ITEM href = "rt1ugwd0301.htm" reference = "yes" title = "Real Time Rendering Toolbars"/>
+   <ITEM href = "rt1ugrcrtr.htm" reference = "yes" title = "Quick Reference Card"/>
+   <ITEM href = "rt1ugwd0308.htm" reference = "yes" title = "Material Sample Library"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "rt1ugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "rt1ugcu0200.htm" reference = "yes" title = "Material Library">
+   <ITEM href = "../bascurt1_C2/bascurt10101.htm" reference = "yes" title = "Material"/>
+   <ITEM href = "../bascurt1_C2/bascurt10400.htm" reference = "yes" title = "Shading Display"/>
+  </ITEM>
+  <ITEM href = "rt1ugcu0100.htm" reference = "yes" title = "Real Time Rendering">
+   <ITEM href = "../bascurt1_C2/bascurt10300.htm" reference = "yes" title = "Display"/>
+   <ITEM href = "../bascurt1_C2/bascurt10302.htm" reference = "yes" title = "General"/>
+   <ITEM href = "../bascurt1_C2/bascurt10301.htm" reference = "yes" title = "Stickers"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "rt1ugfq0000.htm" reference = "yes" title = "Frequently Asked Questions"/>
+ <ITEM href = "rt1uggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "rt1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

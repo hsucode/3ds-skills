@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascufdt0000.htm" reference = "yes" title = "Customizing for Functional Tolerancing &amp; Annotation">
+  <ITEM href = "bascufdt0300.htm" reference = "yes" title = "Tolerancing"/>
+  <ITEM href = "bascufdt0400.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "bascufdt0700.htm" reference = "yes" title = "Constructed Geometry"/>
+  <ITEM href = "bascufdt0200.htm" reference = "yes" title = "Manipulators"/>
+  <ITEM href = "bascufdt0100.htm" reference = "yes" title = "Dimension"/>
+  <ITEM href = "bascufdt0500.htm" reference = "yes" title = "Annotation"/>
+  <ITEM href = "bascufdt0600.htm" reference = "yes" title = "Tolerances"/>
+  <ITEM href = "bascufdt0800.htm" reference = "yes" title = "View/Annotation Plane"/>
+  <ITEM href = "bascufdt0900.htm" reference = "yes" title = "Administration"/>
+ </ITEM>
+ <ITEM href = "bascufdtinf0000.htm" reference = "yes" title = "Customizing for 3D Annotations Infrastructure">
+  <ITEM href = "bascufdtinf0100.htm" reference = "yes" title = "Tolerancing"/>
+  <ITEM href = "bascufdtinf0200.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "bascufdtinf0300.htm" reference = "yes" title = "Manipulators"/>
+  <ITEM href = "bascufdtinf0400.htm" reference = "yes" title = "Annotation"/>
+  <ITEM href = "bascufdtinf0500.htm" reference = "yes" title = "View/Annotation Plane"/>
+ </ITEM>
+</Root>

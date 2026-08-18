@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "aslugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "aslugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "aslugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "asluggs00.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "asluggs01.htm" reference = "yes" title = "Entering the Aerospace SheetMetal Design Workbench"/>
+  <ITEM href = "asluggs02.htm" reference = "yes" title = "Defining the Aerospace SheetMetal Parameters"/>
+  <ITEM href = "asluggs03.htm" reference = "yes" title = "Creating a Web from a Sketch"/>
+  <ITEM href = "asluggs04.htm" reference = "yes" title = "Creating a Surfacic Flange on a Web"/>
+  <ITEM href = "asluggs05.htm" reference = "yes" title = "Creating a Cutout with a Sketch"/>
+  <ITEM href = "asluggs06.htm" reference = "yes" title = "Extracting Drawings from the Aerospace SheetMetal Design Part"/>
+ </ITEM>
+ <ITEM href = "aslugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "aslugbt0400.htm" reference = "yes" title = "Managing the Default Parameters">
+   <ITEM href = "aslugbt0401.htm" reference = "yes" title = "Editing the Sheet and Tool Parameters"/>
+   <ITEM href = "aslugbt0403.htm" reference = "yes" title = "Computing the Bend Allowance"/>
+   <ITEM href = "aslugbt0402.htm" reference = "yes" title = "Defining the Compensations"/>
+  </ITEM>
+  <ITEM href = "aslugbt0100.htm" reference = "yes" title = "Creating a Web"/>
+  <ITEM href = "aslugbt0200.htm" reference = "yes" title = "Creating a Surfacic Flange"/>
+  <ITEM href = "aslugbt0300.htm" reference = "yes" title = "Creating a Joggle"/>
+  <ITEM href = "aslugbt1700.htm" reference = "yes" title = "Creating Twin Joggles"/>
+  <ITEM href = "aslugbt0900.htm" reference = "yes" title = "Creating Swept Walls">
+   <ITEM href = "../cfyugwalls_C2/cfyugwallsflangeNEW.htm" reference = "yes" title = "Creating a Flange"/>
+   <ITEM href = "../cfyugwalls_C2/cfyugwallshemNEW.htm" reference = "yes" title = "Creating a Hem"/>
+   <ITEM href = "../cfyugwalls_C2/cfyugwallsteardropNEW.htm" reference = "yes" title = "Creating a Tear Drop"/>
+   <ITEM href = "../cfyugwalls_C2/cfyugwallssweptflangeNEW.htm" reference = "yes" title = "Creating a User Flange"/>
+  </ITEM>
+  <ITEM href = "aslugbt0500.htm" reference = "yes" title = "Unfolding">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding01.htm" reference = "yes" title = "Folded/Unfolded View Access"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding02.htm" reference = "yes" title = "Concurrent Access"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding03.htm" reference = "yes" title = "Deactivating Views"/>
+  </ITEM>
+  <ITEM href = "aslugbt0800.htm" reference = "yes" title = "Creating a CutOut"/>
+  <ITEM href = "aslugbt1100.htm" reference = "yes" title = "Creating a Circular Cutout"/>
+  <ITEM href = "aslugbt1110.htm" reference = "yes" title = "Creating a Hole"/>
+  <ITEM href = "../prtug_C2/prtugbt0616.htm" reference = "yes" title = "Creating Threads and Taps"/>
+  <ITEM href = "../prtug_C2/prtugbt1405.htm" reference = "yes" title = "Analyzing Taps and Threads"/>
+  <ITEM href = "aslugbt0600.htm" reference = "yes" title = "Creating Stamping Features">
+   <ITEM href = "../cfyugstamp_C2/cfyugstampflangedhole.htm" reference = "yes" title = "Creating a Flanged Hole"/>
+   <ITEM href = "../cfyugstamp_C2/cfyugstampbead.htm" reference = "yes" title = "Creating a Bead"/>
+   <ITEM href = "../cfyugstamp_C2/cfyugstamppoint.htm" reference = "yes" title = "Creating a Circular Stamp"/>
+   <ITEM href = "../cfyugstamp_C2/cfyugstampsurface.htm" reference = "yes" title = "Creating a Surface Stamp"/>
+   <ITEM href = "../cfyugstamp_C2/cfyugstampflangedcutout.htm" reference = "yes" title = "Creating a Flanged Cutout"/>
+   <ITEM href = "../cfyugstamp_C2/cfyugstampstiffeningrib.htm" reference = "yes" title = "Creating a Stiffening Rib"/>
+   <ITEM href = "../cfyugstamp_C2/cfyugstampcurve.htm" reference = "yes" title = "Creating a Curve Stamp"/>
+  </ITEM>
+  <ITEM href = "aslugbt0650.htm" reference = "yes" title = "Creating User-Defined Stamping Features">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaluserstamps01.htm" reference = "yes" title = "Creating a Punch with a Die"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaluserstamps02.htm" reference = "yes" title = "Creating a Punch with Opening Faces"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaluserstamps03.htm" reference = "yes" title = "Editing User-Defined Stamps"/>
+  </ITEM>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalcornerrelief.htm" reference = "yes" title = "Creating a Local Corner Relief"/>
+  <ITEM href = "aslugbt1000.htm" reference = "yes" title = "Creating Constraints"/>
+  <ITEM href = "aslugbt1400.htm" reference = "yes" title = "Mapping Elements"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalcorner.htm" reference = "yes" title = "Creating Corners"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalchamfer.htm" reference = "yes" title = "Creating Chamfers"/>
+  <ITEM href = "aslugbt1200.htm" reference = "yes" title = "Patterning">
+   <ITEM href = "aslugbt1210.htm" reference = "yes" title = "Creating Rectangular Patterns"/>
+   <ITEM href = "aslugbt1220.htm" reference = "yes" title = "Creating Circular Patterns"/>
+   <ITEM href = "aslugbt1230.htm" reference = "yes" title = "Creating User-Defined Patterns"/>
+  </ITEM>
+  <ITEM href = "aslugbt0700.htm" reference = "yes" title = "Reference Elements">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+  </ITEM>
+  <ITEM href = "aslugat0200.htm" reference = "yes" title = "Displaying Characteristic Curves"/>
+  <ITEM href = "aslugat0100.htm" reference = "yes" title = "Looking For Aerospace SheetMetal Features"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetal01.htm" reference = "yes" title = "Browsing the Sheetmetal Catalog"/>
+  <ITEM href = "aslugbt1300.htm" reference = "yes" title = "Integration With Part Design"/>
+  <ITEM href = "aslugbt1600.htm" reference = "yes" title = "Integration with Generative Drafting"/>
+  <ITEM href = "aslugbt1500.htm" reference = "yes" title = "Interoperability with Knowledge Expert">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalkwxaeropackage.htm" reference = "yes" title = "Aerospace Sheet Metal Design Package"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "aslugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "aslugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "aslugwd0201.htm" reference = "yes" title = "Aerospace SheetMetal Toolbar"/>
+  <ITEM href = "aslugwd0204.htm" reference = "yes" title = "Stampings Toolbar"/>
+  <ITEM href = "aslugwd0202.htm" reference = "yes" title = "Constraints Toolbar"/>
+  <ITEM href = "aslugwd0203.htm" reference = "yes" title = "Reference Elements Toolbar"/>
+  <ITEM href = "aslugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "aslugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "aslugcu0001.htm" reference = "yes" title = "Customizing Settings">
+   <ITEM href = "../bascuasl_C2/bascuasl0001.htm" reference = "yes" title = "General"/>
+   <ITEM href = "../bascuasl_C2/bascuasl0002.htm" reference = "yes" title = "Display"/>
+  </ITEM>
+  <ITEM href = "../bascuasl_C2/bascuasl0100.htm" reference = "yes" title = "Customizing Standards Files to Define Design Tables"/>
+  <ITEM href = "../bascuasl_C2/bascuasl0300.htm" reference = "yes" title = "Customizing Standards Files to Define Methods for Compensations"/>
+ </ITEM>
+ <ITEM href = "aslugad0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "aslugad0100.htm" reference = "yes" title = "What You Need to Know About Standards"/>
+  <ITEM href = "aslugad0200.htm" reference = "yes" title = "Administering Standards"/>
+  <ITEM href = "aslugad0300.htm" reference = "yes" title = "Before You Begin Setting Standard Parameters"/>
+  <ITEM href = "aslugad0400.htm" reference = "yes" title = "Setting Standard Parameters"/>
+ </ITEM>
+ <ITEM href = "asluggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "aslugix.htm" reference = "yes" title = "Index"/>
+</Root>

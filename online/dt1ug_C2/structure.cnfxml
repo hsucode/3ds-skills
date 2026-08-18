@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dt1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dt1ugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "dt1ugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "dt1uggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "dt1uggs02.htm" reference = "yes" title = "Setting the Options"/>
+  <ITEM href = "dt1uggs03.htm" reference = "yes" title = "Entering the DMU Tolerancing Review Workbench"/>
+  <ITEM href = "dt1uggs04.htm" reference = "yes" title = "Visualizing the Annotations"/>
+  <ITEM href = "dt1uggs05.htm" reference = "yes" title = "Visualizing the Related Surfaces"/>
+  <ITEM href = "dt1uggs06.htm" reference = "yes" title = "Filtering Tolerance Annotations"/>
+  <ITEM href = "dt1uggs07.htm" reference = "yes" title = "Publishing Dimensioning &amp; Tolerancing Review"/>
+ </ITEM>
+ <ITEM href = "dt1ugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dt1ugut0100.htm" reference = "yes" title = "Visualizing 3D Annotations"/>
+  <ITEM href = "dt1ugut0200.htm" reference = "yes" title = "Visualizing 2D Annotations"/>
+  <ITEM href = "dt1ugut0300.htm" reference = "yes" title = "Visualizing Annotation Related Surfaces"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtut0400.htm" reference = "yes" title = "Filtering Annotations"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtut0500.htm" reference = "yes" title = "Mirroring Annotations"/>
+  <ITEM href = "../cfyugdmu_C2/cfyugdmu0016.htm" reference = "yes" title = "Publishing"/>
+  <ITEM href = "dt1ugut0400.htm" reference = "yes" title = "Going to Hyperlinks"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtut0800.htm" reference = "yes" title = "Managing 3D Annotations in 3D XML Files"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtut0207.htm" reference = "yes" title = "Filtering Product Annotations"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtutBlannking.htm" reference = "yes" title = "Applying Blanking on Annotations"/>
+ </ITEM>
+ <ITEM href = "dt1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "dt1ugwd0100.htm" reference = "yes" title = "DMU Tolerancing Review Menu Bar"/>
+  <ITEM href = "dt1ugwd0200.htm" reference = "yes" title = "Tolerancing Toolbar"/>
+  <ITEM href = "dt1ugwd0300.htm" reference = "yes" title = "Publishing Tools Toolbar"/>
+ </ITEM>
+ <ITEM href = "dt1ugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascudt1_C2/bascudt10100.htm" reference = "yes" title = "DMU Tolerancing"/>
+  <ITEM href = "../bascudt1_C2/bascudt10101.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascudt1_C2/bascudt10102.htm" reference = "yes" title = "Visualization"/>
+  <ITEM href = "../bascudt1_C2/bascudt10103.htm" reference = "yes" title = "Geometry"/>
+  <ITEM href = "../bascudt1_C2/bascudt10104.htm" reference = "yes" title = "Dimension"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmcu0100.htm" reference = "yes" title = "Cache Management for CATProduct and CATProcess Document"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtcu0100.htm" reference = "yes" title = "Cgr Management for 3D Annotation"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtcu0200.htm" reference = "yes" title = "Highlighting of the Related Geometry for 3D Annotation"/>
+ </ITEM>
+ <ITEM href = "dt1ugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0100.htm" reference = "yes" title = "Annotations and Cache System"/>
+ </ITEM>
+ <ITEM href = "dt1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

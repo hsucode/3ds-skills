@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "hmeugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "hmeugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "hmeugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "hmeuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "hmeuggs02.htm" reference = "yes" title = "Access from the Start Menu"/>
+  <ITEM href = "hmeuggs03.htm" reference = "yes" title = "Access Using the Specification Tree"/>
+  <ITEM href = "hmeuggs04.htm" reference = "yes" title = "Access from the Manikin Workbench Access Toolbar"/>
+ </ITEM>
+ <ITEM href = "hmeugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "hmeugbt0100.htm" reference = "yes" title = "Editing the Anthropometric Variables"/>
+  <ITEM href = "hmeugbt0300.htm" reference = "yes" title = "Changing Variable Management from Automatic to Manual"/>
+  <ITEM href = "hmeugbt0200.htm" reference = "yes" title = "Entering New Values"/>
+  <ITEM href = "hmeugbt0400.htm" reference = "yes" title = "Changing the Gender of an Manikin"/>
+  <ITEM href = "hmeugbt0500.htm" reference = "yes" title = "Changing Manikin Display Attributes"/>
+  <ITEM href = "hmeugbt0600.htm" reference = "yes" title = "Using Anthropometric Descriptions"/>
+  <ITEM href = "hmeugbt0700.htm" reference = "yes" title = "Recovering Initial Settings"/>
+  <ITEM href = "hmeugbt0800.htm" reference = "yes" title = "Using Predefined Postures"/>
+  <ITEM href = "hmeugbt0900.htm" reference = "yes" title = "Using the Anthropometric Filter"/>
+  <ITEM href = "hmeugbt1100.htm" reference = "yes" title = "Anthropometric Copy/Paste Functions"/>
+  <ITEM href = "hmeugbt1300.htm" reference = "yes" title = "Anthropometry Catalog Management"/>
+  <ITEM href = "hmeugbt1400.htm" reference = "yes" title = "User-Defined Population Databases">
+   <ITEM href = "hmeugbt1401.htm" reference = "yes" title = "Determining the Current Nationality of an Manikin"/>
+   <ITEM href = "hmeugbt1402.htm" reference = "yes" title = "Changing the Nationality of an Manikin"/>
+   <ITEM href = "hmeugbt1403.htm" reference = "yes" title = "Adding an User-defined Population"/>
+   <ITEM href = "hmeugbt1404.htm" reference = "yes" title = "Removing an User-defined Population"/>
+  </ITEM>
+  <ITEM href = "hmeugat0100.htm" reference = "yes" title = "Interpolation Management"/>
+  <ITEM href = "hmeugat0200.htm" reference = "yes" title = "Using Anthropometric Variables in Formulas"/>
+  <ITEM href = "hmeugat0300.htm" reference = "yes" title = "Creating an Population File"/>
+  <ITEM href = "hmeugat0400.htm" reference = "yes" title = "Anthropometric Variables"/>
+  <ITEM href = "hmeugbt1000.htm" reference = "yes" title = "Freezing Specific Anthropometric Variables"/>
+  <ITEM href = "../bascuhme_C2/bascuhme0000.htm" reference = "yes" title = "HME tools\, options"/>
+ </ITEM>
+ <ITEM href = "hmeugcu0000.htm" reference = "yes" title = "Customizing"/>
+ <ITEM href = "hmeugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "hmeugwd0100.htm" reference = "yes" title = "Human Measurements Editor Menu Bar"/>
+  <ITEM href = "hmeugwd0200.htm" reference = "yes" title = "Anthropometry Editor Toolbar"/>
+ </ITEM>
+ <ITEM href = "hmeuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "hmeugix.htm" reference = "yes" title = "Index"/>
+</Root>

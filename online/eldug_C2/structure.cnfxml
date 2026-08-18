@@ -1,0 +1,173 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "eldugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "eldugpr01.htm" reference = "yes" title = "Preface">
+  <ITEM href = "eldugpr02.htm" reference = "yes" title = "Using This Guide"/>
+  <ITEM href = "eldugpr03.htm" reference = "yes" title = "More Information"/>
+ </ITEM>
+ <ITEM href = "eldugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "elduggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "elduggs02.htm" reference = "yes" title = "Entering the workbench"/>
+  <ITEM href = "elduggs03.htm" reference = "yes" title = "Placing Components"/>
+  <ITEM href = "elduggs04.htm" reference = "yes" title = "Routing Cables"/>
+  <ITEM href = "elduggs05.htm" reference = "yes" title = "Creating a zone"/>
+  <ITEM href = "elduggs06.htm" reference = "yes" title = "Defining a zone boundary"/>
+  <ITEM href = "../ucfug_C2/ucfuggs12.htm" reference = "yes" title = "Saving Documents"/>
+ </ITEM>
+ <ITEM href = "eldugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "eldugbt1000.htm" reference = "yes" title = "Creating Components">
+   <ITEM href = "eldugbt1200.htm" reference = "yes" title = "Building a Graphic"/>
+   <ITEM href = "eldugbt1100.htm" reference = "yes" title = "Building a Component"/>
+   <ITEM href = "eldugbt1300.htm" reference = "yes" title = "Adding Connectors to a Component"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0407.htm" reference = "yes" title = "Defining Dynamic Connectors"/>
+   <ITEM href = "eldugbt1700.htm" reference = "yes" title = "Defining Pins on a Component"/>
+   <ITEM href = "eldugbt1701.htm" reference = "yes" title = "Renaming Pins on a Component"/>
+   <ITEM href = "eldugbt1810.htm" reference = "yes" title = "Manage Potential Connection on Terminal Board"/>
+   <ITEM href = "eldugbt1900.htm" reference = "yes" title = "Define Component Group"/>
+   <ITEM href = "eldugbt1400.htm" reference = "yes" title = "Define Multiple Representations of a Component"/>
+   <ITEM href = "eldugbt1600.htm" reference = "yes" title = "Create a Cable"/>
+   <ITEM href = "eldugbt0807.htm" reference = "yes" title = "Setting Graphic Properties of a Cable"/>
+   <ITEM href = "eldugbt1500.htm" reference = "yes" title = "Store in Catalog"/>
+  </ITEM>
+  <ITEM href = "eldugbt2000.htm" reference = "yes" title = "Working with Components">
+   <ITEM href = "eldugbt2300.htm" reference = "yes" title = "Placing Components"/>
+   <ITEM href = "eldugbt0200.htm" reference = "yes" title = "Repositioning components in a network"/>
+   <ITEM href = "eldugbt0701.htm" reference = "yes" title = "Rotating a component"/>
+   <ITEM href = "eldugbt0702.htm" reference = "yes" title = "Flipping a component in free space"/>
+   <ITEM href = "eldugbt0704.htm" reference = "yes" title = "Flipping a Connected Component"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0704.htm" reference = "yes" title = "Changing the Scale of a Component"/>
+   <ITEM href = "eldugbt2100.htm" reference = "yes" title = "Routing a cable"/>
+   <ITEM href = "eldugbt2110.htm" reference = "yes" title = "Modifying a Cable Route"/>
+   <ITEM href = "eldugbt2120.htm" reference = "yes" title = "Replacing Cable References"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0408.htm" reference = "yes" title = "Building a Component Group"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0409.htm" reference = "yes" title = "Storing Component Groups in a Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0808.htm" reference = "yes" title = "Lock or Unlock a Route"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0810.htm" reference = "yes" title = "Defining a Flexible Route"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0811.htm" reference = "yes" title = "Moving the Mid Points of a Route"/>
+   <ITEM href = "eldugbt2600.htm" reference = "yes" title = "Connecting/Disconnecting objects">
+    <ITEM href = "eldugbt2603.htm" reference = "yes" title = "Connect objects"/>
+    <ITEM href = "eldugbt2604.htm" reference = "yes" title = "Disconnect objects"/>
+    <ITEM href = "../ucfug_C2/ucfugbt1106.htm" reference = "yes" title = "Managing Logical Publications and Connections"/>
+    <ITEM href = "../ucfug_C2/ucfugbt1107.htm" reference = "yes" title = "Managing Document Links"/>
+   </ITEM>
+   <ITEM href = "eldugbt2400.htm" reference = "yes" title = "Link 2D to 3D"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0707.htm" reference = "yes" title = "Delete/Unbuild a Component"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0605.htm" reference = "yes" title = "Measure Distance Between Objects"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0606.htm" reference = "yes" title = "Move Design Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0607.htm" reference = "yes" title = "Align Objects"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0608.htm" reference = "yes" title = "Defining Frame Information"/>
+   <ITEM href = "eldugbt2200.htm" reference = "yes" title = "Managing zones">
+    <ITEM href = "eldugbt2201.htm" reference = "yes" title = "Creating a zone"/>
+    <ITEM href = "eldugbt2202.htm" reference = "yes" title = "Creating a zone boundary"/>
+    <ITEM href = "eldugbt2203.htm" reference = "yes" title = "Modifying a zone boundary"/>
+    <ITEM href = "eldugbt2204.htm" reference = "yes" title = "Updating a zone boundary"/>
+    <ITEM href = "eldugbt2205.htm" reference = "yes" title = "Querying a zone"/>
+    <ITEM href = "eldugbt2206.htm" reference = "yes" title = "Modifying the properties of a zone"/>
+    <ITEM href = "eldugbt2208.htm" reference = "yes" title = "Renaming a zone"/>
+    <ITEM href = "eldugbt2207.htm" reference = "yes" title = "Deleting a zone"/>
+   </ITEM>
+   <ITEM href = "../ucfug_C2/ucfugbt0411.htm" reference = "yes" title = "Placing Images in Multiple Diagrams"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0412.htm" reference = "yes" title = "Querying/Updating Images"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0610.htm" reference = "yes" title = "Sliding In-Line Components"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0809.htm" reference = "yes" title = "Pushing Route Segments"/>
+  </ITEM>
+  <ITEM href = "eldugat0300.htm" reference = "yes" title = "Managing Wire Extremities"/>
+  <ITEM href = "eldugat0900.htm" reference = "yes" title = "Working with Wiring Diagrams">
+   <ITEM href = "eldugat0901.htm" reference = "yes" title = "Creating a Wire Level View of a Cable Diagram"/>
+   <ITEM href = "eldugat0902.htm" reference = "yes" title = "Routing Wire"/>
+   <ITEM href = "eldugat0903.htm" reference = "yes" title = "Updating a Wiring Diagram"/>
+  </ITEM>
+  <ITEM href = "eldugat0700.htm" reference = "yes" title = "Physical Part Selection">
+   <ITEM href = "../ucfug_C2/ucfugat0701.htm" reference = "yes" title = "Define the Physical Part Type of a Component"/>
+   <ITEM href = "../ucfug_C2/ucfugat0702.htm" reference = "yes" title = "Select the Physical Part Number of a Component"/>
+   <ITEM href = "../ucfug_C2/ucfugat0703.htm" reference = "yes" title = "Query the Physical Properties of a Component"/>
+  </ITEM>
+  <ITEM href = "eldugbt0800.htm" reference = "yes" title = "Managing Electrical Continuity on Switch">
+   <ITEM href = "eldugbt0801.htm" reference = "yes" title = "Swapping Graphic"/>
+   <ITEM href = "eldugbt0802.htm" reference = "yes" title = "Using a Knowledge Rule"/>
+  </ITEM>
+  <ITEM href = "eldugbt0500.htm" reference = "yes" title = "Managing On/Off Sheet Connectors">
+   <ITEM href = "../ucfug_C2/ucfugbt0509.htm" reference = "yes" title = "Building On/Off Sheet Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0501.htm" reference = "yes" title = "Placing On/Off Sheet Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0406.htm" reference = "yes" title = "Storing Objects in a Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0502.htm" reference = "yes" title = "Linking and Unlinking On/Off Sheet Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0503.htm" reference = "yes" title = "Query Connector for Linked Object"/>
+  </ITEM>
+  <ITEM href = "eldugbt0400.htm" reference = "yes" title = "Annotating and Title Block">
+   <ITEM href = "eldugbt0402.htm" reference = "yes" title = "Printing a sheet"/>
+   <ITEM href = "eldugbt0403.htm" reference = "yes" title = "Inserting Images and Editing Background"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1002.htm" reference = "yes" title = "Create an Annotation with an Attribute Link"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1004.htm" reference = "yes" title = "Editing Annotation on a Placed Component"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1005.htm" reference = "yes" title = "Placing Annotation Breaks"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1006.htm" reference = "yes" title = "Placing Annotation Symbols"/>
+  </ITEM>
+  <ITEM href = "eldugbt3000.htm" reference = "yes" title = "Editing electrical properties">
+   <ITEM href = "eldugbt3001.htm" reference = "yes" title = "Edit or Display Properties of an Object"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1806.htm" reference = "yes" title = "Changing the Display Order of Properties"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1802.htm" reference = "yes" title = "Filter Shown Properties of an Object"/>
+   <ITEM href = "eldugbt3003.htm" reference = "yes" title = "Renaming Objects and Cable Wires"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1809.htm" reference = "yes" title = "Copying Attributes"/>
+  </ITEM>
+  <ITEM href = "eldugat0200.htm" reference = "yes" title = "Search for Objects in a Diagram"/>
+  <ITEM href = "eldugat0502.htm" reference = "yes" title = "Viewing Related Objects"/>
+  <ITEM href = "eldugat0800.htm" reference = "yes" title = "Working with Design Checks"/>
+  <ITEM href = "eldugbt3100.htm" reference = "yes" title = "Using ENOVIA">
+   <ITEM href = "../ucfug_C2/ucfugbt3101.htm" reference = "yes" title = "Creating a Product"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3102.htm" reference = "yes" title = "Importing a Product"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3103.htm" reference = "yes" title = "Saving a Document in ENOVIA"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3104.htm" reference = "yes" title = "Saving a Work Package"/>
+  </ITEM>
+  <ITEM href = "eldugat1400.htm" reference = "yes" title = "Computed Attributes">
+   <ITEM href = "../ucfug_C2/ucfugat1401.htm" reference = "yes" title = "Electrical"/>
+   <ITEM href = "../ucfug_C2/ucfugat1404.htm" reference = "yes" title = "Plant Ship"/>
+   <ITEM href = "../ucfug_C2/ucfugat1420.htm" reference = "yes" title = "Managing Knowledgeware Expressions"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "eldugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "eldugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "eldugwd0300.htm" reference = "yes" title = "Build Create Toolbar"/>
+  <ITEM href = "eldugwd0600.htm" reference = "yes" title = "Design Create Toolbar"/>
+  <ITEM href = "eldugwd0200.htm" reference = "yes" title = "Design Modify Toolbar"/>
+  <ITEM href = "eldugwd0400.htm" reference = "yes" title = "On/Off Sheet Connector Toolbar"/>
+  <ITEM href = "eldugwd0800.htm" reference = "yes" title = "Zone Toolbar"/>
+  <ITEM href = "eldugwd0710.htm" reference = "yes" title = "Catalog Browser Toolbar"/>
+  <ITEM href = "eldugwd1000.htm" reference = "yes" title = "Schematic Wiring Diagram Toolbar"/>
+ </ITEM>
+ <ITEM href = "eldugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "eldugcu0800.htm" reference = "yes" title = "Customizing Settings">
+   <ITEM href = "../bascuE-S_C2/bascudiagrams.htm" reference = "yes" title = "Diagrams"/>
+   <ITEM href = "../bascuE-S_C2/bascudisplay0801.htm" reference = "yes" title = "Display"/>
+   <ITEM href = "../bascuE-S_C2/bascucriteria0802.htm" reference = "yes" title = "Design Criteria"/>
+   <ITEM href = "../bascumar_C2/bascumar0806.htm" reference = "yes" title = "General"/>
+  </ITEM>
+  <ITEM href = "eldugcu0700.htm" reference = "yes" title = "Project Resource Management">
+   <ITEM href = "eldugcuprm01.htm" reference = "yes" title = "PRM for ELD"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0703.htm" reference = "yes" title = "Understanding Project Resource Management"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0702.htm" reference = "yes" title = "Checking a PRM File for Errors"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0704.htm" reference = "yes" title = "Organizing Resources in PRM File"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0705.htm" reference = "yes" title = "List of PRM Resources and Flags"/>
+  </ITEM>
+  <ITEM href = "eldugcu0200.htm" reference = "yes" title = "Creating Custom Reports">
+   <ITEM href = "../ucfug_C2/ucfugcu0203.htm" reference = "yes" title = "Defining the Report Format"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0204.htm" reference = "yes" title = "Generating a Report"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0205.htm" reference = "yes" title = "Generating a Report from a Macro"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0202.htm" reference = "yes" title = "Creating a Toolbar Shortcut for a Macro"/>
+   <ITEM href = "../ucfug_C2/ucfugat0414.htm" reference = "yes" title = "Generating a Part Catalog Report"/>
+  </ITEM>
+  <ITEM href = "eldugcu0600.htm" reference = "yes" title = "Creating Text Templates">
+   <ITEM href = "../ucfug_C2/ucfugcu0601.htm" reference = "yes" title = "Creating a Text Template"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0602.htm" reference = "yes" title = "Creating a Text Template Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0603.htm" reference = "yes" title = "Placing a Text Template"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0604.htm" reference = "yes" title = "Adding Template to Reference Component"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0605.htm" reference = "yes" title = "Updating Text Templates"/>
+  </ITEM>
+  <ITEM href = "eldugcudeschk01.htm" reference = "yes" title = "Setting up the Design Check options"/>
+  <ITEM href = "eldugcu0500.htm" reference = "yes" title = "Feature Dictionary: Creating Object Classes and Attributes"/>
+  <ITEM href = "eldugcu4100.htm" reference = "yes" title = "Working With ENOVIA">
+   <ITEM href = "../ucfug_C2/ucfugcu4101.htm" reference = "yes" title = "Setting up for ENOVIA"/>
+   <ITEM href = "../ucfug_C2/ucfugcu4007.htm" reference = "yes" title = "Resources That Must be Placed in ENOVIA"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "elduggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "eldugix.htm" reference = "yes" title = "Index"/>
+</Root>

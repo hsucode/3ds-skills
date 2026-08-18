@@ -1,0 +1,23 @@
+Language="VBSCRIPT"
+'*********************************************************
+' Purpose:  This macro can be used interactively to create a scene and move products within.
+'
+' Returns:  None 
+'*********************************************************
+Sub CATMain()
+   
+   'Deactivate file alert (to avoid interactive message during write of files if any)
+   Dim FileAlertSave As Boolean
+   FileAlertSave = CATIA.DisplayFileAlerts
+   CATIA.DisplayFileAlerts = False
+
+   'Find the root of the CATProduct
+   Dim RootProduct As AnyObject
+   Set RootProduct = CATIA.ActiveDocument.Product
+
+   'Create the scene
+   Dim TheSceneWorkbench As Workbench
+   Set TheSceneWorkbench = CATIA.ActiveDocument.GetWorkbench ( "SceneWorkbench" )
+   Dim Ascene As Scene
+   Set Scene = TheSceneWorkbench.WorkScenes.AddNewScene ("MyScene", RootProduct)
+End Sub

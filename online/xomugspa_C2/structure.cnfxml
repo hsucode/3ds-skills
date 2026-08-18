@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomugspaxm0000.htm" reference = "yes" title = "DMU Space Analysis Interoperability">
+  <ITEM href = "xomugspaxm0100.htm" reference = "yes" title = "Working with ENOVIA V5">
+   <ITEM href = "xomugspaxm0101.htm" reference = "yes" title = "Optimal DMU PLM Usability for Space Analysis"/>
+   <ITEM href = "xomugspaxm0102.htm" reference = "yes" title = "Interference Analysis / ENOVIA V5 Interoperability"/>
+   <ITEM href = "xomugspaxm0103.htm" reference = "yes" title = "Retrieving Information from ENOVIA V5"/>
+   <ITEM href = "xomugspaxm0104.htm" reference = "yes" title = "Exporting Clash Results Using First XML- Products from ENOVIA V5 database"/>
+   <ITEM href = "xomugspaxm0105.htm" reference = "yes" title = "Exporting Clash Results Using Second XML - Products from ENOVIA V5 database"/>
+  </ITEM>
+  <ITEM href = "xomugspaxm0203.htm" reference = "yes" title = "Performing DMU Space Analysis Tasks with VPM Navigator"/>
+  <ITEM href = "xomugspaxm0200.htm" reference = "yes" title = "ENOVIAVPM / Interference Analysis">
+   <ITEM href = "xomugspaxm0201.htm" reference = "yes" title = "Retrieving Information from ENOVIAVPM"/>
+   <ITEM href = "xomugspaxm0202.htm" reference = "yes" title = "Batch Processing Interference Analysis"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "xomugspaugbt0310.htm" reference = "yes" title = "Comparing Clash Command Results"/>
+</Root>

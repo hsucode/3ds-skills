@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugolp0100.htm" reference = "yes" title = "Creating a Robot Program"/>
+ <ITEM href = "cfyugolp0200.htm" reference = "yes" title = "New XML elements and attributes"/>
+ <ITEM href = "cfyugolp0210.htm" reference = "yes" title = "Setting Parameters"/>
+ <ITEM href = "cfyugolp0300.htm" reference = "yes" title = "Importing a program">
+  <ITEM href = "cfyugolp0310.htm" reference = "yes" title = "Importing a Robot Program"/>
+  <ITEM href = "cfyugolp0320.htm" reference = "yes" title = "Device Task Uploading"/>
+  <ITEM href = "cfyugolp0330.htm" reference = "yes" title = "Uploading Multiple Programs Simultaneously"/>
+ </ITEM>
+ <ITEM href = "cfyugolp0400.htm" reference = "yes" title = "Calibrating Tool Points">
+  <ITEM href = "cfyugolp0410.htm" reference = "yes" title = "Calibrating a Tool Point"/>
+  <ITEM href = "cfyugolp0420.htm" reference = "yes" title = "About Tool Point Calibration"/>
+ </ITEM>
+ <ITEM href = "cfyugolp0500.htm" reference = "yes" title = "Defining Least Squares Calibration">
+  <ITEM href = "cfyugolp0510.htm" reference = "yes" title = "Calibrating a Workpiece"/>
+  <ITEM href = "cfyugolp0520.htm" reference = "yes" title = "About Least Squares Calibration"/>
+ </ITEM>
+ <ITEM href = "cfyugolp1000.htm" reference = "yes" title = "Supported Translators">
+  <ITEM href = "cfyugolp1100.htm" reference = "yes" title = "ABB RAPID S4/S4C/S4Cplus Translator">
+   <ITEM href = "cfyugolp1110.htm" reference = "yes" title = "Setting Default Upload and Download Translator to ABB Rapid"/>
+   <ITEM href = "cfyugolp1112.htm" reference = "yes" title = "Downloading or Creating ABB/Rapid Robot Programs"/>
+   <ITEM href = "cfyugolp1114.htm" reference = "yes" title = "Uploading or Importing ABB/Rapid Robot Programs"/>
+   <ITEM href = "cfyugolp1116.htm" reference = "yes" title = "About ABB/Rapid Translators"/>
+   <ITEM href = "cfyugolp1118.htm" reference = "yes" title = "FAQs-ABB RAPID"/>
+  </ITEM>
+  <ITEM href = "cfyugolp1200.htm" reference = "yes" title = "Daihen Translator">
+   <ITEM href = "cfyugolp1209.htm" reference = "yes" title = "Setting Default Upload and Download Translator to Daihen"/>
+   <ITEM href = "cfyugolp1210.htm" reference = "yes" title = "Downloading or Creating Daihen Robot Programs"/>
+   <ITEM href = "cfyugolp1212.htm" reference = "yes" title = "Uploading or Importing Daihen Robot Programs"/>
+   <ITEM href = "cfyugolp1214.htm" reference = "yes" title = "About Daihen Translators"/>
+  </ITEM>
+  <ITEM href = "cfyugolp1300.htm" reference = "yes" title = "Motoman MRC/XRC Translator">
+   <ITEM href = "cfyugolp1310.htm" reference = "yes" title = "Setting Default Upload and Download Translator to Motoman"/>
+   <ITEM href = "cfyugolp1312.htm" reference = "yes" title = "Downloading or Creating Motoman Robot Programs"/>
+   <ITEM href = "cfyugolp1314.htm" reference = "yes" title = "Uploading or Importing Motoman MRC/XRC Robot Programs"/>
+   <ITEM href = "cfyugolp1316.htm" reference = "yes" title = "About Motoman MRC/XRC Translators"/>
+  </ITEM>
+  <ITEM href = "cfyugolp1400.htm" reference = "yes" title = "KUKA KRC Translator">
+   <ITEM href = "cfyugolp1410.htm" reference = "yes" title = "Setting Default Upload and Download Translator to Kuka"/>
+   <ITEM href = "cfyugolp1412.htm" reference = "yes" title = "Downloading or Creating Kuka KRC Robot Programs"/>
+   <ITEM href = "cfyugolp1414.htm" reference = "yes" title = "Uploading or Importing Kuka KRC Robot Programs"/>
+   <ITEM href = "cfyugolp1415.htm" reference = "yes" title = "NRL Support for Kuka KRC control"/>
+   <ITEM href = "cfyugolp1416.htm" reference = "yes" title = "About Kuka KRC Translator"/>
+  </ITEM>
+  <ITEM href = "cfyugolp1500.htm" reference = "yes" title = "Nachi AW/AX Translator">
+   <ITEM href = "cfyugolp1510.htm" reference = "yes" title = "Setting Default Upload and Download Translator to Nachi AW/AX"/>
+   <ITEM href = "cfyugolp1512.htm" reference = "yes" title = "Downloading or Creating Nachi AW/AX Robot Programs"/>
+   <ITEM href = "cfyugolp1514.htm" reference = "yes" title = "Uploading or Importing Nachi AW/AX Robot Programs"/>
+   <ITEM href = "cfyugolp1515.htm" reference = "yes" title = "NRL Support for Nachi AW/AX controllers"/>
+   <ITEM href = "cfyugolp1516.htm" reference = "yes" title = "About Nachi AW/AX Translators"/>
+   <ITEM href = "cfyugolp1518.htm" reference = "yes" title = "FAQs-Nachi AW/AX"/>
+  </ITEM>
+  <ITEM href = "cfyugolp1600.htm" reference = "yes" title = "Fanuc RJ TPE Translator">
+   <ITEM href = "cfyugolp1610.htm" reference = "yes" title = "Setting Default Upload and Download Translator to Fanuc RJ TPE"/>
+   <ITEM href = "cfyugolp1612.htm" reference = "yes" title = "Downloading or Creating Fanuc RJ TPE Robot Programs"/>
+   <ITEM href = "cfyugolp1614.htm" reference = "yes" title = "Uploading or Importing Fanuc RJ TPE Robot Programs"/>
+   <ITEM href = "cfyugolp1616.htm" reference = "yes" title = "About Fanuc RJ TPE Translator"/>
+   <ITEM href = "cfyugolp1618.htm" reference = "yes" title = "FAQs-Fanuc RJ TPE"/>
+  </ITEM>
+  <ITEM href = "cfyugolp1700.htm" reference = "yes" title = "Panasonic CSR Translator">
+   <ITEM href = "cfyugolp1710.htm" reference = "yes" title = "Setting Default Translator to Panasonic CSR"/>
+   <ITEM href = "cfyugolp1712.htm" reference = "yes" title = "Downloading or Creating Panasonic CSR Robot Programs"/>
+   <ITEM href = "cfyugolp1714.htm" reference = "yes" title = "Uploading or Importing Panasonic CSR Robot Programs"/>
+   <ITEM href = "cfyugolp1716.htm" reference = "yes" title = "About Panasonic CSR Translators"/>
+  </ITEM>
+  <ITEM href = "cfyugolp1800.htm" reference = "yes" title = "Kawasaki AS Translator">
+   <ITEM href = "cfyugolp1810.htm" reference = "yes" title = "Setting Default Translator to Kawasaki AS"/>
+   <ITEM href = "cfyugolp1812.htm" reference = "yes" title = "Downloading or Creating Kawasaki AS Robot Programs"/>
+   <ITEM href = "cfyugolp1814.htm" reference = "yes" title = "Uploading or Importing Kawasaki AS Robot Programs"/>
+   <ITEM href = "cfyugolp1816.htm" reference = "yes" title = "About Kawasaki AS Translators"/>
+  </ITEM>
+  <ITEM href = "cfyugolp1900.htm" reference = "yes" title = "Mitsubishi Translator">
+   <ITEM href = "cfyugolp1916.htm" reference = "yes" title = "About Mitsubishi Translators"/>
+  </ITEM>
+  <ITEM href = "cfyugolp1950.htm" reference = "yes" title = "Denso Translator">
+   <ITEM href = "cfyugolp1951.htm" reference = "yes" title = "About Denso Translators"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cfyugolp2000.htm" reference = "yes" title = "Native Robot Language Teach">
+  <ITEM href = "cfyugolp2010.htm" reference = "yes" title = "NRL Teach Configuration File"/>
+  <ITEM href = "cfyugolp2020.htm" reference = "yes" title = "Using NRL Teach Configuration File"/>
+ </ITEM>
+</Root>

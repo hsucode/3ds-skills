@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "ehiugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "ehiugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "ehiugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "ehiuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "ehiuggs02.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "ehiuggs08.htm" reference = "yes" title = "Setting Up the Options"/>
+  <ITEM href = "ehiuggs03.htm" reference = "yes" title = "Creating a Multi-Branchable Document"/>
+  <ITEM href = "ehiuggs05.htm" reference = "yes" title = "Creating Construction Points"/>
+  <ITEM href = "ehiuggs04.htm" reference = "yes" title = "Defining the Segment Parameters"/>
+  <ITEM href = "ehiuggs06.htm" reference = "yes" title = "Defining the Segment Route"/>
+  <ITEM href = "ehiuggs07.htm" reference = "yes" title = "Adding a Branch Point"/>
+ </ITEM>
+ <ITEM href = "ehiugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "ehiugbt0100.htm" reference = "yes" title = "Entering the Workbench">
+   <ITEM href = "ehiugbt0600.htm" reference = "yes" title = "Exiting the Installation Workbench"/>
+  </ITEM>
+  <ITEM href = "ehiugbt0700.htm" reference = "yes" title = "Creating a Geometrical Bundle">
+   <ITEM href = "../cfyugelec_C2/cfyugelecselectiveloading.htm" reference = "yes" title = "Selective Loading in Electrical Products"/>
+  </ITEM>
+  <ITEM href = "ehiugbt0200.htm" reference = "yes" title = "Working with Branches in a Multi-branchable Document">
+   <ITEM href = "ehiugbt0206.htm" reference = "yes" title = "About Multi-Branchable Documents"/>
+   <ITEM href = "ehiugbt0201.htm" reference = "yes" title = "Creating a New Multi-Branchable Document and First Branch"/>
+   <ITEM href = "ehiugbt0208.htm" reference = "yes" title = "Adding a New Branch"/>
+   <ITEM href = "ehiugbt0207.htm" reference = "yes" title = "Editing a Multi-Branchable Document or one of its Components"/>
+   <ITEM href = "ehiugbt0209.htm" reference = "yes" title = "Creating More than One Multi-Branchable Document per Geometrical Bundle"/>
+   <ITEM href = "ehiugbt0180.htm" reference = "yes" title = "Creating Multi-profile Branches"/>
+   <ITEM href = "ehiugbt0205.htm" reference = "yes" title = "Computing Bundle Segments using the FLEX algorithm">
+    <ITEM href = "../cfyugflexcable_C2/cfyugflexcableut0100.htm" reference = "yes" title = "Flex Physical Simulation Overview"/>
+   </ITEM>
+   <ITEM href = "ehiugbt0210.htm" reference = "yes" title = "Branches in V5R12 Onwards"/>
+   <ITEM href = "ehiugbt0211.htm" reference = "yes" title = "Deleting Broken Publications"/>
+  </ITEM>
+  <ITEM href = "ehiugbt0190.htm" reference = "yes" title = "Working with Single Bundle Segments in a Bundle Segment Document"/>
+  <ITEM href = "ehiugbt0500.htm" reference = "yes" title = "Defining the Segment Route">
+   <ITEM href = "ehiugbt0400.htm" reference = "yes" title = "Creating Construction Constraints"/>
+   <ITEM href = "ehiugbt0501.htm" reference = "yes" title = "Routing Segments between Points\, Devices and Supports"/>
+   <ITEM href = "ehiugbt0506.htm" reference = "yes" title = "Routing Segments between Points Created On-the-Fly"/>
+   <ITEM href = "ehiugbt0504.htm" reference = "yes" title = "Routing Branches along External Curves"/>
+   <ITEM href = "ehiugbt0502.htm" reference = "yes" title = "Routing Single Bundle Segments on Surfaces"/>
+   <ITEM href = "ehiugbt0503.htm" reference = "yes" title = "Routing Single Bundle Segments along External Curves"/>
+   <ITEM href = "ehiugbt0508.htm" reference = "yes" title = "Routing Branches on Floating Point"/>
+   <ITEM href = "ehiugbt1100.htm" reference = "yes" title = "Routing Options"/>
+   <ITEM href = "ehiugbt0507.htm" reference = "yes" title = "Collapsed Geometry for Bundle Segments and Protective Coverings"/>
+   <ITEM href = "ehiugbt0505.htm" reference = "yes" title = "Sharp Bends in Bundle Segments"/>
+  </ITEM>
+  <ITEM href = "ehiugbt0800.htm" reference = "yes" title = "Routing Segments through Supports">
+   <ITEM href = "ehiugbt0801.htm" reference = "yes" title = "Adding a Support"/>
+   <ITEM href = "ehiugbt0802.htm" reference = "yes" title = "Removing a Support"/>
+   <ITEM href = "ehiugbt0803.htm" reference = "yes" title = "Arranging Bundle Segments in Supports"/>
+   <ITEM href = "ehiugbt0804.htm" reference = "yes" title = "Copying the Bundle Segment Arrangement"/>
+   <ITEM href = "../cfyugelec_C2/cfyugelecretainerrouting.htm" reference = "yes" title = "Routing Bundle Segments through Retainers"/>
+  </ITEM>
+  <ITEM href = "ehiugat0100.htm" reference = "yes" title = "Managing Local Slack"/>
+  <ITEM href = "ehiugbt1500.htm" reference = "yes" title = "Harness Covering">
+   <ITEM href = "ehiugbt1200.htm" reference = "yes" title = "Instantiating Protective Coverings">
+    <ITEM href = "ehiugbt1201.htm" reference = "yes" title = "About Protective Coverings"/>
+    <ITEM href = "ehiugbt1202.htm" reference = "yes" title = "Adding Light Protective Coverings"/>
+    <ITEM href = "ehiugbt1203.htm" reference = "yes" title = "Adding Protective Coverings"/>
+   </ITEM>
+   <ITEM href = "ehiugbt1501.htm" reference = "yes" title = "Adjusting Relationships between Harness Covering Components"/>
+  </ITEM>
+  <ITEM href = "ehiugbt0900.htm" reference = "yes" title = "Linking/Unlinking Bundle Segments">
+   <ITEM href = "ehiugbt0901.htm" reference = "yes" title = "Linking Bundle Segments"/>
+   <ITEM href = "ehiugbt0902.htm" reference = "yes" title = "Unlinking Bundle Segments"/>
+  </ITEM>
+  <ITEM href = "ehiugbt1300.htm" reference = "yes" title = "Working with Branch Points">
+   <ITEM href = "ehiugbt0204.htm" reference = "yes" title = "Creating/Modifying Segments within a Branch"/>
+   <ITEM href = "ehiugbt0203.htm" reference = "yes" title = "Removing a Branch Point"/>
+   <ITEM href = "ehiugbt1303.htm" reference = "yes" title = "Deleting Unused Branch Points"/>
+   <ITEM href = "ehiugbt1301.htm" reference = "yes" title = "Adding Branch Points"/>
+   <ITEM href = "ehiugbt1302.htm" reference = "yes" title = "Removing Branch Points"/>
+   <ITEM href = "ehiugbt0202.htm" reference = "yes" title = "Connecting Segments at Branch Points"/>
+  </ITEM>
+  <ITEM href = "ehiugbt1000.htm" reference = "yes" title = "Splitting Bundle Segments">
+   <ITEM href = "ehiugbt1020.htm" reference = "yes" title = "Splitting Branches"/>
+   <ITEM href = "ehiugbt1010.htm" reference = "yes" title = "Splitting Single Bundle Segments"/>
+  </ITEM>
+  <ITEM href = "ehiugbt1400.htm" reference = "yes" title = "Transferring Branches">
+   <ITEM href = "ehiugbt1410.htm" reference = "yes" title = "Split and Transfer Usage"/>
+  </ITEM>
+  <ITEM href = "ehiugbt1600.htm" reference = "yes" title = "Duplicating Harnesses"/>
+  <ITEM href = "ehiugat0300.htm" reference = "yes" title = "Working with 3D Tolerancing"/>
+  <ITEM href = "ehiugat0200.htm" reference = "yes" title = "Using the Mechanical Modeler Integration"/>
+  <ITEM href = "ehiugat0400.htm" reference = "yes" title = "Measuring Geometrical Bundle Inertia">
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia07.htm" reference = "yes" title = "Inertia Equivalents"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugelecint0001.htm" reference = "yes" title = "V4/V5 Electrical Data Migration">
+   <ITEM href = "../cfyugelec_C2/cfyugelecint0002.htm" reference = "yes" title = "Methodology"/>
+   <ITEM href = "../cfyugelec_C2/cfyugelecint0003.htm" reference = "yes" title = "Migrating Step by Step..."/>
+   <ITEM href = "../cfyugelec_C2/cfyugelecint0004.htm" reference = "yes" title = "V4 - V5 Mapping"/>
+   <ITEM href = "../cfyugelec_C2/cfyugelecint0006.htm" reference = "yes" title = "Reference Information"/>
+   <ITEM href = "../cfyugelec_C2/cfyugelecint0005.htm" reference = "yes" title = "Frequently Asked Questions"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata01.htm" reference = "yes" title = "Electrical Integration from External Data">
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata02.htm" reference = "yes" title = "Environment Settings"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata03.htm" reference = "yes" title = "Setting up the Electrical Process Interfacing"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata04.htm" reference = "yes" title = "Selecting Systems from External Data"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata05.htm" reference = "yes" title = "Placing Devices from External Data"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata06.htm" reference = "yes" title = "Creating the Cable Harness"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata07.htm" reference = "yes" title = "Placing Internal Splices"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata08.htm" reference = "yes" title = "Automatic Routing"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata09.htm" reference = "yes" title = "Exporting Data from CATIA"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugelecproperties.htm" reference = "yes" title = "Editing Electrical Properties"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecrelatedobjects.htm" reference = "yes" title = "Viewing Related Objects"/>
+  <ITEM href = "ehiugat0500.htm" reference = "yes" title = "Electrical and Knowledge">
+   <ITEM href = "../cfyugelecK_C2/cfyugelecKUserFunctions.htm" reference = "yes" title = "Electrical User Functions"/>
+   <ITEM href = "../cfyugelecK_C2/cfyugelecKPackage.htm" reference = "yes" title = "Electrical Package in Knowledge Expert"/>
+   <ITEM href = "ehiugat0501.htm" reference = "yes" title = "Using Knowledge Assembly Templates"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "ehiugxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "../xomugelec_C2/xomugelecxm0100.htm" reference = "yes" title = "ENOVIA V5 Interoperability Using VPM Navigator">
+   <ITEM href = "../xomugelec_C2/xomugelecxm0101.htm" reference = "yes" title = "Working with Electrical Data"/>
+   <ITEM href = "../xomugelec_C2/xomugelecxm0102.htm" reference = "yes" title = "Optimal CATIA PLM Usability"/>
+   <ITEM href = "../xomugelec_C2/xomugelecxm0103.htm" reference = "yes" title = "Updating Bundle Segment-to-Support Link"/>
+  </ITEM>
+  <ITEM href = "../xomugelec_C2/xomugelecxm0200.htm" reference = "yes" title = "Using ENOVIA Catalogs for Electrical Mapping"/>
+  <ITEM href = "../xomugelec_C2/xomugelecxm0300.htm" reference = "yes" title = "Loading an iXF Document with VPM Navigator"/>
+ </ITEM>
+ <ITEM href = "ehiugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "ehiugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "ehiugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecspectree.htm" reference = "yes" title = "Electrical Workbench Specification Tree"/>
+ </ITEM>
+ <ITEM href = "ehiugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "ehiugcu0001.htm" reference = "yes" title = "Dumping Settings in Tools > Options..."/>
+  <ITEM href = "../bascuehi_C2/bascuehi0001.htm" reference = "yes" title = "Electrical Harness Installation"/>
+  <ITEM href = "ehiugcu0200.htm" reference = "yes" title = "Part Infrastructure for Electrical Harness Installation"/>
+  <ITEM href = "ehiugcu0300.htm" reference = "yes" title = "Compatibility for Electrical Harness Installation"/>
+  <ITEM href = "ehiugcu0400.htm" reference = "yes" title = "Product Structure for Electrical Harness Installation"/>
+ </ITEM>
+ <ITEM href = "ehiugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "../cfyugelec_C2/cfyugelecHmt0000.htm" reference = "yes" title = "Protective Coverings of Given Length - Methodology">
+   <ITEM href = "../cfyugelec_C2/cfyugelecHmt0100.htm" reference = "yes" title = "Creating a Protective Covering of Given Length"/>
+   <ITEM href = "../cfyugelec_C2/cfyugelecHmt0200.htm" reference = "yes" title = "Instantiating a Protective Covering of Given Length"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugelecadaptativepart.htm" reference = "yes" title = "Creating an Adaptative Part"/>
+  <ITEM href = "../cfyugelec_C2/cfyugtransformationbehavior.htm" reference = "yes" title = "Transformation Behavior in an Electrical Assembly"/>
+ </ITEM>
+ <ITEM href = "ehiuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "ehiugix.htm" reference = "yes" title = "Index"/>
+</Root>

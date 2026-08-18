@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugews0001.htm" reference = "yes" title = "Opening a VPM Navigator Window"/>
+ <ITEM href = "cfyugews0002.htm" reference = "yes" title = "Opening Objects"/>
+ <ITEM href = "cfyugews0003.htm" reference = "yes" title = "Deleting Objects"/>
+ <ITEM href = "cfyugews0004.htm" reference = "yes" title = "Refreshing Documents in Session"/>
+ <ITEM href = "cfyugews0005.htm" reference = "yes" title = "Sorting and Filtering Error Messages"/>
+ <ITEM href = "cfyugews0006.htm" reference = "yes" title = "Saving Child Components Without Locking the Parent"/>
+ <ITEM href = "cfyugews0007.htm" reference = "yes" title = "Monitoring System Memory When Working With ENOVIA V5 VPM"/>
+ <ITEM href = "cfyugews0008.htm" reference = "yes" title = "Understanding Warmstart/Automatic Save"/>
+</Root>

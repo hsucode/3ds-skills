@@ -1,0 +1,99 @@
+.HEADER
+BOARD_FILE 2.0 "CATIA V5R3" 11/30/99.9:44:45 1 
+Part42 MM
+.END_HEADER
+.BOARD_OUTLINE
+2.000000
+0      201.709635      -90.292634      0.000000
+0      -202.648422      -90.292634      0.000000
+0      -207.647992      -85.358260      -89.247962
+0      -208.146725      -47.363270      0.000000
+0      -203.147156      -42.297644      -90.752038
+0      13.852877      -42.297644      0.000000
+0      18.852877      -37.297644      90.000000
+0      18.852877      -10.502388      0.000000
+0      23.852877      -5.502388      -90.000000
+0      201.709635      -5.502388      0.000000
+0      206.709635      -10.502388      -90.000000
+0      206.709635      -85.292634      0.000000
+0      201.709635      -90.292634      -90.000000
+1       43.571514        -33.581228        0.000000
+1       49.608093        -33.581228        0.000000
+1       49.608093        -28.550746        0.000000
+1       43.571514        -28.550746        0.000000
+1       43.571514        -33.581228        0.000000
+2       44.000034        -13.524082        0.000000
+2       49.545200        -13.524082        0.000000
+2       49.545200        -8.710569        0.000000
+2       44.000034        -8.710569        0.000000
+2       44.000034        -13.524082        0.000000
+3       182.143616        -13.673071        0.000000
+3       187.380722        -13.673071        0.000000
+3       187.380722        -8.281936        0.000000
+3       182.143616        -8.281936        0.000000
+3       182.143616        -13.673071        0.000000
+4       181.605148        -33.809543        0.000000
+4       187.663757        -33.809543        0.000000
+4       187.663757        -28.033327        0.000000
+4       181.605148        -28.033327        0.000000
+4       181.605148        -33.809543        0.000000
+.END_BOARD_OUTLINE
+.DRILLED_HOLES
+3.000000      197.500000      -78.637871      NPTH      BOARD
+3.000000      -122.500000      -78.637871      NPTH      BOARD
+3.000000      37.500000      -13.637871      NPTH      BOARD
+.END_DRILLED_HOLES
+.PLACEMENT
+button              Jog              Jog.1
+150.000000          -62.242627          0.000000          TOP      PLACED
+chip              chip_AC10              chip_AC10.1
+-103.537008          -64.207062          0.000000          TOP      PLACED
+chip              chip_AC10              chip_AC10.2
+-87.655581          -64.207919          0.000000          TOP      PLACED
+Resistance              Resistance_2500              Resistance_2500
+-85.655581          -56.474173          0.000000          TOP      PLACED
+Resistance              Resistance_2500              Resistance_2500
+-103.536974          -73.395415          0.000000          TOP      PLACED
+Resistance              Resistance_2500              Resistance_2500
+-103.536974          -56.474173          0.000000          TOP      PLACED
+Resistance              Resistance_2500              Resistance_2500
+-85.655581          -73.395415          0.000000          TOP      PLACED
+chip              chip_AC30              chip_AC30.1
+78.866655          -70.044191          0.000000          TOP      PLACED
+chip              chip_AC20              chip_AC20.1
+49.702209          -49.174709          0.000000          TOP      PLACED
+capacitor              capacitor_500              capacitor_500
+-77.109965          -67.602994          0.000000          TOP      PLACED
+capacitor              capacitor_500              capacitor_500
+-77.655581          -63.131086          0.000000          TOP      PLACED
+capacitor              capacitor_400              capacitor_400.1
+-120.402340          -62.023764          0.000000          TOP      PLACED
+capacitor              capacitor_400              capacitor_400.2
+-121.906411          -67.728608          0.000000          TOP      PLACED
+capacitor              capacitor_400              capacitor_400.3
+-121.415210          -71.279960          0.000000          TOP      PLACED
+Resistance              Resistance_20K              Resistance_20K.1
+-136.436894          -60.262217          90.000000          TOP      PLACED
+Resistance              Resistance_20K              Resistance_20K.1
+-140.436894          -60.262217          90.000000          TOP      PLACED
+potentiometer              potentiometer_PK20              potentiometer_PK20.1
+182.832027          -47.154897          0.000000          TOP      PLACED
+potentiometer              potentiometer_pk16              potentiometer_pk16.1
+120.395489          -73.349815          360.000000          BOTTOM      PLACED
+Resistance              Resistance_20K              Resistance_20K.1
+-173.646591          -60.210226          0.000000          TOP      PLACED
+Resistance              Resistance_20K              Resistance_20K.2
+-175.049762          -70.439443          0.000000          TOP      PLACED
+Resistance              Resistance_20K              Resistance_20K.3
+-174.367352          -55.596544          0.000000          TOP      PLACED
+Resistance              Resistance_20K              Resistance_20K.4
+-174.353134          -64.863365          0.000000          TOP      PLACED
+capacitor              capacitor_700              capacitor_700.1
+-22.064510          -59.654781          0.000000          TOP      PLACED
+capacitor              capacitor_700              capacitor_700.2
+-21.621838          -65.660358          0.000000          TOP      PLACED
+capacitor              capacitor_700              capacitor_700.3
+-20.843172          -77.023473          0.000000          TOP      PLACED
+capacitor              capacitor_700              capacitor_700.4
+-21.294476          -70.993915          0.000000          TOP      PLACED
+ .END_PLACEMENT

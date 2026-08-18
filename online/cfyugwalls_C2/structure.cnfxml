@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugwallsflangeNEW.htm" reference = "yes" title = "Creating a Flange"/>
+ <ITEM href = "cfyugwallshemNEW.htm" reference = "yes" title = "Creating a Hem"/>
+ <ITEM href = "cfyugwallssweptflangeNEW.htm" reference = "yes" title = "Creating a User Flange"/>
+ <ITEM href = "cfyugwallsteardropNEW.htm" reference = "yes" title = "Creating a Tear Drop"/>
+</Root>

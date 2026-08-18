@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "spaugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "spaugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "spaugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "spauggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "spauggs02.htm" reference = "yes" title = "Setting Up Your Session"/>
+  <ITEM href = "spauggs03.htm" reference = "yes" title = "Measuring Minimum Distances"/>
+  <ITEM href = "spauggs04.htm" reference = "yes" title = "Sectioning"/>
+  <ITEM href = "spauggs05.htm" reference = "yes" title = "Detecting Clashes"/>
+  <ITEM href = "spauggs06.htm" reference = "yes" title = "Measuring Between"/>
+ </ITEM>
+ <ITEM href = "spaugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "../cfyugspa_C2/cfyugspabt0100.htm" reference = "yes" title = "Distance and Band Analysis">
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0103.htm" reference = "yes" title = "About Distance &amp; Band Analysis"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0101.htm" reference = "yes" title = "Measuring Minimum Distances and Distances Along X\,Y\,Z"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0102.htm" reference = "yes" title = "Running Band Analysis"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0104.htm" reference = "yes" title = "Exporting and Publishing Distance Results"/>
+  </ITEM>
+  <ITEM href = "../cfyugspa_C2/cfyugspabt0200.htm" reference = "yes" title = "Sectioning">
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0209.htm" reference = "yes" title = "About Sectioning"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0201.htm" reference = "yes" title = "Creating Section Planes"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0211.htm" reference = "yes" title = "Changing Section Graphic Properties"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0207.htm" reference = "yes" title = "Creating Section Slices"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0208.htm" reference = "yes" title = "Creating Section Boxes"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0206.htm" reference = "yes" title = "More About the Section Results Window"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0202.htm" reference = "yes" title = "Creating 3D Section Cuts"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0203.htm" reference = "yes" title = "Manipulating Planes Directly"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0205.htm" reference = "yes" title = "Positioning Planes Using the Edit Position and Dimensions Command"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0204.htm" reference = "yes" title = "Positioning Planes On a Geometric Target"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0215.htm" reference = "yes" title = "Snapping Section Boxes to Planes"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0216.htm" reference = "yes" title = "Snapping Planes to Points and/or Lines"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0210.htm" reference = "yes" title = "Exporting Section Results"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0217.htm" reference = "yes" title = "Capturing Section Results"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0218.htm" reference = "yes" title = "Annotating Generated Sections"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0212.htm" reference = "yes" title = "Managing the Update of Section Results"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0214.htm" reference = "yes" title = "More About the Contextual Menu"/>
+  </ITEM>
+  <ITEM href = "spaugbt0300.htm" reference = "yes" title = "Interference Checking and Analysis">
+   <ITEM href = "spaugbt0301.htm" reference = "yes" title = "Analyzing Part to Part Clashes"/>
+   <ITEM href = "spaugbt0302.htm" reference = "yes" title = "Detecting Interferences Using the Clash Command"/>
+   <ITEM href = "spaugbt0303.htm" reference = "yes" title = "Reading Clash Command Results"/>
+   <ITEM href = "../xomugspa_C2/xomugspaugbt0310.htm" reference = "yes" title = "Comparing Clash Command Results"/>
+   <ITEM href = "spaugbt0304.htm" reference = "yes" title = "Making a Finer Analysis of Clash Command Results"/>
+   <ITEM href = "spaugbt0306.htm" reference = "yes" title = "Viewing Clash Command Results in a Dedicated Window"/>
+   <ITEM href = "spaugbt0307.htm" reference = "yes" title = "Exporting Clash Command Results in Text or Model Format"/>
+   <ITEM href = "../cfyugdmu_C2/cfyugdmu0016.htm" reference = "yes" title = "Publishing"/>
+   <ITEM href = "spaugbt0309.htm" reference = "yes" title = "Exporting Clash Results and Geometry in XML Format">
+    <ITEM href = "spaugbt0310.htm" reference = "yes" title = "First XML Format Type"/>
+    <ITEM href = "spaugbt0312.htm" reference = "yes" title = "Second XML Format Type"/>
+    <ITEM href = "spaugbt0311.htm" reference = "yes" title = "Reading XML Clash Files"/>
+    <ITEM href = "spaugbt0313.htm" reference = "yes" title = "XML Export: Recommendations and Warnings"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "spaugbt0500.htm" reference = "yes" title = "Comparing Products"/>
+  <ITEM href = "spaugbt0400.htm" reference = "yes" title = "Measure Tools">
+   <ITEM href = "spaugbt0405.htm" reference = "yes" title = "About Measure Tools"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurespabt0403.htm" reference = "yes" title = "Measuring Arc Sections"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween.htm" reference = "yes" title = "Measuring Between">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween03.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomize.htm" reference = "yes" title = "Customizing Measure Between"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween02.htm" reference = "yes" title = "Measuring Angles"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecursors.htm" reference = "yes" title = "Measure Cursors"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasuredialogbox.htm" reference = "yes" title = "More about the Measure Between Dialog Box"/>
+   </ITEM>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitem.htm" reference = "yes" title = "Measuring Item">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureproperties.htm" reference = "yes" title = "Measuring Properties"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomizeitem.htm" reference = "yes" title = "Customizing Measure Item"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitmedialogbox.htm" reference = "yes" title = "More about the Measure Item Dialog Box"/>
+   </ITEM>
+   <ITEM href = "spaugbt0401.htm" reference = "yes" title = "Measuring Thickness"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia01.htm" reference = "yes" title = "Measuring Inertia">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia2D.htm" reference = "yes" title = "Measuring 2D Inertia"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia10.htm" reference = "yes" title = "Exporting Measure Inertia Results"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia09.htm" reference = "yes" title = "Notations Used"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia07.htm" reference = "yes" title = "Inertia Equivalents"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia08.htm" reference = "yes" title = "Principal Axes"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia03.htm" reference = "yes" title = "Inertia Matrix with respect to the Origin O"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia04.htm" reference = "yes" title = "Inertia Matrix with respect to a Point P"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia05.htm" reference = "yes" title = "Inertia Matrix with respect to an Axis System"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia06.htm" reference = "yes" title = "Moment of Inertia about an Axis"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia02.htm" reference = "yes" title = "3D Inertia Properties of a Surface"/>
+   </ITEM>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasuregeometry.htm" reference = "yes" title = "Creating Geomtry from Measure results"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureedit.htm" reference = "yes" title = "Editing Measures"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureassociative.htm" reference = "yes" title = "Updating Measures"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureknowledge.htm" reference = "yes" title = "Using Measures in Knowledgeware"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasure2ddmu.htm" reference = "yes" title = "Measuring Distance\, Angle and Radius on 2D Documents"/>
+  </ITEM>
+  <ITEM href = "spaugbt0600.htm" reference = "yes" title = "Annotating"/>
+  <ITEM href = "../cfyugdmu_C2/cfyugdmu0013.htm" reference = "yes" title = "Defining Groups"/>
+  <ITEM href = "spaugat0100.htm" reference = "yes" title = "Combining Space Analysis Commands">
+   <ITEM href = "spaugat0101.htm" reference = "yes" title = "Sectioning in Interference and Distance Viewers"/>
+   <ITEM href = "spaugat0102.htm" reference = "yes" title = "Measuring Minimum Distance in the Section Viewer"/>
+   <ITEM href = "spaugat0103.htm" reference = "yes" title = "Sectioning and Visual Comparison"/>
+  </ITEM>
+  <ITEM href = "spaugat0300.htm" reference = "yes" title = "Batches and Macros for Interference Analysis">
+   <ITEM href = "spaugbt0305.htm" reference = "yes" title = "Batch Processing CGR Files and Model Documents"/>
+   <ITEM href = "spaugat0301.htm" reference = "yes" title = "Batch Processing Existing CATProducts"/>
+   <ITEM href = "spaugat0304.htm" reference = "yes" title = "Batch Processing XML Export"/>
+   <ITEM href = "spaugat0302.htm" reference = "yes" title = "Using a Macro to Import Clash Results Saved in XML Format"/>
+   <ITEM href = "spaugat0303.htm" reference = "yes" title = "Using a Macro to Export Clash Results to an XML File"/>
+  </ITEM>
+  <ITEM href = "spaugat0400.htm" reference = "yes" title = "Using a Macro to Batch Process Product Comparison"/>
+  <ITEM href = "spaugat0200.htm" reference = "yes" title = "Knowledgeware Capabilities">
+   <ITEM href = "spaugat0201.htm" reference = "yes" title = "Knowledgeware Rule-based Clash"/>
+   <ITEM href = "spaugat0202.htm" reference = "yes" title = "Space Analysis Functions in Knowledge Expert"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0219.htm" reference = "yes" title = "Optimizing Rule-based Clash"/>
+  </ITEM>
+  <ITEM href = "spaugbt0700.htm" reference = "yes" title = "Space Analysis and 3DXML"/>
+  <ITEM href = "../cfyugdmu_C2/cfyugdmu0011.htm" reference = "yes" title = "Working with CGR in DMU"/>
+  <ITEM href = "../cfyugpenmgt_C2/cfyugat1200.htm" reference = "yes" title = "Penetration Management">
+   <ITEM href = "../cfyugpenmgt_C2/cfyugpenmgtat1201.htm" reference = "yes" title = "Querying for Penetrations"/>
+   <ITEM href = "../cfyugpenmgt_C2/cfyugpenmgtat1202.htm" reference = "yes" title = "Creating a Cutout Sketch"/>
+   <ITEM href = "../cfyugpenmgt_C2/cfyugpenmgtat1204.htm" reference = "yes" title = "Adding an Object to a Penetration"/>
+   <ITEM href = "../cfyugpenmgt_C2/cfyugpenmgtat1205.htm" reference = "yes" title = "Adding Clash to a Penetration"/>
+   <ITEM href = "../cfyugpenmgt_C2/cfyugpenmgtat1206.htm" reference = "yes" title = "Creating a Penetration"/>
+   <ITEM href = "../cfyugpenmgt_C2/cfyugpenmgtat1207.htm" reference = "yes" title = "Creating a Penetration with Workflow"/>
+   <ITEM href = "../cfyugpenmgt_C2/cfyugpenmgtat1208.htm" reference = "yes" title = "Viewing and Editing Penetration Properties"/>
+   <ITEM href = "../cfyugpenmgt_C2/cfyugpenmgtat1209.htm" reference = "yes" title = "Showing Cutouts"/>
+   <ITEM href = "../cfyugpenmgt_C2/cfyugpenmgtat1210.htm" reference = "yes" title = "Validating and Updating a Penetration"/>
+   <ITEM href = "../cfyugpenmgt_C2/cfyugpenmgtcu1501.htm" reference = "yes" title = "Penetration Management Setup"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "spaugxm0000.htm" reference = "yes" title = "DMU Space Analysis Interoperability">
+  <ITEM href = "../xomugspa_C2/xomugspaxm0100.htm" reference = "yes" title = "Working with ENOVIA V5">
+   <ITEM href = "../xomugspa_C2/xomugspaxm0101.htm" reference = "yes" title = "Optimal DMU PLM Usability for Space Analysis"/>
+   <ITEM href = "../xomugspa_C2/xomugspaxm0102.htm" reference = "yes" title = "Interference Analysis / ENOVIA V5 Interoperability"/>
+   <ITEM href = "../xomugspa_C2/xomugspaxm0103.htm" reference = "yes" title = "Retrieving Information from ENOVIA V5"/>
+   <ITEM href = "../xomugspa_C2/xomugspaxm0104.htm" reference = "yes" title = "Exporting Clash Results Using First XML- Products from ENOVIA V5 database"/>
+   <ITEM href = "../xomugspa_C2/xomugspaxm0105.htm" reference = "yes" title = "Exporting Clash Results Using Second XML - Products from ENOVIA V5 database"/>
+  </ITEM>
+  <ITEM href = "../xomugspa_C2/xomugspaxm0200.htm" reference = "yes" title = "ENOVIA VPM / Interference Analysis">
+   <ITEM href = "../xomugspa_C2/xomugspaxm0201.htm" reference = "yes" title = "Retrieving Information from ENOVIAVPM"/>
+   <ITEM href = "../xomugspa_C2/xomugspaxm0202.htm" reference = "yes" title = "Batch Processing Interference Analysis"/>
+  </ITEM>
+  <ITEM href = "../xomugspa_C2/xomugspaxm0203.htm" reference = "yes" title = "Performing DMU Space Analysis Tasks with VPM Navigator"/>
+ </ITEM>
+ <ITEM href = "spaugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "spaugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "spaugwd0201.htm" reference = "yes" title = "Toolbar"/>
+  <ITEM href = "spaugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "spaugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuspa_C2/bascuspa0300.htm" reference = "yes" title = "DMU Clash"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0500.htm" reference = "yes" title = "DMU Clash - Detailed Specification"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0800.htm" reference = "yes" title = "DMU Clash - Penetration"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0700.htm" reference = "yes" title = "DMU Clash - Rule"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0400.htm" reference = "yes" title = "DMU Clash - Process"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0200.htm" reference = "yes" title = "DMU Sectioning"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0600.htm" reference = "yes" title = "DMU Distance"/>
+  <ITEM href = "../bascugen_C2/bascuparameasure0500.htm" reference = "yes" title = "Measure Tools"/>
+  <ITEM href = "../bascugen_C2/bascudisplay0300.htm" reference = "yes" title = "Performance"/>
+  <ITEM href = "../bascudmn_C2/bascudmn0100.htm" reference = "yes" title = "DMU Navigator"/>
+ </ITEM>
+ <ITEM href = "spaugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "../cfyugmeasure_C2/cfyugmeasureunderstanding.htm" reference = "yes" title = "Understanding Exact Measure Computation"/>
+  <ITEM href = "../cfyugmeasure_C2/cfyugmeasureversioning.htm" reference = "yes" title = "Understanding Exact Measure Versioning"/>
+  <ITEM href = "spaugbt0308.htm" reference = "yes" title = "About Interference Checking and Analysis"/>
+ </ITEM>
+ <ITEM href = "spauggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "spaugix.htm" reference = "yes" title = "Index"/>
+</Root>

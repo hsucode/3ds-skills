@@ -1,0 +1,207 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "fmsugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "fmsugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "fmsugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "fmsuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "fmsuggs02.htm" reference = "yes" title = "Entering the Advanced Meshing Tools Workbench"/>
+  <ITEM href = "fmsuggs03.htm" reference = "yes" title = "Defining the Surface Mesh Parameters"/>
+  <ITEM href = "fmsuggs04.htm" reference = "yes" title = "Setting Constraints and Nodes"/>
+  <ITEM href = "fmsuggs07.htm" reference = "yes" title = "Launching the Mesh Operation"/>
+  <ITEM href = "fmsuggs05.htm" reference = "yes" title = "Analyzing Element Quality"/>
+  <ITEM href = "fmsuggs08.htm" reference = "yes" title = "Mesh Editing"/>
+  <ITEM href = "fmsuggs06.htm" reference = "yes" title = "Re-meshing a Domain"/>
+ </ITEM>
+ <ITEM href = "fmsugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "fmsugut0001.htm" reference = "yes" title = "Before You Begin"/>
+  <ITEM href = "../cfyuganalysis_C2/cfyuganalysis1dmeshpart.htm" reference = "yes" title = "Creating 1D Mesh Parts"/>
+  <ITEM href = "fmsugut0200.htm" reference = "yes" title = "Surface Meshing">
+   <ITEM href = "../cfyuganalysis_C2/cfyuganalysis2dmeshpart.htm" reference = "yes" title = "Creating Octree 2D Mesh Parts"/>
+   <ITEM href = "fmsugut0203.htm" reference = "yes" title = "Surface Mesher">
+    <ITEM href = "fmsugut2100.htm" reference = "yes" title = "Entering the Surface Mesher Workshop"/>
+    <ITEM href = "fmsugut2200.htm" reference = "yes" title = "Surface Mesher: Local Specifications">
+     <ITEM href = "fmsugut2201.htm" reference = "yes" title = "Suppressing Holes"/>
+     <ITEM href = "fmsugut2202.htm" reference = "yes" title = "Constraining Edges"/>
+     <ITEM href = "fmsugut2203.htm" reference = "yes" title = "Constraining Vertices"/>
+     <ITEM href = "fmsugut2204.htm" reference = "yes" title = "Projecting External Curves"/>
+     <ITEM href = "fmsugut2205.htm" reference = "yes" title = "Projecting External Points"/>
+     <ITEM href = "fmsugut2206.htm" reference = "yes" title = "Distributing Elements"/>
+     <ITEM href = "fmsugut2207.htm" reference = "yes" title = "Capturing Elements"/>
+     <ITEM href = "fmsugut2208.htm" reference = "yes" title = "Distributing Elements around Holes"/>
+     <ITEM href = "fmsugut2209.htm" reference = "yes" title = "Propagating Distribution"/>
+     <ITEM href = "fmsugut2210.htm" reference = "yes" title = "Re-meshing Domains with Frontal Quadrangle Mesh"/>
+     <ITEM href = "fmsugut2211.htm" reference = "yes" title = "Re-meshing Domains with Frontal Triangle Mesh"/>
+     <ITEM href = "fmsugut2212.htm" reference = "yes" title = "Re-meshing Domains with Mapped Mesh"/>
+     <ITEM href = "fmsugut2213.htm" reference = "yes" title = "Re-meshing Domains with Mapped Free Mesh"/>
+     <ITEM href = "fmsugut2214.htm" reference = "yes" title = "Re-meshing Domains Using Minimal Mesh"/>
+     <ITEM href = "fmsugut2215.htm" reference = "yes" title = "Re-meshing Triangular Domains with Mapped Mesh"/>
+     <ITEM href = "fmsugut2216.htm" reference = "yes" title = "Re-meshing Domains Using Bead Mesh"/>
+     <ITEM href = "fmsugut2217.htm" reference = "yes" title = "Re-meshing Domains Using Half Bead Mesh"/>
+    </ITEM>
+    <ITEM href = "fmsugut2300.htm" reference = "yes" title = "Surface Mesher: Execution">
+     <ITEM href = "fmsugut2301.htm" reference = "yes" title = "Setting Global Meshing Parameters of the Surface Mesh Part"/>
+     <ITEM href = "fmsugut2304.htm" reference = "yes" title = "Setting Context Options"/>
+     <ITEM href = "fmsugut2303.htm" reference = "yes" title = "Meshing the Part"/>
+     <ITEM href = "fmsugut2302.htm" reference = "yes" title = "Removing the Mesh"/>
+    </ITEM>
+    <ITEM href = "fmsugut2400.htm" reference = "yes" title = "Surface Mesher: Edition Tools">
+     <ITEM href = "fmsugut2401.htm" reference = "yes" title = "Removing the Mesh by Domain"/>
+     <ITEM href = "fmsugut2402.htm" reference = "yes" title = "Locking Domains"/>
+     <ITEM href = "fmsugut2403.htm" reference = "yes" title = "Editing Mesh"/>
+     <ITEM href = "fmsugut2404.htm" reference = "yes" title = "Splitting Quadrangles"/>
+    </ITEM>
+    <ITEM href = "fmsugut2500.htm" reference = "yes" title = "Leaving the Surface Mesher Workshop"/>
+   </ITEM>
+   <ITEM href = "fmsugut0202.htm" reference = "yes" title = "Advanced Surface Mesher">
+    <ITEM href = "fmsugut1500.htm" reference = "yes" title = "Entering the Advanced Surface Meshing Workshop"/>
+    <ITEM href = "fmsugut1100.htm" reference = "yes" title = "Setting Global Meshing Parameters"/>
+    <ITEM href = "fmsugut1200.htm" reference = "yes" title = "Advanced Surface Mesher: Local Specifications">
+     <ITEM href = "fmsugut1201.htm" reference = "yes" title = "Removing Holes"/>
+     <ITEM href = "fmsugut1202.htm" reference = "yes" title = "Removing Cracks"/>
+     <ITEM href = "fmsugut1203.htm" reference = "yes" title = "Removing Faces"/>
+     <ITEM href = "fmsugut1204.htm" reference = "yes" title = "Adding/Removing Constraints (Specifications)"/>
+     <ITEM href = "fmsugut1205.htm" reference = "yes" title = "Imposing Nodes (Specifications)"/>
+     <ITEM href = "fmsugut1206.htm" reference = "yes" title = "Specifying a Domain"/>
+     <ITEM href = "fmsugut1207.htm" reference = "yes" title = "Modifying Local Specifications with Knowledgeware"/>
+    </ITEM>
+    <ITEM href = "fmsugut1300.htm" reference = "yes" title = "Advanced Surface Mesher: Execution">
+     <ITEM href = "fmsugut1301.htm" reference = "yes" title = "Simplifying the Geometry"/>
+     <ITEM href = "fmsugut1302.htm" reference = "yes" title = "Removing the Geometrical Simplification"/>
+     <ITEM href = "fmsugut1303.htm" reference = "yes" title = "Meshing the Part"/>
+     <ITEM href = "fmsugut1304.htm" reference = "yes" title = "Removing the Mesh"/>
+    </ITEM>
+    <ITEM href = "fmsugut1400.htm" reference = "yes" title = "Advanced Surface Mesher: Edition Tools">
+     <ITEM href = "fmsugut1401.htm" reference = "yes" title = "Cleaning Holes"/>
+     <ITEM href = "fmsugut1402.htm" reference = "yes" title = "Adding/Removing Constraints (Modifications)"/>
+     <ITEM href = "fmsugut1403.htm" reference = "yes" title = "Imposing Nodes (Modifications)"/>
+     <ITEM href = "fmsugut1404.htm" reference = "yes" title = "Re-meshing Domains"/>
+     <ITEM href = "fmsugut1405.htm" reference = "yes" title = "Removing the Mesh by Domain"/>
+     <ITEM href = "fmsugut1406.htm" reference = "yes" title = "Locking Domains"/>
+     <ITEM href = "fmsugut1407.htm" reference = "yes" title = "Editing Mesh"/>
+     <ITEM href = "fmsugut1408.htm" reference = "yes" title = "Splitting Quadrangles"/>
+    </ITEM>
+    <ITEM href = "fmsugut1600.htm" reference = "yes" title = "Leaving the Advanced Surface Mesher Workshop"/>
+   </ITEM>
+   <ITEM href = "fmsugut3000.htm" reference = "yes" title = "Rule Based Surface Mesher">
+    <ITEM href = "fmsugut3002.htm" reference = "yes" title = "Creating or Modifying Rules"/>
+    <ITEM href = "fmsugut3001.htm" reference = "yes" title = "Creating a Rule Based Surface Mesh Part"/>
+    <ITEM href = "fmsugut3003.htm" reference = "yes" title = "Using the Rule Based Surface Mesher Editor">
+     <ITEM href = "fmsugut3008.htm" reference = "yes" title = "Editing the Mesh of a Rule Based Surface Mesh Part">
+      <ITEM href = "fmsugut3009.htm" reference = "yes" title = "Editing the Topology"/>
+      <ITEM href = "fmsugut3007.htm" reference = "yes" title = "Editing the Mesh"/>
+      <ITEM href = "fmsugut3004.htm" reference = "yes" title = "Imposing Nodes"/>
+      <ITEM href = "fmsugut3005.htm" reference = "yes" title = "Remeshing Domains"/>
+     </ITEM>
+     <ITEM href = "fmsugut3006.htm" reference = "yes" title = "Visualizing a Rule Based Surface Mesh Part"/>
+    </ITEM>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "fmsugut0300.htm" reference = "yes" title = "Solid Meshing">
+   <ITEM href = "../cfyuganalysis_C2/cfyuganalysis3dmeshpart.htm" reference = "yes" title = "Creating Octree 3D Mesh Parts"/>
+   <ITEM href = "fmsugut0302.htm" reference = "yes" title = "Tetrahedron Filler"/>
+   <ITEM href = "fmsugut0303.htm" reference = "yes" title = "Sweep 3D"/>
+  </ITEM>
+  <ITEM href = "fmsugut0400.htm" reference = "yes" title = "Import / Export Mesh">
+   <ITEM href = "fmsugut0401.htm" reference = "yes" title = "Importing the Mesh"/>
+   <ITEM href = "fmsugut0402.htm" reference = "yes" title = "Exporting the Mesh"/>
+  </ITEM>
+  <ITEM href = "fmsugut0500.htm" reference = "yes" title = "Meshing Connections">
+   <ITEM href = "fmsugut0501.htm" reference = "yes" title = "Meshing Spot Welding Connections"/>
+   <ITEM href = "fmsugut0504.htm" reference = "yes" title = "Compatible Spot Mesh"/>
+   <ITEM href = "fmsugut0502.htm" reference = "yes" title = "Meshing Seam Welding Connections"/>
+   <ITEM href = "fmsugut0503.htm" reference = "yes" title = "Compatible Seam Mesh"/>
+   <ITEM href = "fmsugut0505.htm" reference = "yes" title = "Meshing Surface Welding Connections"/>
+   <ITEM href = "fmsugut0506.htm" reference = "yes" title = "Creating Nodes to Nodes Connection Mesh"/>
+   <ITEM href = "fmsugut0507.htm" reference = "yes" title = "Creating Node Interface Mesh"/>
+  </ITEM>
+  <ITEM href = "fmsugut0600.htm" reference = "yes" title = "Quality Analysis">
+   <ITEM href = "fmsugut0601.htm" reference = "yes" title = "Displaying Free Edges"/>
+   <ITEM href = "fmsugut0602.htm" reference = "yes" title = "Checking Intersections / Interferences"/>
+   <ITEM href = "fmsugut0610.htm" reference = "yes" title = "Identifying Duplicate Elements"/>
+   <ITEM href = "fmsugut0612.htm" reference = "yes" title = "Identifying Duplicate Nodes"/>
+   <ITEM href = "fmsugut0604.htm" reference = "yes" title = "Analyzing Mesh Quality"/>
+   <ITEM href = "fmsugut0611.htm" reference = "yes" title = "Connection Summary"/>
+   <ITEM href = "fmsugut0607.htm" reference = "yes" title = "Returning Mesh Part Statistics"/>
+   <ITEM href = "fmsugut0613.htm" reference = "yes" title = "Browsing Unmeshed Domains"/>
+   <ITEM href = "fmsugut0616.htm" reference = "yes" title = "Using the Clipping Box"/>
+   <ITEM href = "fmsugut0603.htm" reference = "yes" title = "Changing the Mesh Visualization Mode"/>
+   <ITEM href = "fmsugut0614.htm" reference = "yes" title = "Visualizing Meshes and Groups"/>
+   <ITEM href = "fmsugut0605.htm" reference = "yes" title = "Cutting Plane"/>
+   <ITEM href = "fmsugut0606.htm" reference = "yes" title = "Displaying Elements Orientation"/>
+   <ITEM href = "fmsugut0609.htm" reference = "yes" title = "Shrinking Elements"/>
+   <ITEM href = "fmsugut0608.htm" reference = "yes" title = "Coloring Mesh Parts"/>
+  </ITEM>
+  <ITEM href = "fmsugut0700.htm" reference = "yes" title = "Transforming Meshes">
+   <ITEM href = "fmsugut0701.htm" reference = "yes" title = "Creating Mesh Parts by Translation"/>
+   <ITEM href = "fmsugut0702.htm" reference = "yes" title = "Creating Mesh Parts by Rotation"/>
+   <ITEM href = "fmsugut0703.htm" reference = "yes" title = "Creating Mesh Parts by Symmetry"/>
+   <ITEM href = "fmsugut0704.htm" reference = "yes" title = "Extruding Mesh Parts by Translation"/>
+   <ITEM href = "fmsugut0705.htm" reference = "yes" title = "Extruding Mesh Parts by  Rotation"/>
+   <ITEM href = "fmsugut0706.htm" reference = "yes" title = "Extruding Mesh Parts by Symmetry"/>
+   <ITEM href = "fmsugut0707.htm" reference = "yes" title = "Extruding Mesh Parts along a Spine"/>
+   <ITEM href = "fmsugut0708.htm" reference = "yes" title = "Coating 1D Mesh"/>
+   <ITEM href = "fmsugut0709.htm" reference = "yes" title = "Coating 2D Mesh"/>
+  </ITEM>
+  <ITEM href = "fmsugut0800.htm" reference = "yes" title = "Mesh Operators">
+   <ITEM href = "fmsugut0801.htm" reference = "yes" title = "Offsetting the Mesh"/>
+   <ITEM href = "fmsugut0802.htm" reference = "yes" title = "Splitting Quads"/>
+   <ITEM href = "fmsugut0803.htm" reference = "yes" title = "Moving Mesh Nodes"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "fmsugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "fmsugwd0102.htm" reference = "yes" title = "Meshing Methods Toolbar">
+   <ITEM href = "fmsugwd0112.htm" reference = "yes" title = "Surface Mesher Workshop Toolbars"/>
+   <ITEM href = "fmsugwd0113.htm" reference = "yes" title = "Advanced Surface Mesher Workshop Toolbars"/>
+  </ITEM>
+  <ITEM href = "fmsugwd0120.htm" reference = "yes" title = "Rule Based Surface Method Toolbar"/>
+  <ITEM href = "fmsugwd0107.htm" reference = "yes" title = "Import/Export Toolbar"/>
+  <ITEM href = "fmsugwd0109.htm" reference = "yes" title = "Welding Meshing Methods Toolbar"/>
+  <ITEM href = "fmsugwd0103.htm" reference = "yes" title = "Mesh Analysis Tools Toolbar"/>
+  <ITEM href = "fmsugwd0117.htm" reference = "yes" title = "Mesh Visualization Tools Toolbar"/>
+  <ITEM href = "fmsugwd0108.htm" reference = "yes" title = "Mesh Surface Tools Toolbar"/>
+  <ITEM href = "fmsugwd0106.htm" reference = "yes" title = "Mesh Transformations Toolbar"/>
+  <ITEM href = "fmsugwd0104.htm" reference = "yes" title = "Mesh Operators Toolbar"/>
+  <ITEM href = "fmsugwd0105.htm" reference = "yes" title = "Measure Toolbar"/>
+  <ITEM href = "../basst_C2/basstanalysis.htm" reference = "yes" title = "Analysis Symbol">
+   <ITEM href = "../basst_C2/basstnodelement.htm" reference = "yes" title = "Nodes and Elements"/>
+   <ITEM href = "../basst_C2/basstproperty.htm" reference = "yes" title = "Properties"/>
+   <ITEM href = "../basst_C2/basstmodulation.htm" reference = "yes" title = "Modulation"/>
+   <ITEM href = "../basst_C2/basstmaterial.htm" reference = "yes" title = "Materials"/>
+   <ITEM href = "../basst_C2/basstgroup.htm" reference = "yes" title = "Groups"/>
+   <ITEM href = "../basst_C2/basstanalysiscase.htm" reference = "yes" title = "Analysis Cases"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "fmsugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuest_C2/bascuest0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuest_C2/bascuest0101.htm" reference = "yes" title = "Graphics"/>
+  <ITEM href = "../bascuest_C2/bascuest0102.htm" reference = "yes" title = "Quality"/>
+ </ITEM>
+ <ITEM href = "fmsugrf0000.htm" reference = "yes" title = "Reference">
+  <ITEM href = "fmsugrf0600.htm" reference = "yes" title = "Updating Meshes"/>
+  <ITEM href = "fmsugrf0800.htm" reference = "yes" title = "Activating/Deactivating Mesh Parts"/>
+  <ITEM href = "fmsugrf0900.htm" reference = "yes" title = "Hiding/Showing Meshes"/>
+  <ITEM href = "fmsugrf0700.htm" reference = "yes" title = "Removing Meshes"/>
+  <ITEM href = "fmsugrf0300.htm" reference = "yes" title = "Creating Groups under a Mesh Part"/>
+  <ITEM href = "../cfyuganalysis_C2/cfyuganalysismpfilter.htm" reference = "yes" title = "Filtering Mesh Parts"/>
+  <ITEM href = "../cfyuganalysis_C2/cfyuganalysisgeomfilter.htm" reference = "yes" title = "Filtering Geometries"/>
+  <ITEM href = "fmsugrf0200.htm" reference = "yes" title = "Accessing Knowledge Formulas and Parameters"/>
+  <ITEM href = "fmsugrf0500.htm" reference = "yes" title = "Licensing"/>
+  <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities">
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween03.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomize.htm" reference = "yes" title = "Customizing Measure Between"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween02.htm" reference = "yes" title = "Measuring Angles"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecursors.htm" reference = "yes" title = "Measure Cursors"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasuredialogbox.htm" reference = "yes" title = "More about the Measure Between Dialog Box"/>
+  </ITEM>
+  <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitem.htm" reference = "yes" title = "Measuring Properties">
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureproperties.htm" reference = "yes" title = "Measuring Properties"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomizeitem.htm" reference = "yes" title = "Customizing Measure Item"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitmedialogbox.htm" reference = "yes" title = "More about the Measure Item Dialog Box"/>
+  </ITEM>
+  <ITEM href = "../cfyugmeasure_C2/cfyugmeasureedit.htm" reference = "yes" title = "Editing Measures"/>
+ </ITEM>
+ <ITEM href = "fmsuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "fmsugix.htm" reference = "yes" title = "Index"/>
+</Root>

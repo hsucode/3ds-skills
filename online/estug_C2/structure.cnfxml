@@ -1,0 +1,328 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "estugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "estugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "estugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "estuggs00.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "estuggs01.htm" reference = "yes" title = "Entering the Generative Structural Analysis Workbench"/>
+  <ITEM href = "estuggs03.htm" reference = "yes" title = "Creating a Surface Slider Restraint"/>
+  <ITEM href = "estuggs04.htm" reference = "yes" title = "Creating a Distributed Force Load"/>
+  <ITEM href = "estuggs05.htm" reference = "yes" title = "Computing a Static Case Solution"/>
+  <ITEM href = "estuggs06.htm" reference = "yes" title = "Viewing Displacements Results"/>
+  <ITEM href = "estuggs07.htm" reference = "yes" title = "Inserting a Frequency Analysis Case"/>
+  <ITEM href = "estuggs08.htm" reference = "yes" title = "Creating an Iso-static Restraint"/>
+  <ITEM href = "estuggs09.htm" reference = "yes" title = "Creating a Non-structural Mass"/>
+  <ITEM href = "estuggs10.htm" reference = "yes" title = "Computing a Frequency Case Solution"/>
+  <ITEM href = "estuggs11.htm" reference = "yes" title = "Viewing Frequency Results"/>
+ </ITEM>
+ <ITEM href = "estugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "estugbt0006.htm" reference = "yes" title = "Before You Begin"/>
+  <ITEM href = "estugbt0001.htm" reference = "yes" title = "Analysis Cases">
+   <ITEM href = "estugbt0002.htm" reference = "yes" title = "Creating a Finite Element Model"/>
+   <ITEM href = "estugbt0003.htm" reference = "yes" title = "Inserting a Static Case"/>
+   <ITEM href = "estugbt0009.htm" reference = "yes" title = "Inserting a Static Constrained Case"/>
+   <ITEM href = "estugbt0004.htm" reference = "yes" title = "Inserting a Frequency Case"/>
+   <ITEM href = "estugbt0005.htm" reference = "yes" title = "Inserting a Buckling Case"/>
+   <ITEM href = "estugbt0007.htm" reference = "yes" title = "Inserting a Combined Case"/>
+   <ITEM href = "estugbt0013.htm" reference = "yes" title = "Inserting a Preprocessing Case"/>
+   <ITEM href = "estugbt0012.htm" reference = "yes" title = "Inserting a Solution Case"/>
+   <ITEM href = "estugbt0011.htm" reference = "yes" title = "Inserting an Envelop Case"/>
+   <ITEM href = "estugbt0008.htm" reference = "yes" title = "Inserting a Harmonic Dynamic Response Case"/>
+   <ITEM href = "estugbt0010.htm" reference = "yes" title = "Inserting a Transient Dynamic Response Case"/>
+  </ITEM>
+  <ITEM href = "estugbt1400.htm" reference = "yes" title = "Modulations">
+   <ITEM href = "estugbt1401.htm" reference = "yes" title = "Creating White Noise Modulation"/>
+   <ITEM href = "estugbt1402.htm" reference = "yes" title = "Importing Frequency Modulation"/>
+   <ITEM href = "estugbt1403.htm" reference = "yes" title = "Importing Time Modulation"/>
+  </ITEM>
+  <ITEM href = "estugbt1300.htm" reference = "yes" title = "Dynamic Response Sets">
+   <ITEM href = "estugbt1303.htm" reference = "yes" title = "Defining a Load Excitation Set"/>
+   <ITEM href = "estugbt1305.htm" reference = "yes" title = "Defining a Restraint Excitation Set"/>
+   <ITEM href = "estugbt1304.htm" reference = "yes" title = "Defining a Damping Set"/>
+  </ITEM>
+  <ITEM href = "estugbt1100.htm" reference = "yes" title = "Model Manager">
+   <ITEM href = "../cfyuganalysis_C2/cfyuganalysis3dmeshpart.htm" reference = "yes" title = "Creating Octree 3D Mesh Parts"/>
+   <ITEM href = "../cfyuganalysis_C2/cfyuganalysis2dmeshpart.htm" reference = "yes" title = "Creating Octree 2D Mesh Parts"/>
+   <ITEM href = "../cfyuganalysis_C2/cfyuganalysis1dmeshpart.htm" reference = "yes" title = "Creating 1D Mesh Parts"/>
+   <ITEM href = "estugbt0801.htm" reference = "yes" title = "Creating Local Mesh Sizes"/>
+   <ITEM href = "estugbt0802.htm" reference = "yes" title = "Creating Local Mesh Sags"/>
+   <ITEM href = "estugbt0806.htm" reference = "yes" title = "Creating 3D Properties"/>
+   <ITEM href = "estugbt0807.htm" reference = "yes" title = "Creating 2D Properties"/>
+   <ITEM href = "estugbt1107.htm" reference = "yes" title = "Importing Composite Properties"/>
+   <ITEM href = "estugbt0808.htm" reference = "yes" title = "Creating 1D Properties"/>
+   <ITEM href = "estugbt1105.htm" reference = "yes" title = "Creating Imported Beam Properties"/>
+   <ITEM href = "estugbt1114.htm" reference = "yes" title = "XML Mapping Properties">
+    <ITEM href = "estugrf0005.htm" reference = "yes" title = "Exporting XML Mapping File"/>
+    <ITEM href = "estugbt1112.htm" reference = "yes" title = "Creating Mapping Properties"/>
+    <ITEM href = "estugrf0003.htm" reference = "yes" title = "Mapping File Syntax"/>
+   </ITEM>
+   <ITEM href = "estugbt1110.htm" reference = "yes" title = "Changing Physical Types"/>
+   <ITEM href = "estugbt1109.htm" reference = "yes" title = "Creating User Materials"/>
+   <ITEM href = "estugbt1111.htm" reference = "yes" title = "Applying a Material to Analysis Connections"/>
+   <ITEM href = "estugbt1108.htm" reference = "yes" title = "Modifying Material Physical Properties"/>
+   <ITEM href = "estugbt1106.htm" reference = "yes" title = "Editing User Isotropic Materials"/>
+   <ITEM href = "estugbt1101.htm" reference = "yes" title = "Checking the Model"/>
+  </ITEM>
+  <ITEM href = "estugbt0800.htm" reference = "yes" title = "Adaptivity">
+   <ITEM href = "estugbt0803.htm" reference = "yes" title = "Creating Global Adaptivity Specifications"/>
+   <ITEM href = "estugbt0809.htm" reference = "yes" title = "Creating Local Adaptivity Specifications"/>
+   <ITEM href = "estugbt0804.htm" reference = "yes" title = "Computing with Adaptivity"/>
+  </ITEM>
+  <ITEM href = "estugbt1200.htm" reference = "yes" title = "Groups">
+   <ITEM href = "estugbt1201.htm" reference = "yes" title = "Grouping Points"/>
+   <ITEM href = "estugbt1202.htm" reference = "yes" title = "Grouping Lines"/>
+   <ITEM href = "estugbt1203.htm" reference = "yes" title = "Grouping Surfaces"/>
+   <ITEM href = "estugbt1204.htm" reference = "yes" title = "Grouping Bodies"/>
+   <ITEM href = "estugbt1205.htm" reference = "yes" title = "Grouping Using a Box"/>
+   <ITEM href = "estugbt1206.htm" reference = "yes" title = "Grouping Using a Sphere"/>
+   <ITEM href = "estugbt1209.htm" reference = "yes" title = "Grouping Points by Neighborhood"/>
+   <ITEM href = "estugbt1210.htm" reference = "yes" title = "Grouping Lines by Neighborhood"/>
+   <ITEM href = "estugbt1211.htm" reference = "yes" title = "Grouping Surfaces by Neighborhood"/>
+   <ITEM href = "estugbt1212.htm" reference = "yes" title = "Grouping Lines by Boundary"/>
+   <ITEM href = "estugbt1213.htm" reference = "yes" title = "Grouping Surfaces by Boundary"/>
+   <ITEM href = "estugrf0007.htm" reference = "yes" title = "Creating Groups under Mesh Parts"/>
+   <ITEM href = "estugbt1208.htm" reference = "yes" title = "Updating Groups"/>
+   <ITEM href = "estugbt1207.htm" reference = "yes" title = "Analyzing Groups"/>
+  </ITEM>
+  <ITEM href = "estugbt1500.htm" reference = "yes" title = "Analysis Connections">
+   <ITEM href = "estugbt1501.htm" reference = "yes" title = "Creating General Analysis Connections"/>
+   <ITEM href = "estugbt1502.htm" reference = "yes" title = "Creating Point Analysis Connections"/>
+   <ITEM href = "estugbt1503.htm" reference = "yes" title = "Creating Point Analysis Connections Within one Part"/>
+   <ITEM href = "estugbt1504.htm" reference = "yes" title = "Creating Line Analysis Connections"/>
+   <ITEM href = "estugbt1505.htm" reference = "yes" title = "Creating Line Analysis Connections Within one Part"/>
+   <ITEM href = "estugbt1506.htm" reference = "yes" title = "Creating Surface Analysis Connections"/>
+   <ITEM href = "estugbt1507.htm" reference = "yes" title = "Creating Surface Analysis Connections Within one Part"/>
+   <ITEM href = "estugbt1508.htm" reference = "yes" title = "Creating Points to Points Analysis Connections"/>
+   <ITEM href = "estugbt1509.htm" reference = "yes" title = "Creating Point Analysis Interface"/>
+   <ITEM href = "estugbt1511.htm" reference = "yes" title = "Inserting Sets of Analysis Connections"/>
+   <ITEM href = "estugbt1510.htm" reference = "yes" title = "Updating Analysis Connections"/>
+  </ITEM>
+  <ITEM href = "estugbt0600.htm" reference = "yes" title = "Connection Properties">
+   <ITEM href = "estugbt0614.htm" reference = "yes" title = "About Connection Properties"/>
+   <ITEM href = "estugbt0602.htm" reference = "yes" title = "Creating Slider Connection Properties"/>
+   <ITEM href = "estugbt0603.htm" reference = "yes" title = "Creating Contact Connection Properties"/>
+   <ITEM href = "estugbt0601.htm" reference = "yes" title = "Creating Fastened Connection Properties"/>
+   <ITEM href = "estugbt0610.htm" reference = "yes" title = "Creating Fastened Spring Connection Properties"/>
+   <ITEM href = "estugbt0606.htm" reference = "yes" title = "Creating Pressure Fitting Connection Properties"/>
+   <ITEM href = "estugbt0607.htm" reference = "yes" title = "Creating Bolt Tightening Connection Properties"/>
+   <ITEM href = "estugbt0604.htm" reference = "yes" title = "Creating Rigid Connection Properties"/>
+   <ITEM href = "estugbt0605.htm" reference = "yes" title = "Creating Smooth Connection Properties"/>
+   <ITEM href = "estugbt0611.htm" reference = "yes" title = "Creating Virtual Bolt Tightening Connection Properties"/>
+   <ITEM href = "estugbt0612.htm" reference = "yes" title = "Creating Virtual Spring Bolt Tightening Connection Properties"/>
+   <ITEM href = "estugbt0613.htm" reference = "yes" title = "Creating User-defined Connection Properties"/>
+   <ITEM href = "estugbt0608.htm" reference = "yes" title = "Creating Spot Welding Connection Properties"/>
+   <ITEM href = "estugbt0609.htm" reference = "yes" title = "Creating Seam Welding Connection Properties"/>
+   <ITEM href = "estugbt0615.htm" reference = "yes" title = "Creating Surface Welding Connection Properties"/>
+   <ITEM href = "estugbt0616.htm" reference = "yes" title = "Creating Nodes to Nodes Connection Properties"/>
+   <ITEM href = "estugbt0617.htm" reference = "yes" title = "Creating Node Interface Properties"/>
+  </ITEM>
+  <ITEM href = "estugbt1600.htm" reference = "yes" title = "Analysis Assembly">
+   <ITEM href = "estugbt1602.htm" reference = "yes" title = "About Analysis Assembly"/>
+   <ITEM href = "estugbt1603.htm" reference = "yes" title = "Analysis Assembly Methodology"/>
+   <ITEM href = "estugbt1601.htm" reference = "yes" title = "Analysis Assembly 2D Viewer"/>
+  </ITEM>
+  <ITEM href = "estugbt0700.htm" reference = "yes" title = "Virtual Parts">
+   <ITEM href = "estugbt0701.htm" reference = "yes" title = "Creating Rigid Virtual Parts"/>
+   <ITEM href = "estugbt0702.htm" reference = "yes" title = "Creating Smooth Virtual Parts"/>
+   <ITEM href = "estugbt0703.htm" reference = "yes" title = "Creating Contact Virtual Parts"/>
+   <ITEM href = "estugbt0704.htm" reference = "yes" title = "Creating Rigid Spring Virtual Parts"/>
+   <ITEM href = "estugbt0705.htm" reference = "yes" title = "Creating Smooth Spring Virtual Parts"/>
+   <ITEM href = "estugbt1001.htm" reference = "yes" title = "Creating Periodicity Conditions"/>
+  </ITEM>
+  <ITEM href = "estugbt0100.htm" reference = "yes" title = "Mass Equipment">
+   <ITEM href = "estugbt0101.htm" reference = "yes" title = "Creating Distributed Masses"/>
+   <ITEM href = "estugbt0102.htm" reference = "yes" title = "Creating Line Mass Densities"/>
+   <ITEM href = "estugbt0103.htm" reference = "yes" title = "Creating Surface Mass Densities"/>
+   <ITEM href = "estugbt0104.htm" reference = "yes" title = "Distributing Masses and Inertias"/>
+   <ITEM href = "estugbt0105.htm" reference = "yes" title = "Creating Combined Masses"/>
+   <ITEM href = "estugbt0106.htm" reference = "yes" title = "Creating Assembled Masses"/>
+  </ITEM>
+  <ITEM href = "estugbt0200.htm" reference = "yes" title = "Restraints">
+   <ITEM href = "estugbt0201.htm" reference = "yes" title = "Creating Clamps"/>
+   <ITEM href = "estugbt0202.htm" reference = "yes" title = "Creating Surface Sliders"/>
+   <ITEM href = "estugbt0203.htm" reference = "yes" title = "Creating Ball Joins"/>
+   <ITEM href = "estugbt0204.htm" reference = "yes" title = "Creating Sliders"/>
+   <ITEM href = "estugbt0205.htm" reference = "yes" title = "Creating Pivots"/>
+   <ITEM href = "estugbt0206.htm" reference = "yes" title = "Creating Sliding Pivots"/>
+   <ITEM href = "estugbt0208.htm" reference = "yes" title = "Creating User-defined Restraints"/>
+   <ITEM href = "estugbt0207.htm" reference = "yes" title = "Creating Iso-static Restraints"/>
+  </ITEM>
+  <ITEM href = "estugbt0300.htm" reference = "yes" title = "Loads">
+   <ITEM href = "estugbt0301.htm" reference = "yes" title = "Creating Pressures"/>
+   <ITEM href = "estugbt0302.htm" reference = "yes" title = "Creating Distributed Forces"/>
+   <ITEM href = "estugbt0303.htm" reference = "yes" title = "Creating Moments"/>
+   <ITEM href = "estugbt0311.htm" reference = "yes" title = "Creating a Bearing Load"/>
+   <ITEM href = "estugbt0312.htm" reference = "yes" title = "Importing Forces"/>
+   <ITEM href = "estugbt0313.htm" reference = "yes" title = "Importing Moments"/>
+   <ITEM href = "estugbt0304.htm" reference = "yes" title = "Creating Line Force Densities"/>
+   <ITEM href = "estugbt0305.htm" reference = "yes" title = "Creating Surface Force Densities"/>
+   <ITEM href = "estugbt0306.htm" reference = "yes" title = "Creating Volume Force Densities"/>
+   <ITEM href = "estugbt0314.htm" reference = "yes" title = "Creating Force Density"/>
+   <ITEM href = "estugbt0307.htm" reference = "yes" title = "Creating Accelerations"/>
+   <ITEM href = "estugbt0308.htm" reference = "yes" title = "Creating Rotation Forces"/>
+   <ITEM href = "estugbt0309.htm" reference = "yes" title = "Creating Enforced Displacements"/>
+   <ITEM href = "estugbt0310.htm" reference = "yes" title = "Creating Temperature Field"/>
+   <ITEM href = "estugbt0315.htm" reference = "yes" title = "Importing Temperature Field from Thermal Solution"/>
+   <ITEM href = "estugbt0316.htm" reference = "yes" title = "Creating Combined Loads"/>
+   <ITEM href = "estugbt0317.htm" reference = "yes" title = "Creating Assembled Loads"/>
+  </ITEM>
+  <ITEM href = "estugbt1700.htm" reference = "yes" title = "Envelop Case Sets">
+   <ITEM href = "estugbt1701.htm" reference = "yes" title = "Defining an Envelop Set"/>
+   <ITEM href = "estugbt1702.htm" reference = "yes" title = "Adding Envelop Types"/>
+   <ITEM href = "estugbt1703.htm" reference = "yes" title = "Editing an Envelop Type"/>
+  </ITEM>
+  <ITEM href = "estugbt0900.htm" reference = "yes" title = "Sensors">
+   <ITEM href = "estugbt0901.htm" reference = "yes" title = "Creating Global Sensors"/>
+   <ITEM href = "estugbt0902.htm" reference = "yes" title = "Creating Local Sensors"/>
+   <ITEM href = "estugbt0903.htm" reference = "yes" title = "Creating Reaction Sensors"/>
+   <ITEM href = "estugbt0907.htm" reference = "yes" title = "Creating Applied Load Sensors"/>
+   <ITEM href = "estugbt0908.htm" reference = "yes" title = "Creating Multi Load Sensors"/>
+   <ITEM href = "estugbt0909.htm" reference = "yes" title = "Creating Internal Load Sensors"/>
+   <ITEM href = "estugbt0906.htm" reference = "yes" title = "Creating Inertia Sensors"/>
+   <ITEM href = "estugbt0905.htm" reference = "yes" title = "Updating Sensors"/>
+   <ITEM href = "estugbt0904.htm" reference = "yes" title = "Displaying Values of Sensors"/>
+  </ITEM>
+  <ITEM href = "estugbt0400.htm" reference = "yes" title = "Results Computation">
+   <ITEM href = "estugbt0401.htm" reference = "yes" title = "Specifying External Storage"/>
+   <ITEM href = "estugbt0407.htm" reference = "yes" title = "Clearing External Storage"/>
+   <ITEM href = "estugbt0406.htm" reference = "yes" title = "Specifying Temporary External Storage"/>
+   <ITEM href = "estugbt0413.htm" reference = "yes" title = "Computed Data"/>
+   <ITEM href = "estugbt0402.htm" reference = "yes" title = "Computing Objects Sets"/>
+   <ITEM href = "estugbt0403.htm" reference = "yes" title = "Computing Static Solutions"/>
+   <ITEM href = "estugbt0409.htm" reference = "yes" title = "Computing Static Constrained Solutions"/>
+   <ITEM href = "estugbt0404.htm" reference = "yes" title = "Computing Frequency Solutions"/>
+   <ITEM href = "estugbt0405.htm" reference = "yes" title = "Computing Buckling Solutions"/>
+   <ITEM href = "estugbt0414.htm" reference = "yes" title = "Computing Combined Solutions"/>
+   <ITEM href = "estugbt0412.htm" reference = "yes" title = "Computing Envelop Solutions"/>
+   <ITEM href = "estugbt0408.htm" reference = "yes" title = "Computing Harmonic Dynamic Response Solutions"/>
+   <ITEM href = "estugbt0411.htm" reference = "yes" title = "Computing Transient Response Solutions"/>
+   <ITEM href = "estugbt0410.htm" reference = "yes" title = "Computing Using the AnalysisUpdateBatch"/>
+   <ITEM href = "estugbt0415.htm" reference = "yes" title = "Computing Using the AnalysisUpdatePLMBatch"/>
+  </ITEM>
+  <ITEM href = "estugbt0500.htm" reference = "yes" title = "Results Visualization">
+   <ITEM href = "estugbt0528.htm" reference = "yes" title = "Visualizing Mesh"/>
+   <ITEM href = "estugbt0527.htm" reference = "yes" title = "Visualizing Preprocessing Specifications on Mesh"/>
+   <ITEM href = "estugbt0501.htm" reference = "yes" title = "Visualizing Deformations"/>
+   <ITEM href = "estugbt0502.htm" reference = "yes" title = "Visualizing Von Mises Stresses"/>
+   <ITEM href = "estugbt0503.htm" reference = "yes" title = "Visualizing Displacements"/>
+   <ITEM href = "estugbt0504.htm" reference = "yes" title = "Visualizing Principal Stresses"/>
+   <ITEM href = "estugbt0505.htm" reference = "yes" title = "Visualizing Precisions"/>
+   <ITEM href = "estugbt0506.htm" reference = "yes" title = "Generating Reports"/>
+   <ITEM href = "estugbt0512.htm" reference = "yes" title = "Generating Advanced Reports"/>
+   <ITEM href = "estugbt0805.htm" reference = "yes" title = "Reading a Historic of Computation"/>
+   <ITEM href = "estugbt0526.htm" reference = "yes" title = "Elfini Solver Log"/>
+   <ITEM href = "estugbt0507.htm" reference = "yes" title = "Animating Images"/>
+   <ITEM href = "estugbt0508.htm" reference = "yes" title = "Cut Plane Analysis"/>
+   <ITEM href = "estugbt0509.htm" reference = "yes" title = "Amplification Magnitude"/>
+   <ITEM href = "estugbt0510.htm" reference = "yes" title = "Creating Extrema"/>
+   <ITEM href = "estugbt0511.htm" reference = "yes" title = "Editing the Color Map"/>
+   <ITEM href = "estugbt0515.htm" reference = "yes" title = "Information"/>
+   <ITEM href = "estugbt0514.htm" reference = "yes" title = "Images Layout"/>
+   <ITEM href = "estugbt0525.htm" reference = "yes" title = "Simplifying Representation"/>
+   <ITEM href = "estugbt0513.htm" reference = "yes" title = "Generating Images"/>
+   <ITEM href = "estugbt0516.htm" reference = "yes" title = "Editing Images"/>
+   <ITEM href = "estugbt0524.htm" reference = "yes" title = "Saving an Image As New Template"/>
+   <ITEM href = "estugbt0519.htm" reference = "yes" title = "Generating 2D Display Visualization">
+    <ITEM href = "estugbt0521.htm" reference = "yes" title = "Generating a 2D Display for Modulation"/>
+    <ITEM href = "estugbt0518.htm" reference = "yes" title = "Generating 2D Display for Dynamic Response Solution"/>
+    <ITEM href = "estugbt0523.htm" reference = "yes" title = "Generating a 2D Display for Sensor"/>
+    <ITEM href = "estugbt0520.htm" reference = "yes" title = "Editing 2D Display Parameters"/>
+   </ITEM>
+   <ITEM href = "estugbt0530.htm" reference = "yes" title = "Exporting Data">
+    <ITEM href = "estugbt0517.htm" reference = "yes" title = "Exporting Data from Images"/>
+    <ITEM href = "estugbt0529.htm" reference = "yes" title = "Exporting Data from Extrema"/>
+   </ITEM>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "estugxm0000.htm" reference = "yes" title = "Analysis Application Interoperability">
+  <ITEM href = "../xomuganaly_C2/xomuganalyxm0100.htm" reference = "yes" title = "Working with Analysis Data Using VPM Navigator">
+   <ITEM href = "../xomuganaly_C2/xomuganalyxm0101.htm" reference = "yes" title = "Storing Analysis Data in ENOVIA"/>
+   <ITEM href = "../xomuganaly_C2/xomuganalyxm0102.htm" reference = "yes" title = "Data Mapping"/>
+   <ITEM href = "../xomuganaly_C2/xomuganalyxm0103.htm" reference = "yes" title = "Analysis Impact Graph"/>
+   <ITEM href = "../xomuganaly_C2/xomuganalyxm0104.htm" reference = "yes" title = "Synchronizing Analysis Documents with Versioned Parts or Products"/>
+  </ITEM>
+  <ITEM href = "../xomuganaly_C2/xomuganalyxm0200.htm" reference = "yes" title = "ENOVIAVPM / CATIA V5 Analysis Integration"/>
+ </ITEM>
+ <ITEM href = "estugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "estugwd0100.htm" reference = "yes" title = "Generative Structural Analysis Menu Bar"/>
+  <ITEM href = "estugwd0202.htm" reference = "yes" title = "Model Manager Toolbar"/>
+  <ITEM href = "estugwd0215.htm" reference = "yes" title = "Adaptivity Toolbar"/>
+  <ITEM href = "estugwd0213.htm" reference = "yes" title = "Modulation Toolbar"/>
+  <ITEM href = "estugwd0212.htm" reference = "yes" title = "Groups Toolbar"/>
+  <ITEM href = "estugwd0218.htm" reference = "yes" title = "Analysis Supports Toolbar"/>
+  <ITEM href = "estugwd0209.htm" reference = "yes" title = "Connection Properties Toolbar"/>
+  <ITEM href = "estugwd0201.htm" reference = "yes" title = "Material on Analysis Connection Toolbar"/>
+  <ITEM href = "estugwd0219.htm" reference = "yes" title = "Analysis Assembly Toolbar"/>
+  <ITEM href = "estugwd0210.htm" reference = "yes" title = "Virtual Parts Toolbar"/>
+  <ITEM href = "estugwd0203.htm" reference = "yes" title = "Masses Toolbar"/>
+  <ITEM href = "estugwd0204.htm" reference = "yes" title = "Restraints Toolbar"/>
+  <ITEM href = "estugwd0205.htm" reference = "yes" title = "Loads Toolbar"/>
+  <ITEM href = "estugwd0206.htm" reference = "yes" title = "Compute Toolbar"/>
+  <ITEM href = "estugwd0216.htm" reference = "yes" title = "Solver Tools Toolbar"/>
+  <ITEM href = "estugwd0207.htm" reference = "yes" title = "Image Toolbar"/>
+  <ITEM href = "estugwd0208.htm" reference = "yes" title = "Analysis Tools Toolbar"/>
+  <ITEM href = "estugwd0217.htm" reference = "yes" title = "Analysis Results Toolbar"/>
+  <ITEM href = "estugwd0220.htm" reference = "yes" title = "Measure Toolbar"/>
+  <ITEM href = "../basst_C2/basstanalysis.htm" reference = "yes" title = "Analysis Symbol">
+   <ITEM href = "../basst_C2/basstnodelement.htm" reference = "yes" title = "Nodes and Elements"/>
+   <ITEM href = "../basst_C2/basstproperty.htm" reference = "yes" title = "Properties"/>
+   <ITEM href = "../basst_C2/basstmodulation.htm" reference = "yes" title = "Modulation"/>
+   <ITEM href = "../basst_C2/basstmaterial.htm" reference = "yes" title = "Materials"/>
+   <ITEM href = "../basst_C2/basstgroup.htm" reference = "yes" title = "Groups"/>
+   <ITEM href = "../basst_C2/basstanalysiscase.htm" reference = "yes" title = "Analysis Cases"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "estugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuest_C2/bascuest0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuest_C2/bascuest0101.htm" reference = "yes" title = "Graphics"/>
+  <ITEM href = "../bascuest_C2/bascuest0104.htm" reference = "yes" title = "Post Processing"/>
+  <ITEM href = "../bascuest_C2/bascuest0102.htm" reference = "yes" title = "Quality"/>
+  <ITEM href = "../bascuest_C2/bascuest0103.htm" reference = "yes" title = "External Storage"/>
+  <ITEM href = "../bascuest_C2/bascuest0105.htm" reference = "yes" title = "Reporting"/>
+ </ITEM>
+ <ITEM href = "estugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "../cfyuganalysis_C2/cfyuganalysiscurrentcase.htm" reference = "yes" title = "Changing a Current Analysis Case"/>
+  <ITEM href = "../cfyuganalysis_C2/cfyuganalysisorder.htm" reference = "yes" title = "Reordering Analysis Children"/>
+  <ITEM href = "../cfyuganalysis_C2/cfyuganalysisimport.htm" reference = "yes" title = "Importing Finite Element Data from a V4 Model"/>
+  <ITEM href = "estugrf0002.htm" reference = "yes" title = "1D Property Section Types"/>
+  <ITEM href = "estugrf0004.htm" reference = "yes" title = "Available Images"/>
+  <ITEM href = "estugrf0010.htm" reference = "yes" title = "Failure Criteria"/>
+  <ITEM href = "../cfyuganalysis_C2/cfyuganalysisedition.htm" reference = "yes" title = "Image Edition"/>
+  <ITEM href = "../cfyuganalysis_C2/cfyuganalysisadvedition.htm" reference = "yes" title = "Advanced Edition for Images and Local Sensors"/>
+  <ITEM href = "estugrf0006.htm" reference = "yes" title = "Selecting Occurrences"/>
+  <ITEM href = "estugrf0008.htm" reference = "yes" title = "Axis System Type"/>
+  <ITEM href = "estugrf0001.htm" reference = "yes" title = "Selecting Mesh Parts"/>
+  <ITEM href = "estugrf0009.htm" reference = "yes" title = "Removing Geometrical Supports"/>
+  <ITEM href = "../cfyuganalysis_C2/cfyuganalysissensor.htm" reference = "yes" title = "Integration with Product Engineering Optimization"/>
+  <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities">
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween03.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomize.htm" reference = "yes" title = "Customizing Measure Between"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween02.htm" reference = "yes" title = "Measuring Angles"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecursors.htm" reference = "yes" title = "Measure Cursors"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasuredialogbox.htm" reference = "yes" title = "More about the Measure Between Dialog Box"/>
+  </ITEM>
+  <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitem.htm" reference = "yes" title = "Measuring Properties">
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureproperties.htm" reference = "yes" title = "Measuring Properties"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomizeitem.htm" reference = "yes" title = "Customizing Measure Item"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitmedialogbox.htm" reference = "yes" title = "More about the Measure Item Dialog Box"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "estugfq0000.htm" reference = "yes" title = "Frequently Asked Questions">
+  <ITEM href = "estugfq0100.htm" reference = "yes" title = "Entering the Generative Structural Analysis Workbench"/>
+  <ITEM href = "estugfq0200.htm" reference = "yes" title = "Authorized Supports"/>
+  <ITEM href = "estugfq0300.htm" reference = "yes" title = "Connections and Properties"/>
+  <ITEM href = "estugfq0400.htm" reference = "yes" title = "Data Mapping"/>
+  <ITEM href = "estugfq0900.htm" reference = "yes" title = "Dynamic Response Analysis"/>
+  <ITEM href = "estugfq0500.htm" reference = "yes" title = "Solver Computation"/>
+  <ITEM href = "estugfq1000.htm" reference = "yes" title = "Singularity Computation"/>
+  <ITEM href = "estugfq0600.htm" reference = "yes" title = "Post-processing and Visualization"/>
+  <ITEM href = "estugfq0700.htm" reference = "yes" title = "Frequent Error Messages"/>
+  <ITEM href = "estugfq0800.htm" reference = "yes" title = "Licensing"/>
+  <ITEM href = "estugfq1200.htm" reference = "yes" title = "Journaling"/>
+  <ITEM href = "estugfq1100.htm" reference = "yes" title = "Integration with Product Engineering Optimization"/>
+ </ITEM>
+ <ITEM href = "estuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "estugix.htm" reference = "yes" title = "Index"/>
+</Root>

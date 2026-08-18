@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugkwrparameters0000.htm" reference = "yes" title = "Parameters">
+  <ITEM href = "cfyugkwr3003.htm" reference = "yes" title = "About Parameters"/>
+  <ITEM href = "cfyugkwrparameters0001.htm" reference = "yes" title = "Creating a Parameter"/>
+  <ITEM href = "cfyugkwrparameters0011.htm" reference = "yes" title = "Copy/Pasting Parameters"/>
+  <ITEM href = "cfyugkwrparameters0002.htm" reference = "yes" title = "Specifying the Material Parameter"/>
+  <ITEM href = "cfyugkwrparameters0003.htm" reference = "yes" title = "Specifying a Parameter Value as a Measure"/>
+  <ITEM href = "cfyugkwrparameters0004.htm" reference = "yes" title = "Importing Parameters"/>
+  <ITEM href = "cfyugkwrparameters0005.htm" reference = "yes" title = "Creating Points\, Lines... as Parameters"/>
+  <ITEM href = "cfyugkwrparameters0006.htm" reference = "yes" title = "Applying Ranges to Parameters"/>
+  <ITEM href = "cfyugkwrparameters0007.htm" reference = "yes" title = "Activating and Deactivating a Component"/>
+  <ITEM href = "cfyugkwrparameters0008.htm" reference = "yes" title = "Creating an Associative Link Between Measures and Parameters"/>
+  <ITEM href = "cfyugkwrparameters0009.htm" reference = "yes" title = "Using Relations based on Publications at the Product Level"/>
+  <ITEM href = "cfyugkwrparameters0010.htm" reference = "yes" title = "Publishing Parameters"/>
+  <ITEM href = "cfyugkwrparameters0013.htm" reference = "yes" title = "Locking and Unlocking a Parameter"/>
+  <ITEM href = "cfyugkwrparameters0015.htm" reference = "yes" title = "Creating an External Parameter"/>
+  <ITEM href = "cfyugkwrparameters0014.htm" reference = "yes" title = "Deactivating and Re-activating External Parameters"/>
+ </ITEM>
+ <ITEM href = "cfyugkwrformula0002.htm" reference = "yes" title = "About the Equivalent Dimensions Interface"/>
+ <ITEM href = "cfyugkwrformula0003.htm" reference = "yes" title = "Controlling Relations Update"/>
+ <ITEM href = "cfyugkwrformula0001.htm" reference = "yes" title = "Using the Equivalent Dimensions Feature"/>
+ <ITEM href = "cfyugkwr3212.htm" reference = "yes" title = "Refering to External Parameters in a Formula"/>
+ <ITEM href = "cfyugkwrformula0008.htm" reference = "yes" title = "Using Geometry to Create a Formula"/>
+ <ITEM href = "cfyugkwr3211.htm" reference = "yes" title = "Specifying a Measure in a Formula"/>
+ <ITEM href = "cfyugkwrformula0004.htm" reference = "yes" title = "Creating Formulas based on Publications"/>
+ <ITEM href = "cfyugkwr3210.htm" reference = "yes" title = "Creating a Formula"/>
+ <ITEM href = "cfyugkwr3400.htm" reference = "yes" title = "About the Formula Editor"/>
+ <ITEM href = "cfyugkwr3004.htm" reference = "yes" title = "About Formulas"/>
+ <ITEM href = "cfyugkwr3005.htm" reference = "yes" title = "About Design Tables"/>
+ <ITEM href = "cfyugkwrghlpbrowserattributes.htm" reference = "yes" title = "Attributes"/>
+ <ITEM href = "cfyugkwrhlpabsoluteid.htm" reference = "yes" title = "Object Type"/>
+ <ITEM href = "cfyugkwrhlpString.htm" reference = "yes" title = "String Methods and Functions"/>
+ <ITEM href = "../cfyugelecK_C2/cfyugelecKUserFunctions.htm" reference = "yes" title = "Electrical Functions"/>
+ <ITEM href = "cfyugkwrformula0009.htm" reference = "yes" title = "Literal Type"/>
+ <ITEM href = "cfyugkwrhlpList.htm" reference = "yes" title = "List"/>
+ <ITEM href = "cfyugkwrformula0013.htm" reference = "yes" title = "Macros"/>
+ <ITEM href = "cfyugkwrhlpPartMeasures.htm" reference = "yes" title = "Part Measures"/>
+ <ITEM href = "cfyugkwrhlpAnalysisoperators.htm" reference = "yes" title = "Analysis Operators"/>
+ <ITEM href = "cfyugkwrhlpMath.htm" reference = "yes" title = "Mathematical Functions"/>
+ <ITEM href = "cfyugkwrpointer.htm" reference = "yes" title = "Pointer Objects"/>
+ <ITEM href = "cfyugkwrformula0005.htm" reference = "yes" title = "Keywords"/>
+ <ITEM href = "cfyugkwrformula0010.htm" reference = "yes" title = "Search Functions"/>
+ <ITEM href = "cfyugkwrformula0011.htm" reference = "yes" title = "Space Analysis"/>
+ <ITEM href = "cfyugkwrgenerativeknowledge.htm" reference = "yes" title = "Generative Functions"/>
+ <ITEM href = "cfyugkwrformula0012.htm" reference = "yes" title = "Messages"/>
+ <ITEM href = "cfyugkwrhlpfeaturetype.htm" reference = "yes" title = "Feature Type"/>
+ <ITEM href = "cfyugkwr3006.htm" reference = "yes" title = "About the Design Table Dialog Box"/>
+ <ITEM href = "cfyugkwrformula0006.htm" reference = "yes" title = "Design Table Methods"/>
+ <ITEM href = "cfyugkwrhlpOperators.htm" reference = "yes" title = "Operators"/>
+ <ITEM href = "cfyugkwrhlpEvaluate.htm" reference = "yes" title = "Law"/>
+ <ITEM href = "cfyugkwr3320.htm" reference = "yes" title = "Creating a Design Table from a Pre-existing File"/>
+ <ITEM href = "cfyugkwr3310.htm" reference = "yes" title = "Creating a Design Table from the Current Parameters Values"/>
+ <ITEM href = "cfyugkwr3330.htm" reference = "yes" title = "Interactively Adding a Row To a Design Table External File"/>
+ <ITEM href = "cfyugkwrdesigntable0014.htm" reference = "yes" title = "Generating a File From a Design Table"/>
+ <ITEM href = "cfyugkwr3340.htm" reference = "yes" title = "Controlling Design Tables Synchronization"/>
+ <ITEM href = "cfyugkwrdesigntable0013.htm" reference = "yes" title = "Storing a Design Table in a Power Copy"/>
+ <ITEM href = "cfyugkwrurl.htm" reference = "yes" title = "Searching for URLs"/>
+ <ITEM href = "cfyugkwrlaw0001.htm" reference = "yes" title = "Creating and Using a Knowledge Advisor Law"/>
+ <ITEM href = "cfyugkwrarm0001.htm" reference = "yes" title = "Using the Knowledgeware Index">
+  <ITEM href = "cfyugkwrarm0011.htm" reference = "yes" title = "About the Knowledgeware Index"/>
+ </ITEM>
+ <ITEM href = "cfyugkwrarm0007.htm" reference = "yes" title = "About Rade Tools"/>
+ <ITEM href = "cfyugkwrarm0008.htm" reference = "yes" title = "About the Knowledge Environment Variables and Settings"/>
+ <ITEM href = "cfyugkwrarm0005.htm" reference = "yes" title = "Creating\, Managing and Deploying Knowledge Applications Resources"/>
+ <ITEM href = "cfyugkwrarm0006.htm" reference = "yes" title = "Creating\, Managing and Deploying Knowledge Applications Resources Using RADE Tools and SCM"/>
+ <ITEM href = "cfyugkwrarm0009.htm" reference = "yes" title = "Advanced Example"/>
+ <ITEM href = "cfyugkwrarm0010.htm" reference = "yes" title = "Frequently Asked Questions"/>
+ <ITEM href = "cfyugkwrarm0002.htm" reference = "yes" title = "About Application Resources Management (ARM)"/>
+ <ITEM href = "cfyugkwrarm0003.htm" reference = "yes" title = "Creating an ARM Catalog"/>
+ <ITEM href = "cfyugkwrinspector0001.htm" reference = "yes" title = "Using the Knowledge Inspector"/>
+ <ITEM href = "cfyugkwr3401.htm" reference = "yes" title = "About Magnitudes and Units"/>
+ <ITEM href = "cfyugkwrparameters0012.htm" reference = "yes" title = "Useful Tips"/>
+ <ITEM href = "cfyugkwr3002.htm" reference = "yes" title = "CATIA Knowledgeware"/>
+</Root>

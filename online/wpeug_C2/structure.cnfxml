@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "wpeugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "wpeugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "wpeugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "wpeuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "wpeuggs03.htm" reference = "yes" title = "How Supply Chain Engineering Exchange Works"/>
+  <ITEM href = "wpeuggs05.htm" reference = "yes" title = "How ENOVIA information is impacted by Reconciliator"/>
+  <ITEM href = "wpeuggs04.htm" reference = "yes" title = "Accessing Supply Chain Engineering Exchange"/>
+  <ITEM href = "wpeuggs06.htm" reference = "yes" title = "Accessing ENOVIA V5 VPM Replication"/>
+ </ITEM>
+ <ITEM href = "wpeugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "wpeugut0002.htm" reference = "yes" title = "About Supplier Chain Engineering Exchange"/>
+  <ITEM href = "wpeugut0001.htm" reference = "yes" title = "Launching the Reconciliation Window"/>
+  <ITEM href = "wpeugut0100.htm" reference = "yes" title = "Mapping Objects to Reconcile">
+   <ITEM href = "wpeugut0101.htm" reference = "yes" title = "Mapping Objects using Query"/>
+   <ITEM href = "wpeugut0102.htm" reference = "yes" title = "Mapping Objects using the VPDM View"/>
+  </ITEM>
+  <ITEM href = "wpeugut0200.htm" reference = "yes" title = "Defining Reconciliation Parameters">
+   <ITEM href = "wpeugut0201.htm" reference = "yes" title = "Defining Reconciliation Rules"/>
+   <ITEM href = "wpeugut0202.htm" reference = "yes" title = "Selecting the Storage Mode"/>
+   <ITEM href = "wpeugut0203.htm" reference = "yes" title = "Automating the Valuation of Reconciliation Rules"/>
+   <ITEM href = "wpeugut0204.htm" reference = "yes" title = "Locating Objects"/>
+   <ITEM href = "wpeugut0407.htm" reference = "yes" title = "Reconciling Contextual Part outside Context"/>
+  </ITEM>
+  <ITEM href = "wpeugut0300.htm" reference = "yes" title = "Simulating and Applying the Reconciliation">
+   <ITEM href = "wpeugut0301.htm" reference = "yes" title = "Simulating the Reconciliation"/>
+   <ITEM href = "wpeugut0302.htm" reference = "yes" title = "Applying the Reconciliation Rules"/>
+   <ITEM href = "wpeugut0303.htm" reference = "yes" title = "Saving Documents in the VPDM"/>
+   <ITEM href = "wpeugmt0304.htm" reference = "yes" title = "Reconciliation and Drawings"/>
+  </ITEM>
+  <ITEM href = "wpeugut0400.htm" reference = "yes" title = "Reconciliation Tools">
+   <ITEM href = "wpeugut0401.htm" reference = "yes" title = "Decision Support Tools"/>
+   <ITEM href = "wpeugut0402.htm" reference = "yes" title = "Extracting ENOVIA V5 VPM Data Using VPM Navigator"/>
+   <ITEM href = "wpeugut0406.htm" reference = "yes" title = "Reconciling a Filtered Product Structure"/>
+   <ITEM href = "wpeugut0403.htm" reference = "yes" title = "Working with the Delta Mode"/>
+   <ITEM href = "wpeugut0404.htm" reference = "yes" title = "Managing Broken Links"/>
+   <ITEM href = "wpeugut0405.htm" reference = "yes" title = "Reporting and Printing"/>
+   <ITEM href = "wpeugut0205.htm" reference = "yes" title = "Supporting CGR in Reconciliation"/>
+  </ITEM>
+  <ITEM href = "wpeugut0600.htm" reference = "yes" title = "Running Batch Processes">
+   <ITEM href = "wpeugut0601.htm" reference = "yes" title = "Running the CATPDMExtractEV5Batch Batch Process"/>
+   <ITEM href = "wpeugut0602.htm" reference = "yes" title = "Running the CATPDMReconcileEV5Batch Batch Process"/>
+   <ITEM href = "wpeugut0603.htm" reference = "yes" title = "Running the CATPDMExtractEV4Batch Batch Process"/>
+   <ITEM href = "wpeugut0604.htm" reference = "yes" title = "Running the CATPDMReconcileEV4Batch Batch Process"/>
+   <ITEM href = "wpeugut0605.htm" reference = "yes" title = "Using Batch Processes with ENOVIAVPM"/>
+  </ITEM>
+  <ITEM href = "wpeugut0500.htm" reference = "yes" title = "Use Cases">
+   <ITEM href = "wpeugut0501.htm" reference = "yes" title = "Use Case 1: Reconciling a Product Structure"/>
+   <ITEM href = "wpeugut0502.htm" reference = "yes" title = "Use Case 2: Reconciling a CATPart and a CATDrawing"/>
+   <ITEM href = "wpeugut0503.htm" reference = "yes" title = "Use Case 3: Reconciling a Sub-Assembly Using ENOVIAVPM"/>
+   <ITEM href = "wpeugut0504.htm" reference = "yes" title = "Use Case 4: Initializing a Reconciliation Transaction From Different Documents"/>
+  </ITEM>
+  <ITEM href = "wpeugut0800.htm" reference = "yes" title = "Multi-site Replication Tasks">
+   <ITEM href = "wpeugut0700.htm" reference = "yes" title = "Create Replication Package"/>
+   <ITEM href = "wpeugut0701.htm" reference = "yes" title = "Simulate Replication Package"/>
+   <ITEM href = "wpeugut0702.htm" reference = "yes" title = "Replication Properties Tab"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "wpeugwd0000.htm" reference = "yes" title = "Interface Description"/>
+ <ITEM href = "wpeugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "wpeugcu0001.htm" reference = "yes" title = "Customizing Reconciliation Settings"/>
+  <ITEM href = "wpeugcu0002.htm" reference = "yes" title = "Customizing Queries\, Global Sets and Filters"/>
+ </ITEM>
+ <ITEM href = "wpeugad0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "wpeugad0001.htm" reference = "yes" title = "Configuring Supply Chain Engineering Exchange for use with ENOVIA V5 VPM"/>
+  <ITEM href = "wpeugad0002.htm" reference = "yes" title = "Configuring Supply Chain Engineering Exchange for use with ENOVIAVPM"/>
+ </ITEM>
+ <ITEM href = "wpeugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "wpeugmt0001.htm" reference = "yes" title = "Reconciling Product Structures Containing Parts"/>
+  <ITEM href = "wpeugmt0002.htm" reference = "yes" title = "Reconciling Product Structures Containing Models"/>
+  <ITEM href = "wpeugmt0003.htm" reference = "yes" title = "Exporting an Assembly and a Drawing From ENOVIAVPM"/>
+  <ITEM href = "wpeugmt0004.htm" reference = "yes" title = "Working with a Drawing and a Part"/>
+  <ITEM href = "wpeugmt0006.htm" reference = "yes" title = "Working with a Drawing and a Product"/>
+  <ITEM href = "wpeugmt0005.htm" reference = "yes" title = "Working with a Part and a Skeleton"/>
+  <ITEM href = "wpeugmt0009.htm" reference = "yes" title = "Working with a Part and a Product"/>
+  <ITEM href = "wpeugmt0007.htm" reference = "yes" title = "Working with a Product View Result (PVR)"/>
+  <ITEM href = "wpeugmt0008.htm" reference = "yes" title = "Working with ENOVIAVPM"/>
+ </ITEM>
+ <ITEM href = "wpeugfq0100.htm" reference = "yes" title = "Frequently Asked Questions">
+  <ITEM href = "wpeugfq0400.htm" reference = "yes" title = "Working with the Supply Chain Engineering Exchange Application"/>
+  <ITEM href = "wpeugfq0200.htm" reference = "yes" title = "Customizing the Reconciliation Transaction"/>
+  <ITEM href = "wpeugfq0300.htm" reference = "yes" title = "Miscellaneous"/>
+ </ITEM>
+ <ITEM href = "wpeuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "wpeugix.htm" reference = "yes" title = "Index"/>
+</Root>

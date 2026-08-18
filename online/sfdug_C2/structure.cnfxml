@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "sfdugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "sfdugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "sfdugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "sfduggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "sfduggs02.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "sfduggs06.htm" reference = "yes" title = "System Creation"/>
+  <ITEM href = "../ucfug_C2/ucfuggs16.htm" reference = "yes" title = "Tooltips in the Specifications Tree"/>
+  <ITEM href = "sfduggs07.htm" reference = "yes" title = "Deck Creation"/>
+  <ITEM href = "sfduggs08.htm" reference = "yes" title = "Stiffener Creation"/>
+  <ITEM href = "sfduggs09.htm" reference = "yes" title = "Face Plate Stiffener Creation"/>
+  <ITEM href = "sfduggs10.htm" reference = "yes" title = "Beam Creation"/>
+  <ITEM href = "sfduggs11.htm" reference = "yes" title = "Opening Creation"/>
+  <ITEM href = "sfduggs14.htm" reference = "yes" title = "Organizing Your Document"/>
+  <ITEM href = "../ucfug_C2/ucfuggs12.htm" reference = "yes" title = "Saving Documents"/>
+ </ITEM>
+ <ITEM href = "sfdugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "sfdugut0100.htm" reference = "yes" title = "Working With Systems">
+   <ITEM href = "sfdugut0101.htm" reference = "yes" title = "Creating a System"/>
+  </ITEM>
+  <ITEM href = "sfdugut0200.htm" reference = "yes" title = "Plane System and Grid">
+   <ITEM href = "../cfyug_C2/cfyugplanesystem.htm" reference = "yes" title = "Creating Plane Systems"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructureplanesystemgrid.htm" reference = "yes" title = "Creating a Plane System Grid"/>
+  </ITEM>
+  <ITEM href = "sfdugut0300.htm" reference = "yes" title = "Synchronizing Hull and Plane Systems">
+   <ITEM href = "../ucfug_C2/ucfugbt6102.htm" reference = "yes" title = "Synchronizing the Hull"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6103.htm" reference = "yes" title = "Synchronizing the Plane Systems"/>
+  </ITEM>
+  <ITEM href = "sfdugut0800.htm" reference = "yes" title = "Creating a Plate">
+   <ITEM href = "sfdugut0804.htm" reference = "yes" title = "Creating a Shell"/>
+   <ITEM href = "sfdugut0801.htm" reference = "yes" title = "Creating a Deck"/>
+   <ITEM href = "sfdugut0805.htm" reference = "yes" title = "Creating a Bulkhead"/>
+   <ITEM href = "sfdugut0806.htm" reference = "yes" title = "Creating a Web Girder"/>
+   <ITEM href = "sfdugut0802.htm" reference = "yes" title = "Defining Orientation"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6401.htm" reference = "yes" title = "Managing Multi-Intersections"/>
+   <ITEM href = "sfdugut0803.htm" reference = "yes" title = "Creating Multiple Plates"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6801.htm" reference = "yes" title = "Using the Advanced Plate Command"/>
+  </ITEM>
+  <ITEM href = "sfdugut1000.htm" reference = "yes" title = "Creating Stiffeners">
+   <ITEM href = "sfdugut1001.htm" reference = "yes" title = "Creating a Deck Longitudinal Stiffener"/>
+   <ITEM href = "sfdugut1005.htm" reference = "yes" title = "Creating a Deck Transverse Stiffener"/>
+   <ITEM href = "sfdugut1006.htm" reference = "yes" title = "Creating a Stiffener Along a Plane"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6601.htm" reference = "yes" title = "Creating Stiffener on Curved Surface"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6705.htm" reference = "yes" title = "Using the Stiffener Dialog Box"/>
+   <ITEM href = "sfdugut1002.htm" reference = "yes" title = "Defining Orientation"/>
+   <ITEM href = "sfdugut1004.htm" reference = "yes" title = "Creating Multiple Stiffeners"/>
+   <ITEM href = "sfdugut1007.htm" reference = "yes" title = "Managing Discontinuity"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7001.htm" reference = "yes" title = "Using Section Manipulators"/>
+  </ITEM>
+  <ITEM href = "sfdugut1100.htm" reference = "yes" title = "Creating Free Edge Stiffeners">
+   <ITEM href = "sfdugut1101.htm" reference = "yes" title = "Creating a Face Plate Stiffener"/>
+   <ITEM href = "sfdugut1103.htm" reference = "yes" title = "Creating a Coaming"/>
+   <ITEM href = "sfdugut1102.htm" reference = "yes" title = "Defining Orientation"/>
+  </ITEM>
+  <ITEM href = "sfdugut1200.htm" reference = "yes" title = "Splitting Objects">
+   <ITEM href = "../ucfug_C2/ucfugbt6101.htm" reference = "yes" title = "Organizing Seams and Breaks"/>
+   <ITEM href = "sfdugut1201.htm" reference = "yes" title = "Creating a Seam on a Plate"/>
+   <ITEM href = "sfdugut1202.htm" reference = "yes" title = "Creating a Seam in a Stiffener"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6303.htm" reference = "yes" title = "Creating a Break on a Plate"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6304.htm" reference = "yes" title = "Creating a Break on a Stiffener"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6305.htm" reference = "yes" title = "Modifying Seams"/>
+   <ITEM href = "../ucfug_C2/ucfuggs17.htm" reference = "yes" title = "Updating Object Names"/>
+  </ITEM>
+  <ITEM href = "sfdugut1300.htm" reference = "yes" title = "Creating Beams and Pillars">
+   <ITEM href = "../ucfug_C2/ucfugbt7305.htm" reference = "yes" title = "Creating Beams Using Point and Length"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7306.htm" reference = "yes" title = "Creating Beams Using Point and Limit"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7303.htm" reference = "yes" title = "Creating Beams Using Point to Point"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7304.htm" reference = "yes" title = "Creating Beams Using a Curve"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7307.htm" reference = "yes" title = "Creating Beams Using Beams and a Plane"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7301.htm" reference = "yes" title = "Creating Pillars Using Reference Planes"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7302.htm" reference = "yes" title = "Defining Orientation Properties"/>
+  </ITEM>
+  <ITEM href = "sfdugut2900.htm" reference = "yes" title = "Defining Small Assemblies">
+   <ITEM href = "../ucfug_C2/ucfugbt7201.htm" reference = "yes" title = "Defining Support Geometry"/>
+  </ITEM>
+  <ITEM href = "sfdugut2700.htm" reference = "yes" title = "Adding Small Assemblies">
+   <ITEM href = "../ucfug_C2/ucfugbt6501.htm" reference = "yes" title = "Placing Brackets"/>
+  </ITEM>
+  <ITEM href = "sfdugut2200.htm" reference = "yes" title = "Defining Detail Features">
+   <ITEM href = "../ucfug_C2/ucfugbt7101.htm" reference = "yes" title = "Defining Endcuts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7103.htm" reference = "yes" title = "Defining Built-in Endcuts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7104.htm" reference = "yes" title = "Creating a Bitmap Image"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7102.htm" reference = "yes" title = "Defining Slots based on a User Defined Feature"/>
+  </ITEM>
+  <ITEM href = "sfdugut2000.htm" reference = "yes" title = "Adding Detail Features">
+   <ITEM href = "../ucfug_C2/ucfugbt6701.htm" reference = "yes" title = "Placing End Cuts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6706.htm" reference = "yes" title = "Placing End Cuts on Multiple Profiles"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6704.htm" reference = "yes" title = "Editing and Deleting End Cuts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6702.htm" reference = "yes" title = "Placing Slots"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6703.htm" reference = "yes" title = "Editing and Deleting Slots"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructurescallop.htm" reference = "yes" title = "Creating Scallops"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructureeditscallop.htm" reference = "yes" title = "Editing and Deleting Scallops"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructurescalloponaxis.htm" reference = "yes" title = "Creating Scallop on Axis"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructureabtadvancedcopy.htm" reference = "yes" title = "About Advanced Copy"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructurecreateadvancedcopy.htm" reference = "yes" title = "Creating Advanced Copy"/>
+  </ITEM>
+  <ITEM href = "sfdugut3300.htm" reference = "yes" title = "Working with GVS Editor">
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuregvseditor.htm" reference = "yes" title = "About GVS Editor"/>
+   <ITEM href = "sfdugut3302.htm" reference = "yes" title = "Editing GVS File"/>
+  </ITEM>
+  <ITEM href = "sfdugut1500.htm" reference = "yes" title = "Openings">
+   <ITEM href = "sfdugut1501.htm" reference = "yes" title = "Creating an Opening Using a Sketch"/>
+   <ITEM href = "sfdugut1502.htm" reference = "yes" title = "Creating an Opening with a 3D Object"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7403.htm" reference = "yes" title = "Creating an Opening with a Standard Opening"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7404.htm" reference = "yes" title = "Effect of Openings on Stiffeners"/>
+  </ITEM>
+  <ITEM href = "sfdugut1400.htm" reference = "yes" title = "Functional Volumes and Planning Breaks">
+   <ITEM href = "sfdugut1401.htm" reference = "yes" title = "Creating a Functional Volume Set"/>
+   <ITEM href = "sfdugut1402.htm" reference = "yes" title = "Creating a Functional Volume"/>
+   <ITEM href = "sfdugut1403.htm" reference = "yes" title = "Preparing for Planning Breaks"/>
+   <ITEM href = "sfdugut1404.htm" reference = "yes" title = "Editing a Planning Break"/>
+   <ITEM href = "sfdugut1405.htm" reference = "yes" title = "Using the Planning Break Manager"/>
+   <ITEM href = "sfdugut1406.htm" reference = "yes" title = "Rules for Computation"/>
+   <ITEM href = "sfdugut1407.htm" reference = "yes" title = "Estimating Weight and COG"/>
+  </ITEM>
+  <ITEM href = "../ucfug_C2/ucfugbt6104.htm" reference = "yes" title = "Managing Structural Objects in Geometrical Sets"/>
+  <ITEM href = "sfdugut3100.htm" reference = "yes" title = "Using Finite Element Modeling">
+   <ITEM href = "../ucfug_C2/ucfugbt7501.htm" reference = "yes" title = "About Finite Element Models"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7502.htm" reference = "yes" title = "Generating Finite Element Models"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7503.htm" reference = "yes" title = "Constraint Management and Proxy CATPart"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7504.htm" reference = "yes" title = "Creating Mesh Parts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7505.htm" reference = "yes" title = "Mesh Parts\, Properties\, and Materials"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7506.htm" reference = "yes" title = "Additional Information"/>
+  </ITEM>
+  <ITEM href = "sfdugut3000.htm" reference = "yes" title = "Drawing Production">
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuregraphicreplacement.htm" reference = "yes" title = "Using Generative View Styles"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructurereferenceplanesystem.htm" reference = "yes" title = "Graphic Replacement for Reference Plane Systems"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuregvsstiffener.htm" reference = "yes" title = "Graphic Replacement for Stiffeners"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuregvsbeam.htm" reference = "yes" title = "Graphic Replacement for Beams"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuregvsplate.htm" reference = "yes" title = "Graphic Replacement for Plates"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuregvsopening.htm" reference = "yes" title = "Graphic Replacement for Openings"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuregvsslot.htm" reference = "yes" title = "Graphic Replacement for Slots"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuregvsscallop.htm" reference = "yes" title = "Graphic Replacement for Scallops"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuregvsaddingsubclass.htm" reference = "yes" title = "Adding Categories to Structural Objects"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructureshell.htm" reference = "yes" title = "Generating Shell Expansion Drawings"/>
+  </ITEM>
+  <ITEM href = "sfdugut3200.htm" reference = "yes" title = "View Generation Modes">
+   <ITEM href = "../cfyugstructure_C2/cfyugstructureFTAview.htm" reference = "yes" title = "FTA View"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructurefrontview.htm" reference = "yes" title = "Front View"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructurelogicalview.htm" reference = "yes" title = "Logical View"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructureshellview.htm" reference = "yes" title = "Shell View"/>
+  </ITEM>
+  <ITEM href = "sfdugut1800.htm" reference = "yes" title = "Edit/Query Object Properties">
+   <ITEM href = "sfdugut1807.htm" reference = "yes" title = "Edit/Multi-edit Objects"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1801.htm" reference = "yes" title = "Edit or Display Properties of an Object"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1802.htm" reference = "yes" title = "Filter Shown Properties of an Object"/>
+  </ITEM>
+  <ITEM href = "sfdugut1900.htm" reference = "yes" title = "Creating Reports">
+   <ITEM href = "../ucfug_C2/ucfugcu0203.htm" reference = "yes" title = "Defining the Report Format"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0204.htm" reference = "yes" title = "Generating a Report"/>
+  </ITEM>
+  <ITEM href = "sfdugut2100.htm" reference = "yes" title = "Knowledgeware Capabilities">
+   <ITEM href = "../ucfug_C2/ucfugat0607.htm" reference = "yes" title = "Using Knowledgeware Packages"/>
+  </ITEM>
+  <ITEM href = "sfdugut2300.htm" reference = "yes" title = "Analyzing Designs">
+   <ITEM href = "../ucfug_C2/ucfugat2301.htm" reference = "yes" title = "Viewing Related Objects"/>
+   <ITEM href = "../ucfug_C2/ucfugat2302.htm" reference = "yes" title = "Analyzing Connections"/>
+   <ITEM href = "../ucfug_C2/ucfugat2303.htm" reference = "yes" title = "Analyzing Interferences"/>
+  </ITEM>
+  <ITEM href = "sfdugut2400.htm" reference = "yes" title = "Material Management">
+   <ITEM href = "../ucfug_C2/ucfugbt6001.htm" reference = "yes" title = "Defining Material for Profiles"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6002.htm" reference = "yes" title = "Defining Material for Plates"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6003.htm" reference = "yes" title = "Editing Material for Profiles"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6004.htm" reference = "yes" title = "Editing Material for Plates"/>
+  </ITEM>
+  <ITEM href = "sfdugut2500.htm" reference = "yes" title = "Using Reference Plane Browser">
+   <ITEM href = "../ucfug_C2/ucfugbt6201.htm" reference = "yes" title = "Basic Navigation"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6202.htm" reference = "yes" title = "Using the Formulas"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6203.htm" reference = "yes" title = "Accessing the Browser"/>
+  </ITEM>
+  <ITEM href = "sfdugut2600.htm" reference = "yes" title = "Computed Attributes">
+   <ITEM href = "../ucfug_C2/ucfugat1411.htm" reference = "yes" title = "Structure Functional Design"/>
+  </ITEM>
+  <ITEM href = "sfdugut2800.htm" reference = "yes" title = "Copying and Pasting Objects">
+   <ITEM href = "../ucfug_C2/ucfugbt6901.htm" reference = "yes" title = "Copy and Paste in Same Place"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6902.htm" reference = "yes" title = "Changing One Input"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "sfdugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "sfdugcu0400.htm" reference = "yes" title = "Customizing Settings">
+   <ITEM href = "../ucfug_C2/ucfugcu0809.htm" reference = "yes" title = "Setting Options"/>
+   <ITEM href = "../bascusfd_C2/bascusfd0300.htm" reference = "yes" title = "General"/>
+  </ITEM>
+  <ITEM href = "sfdugcu0100.htm" reference = "yes" title = "Conventions and Parameters">
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuremoldedconv.htm" reference = "yes" title = "Defining Molded Conventions"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructureprjparams.htm" reference = "yes" title = "Defining Project Parameters"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructurereferencehull.htm" reference = "yes" title = "Project Reference Hull"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructurereferenceplane.htm" reference = "yes" title = "Project Reference Planes"/>
+  </ITEM>
+  <ITEM href = "sfdugcu0300.htm" reference = "yes" title = "Project Resource Management">
+   <ITEM href = "../ucfug_C2/ucfugcu0701.htm" reference = "yes" title = "Using the PRM Command"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0703.htm" reference = "yes" title = "Understanding Project Resource Management"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0702.htm" reference = "yes" title = "Checking a PRM File for Errors"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0704.htm" reference = "yes" title = "Organizing Resources in PRM File"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0706.htm" reference = "yes" title = "List of PRM Resources"/>
+  </ITEM>
+  <ITEM href = "sfdugcu0200.htm" reference = "yes" title = "Feature Dictionary: Creating Classes and Attributes">
+   <ITEM href = "../ucfug_C2/ucfugcu0109.htm" reference = "yes" title = "Defining User Names for Classes &amp; Attributes"/>
+  </ITEM>
+  <ITEM href = "sfdugcu0800.htm" reference = "yes" title = "Object Naming Rules">
+   <ITEM href = "../ucfug_C2/ucfugcu0503.htm" reference = "yes" title = "Modifying the Object Naming Rules"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0507.htm" reference = "yes" title = "Add Computed Attribute to Object Name"/>
+  </ITEM>
+  <ITEM href = "sfdugcu1200.htm" reference = "yes" title = "Managing User Sections">
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuresectionprofile.htm" reference = "yes" title = "Sketching Profiles for User Sections"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuresectionanchor.htm" reference = "yes" title = "Defining Anchor Points for User Sections"/>
+   <ITEM href = "sfdugcu1203.htm" reference = "yes" title = "Creating a Simplified Representation"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuresectionparam.htm" reference = "yes" title = "Section Parameters Explained"/>
+  </ITEM>
+  <ITEM href = "sfdugcu1500.htm" reference = "yes" title = "Catalogs">
+   <ITEM href = "../ucfug_C2/ucfugcu0411.htm" reference = "yes" title = "Creating a Specifications Catalog (Structures)"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0418.htm" reference = "yes" title = "Creating a Standard Opening Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0417.htm" reference = "yes" title = "Creating the Structure Detailing Features Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0416.htm" reference = "yes" title = "Adding Slots\, Endcuts and Small Assemblies Templates to a Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0419.htm" reference = "yes" title = "Adding Resolved Sections to Profile Families"/>
+   <ITEM href = "../ucfug_C2/ucfugat0410.htm" reference = "yes" title = "Generating Resolved Parts from Parametric Parts"/>
+  </ITEM>
+  <ITEM href = "../ucfug_C2/ucfugcu1200.htm" reference = "yes" title = "Finding Sample Data on Various Platforms"/>
+  <ITEM href = "../cfyugstructure_C2/cfyugstructuresettings.htm" reference = "yes" title = "Managing Structure Settings via a VB Macro"/>
+ </ITEM>
+ <ITEM href = "sfdugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "sfdugwd0400.htm" reference = "yes" title = "Structure System Toolbar"/>
+  <ITEM href = "sfdugwd0800.htm" reference = "yes" title = "Structure Drafting Toolbar"/>
+  <ITEM href = "sfdugwd0500.htm" reference = "yes" title = "Functional Volume Set Toolbar"/>
+  <ITEM href = "sfdugwd0100.htm" reference = "yes" title = "Functional Objects Toolbar"/>
+  <ITEM href = "sfdugwd0200.htm" reference = "yes" title = "Seam Definition Toolbar"/>
+  <ITEM href = "sfdugwd0700.htm" reference = "yes" title = "Detailing Features Toolbar"/>
+  <ITEM href = "sfdugwd0300.htm" reference = "yes" title = "Grid Tool Toolbar"/>
+  <ITEM href = "sfdugwd0600.htm" reference = "yes" title = "Functional Volume Toolbar"/>
+ </ITEM>
+ <ITEM href = "sfduggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "sfdugix.htm" reference = "yes" title = "Index"/>
+</Root>

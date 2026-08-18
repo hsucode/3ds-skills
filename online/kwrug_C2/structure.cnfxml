@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "kwrugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "kwrugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "kwrugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "kwruggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "kwruggs02.htm" reference = "yes" title = "Using Parameters"/>
+  <ITEM href = "kwruggs03.htm" reference = "yes" title = "Using Formulas"/>
+  <ITEM href = "kwruggs04.htm" reference = "yes" title = "Using Rules"/>
+  <ITEM href = "kwruggs05.htm" reference = "yes" title = "Using Checks"/>
+ </ITEM>
+ <ITEM href = "kwrugbt0001.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "kwrugat1032.htm" reference = "yes" title = "Parameters">
+   <ITEM href = "kwrugat1052.htm" reference = "yes" title = "Introducing Parameters"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0001.htm" reference = "yes" title = "Creating a Parameter"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0011.htm" reference = "yes" title = "Copy/Pasting Parameters"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0002.htm" reference = "yes" title = "Specifying the Material Parameter"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0003.htm" reference = "yes" title = "Specifying a Parameter Value as a Measure"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0004.htm" reference = "yes" title = "Importing Parameters"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0005.htm" reference = "yes" title = "Creating Points\, Lines... as Parameters"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0006.htm" reference = "yes" title = "Applying Ranges to Parameters"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0008.htm" reference = "yes" title = "Creating an Associative Link Between Measures and Parameters"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0010.htm" reference = "yes" title = "Publishing Parameters"/>
+   <ITEM href = "kwrugat1053.htm" reference = "yes" title = "Getting Familiar with the Parameters Explorer"/>
+   <ITEM href = "kwrugat2000.htm" reference = "yes" title = "Adding a Parameter to a Feature"/>
+   <ITEM href = "kwrugat1049.htm" reference = "yes" title = "Adding a Parameter to an Edge"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0013.htm" reference = "yes" title = "Locking and Unlocking a Parameter"/>
+   <ITEM href = "kwrugat1006.htm" reference = "yes" title = "Creating Sets of Parameters"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0015.htm" reference = "yes" title = "Creating an External Parameter"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0014.htm" reference = "yes" title = "Deactivating and Re-activating External Parameters"/>
+  </ITEM>
+  <ITEM href = "kwrugat2001.htm" reference = "yes" title = "URLs &amp; Comments">
+   <ITEM href = "kwrugat1019.htm" reference = "yes" title = "Associating URLs and Comments with Parameters or Relations"/>
+   <ITEM href = "kwrugat1020.htm" reference = "yes" title = "Assigning a Comment to a Knowledge Feature"/>
+  </ITEM>
+  <ITEM href = "../cfyugkwr_C2/cfyugkwrinspector0001.htm" reference = "yes" title = "Using the Knowledge Inspector"/>
+  <ITEM href = "kwrugat1030.htm" reference = "yes" title = "Rule Features">
+   <ITEM href = "kwrugat1011.htm" reference = "yes" title = "About the Rule Editor"/>
+   <ITEM href = "kwrugat1001.htm" reference = "yes" title = "Creating a Rule"/>
+   <ITEM href = "kwrugat1004.htm" reference = "yes" title = "Using Rules and Checks in a Power Copy"/>
+   <ITEM href = "kwrugat1075.htm" reference = "yes" title = "Handling Errors"/>
+  </ITEM>
+  <ITEM href = "kwrugat1033.htm" reference = "yes" title = "Check Features">
+   <ITEM href = "kwrugat1012.htm" reference = "yes" title = "About the Check Editor"/>
+   <ITEM href = "kwrugat1002.htm" reference = "yes" title = "Creating a Check"/>
+  </ITEM>
+  <ITEM href = "kwrugat1027.htm" reference = "yes" title = "Reaction Features">
+   <ITEM href = "kwrugat1029.htm" reference = "yes" title = "About the Reaction Feature Window"/>
+   <ITEM href = "kwrugat1014.htm" reference = "yes" title = "Creating a Reaction: DragAndDrop Event"/>
+   <ITEM href = "kwrugat1064.htm" reference = "yes" title = "Creating a Reaction: AttributeModification Event"/>
+   <ITEM href = "kwrugat1039.htm" reference = "yes" title = "Creating a Reaction: Insert Event"/>
+   <ITEM href = "kwrugat1040.htm" reference = "yes" title = "Creating a Reaction: Inserted Event"/>
+   <ITEM href = "kwrugat1041.htm" reference = "yes" title = "Creating a Reaction: Remove Event"/>
+   <ITEM href = "kwrugat1042.htm" reference = "yes" title = "Creating a Reaction: BeforeUpdate Event"/>
+   <ITEM href = "kwrugat1043.htm" reference = "yes" title = "Creating a Reaction: ValueChange Event"/>
+   <ITEM href = "kwrugat1031.htm" reference = "yes" title = "Using a Reaction with a User Feature: Instantiation Event"/>
+   <ITEM href = "kwrugat1071.htm" reference = "yes" title = "Using a Knowledge Advisor Reaction with a Document Template: Instantiation Event"/>
+   <ITEM href = "kwrugat1047.htm" reference = "yes" title = "Creating a Reaction: Update Event"/>
+   <ITEM href = "kwrugat1057.htm" reference = "yes" title = "Creating a Reaction: File Content Modification Event"/>
+   <ITEM href = "kwrugat1078.htm" reference = "yes" title = "Creating a Loop in a Reaction"/>
+   <ITEM href = "kwrugat1079.htm" reference = "yes" title = "Deleting an Input Parameter in a Relation"/>
+  </ITEM>
+  <ITEM href = "kwrugat2002.htm" reference = "yes" title = "VB Macros with Arguments"/>
+  <ITEM href = "kwrugat1018.htm" reference = "yes" title = "Relations">
+   <ITEM href = "kwrugat1007.htm" reference = "yes" title = "Creating Sets of Relations"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0009.htm" reference = "yes" title = "Using Relations based on Publications at the Product Level"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0007.htm" reference = "yes" title = "Activating and Deactivating a Component"/>
+   <ITEM href = "kwrugat1005.htm" reference = "yes" title = "Instantiating Relations From a Catalog"/>
+   <ITEM href = "kwrugat1003.htm" reference = "yes" title = "Updating Relations Using Measures"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0003.htm" reference = "yes" title = "Controlling Relations Update"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwr3007.htm" reference = "yes" title = "About Knowledgeware Relations and Linear Containers"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwr3009.htm" reference = "yes" title = "Knowledgeware Relations and Linear Containers: Special Cases"/>
+  </ITEM>
+  <ITEM href = "kwrugat1015.htm" reference = "yes" title = "Action Feature"/>
+  <ITEM href = "kwrugat1026.htm" reference = "yes" title = "List Features">
+   <ITEM href = "kwrugat1022.htm" reference = "yes" title = "About the List Edition Window"/>
+   <ITEM href = "kwrugat1016.htm" reference = "yes" title = "Creating a List"/>
+  </ITEM>
+  <ITEM href = "kwrugat1037.htm" reference = "yes" title = "Loop Features">
+   <ITEM href = "kwrugat1055.htm" reference = "yes" title = "About the Loop Edition Window and Menus"/>
+   <ITEM href = "kwrugat1056.htm" reference = "yes" title = "Declaring Input Data"/>
+   <ITEM href = "kwrugat1058.htm" reference = "yes" title = "Defining the Context"/>
+   <ITEM href = "kwrugat1036.htm" reference = "yes" title = "Using the Scripting Language">
+    <ITEM href = "kwrugat1070.htm" reference = "yes" title = "Action Script Structure"/>
+    <ITEM href = "kwrugat1010.htm" reference = "yes" title = "Object Properties"/>
+    <ITEM href = "kwrugat1044.htm" reference = "yes" title = "Keywords"/>
+    <ITEM href = "kwrugat1028.htm" reference = "yes" title = "Variables"/>
+    <ITEM href = "kwrugat1045.htm" reference = "yes" title = "Operators"/>
+    <ITEM href = "kwrugat1059.htm" reference = "yes" title = "Using the Get... Commands"/>
+    <ITEM href = "kwrugat1017.htm" reference = "yes" title = "Comments"/>
+    <ITEM href = "kwrugat1061.htm" reference = "yes" title = "Limitations"/>
+   </ITEM>
+   <ITEM href = "kwrugat1035.htm" reference = "yes" title = "Creating a Loop"/>
+   <ITEM href = "kwrugat1063.htm" reference = "yes" title = "Creating a Power Copy Containing a Loop"/>
+  </ITEM>
+  <ITEM href = "kwrugat1021.htm" reference = "yes" title = "Set of Equations">
+   <ITEM href = "kwrugat1046.htm" reference = "yes" title = "About the Equations Editor"/>
+   <ITEM href = "kwrugat1009.htm" reference = "yes" title = "Solving a Set of Equations"/>
+  </ITEM>
+  <ITEM href = "kwrugat5000.htm" reference = "yes" title = "Engineering Knowledge Language">
+   <ITEM href = "kwrugat5001.htm" reference = "yes" title = "Mathematical Engineering Language (M-EKL)">
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpMath.htm" reference = "yes" title = "Mathematical Functions"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpAnalysisoperators.htm" reference = "yes" title = "Analysis Operators"/>
+    <ITEM href = "../cfyug_C2/cfyugkwrmeasures.htm" reference = "yes" title = "Measures"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpPartMeasures.htm" reference = "yes" title = "Part Measures"/>
+   </ITEM>
+   <ITEM href = "kwrugat5002.htm" reference = "yes" title = "Core Engineering Language (C-EKL)">
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0006.htm" reference = "yes" title = "Design Table Methods"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0005.htm" reference = "yes" title = "Keywords"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpEvaluate.htm" reference = "yes" title = "Law"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpList.htm" reference = "yes" title = "List"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0012.htm" reference = "yes" title = "Messages"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpString.htm" reference = "yes" title = "String Methods and Functions"/>
+    <ITEM href = "../cfyugelecK_C2/cfyugelecKUserFunctions.htm" reference = "yes" title = "Electrical User Functions"/>
+    <ITEM href = "../cfyug_C2/cfyugkwrdirection.htm" reference = "yes" title = "Direction Constructors"/>
+    <ITEM href = "../cfyug_C2/cfyugkwrcircle.htm" reference = "yes" title = "Circle Constructors"/>
+    <ITEM href = "../cfyug_C2/cfyugkwrline.htm" reference = "yes" title = "Line Constructors"/>
+    <ITEM href = "../cfyug_C2/cfyugkwrpoint.htm" reference = "yes" title = "Point Constructors"/>
+    <ITEM href = "../cfyug_C2/cfyugkwrplane.htm" reference = "yes" title = "Plane Constructors"/>
+    <ITEM href = "../cfyug_C2/cfyugkwrsurface.htm" reference = "yes" title = "Surface Constructors"/>
+    <ITEM href = "../cfyug_C2/cfyugkwrwireframe.htm" reference = "yes" title = "Wireframe Constructors"/>
+   </ITEM>
+   <ITEM href = "kwrugat5003.htm" reference = "yes" title = "Advanced Engineering Language (A-EKL)">
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpabsoluteid.htm" reference = "yes" title = "Object Type"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0010.htm" reference = "yes" title = "Search Functions"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0013.htm" reference = "yes" title = "Macros"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrpointer.htm" reference = "yes" title = "Pointer Objects"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrgenerativeknowledge.htm" reference = "yes" title = "Generative Functions"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0011.htm" reference = "yes" title = "Space Analysis"/>
+   </ITEM>
+   <ITEM href = "kwrugat5004.htm" reference = "yes" title = "Extended Engineering Language (X-EKL)"/>
+  </ITEM>
+  <ITEM href = "kwrugat1072.htm" reference = "yes" title = "Limitations"/>
+  <ITEM href = "kwrugat1048.htm" reference = "yes" title = "Useful Tips"/>
+  <ITEM href = "kwrugUseCase.htm" reference = "yes" title = "Use Cases">
+   <ITEM href = "kwrugCaseStudy.htm" reference = "yes" title = "The Ball Bearing">
+    <ITEM href = "kwrugCaseStudy1.htm" reference = "yes" title = "Before you Start"/>
+    <ITEM href = "kwrugCaseStudy3.htm" reference = "yes" title = "Step-by-Step"/>
+   </ITEM>
+   <ITEM href = "kwrugat4003.htm" reference = "yes" title = "The System of Three Equations in Three Variables"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "kwrugat1076.htm" reference = "yes" title = "Knowledge Advisor Interoperability">
+  <ITEM href = "kwrugat1077.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Knowledge Advisor"/>
+  <ITEM href = "kwrugat1073.htm" reference = "yes" title = "Saving a Product Structure Containing a Rule in ENOVIA LCA"/>
+ </ITEM>
+ <ITEM href = "kwrugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "kwrugwd0100.htm" reference = "yes" title = "Knowledge Advisor Menu Bar"/>
+  <ITEM href = "kwrugwd0200.htm" reference = "yes" title = "Toolbars"/>
+ </ITEM>
+ <ITEM href = "kwrugcu0000.htm" reference = "yes" title = "Customizing for Knowledge Advisor">
+  <ITEM href = "../bascukwr_C2/bascuparameasure0100.htm" reference = "yes" title = "Knowledge"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0400.htm" reference = "yes" title = "Units"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0600.htm" reference = "yes" title = "Knowledge Environment"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0700.htm" reference = "yes" title = "Report Generation"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0200.htm" reference = "yes" title = "Parameter Tolerance"/>
+  <ITEM href = "../bascukwr_C2/bascukwr0007.htm" reference = "yes" title = "Part Infrastructure for Knowledgeware Applications"/>
+ </ITEM>
+ <ITEM href = "kwrugat6000.htm" reference = "yes" title = "Reference">
+  <ITEM href = "kwrpackagebasicwireframe.htm" reference = "yes" title = "Basic Wireframe Package">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktgsmlinetypes.htm" reference = "yes" title = "GSMLine Object"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktgsmcircletypes.htm" reference = "yes" title = "GSMCircle Object"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktgsmplanetypes.htm" reference = "yes" title = "GSMPlane Object"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktgsmpointtypes.htm" reference = "yes" title = "GSMPoint Object"/>
+  </ITEM>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptMechanical.htm" reference = "yes" title = "Part Design Package"/>
+  <ITEM href = "kwrugat1066.htm" reference = "yes" title = "Part Shared Package">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktScpFillet.htm" reference = "yes" title = "Constant Edge Fillet Object"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktScpConstantEdgeFillet.htm" reference = "yes" title = "Fillet Object"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktScpPattern.htm" reference = "yes" title = "Pattern Object"/>
+  </ITEM>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptStandardpackage.htm" reference = "yes" title = "Standard Package"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptGSDSharedPackage.htm" reference = "yes" title = "GSD Shared Package"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptGSDPackage.htm" reference = "yes" title = "GSD Package"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptKnowledgeware.htm" reference = "yes" title = "Knowledge Expert Package"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptMechanicalModeler.htm" reference = "yes" title = "Mechanical Modeler Package"/>
+  <ITEM href = "kwrTlgFunctions.htm" reference = "yes" title = "Smart Mechanical Components Functions"/>
+ </ITEM>
+ <ITEM href = "kwruggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "kwrugix.htm" reference = "yes" title = "Index"/>
+</Root>

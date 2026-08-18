@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugmeasurespabt0403.htm" reference = "yes" title = "Measuring Arc Sections"/>
+ <ITEM href = "cfyugmeasurebetween.htm" reference = "yes" title = "Measuring Between">
+  <ITEM href = "cfyugmeasurebetween03.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities"/>
+  <ITEM href = "cfyugmeasurecustomize.htm" reference = "yes" title = "Customizing Measure Between"/>
+  <ITEM href = "cfyugmeasurebetween02.htm" reference = "yes" title = "Measuring Angles"/>
+  <ITEM href = "cfyugmeasurecursors.htm" reference = "yes" title = "Measure Cursors"/>
+  <ITEM href = "cfyugmeasuredialogbox.htm" reference = "yes" title = "More about the Measure Between Dialog Box"/>
+ </ITEM>
+ <ITEM href = "cfyugmeasureitem.htm" reference = "yes" title = "Measuring Item">
+  <ITEM href = "cfyugmeasureproperties.htm" reference = "yes" title = "Measuring Properties"/>
+  <ITEM href = "cfyugmeasurecustomizeitem.htm" reference = "yes" title = "Customizing Measure Item"/>
+  <ITEM href = "cfyugmeasureitmedialogbox.htm" reference = "yes" title = "More about the Measure Item Dialog Box"/>
+ </ITEM>
+ <ITEM href = "cfyugmeasureinertia01.htm" reference = "yes" title = "Measuring Inertia">
+  <ITEM href = "cfyugmeasureinertia2D.htm" reference = "yes" title = "Measuring 2D Inertia"/>
+  <ITEM href = "cfyugmeasureinertia10.htm" reference = "yes" title = "Exporting Measure Inertia Results"/>
+  <ITEM href = "cfyugmeasureinertia09.htm" reference = "yes" title = "Notations Used"/>
+  <ITEM href = "cfyugmeasureinertia07.htm" reference = "yes" title = "Inertia Equivalents"/>
+  <ITEM href = "cfyugmeasureinertia08.htm" reference = "yes" title = "Principal Axes"/>
+  <ITEM href = "cfyugmeasureinertia03.htm" reference = "yes" title = "Inertia Matrix with respect to the Origin O"/>
+  <ITEM href = "cfyugmeasureinertia04.htm" reference = "yes" title = "Inertia Matrix with respect to a Point P"/>
+  <ITEM href = "cfyugmeasureinertia05.htm" reference = "yes" title = "Inertia Matrix with respect to an Axis System"/>
+  <ITEM href = "cfyugmeasureinertia06.htm" reference = "yes" title = "Moment of Inertia about an Axis"/>
+  <ITEM href = "cfyugmeasureinertia02.htm" reference = "yes" title = "3D Inertia Properties of a Surface"/>
+ </ITEM>
+ <ITEM href = "cfyugmeasureversioning.htm" reference = "yes" title = "Understanding Exact Measure Versioning"/>
+ <ITEM href = "cfyugmeasuregeometry.htm" reference = "yes" title = "Creating Geometry from Measure Results"/>
+ <ITEM href = "cfyugmeasureedit.htm" reference = "yes" title = "Editing Measures"/>
+ <ITEM href = "cfyugmeasureassociative.htm" reference = "yes" title = "Updating Measures"/>
+ <ITEM href = "cfyugmeasureknowledge.htm" reference = "yes" title = "Using Measures in Knowledgeware"/>
+ <ITEM href = "cfyugmeasuresection.htm" reference = "yes" title = "Measures and Sections"/>
+ <ITEM href = "cfyugmeasure2ddmu.htm" reference = "yes" title = "Measuring Distance\, Angle and Radius on 2D Documents"/>
+ <ITEM href = "cfyugmeasureunderstanding.htm" reference = "yes" title = "Understanding Exact Measure Computation"/>
+</Root>

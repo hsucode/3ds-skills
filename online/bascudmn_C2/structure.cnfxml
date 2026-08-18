@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascudmn0000.htm" reference = "yes" title = "Customizing for DMU Navigator">
+  <ITEM href = "bascudmn0700.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascudmn0100.htm" reference = "yes" title = "DMU Navigator"/>
+  <ITEM href = "bascudmn0300.htm" reference = "yes" title = "DMU Marker"/>
+  <ITEM href = "bascudmn0500.htm" reference = "yes" title = "Multiprocess Settings"/>
+  <ITEM href = "bascudmn0200.htm" reference = "yes" title = "Overlay Settings"/>
+  <ITEM href = "bascudmn0600.htm" reference = "yes" title = "DMU 2D Workshop"/>
+ </ITEM>
+</Root>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cwiugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cwiugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "cwiugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "cwiugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cwiugut0100.htm" reference = "yes" title = "Setting Up the CATIA Environment"/>
+  <ITEM href = "cwiugut1200.htm" reference = "yes" title = "Connecting to the SmarTeam Database"/>
+  <ITEM href = "cwiugut0500.htm" reference = "yes" title = "Saving Documents"/>
+  <ITEM href = "cwiugut1500.htm" reference = "yes" title = "Document Lifecycle States">
+   <ITEM href = "cwiugut1300.htm" reference = "yes" title = "Checking In Documents"/>
+   <ITEM href = "cwiugut0200.htm" reference = "yes" title = "Checking Out Documents"/>
+   <ITEM href = "cwiugut1000.htm" reference = "yes" title = "Releasing Documents"/>
+   <ITEM href = "cwiugut1600.htm" reference = "yes" title = "Creating a New Release"/>
+   <ITEM href = "cwiugut0800.htm" reference = "yes" title = "Undoing Check Out Operations"/>
+  </ITEM>
+  <ITEM href = "cwiugut0400.htm" reference = "yes" title = "Creating a Document from an Existing One Using New From..."/>
+  <ITEM href = "cwiugut0900.htm" reference = "yes" title = "Refreshing your Display in CATIA"/>
+  <ITEM href = "cwiugut0600.htm" reference = "yes" title = "Showing Profile Cards"/>
+  <ITEM href = "cwiugut0700.htm" reference = "yes" title = "Managing Assemblies"/>
+ </ITEM>
+ <ITEM href = "cwiugwd0000.htm" reference = "yes" title = "Interface Description">
+  <ITEM href = "cwiugwd0101.htm" reference = "yes" title = "SmarTeam Menu"/>
+  <ITEM href = "cwiugwd0201.htm" reference = "yes" title = "SmarTeam Toolbar"/>
+  <ITEM href = "cwiugwd0205.htm" reference = "yes" title = "Progress Indicator"/>
+ </ITEM>
+ <ITEM href = "cwiugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascucwi_C2/bascucwi0200.htm" reference = "yes" title = "Document"/>
+  <ITEM href = "../bascucwi_C2/bascucwi0100.htm" reference = "yes" title = "SmarTeam (CWi)"/>
+ </ITEM>
+ <ITEM href = "cwiugad0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "cwiugad0300.htm" reference = "yes" title = "Defining Property Mapping"/>
+  <ITEM href = "cwiugad0301.htm" reference = "yes" title = "Defining Property Mapping for the Revision Block"/>
+  <ITEM href = "cwiugad0670.htm" reference = "yes" title = "File Naming"/>
+ </ITEM>
+ <ITEM href = "cwiugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "cwiugmt0110.htm" reference = "yes" title = "Tools For Working in a Concurrent Engineering Environment"/>
+  <ITEM href = "cwiugmt0200.htm" reference = "yes" title = "Enriched Decision Support with All V5 Links"/>
+  <ITEM href = "cwiugmt0300.htm" reference = "yes" title = "The User Working Area"/>
+  <ITEM href = "cwiugmt0400.htm" reference = "yes" title = "Handling Catalogs"/>
+  <ITEM href = "cwiugmt0500.htm" reference = "yes" title = "Handling CATAnalysis Documents"/>
+ </ITEM>
+ <ITEM href = "cwiuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "cwiugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "hpaugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "hpaugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "hpaugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "hpauggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "hpauggs02.htm" reference = "yes" title = "Creating a Manikin"/>
+ </ITEM>
+ <ITEM href = "hpaugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "../cfyughbr_C2/cfyughbrposed.htm" reference = "yes" title = "Using the Posture Editor"/>
+  <ITEM href = "hpaugbt0100.htm" reference = "yes" title = "Selecting or Editing the DOF (Degree of Freedom)"/>
+  <ITEM href = "hpaugbt0200.htm" reference = "yes" title = "Displaying and Editing Angular Limitations and Preferred Angles"/>
+  <ITEM href = "hpaugbt0210.htm" reference = "yes" title = "Setting Angular Limitations as a Percentage"/>
+  <ITEM href = "hpaugbt0600.htm" reference = "yes" title = "Angular Limitations Undo/Redo"/>
+  <ITEM href = "hpaugbt0300.htm" reference = "yes" title = "Direct Kinematics"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrdspatt.htm" reference = "yes" title = "Changing Manikin Display Attributes"/>
+  <ITEM href = "hpaugbt0700.htm" reference = "yes" title = "Locking and Unlocking Degrees of Freedom (DOF)"/>
+  <ITEM href = "hpaugat0100.htm" reference = "yes" title = "Editing/Creating Preferred Angles"/>
+  <ITEM href = "hpaugat0400.htm" reference = "yes" title = "Preferred Angles: Reset\, Mirror Copy\, and Swap Functionality"/>
+  <ITEM href = "hpaugat0200.htm" reference = "yes" title = "Using and Optimizing the Postural Score"/>
+  <ITEM href = "hpaugat0300.htm" reference = "yes" title = "Adapting Range of Motion to Keep Best Posture"/>
+  <ITEM href = "hpaugbt0800.htm" reference = "yes" title = "Removing the Angular Limitations"/>
+  <ITEM href = "hpaugat0201.htm" reference = "yes" title = "Creating Customized Joints for Preferred Angles and Postural Score"/>
+  <ITEM href = "hpaugbt1000.htm" reference = "yes" title = "Removing Customized Joints"/>
+  <ITEM href = "hpaugbt0900.htm" reference = "yes" title = "Reset"/>
+ </ITEM>
+ <ITEM href = "hpaugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "hpaugwd0100.htm" reference = "yes" title = "Human Posture Analysis Menu Bar"/>
+  <ITEM href = "hpaugwd0300.htm" reference = "yes" title = "Return to Previous Workbench"/>
+  <ITEM href = "hpaugwd0400.htm" reference = "yes" title = "Utilities Toolbar"/>
+  <ITEM href = "hpaugwd0500.htm" reference = "yes" title = "Angular Limitations Toolbar"/>
+  <ITEM href = "hpaugwd0600.htm" reference = "yes" title = "Postural Score Toolbar"/>
+  <ITEM href = "hpaugwd0700.htm" reference = "yes" title = "Catalog Toolbar"/>
+ </ITEM>
+ <ITEM href = "hpaugcu0000.htm" reference = "yes" title = "Customizing"/>
+ <ITEM href = "hpauggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "hpaugix.htm" reference = "yes" title = "Index"/>
+</Root>

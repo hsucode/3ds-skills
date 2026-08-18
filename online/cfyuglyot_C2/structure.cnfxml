@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyuglyotstpbx.htm" reference = "yes" title = "Using the Step Input Box and Construction Elements"/>
+ <ITEM href = "cfyuglyotsnpsurf.htm" reference = "yes" title = "Snapping to a Surface"/>
+ <ITEM href = "cfyuglyotsnpres.htm" reference = "yes" title = "Snapping Resources"/>
+ <ITEM href = "cfyuglyotsnp3pt.htm" reference = "yes" title = "Snapping Using 3 Points"/>
+ <ITEM href = "cfyuglyotqcktrns.htm" reference = "yes" title = "Moving Objects with the Quick Translate Command"/>
+ <ITEM href = "cfyuglyotplygncen.htm" reference = "yes" title = "Snapping to the Center of a Polygon"/>
+ <ITEM href = "cfyuglyotoffstpln.htm" reference = "yes" title = "Using Offset Planes and Advanced Offset Planes"/>
+ <ITEM href = "cfyuglyotmrrelm.htm" reference = "yes" title = "Mirroring Elements"/>
+ <ITEM href = "cfyuglyotmpltnh.htm" reference = "yes" title = "Using the Manipulation Handle"/>
+ <ITEM href = "cfyuglyotalgnobj.htm" reference = "yes" title = "Aligning Objects"/>
+ <ITEM href = "cfyuglyotanlobjinf.htm" reference = "yes" title = "Analyzing Object Information and Attributes"/>
+ <ITEM href = "cfyuglyotattelem.htm" reference = "yes" title = "Attaching Elements"/>
+ <ITEM href = "cfyuglyotcattmnt.htm" reference = "yes" title = "Seeing Attachments"/>
+ <ITEM href = "cfyuglyotchgax.htm" reference = "yes" title = "Changing the Current Axis"/>
+ <ITEM href = "cfyuglyotdstrbelm.htm" reference = "yes" title = "Distributing Elements"/>
+ <ITEM href = "cfyuglyotmkelemact.htm" reference = "yes" title = "Making an Element Active"/>
+</Root>

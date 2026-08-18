@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyughbrsweptvolmht.htm" reference = "yes" title = "Swept Volume for Manikin Simulation">
+  <ITEM href = "cfyughbrsweptvola.htm" reference = "yes" title = "Swept Volume for an Walk Activity"/>
+ </ITEM>
+ <ITEM href = "cfyughbrresattch.htm" reference = "yes" title = "Restoring an Attached Object's Position"/>
+ <ITEM href = "cfyughbrstdposhndgrsp.htm" reference = "yes" title = "Keeping the Settings of an Hand Grasp"/>
+ <ITEM href = "cfyughbrsweptvol.htm" reference = "yes" title = "Swept Volume for Manikin Movements">
+  <ITEM href = "cfyughbrsweptvolb.htm" reference = "yes" title = "Swept Volume Using the Segments of an Manikin"/>
+  <ITEM href = "cfyughbrsweptvolc.htm" reference = "yes" title = "Swept Volume with Segments Moving with an Attached or Picked Object"/>
+ </ITEM>
+ <ITEM href = "cfyughbrsweptvold.htm" reference = "yes" title = "Importing the Swept Volume into the Process"/>
+ <ITEM href = "cfyughbrview.htm" reference = "yes" title = "Viewing a Report"/>
+ <ITEM href = "cfyughbrspotlite.htm" reference = "yes" title = "Creating an Spot Light"/>
+ <ITEM href = "cfyughbrcolor.htm" reference = "yes" title = "Activating the Manikin Coloring Properties"/>
+ <ITEM href = "cfyughbrtbrautogrsp.htm" reference = "yes" title = "Manikin Hand Grasp Toolbar Activated in View Toolbars"/>
+ <ITEM href = "cfyughbrvisenhance.htm" reference = "yes" title = "Visual Cone"/>
+ <ITEM href = "cfyughbrxportdesc.htm" reference = "yes" title = "Exporting a Manikin Description"/>
+ <ITEM href = "cfyughbrplntlayoutarea.htm" reference = "yes" title = "Positioning objects on an Area Surface"/>
+ <ITEM href = "cfyughbrautograsp.htm" reference = "yes" title = "Using the Auto Grasp"/>
+ <ITEM href = "cfyughbrupdate.htm" reference = "yes" title = "Update Toolbar"/>
+ <ITEM href = "cfyughbrheadvision.htm" reference = "yes" title = "Manikin Eyes Following the Compass with IK and Reach Mode"/>
+ <ITEM href = "cfyughbrassgndscpt.htm" reference = "yes" title = "Adds an Description to an Manikin Object"/>
+ <ITEM href = "cfyughbrvistype.htm" reference = "yes" title = "Type Field"/>
+ <ITEM href = "cfyughbrvisfov.htm" reference = "yes" title = "Field of View Tab"/>
+ <ITEM href = "cfyughbrvisdist.htm" reference = "yes" title = "Distance Tab"/>
+ <ITEM href = "cfyughbrvisdisp.htm" reference = "yes" title = "Window Display Tab"/>
+ <ITEM href = "cfyughbrrchenv.htm" reference = "yes" title = "Using the Reach Envelope"/>
+ <ITEM href = "cfyughbrvis.htm" reference = "yes" title = "Edit the Vision Parameters"/>
+ <ITEM href = "cfyughbrsubtree.htm" reference = "yes" title = "Using the Sub-Tree"/>
+ <ITEM href = "cfyughbrstdpos.htm" reference = "yes" title = "Applying Standard Poses"/>
+ <ITEM href = "cfyughbrappearance.htm" reference = "yes" title = "Changing the Manikin Eyes\, Mouth\, and Hair Color"/>
+ <ITEM href = "cfyughbroffstikmult.htm" reference = "yes" title = "Creating Multiple Offsets"/>
+ <ITEM href = "cfyughbrsimsim.htm" reference = "yes" title = "Using the Simulation Command"/>
+ <ITEM href = "cfyughbrsimvideo.htm" reference = "yes" title = "Using the Generate Video Command"/>
+ <ITEM href = "cfyughbrsimcomp.htm" reference = "yes" title = "Using the Compile Simulation Command"/>
+ <ITEM href = "cfyughbrsimtrack.htm" reference = "yes" title = "Using the Track Command"/>
+ <ITEM href = "cfyughbrsimplysim.htm" reference = "yes" title = "Using the Play Simulation Command"/>
+ <ITEM href = "cfyughbrreportcaphtml.htm" reference = "yes" title = "Reporting Capabilities- Log File HTML Format"/>
+ <ITEM href = "cfyughbrresettarg.htm" reference = "yes" title = "Resetting the Target Function for Fix and Fix On Constraints"/>
+ <ITEM href = "cfyughbrreportcapvision.htm" reference = "yes" title = "Reporting Capabilities - Vision Analysis"/>
+ <ITEM href = "cfyughbrreportpushpull.htm" reference = "yes" title = "Reporting Capabilities - Push-Pull Analysis"/>
+ <ITEM href = "cfyughbrreportcaptxt.htm" reference = "yes" title = "Reporting Capabilities - Log File .txt Format"/>
+ <ITEM href = "cfyughbrreportcapmht.htm" reference = "yes" title = "Reporting Capabilities - Simulation Reports"/>
+ <ITEM href = "cfyughbrreportcaplift.htm" reference = "yes" title = "Reporting Capabilities - Lift-Lower Analysis"/>
+ <ITEM href = "cfyughbrreportcap.htm" reference = "yes" title = "Reporting Capabilities">
+  <ITEM href = "cfyughbrreportcaphb.htm" reference = "yes" title = "Human Builder Report Procedures"/>
+  <ITEM href = "cfyughbrreportcaphts.htm" reference = "yes" title = "Human Task Simulation Report Procedures"/>
+ </ITEM>
+ <ITEM href = "cfyughbrsimshut.htm" reference = "yes" title = "Using the Shuttle Command"/>
+ <ITEM href = "cfyughbrsimtb.htm" reference = "yes" title = "Manikin Simulation Toolbar"/>
+ <ITEM href = "cfyughbrpprorg.htm" reference = "yes" title = "Manikin Attribute Organization"/>
+ <ITEM href = "cfyughbrpost.htm" reference = "yes" title = "Manikin Posture Toolbar"/>
+ <ITEM href = "cfyughbrposed.htm" reference = "yes" title = "Using the Posture Editor"/>
+ <ITEM href = "cfyughbrplcmd.htm" reference = "yes" title = "Using the Place Mode"/>
+ <ITEM href = "cfyughbrplcmdz.htm" reference = "yes" title = "Using the Place Mode (Z only)"/>
+ <ITEM href = "cfyughbrpaste.htm" reference = "yes" title = "Using the Copy/Paste Function"/>
+ <ITEM href = "cfyughbroffstik.htm" reference = "yes" title = "Redefining the Segments Offset"/>
+ <ITEM href = "cfyughbrmncr.htm" reference = "yes" title = "The New Manikin Dialog box"/>
+ <ITEM href = "cfyughbrmncnstcnt.htm" reference = "yes" title = "Contact Constraints"/>
+ <ITEM href = "cfyughbrmncnstcoin.htm" reference = "yes" title = "Coincidence Constraints"/>
+ <ITEM href = "cfyughbrmncnstfx.htm" reference = "yes" title = "Fix Constraints"/>
+ <ITEM href = "cfyughbrmncnst.htm" reference = "yes" title = "Using Manikin Constraints"/>
+ <ITEM href = "cfyughbrmncnstfxo.htm" reference = "yes" title = "Fix On Constraints"/>
+ <ITEM href = "cfyughbrmancat.htm" reference = "yes" title = "Catalog Management">
+  <ITEM href = "cfyughbrmancatcr.htm" reference = "yes" title = "Creating a New Catalog"/>
+  <ITEM href = "cfyughbrmancatop.htm" reference = "yes" title = "Loading and Reusing Manikin Attributes from a Catalog File"/>
+  <ITEM href = "cfyughbrmancatsv.htm" reference = "yes" title = "Saving Manikin Attributes in a Catalog File"/>
+  <ITEM href = "cfyughbrmancatcv.htm" reference = "yes" title = "Converting .swl Library Files into Catalog Files"/>
+ </ITEM>
+ <ITEM href = "cfyughbrloadparam.htm" reference = "yes" title = "Load Parameters"/>
+ <ITEM href = "cfyughbrloadparamother.htm" reference = "yes" title = "Defining Loads on Other Segments"/>
+ <ITEM href = "cfyughbrattmnseg.htm" reference = "yes" title = "Attaching an Object to a Manikin Segment"/>
+ <ITEM href = "cfyughbriprch.htm" reference = "yes" title = "Interactive Positioning with the Reach Mode"/>
+ <ITEM href = "cfyughbrconstr.htm" reference = "yes" title = "Manikin Constraints Toolbar"/>
+ <ITEM href = "cfyughbrdspatt.htm" reference = "yes" title = "Changing Manikin Display Attributes"/>
+ <ITEM href = "cfyughbrfkin.htm" reference = "yes" title = "Using Forward Kinematics"/>
+ <ITEM href = "cfyughbrgl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "cfyughbrglbcoll.htm" reference = "yes" title = "Using Global Collision Detection"/>
+ <ITEM href = "cfyughbrikbhv.htm" reference = "yes" title = "Inverse Kinematics Behaviors"/>
+ <ITEM href = "cfyughbrikmds.htm" reference = "yes" title = "Using the Inverse Kinematics Modes"/>
+</Root>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "haaugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "haaugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "haaugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "haauggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "haauggs02.htm" reference = "yes" title = "Accessing the Human Activity Analysis Workbench"/>
+  <ITEM href = "haauggs03.htm" reference = "yes" title = "Analysis Introduction"/>
+ </ITEM>
+ <ITEM href = "haaugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "haaugbt0100.htm" reference = "yes" title = "RULA Analysis"/>
+  <ITEM href = "haaugbt0110.htm" reference = "yes" title = "RULA Employee Assessment Worksheet"/>
+  <ITEM href = "haaugbt0101.htm" reference = "yes" title = "Segment Coloring for RULA Analysis"/>
+  <ITEM href = "haaugbt0200.htm" reference = "yes" title = "Lift-Lower Analysis"/>
+  <ITEM href = "haaugbt0300.htm" reference = "yes" title = "Push-Pull Analysis"/>
+  <ITEM href = "haaugbt0400.htm" reference = "yes" title = "Carry Analysis"/>
+  <ITEM href = "haaugbt0500.htm" reference = "yes" title = "Biomechanics Single Action Analysis"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrloadparam.htm" reference = "yes" title = "Load Parameters"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrloadparamother.htm" reference = "yes" title = "Defining Loads on Other Segments"/>
+  <ITEM href = "haaugatSafeSave.htm" reference = "yes" title = "How to Do a Safe Save in ENOVIA LCA from CATIA V5"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrcolor.htm" reference = "yes" title = "Activating the Manikin Coloring Properties"/>
+ </ITEM>
+ <ITEM href = "haaugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "haaugwd0100.htm" reference = "yes" title = "Human Activity Analysis Menu Bar"/>
+  <ITEM href = "haaugwd0200.htm" reference = "yes" title = "Ergonomic Tools Toolbar"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrpost.htm" reference = "yes" title = "Manikin Posture Toolbar"/>
+  <ITEM href = "haaugwd0400.htm" reference = "yes" title = "Manikin Tools Toolbar"/>
+  <ITEM href = "haaugwd0500.htm" reference = "yes" title = "Manikin Workspace Analysis Toolbar"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrsimtb.htm" reference = "yes" title = "Manikin Simulation Toolbar"/>
+ </ITEM>
+ <ITEM href = "haaugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuhaa_C2/bascuhaa0000.htm" reference = "yes" title = "Human Activity Analysis"/>
+ </ITEM>
+ <ITEM href = "haauggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "haaugix.htm" reference = "yes" title = "Index"/>
+</Root>

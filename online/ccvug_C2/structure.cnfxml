@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "ccvugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "ccvugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "ccvugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "ccvuggs01.htm" reference = "yes" title = "Getting Started"/>
+ <ITEM href = "ccvugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "ccvugbt0001.htm" reference = "yes" title = "Managing Models">
+   <ITEM href = "ccvugbt2800.htm" reference = "yes" title = "About Separation in Solid Models"/>
+   <ITEM href = "ccvugbt0100.htm" reference = "yes" title = "Importing a Model"/>
+   <ITEM href = "ccvugbt1500.htm" reference = "yes" title = "Comparing Two Molded Parts"/>
+   <ITEM href = "../cfyugccv_C2/cfyugccvanalyzepulldir.htm" reference = "yes" title = "Analyzing the Pulling Direction"/>
+   <ITEM href = "ccvugbt1400.htm" reference = "yes" title = "Creating a Bounding Box"/>
+   <ITEM href = "ccvugbt2400.htm" reference = "yes" title = "Retrieving the Model Properties"/>
+   <ITEM href = "ccvugbt0700.htm" reference = "yes" title = "Sectioning">
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0209.htm" reference = "yes" title = "About Sectioning"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0201.htm" reference = "yes" title = "Creating Section Planes"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0202.htm" reference = "yes" title = "Creating 3D Section Cuts"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0203.htm" reference = "yes" title = "Manipulating Planes Directly"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0204.htm" reference = "yes" title = "Positioning Planes On a Geometric Target"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0205.htm" reference = "yes" title = "Positioning Planes Using the Edit Position and Dimensions Command"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0206.htm" reference = "yes" title = "More About the Section Viewer"/>
+   </ITEM>
+   <ITEM href = "../cfyugprt_C2/cfyugint0026.htm" reference = "yes" title = "Analyzing Wall Thicknesses"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0002.htm" reference = "yes" title = "Managing the Pulling Direction">
+   <ITEM href = "ccvugbt0200.htm" reference = "yes" title = "Defining a Pulling Direction"/>
+   <ITEM href = "ccvugbt0400.htm" reference = "yes" title = "Transferring Elements"/>
+   <ITEM href = "ccvugbt0500.htm" reference = "yes" title = "Splitting a Face"/>
+   <ITEM href = "ccvugbt0800.htm" reference = "yes" title = "Aggregating Mold Areas"/>
+   <ITEM href = "ccvugbt1200.htm" reference = "yes" title = "Exploding the View"/>
+   <ITEM href = "ccvugbt1300.htm" reference = "yes" title = "Orienting Faces"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0003.htm" reference = "yes" title = "Managing Blocks">
+   <ITEM href = "ccvugbt2300.htm" reference = "yes" title = "Creating a Generative Form Block"/>
+   <ITEM href = "ccvugbt2500.htm" reference = "yes" title = "Creating a Sew Surface"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0008.htm" reference = "yes" title = "Managing Wireframe Elements">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "ccvugbt2200.htm" reference = "yes" title = "Creating a Middle Point"/>
+   <ITEM href = "../cfyug_C2/cfyugextremumelem.htm" reference = "yes" title = "Creating Extremum Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugprojections.htm" reference = "yes" title = "Creating Projections"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0118.htm" reference = "yes" title = "Creating Reflect Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugintersections.htm" reference = "yes" title = "Creating Intersections"/>
+   <ITEM href = "../cfyug_C2/cfyugparallelcurves.htm" reference = "yes" title = "Creating Parallel Curves"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0106.htm" reference = "yes" title = "Creating a 3D  Curve Offset"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0105.htm" reference = "yes" title = "Creating Corners"/>
+   <ITEM href = "../cfyug_C2/cfyugconnectcurves.htm" reference = "yes" title = "Creating Connect Curves"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0104.htm" reference = "yes" title = "Creating Splines"/>
+   <ITEM href = "../cfyug_C2/cfyugcreatespine.htm" reference = "yes" title = "Creating a Spine"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0004.htm" reference = "yes" title = "Creating Curves">
+   <ITEM href = "ccvugbt1601.htm" reference = "yes" title = "Creating a Parting Line"/>
+   <ITEM href = "ccvugbt1602.htm" reference = "yes" title = "Creating a Parting Line by Color"/>
+   <ITEM href = "../cfyugccv_C2/cfyugccvChainingEdges.htm" reference = "yes" title = "Chaining Edges"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0005.htm" reference = "yes" title = "Creating Surfaces">
+   <ITEM href = "ccvugbt2600.htm" reference = "yes" title = "Plugging Holes in Faces"/>
+   <ITEM href = "ccvugbt2700.htm" reference = "yes" title = "Filling Holes on Surfaces"/>
+   <ITEM href = "ccvugbt1000.htm" reference = "yes" title = "Creating a Parting Surface"/>
+   <ITEM href = "../cfyugccv_C2/ccvugbt1800.htm" reference = "yes" title = "Creating a Light Surface"/>
+   <ITEM href = "../cfyug_C2/cfyugextrude.htm" reference = "yes" title = "Creating Extruded Surfaces"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0203.htm" reference = "yes" title = "Creating Offset Surfaces"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0204.htm" reference = "yes" title = "Creating Swept Surfaces"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0206.htm" reference = "yes" title = "Creating Fill Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugloft.htm" reference = "yes" title = "Creating Multi-sections Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugblendedsurfaces.htm" reference = "yes" title = "Creating Blended Surfaces"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0009.htm" reference = "yes" title = "Managing Operations">
+   <ITEM href = "../cfyug_C2/cfyugjoin.htm" reference = "yes" title = "Joining Surfaces or Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugbt0325.htm" reference = "yes" title = "Smoothing curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0401.htm" reference = "yes" title = "Restoring a Surface"/>
+   <ITEM href = "../cfyug_C2/cfyugsplitGSD.htm" reference = "yes" title = "Splitting Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugtrimGSD.htm" reference = "yes" title = "Trimming Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugboundary.htm" reference = "yes" title = "Creating Boundary Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugextract.htm" reference = "yes" title = "Extracting Geometry"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0305.htm" reference = "yes" title = "Creating Shape Fillets"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0317.htm" reference = "yes" title = "Creating Edge Fillets"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0316.htm" reference = "yes" title = "Creating Variable Radius Fillet"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtchordalfillet.htm" reference = "yes" title = "Chordal Fillet"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0320.htm" reference = "yes" title = "Creating Face-Face Fillet"/>
+   <ITEM href = "../sdgug_C2/sdgugbt0319.htm" reference = "yes" title = "Creating Tritangent Fillets"/>
+   <ITEM href = "../cfyug_C2/cfyugtranslateGSD.htm" reference = "yes" title = "Translating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugrotateGSD.htm" reference = "yes" title = "Rotating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugsymmetryGSD.htm" reference = "yes" title = "Performing a Symmetry on Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugscaling.htm" reference = "yes" title = "Transforming Geometry by Scaling"/>
+   <ITEM href = "../cfyug_C2/cfyugaffinity.htm" reference = "yes" title = "Transforming Geometry by Affinity"/>
+   <ITEM href = "../cfyug_C2/cfyugaxistoaxis.htm" reference = "yes" title = "Transforming Elements From an Axis to Another"/>
+   <ITEM href = "../cfyug_C2/cfyugextrapolsurfaces.htm" reference = "yes" title = "Extrapolating Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugextrapolcurves.htm" reference = "yes" title = "Extrapolating curves"/>
+   <ITEM href = "../cfyug_C2/cfyuginvert.htm" reference = "yes" title = "Inverting the Orientation of Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugnear.htm" reference = "yes" title = "Creating the Nearest Entity of a Multiple Element"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0091.htm" reference = "yes" title = "Creating Annotations">
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0204.htm" reference = "yes" title = "Creating Texts"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0205.htm" reference = "yes" title = "Creating Flag Notes"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0006.htm" reference = "yes" title = "Analyzing">
+   <ITEM href = "ccvugbt0600.htm" reference = "yes" title = "Displaying Boundaries of Surfaces"/>
+   <ITEM href = "ccvugbt1100.htm" reference = "yes" title = "Smoothing Edges"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0303.htm" reference = "yes" title = "Checking Connections Between Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0301.htm" reference = "yes" title = "Performing a Surfacic Curvature Analysis"/>
+   <ITEM href = "ccvugbt2100.htm" reference = "yes" title = "Editing Face Color"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0092.htm" reference = "yes" title = "Using Advanced Replication Tools">
+   <ITEM href = "../cfyug_C2/cfyugpowercopy.htm" reference = "yes" title = "Creating PowerCopy"/>
+   <ITEM href = "../cfyug_C2/cfyugPCsave.htm" reference = "yes" title = "Saving PowerCopies into a Catalog"/>
+   <ITEM href = "../sdgug_C2/sdgugat0206.htm" reference = "yes" title = "Instantiating PowerCopies"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0007.htm" reference = "yes" title = "Managing Fillets">
+   <ITEM href = "../cfyugccv_C2/ccvugbt1900.htm" reference = "yes" title = "Searching Fillets"/>
+   <ITEM href = "../cfyugccv_C2/ccvugbt2000.htm" reference = "yes" title = "Reducing the Fillet Radius"/>
+  </ITEM>
+  <ITEM href = "ccvugbt0093.htm" reference = "yes" title = "Realistic Shape Optimizer">
+   <ITEM href = "../rsoug_C2/rsougbt0800.htm" reference = "yes" title = "Creating a Vectors Field from 2 Clouds of Points Files"/>
+   <ITEM href = "../rsoug_C2/rsougbt0400.htm" reference = "yes" title = "Optimizing the Displacement"/>
+   <ITEM href = "../rsoug_C2/rsougbt0900.htm" reference = "yes" title = "Applying a Transformation to a Vectors Field"/>
+   <ITEM href = "../rsoug_C2/rsougbt0500.htm" reference = "yes" title = "Filtering the Vectors Field"/>
+   <ITEM href = "../rsoug_C2/rsougbt0600.htm" reference = "yes" title = "Creating a Deformation Law"/>
+   <ITEM href = "../rsoug_C2/rsougbt0100.htm" reference = "yes" title = "Digitized Morphing"/>
+   <ITEM href = "../rsoug_C2/rsougbt0300.htm" reference = "yes" title = "Using a Limit Curve"/>
+   <ITEM href = "../rsoug_C2/rsougbt0301.htm" reference = "yes" title = "Using a Symmetry Plane"/>
+   <ITEM href = "../rsoug_C2/rsougbt0200.htm" reference = "yes" title = "Update Digitized Morphing"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "ccvugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "ccvuggs02.htm" reference = "yes" title = "Importing the Molded Part"/>
+  <ITEM href = "ccvuggs03.htm" reference = "yes" title = "Defining the Main Pulling Direction"/>
+  <ITEM href = "ccvuggs04.htm" reference = "yes" title = "Defining a Direction for the Slider"/>
+  <ITEM href = "ccvugwd00100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "ccvugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "ccvugwd0300.htm" reference = "yes" title = "Specifications Tree"/>
+ </ITEM>
+ <ITEM href = "ccvugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "ccvugrf0100.htm" reference = "yes" title = "Import Model Parameters"/>
+  <ITEM href = "ccvugrf0200.htm" reference = "yes" title = "Pulling Direction Parameters"/>
+  <ITEM href = "ccvugrf0400.htm" reference = "yes" title = "Transfer an Element Parameters"/>
+  <ITEM href = "ccvugrf0700.htm" reference = "yes" title = "Compare Models Parameters"/>
+  <ITEM href = "ccvugrf0500.htm" reference = "yes" title = "Split Mold Area Parameters"/>
+  <ITEM href = "ccvugrf0600.htm" reference = "yes" title = "Face Orientation Parameters"/>
+  <ITEM href = "ccvugrf0900.htm" reference = "yes" title = "Face Color Editor Parameters"/>
+ </ITEM>
+ <ITEM href = "ccvugix.htm" reference = "yes" title = "Index"/>
+</Root>

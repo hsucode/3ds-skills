@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "mlgugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "mlgugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "mlgugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "mlguggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "mlguggs0100.htm" reference = "yes" title = "Multi-Turret Lathe Machining">
+   <ITEM href = "mlguggs0101.htm" reference = "yes" title = "Setup Environment for Multi-Turret Machining"/>
+   <ITEM href = "mlguggs0102.htm" reference = "yes" title = "Assign Programs to the Turrets"/>
+   <ITEM href = "mlguggs0104.htm" reference = "yes" title = "Non-synchronized Gantt Review and Time Based Replay"/>
+   <ITEM href = "mlguggs0105.htm" reference = "yes" title = "Synchronize Operations"/>
+   <ITEM href = "mlguggs0106.htm" reference = "yes" title = "Synchronized Gantt Review and Time Based Replay"/>
+   <ITEM href = "mlguggs0108.htm" reference = "yes" title = "Generate NC Output"/>
+  </ITEM>
+  <ITEM href = "mlguggs0200.htm" reference = "yes" title = "Multi-Spindle Lathe Machining">
+   <ITEM href = "mlguggs0201.htm" reference = "yes" title = "Setup Environment for Multi-Spindle Machining"/>
+   <ITEM href = "mlguggs0202.htm" reference = "yes" title = "Define Program for Multi-Spindle Machining"/>
+   <ITEM href = "mlguggs0207.htm" reference = "yes" title = "Replay the Program"/>
+   <ITEM href = "mlguggs0208.htm" reference = "yes" title = "Generate NC Output"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "mlgugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "mlgugbt0100.htm" reference = "yes" title = "Define Multi-Slide Lathe Machine"/>
+  <ITEM href = "mlgugbt0200.htm" reference = "yes" title = "Define Program per Turret"/>
+  <ITEM href = "mlgugbt0300.htm" reference = "yes" title = "Select Turrets and Spindles at Operation Level"/>
+  <ITEM href = "mlgugbt0400.htm" reference = "yes" title = "Synchronize Operations for Multi-Turret Machining"/>
+  <ITEM href = "mlgugbt0500.htm" reference = "yes" title = "Review with Gantt Chart"/>
+  <ITEM href = "mlgugbt0805.htm" reference = "yes" title = "Define Spindle Way of Rotation during Replay and Simulation"/>
+  <ITEM href = "mlgugbt0600.htm" reference = "yes" title = "Time-Based Replay for Multi-Turret Machining">
+   <ITEM href = "mlgugbt0601.htm" reference = "yes" title = "Viewing a Simulation"/>
+   <ITEM href = "mlgugbt0602.htm" reference = "yes" title = "Simulating a Selected Activity"/>
+   <ITEM href = "mlgugbt0603.htm" reference = "yes" title = "Running the Simulation in Real Time"/>
+   <ITEM href = "mlgugbt0604.htm" reference = "yes" title = "Viewing Information Boxes during Simulations"/>
+  </ITEM>
+  <ITEM href = "mlgugbt0800.htm" reference = "yes" title = "Time-Based Video for Multi-Turret Machining"/>
+  <ITEM href = "mlgugbt0700.htm" reference = "yes" title = "Generate One Program per Turret in a Single File"/>
+ </ITEM>
+ <ITEM href = "mlgugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "mlgugwd0200.htm" reference = "yes" title = "Toolbars"/>
+ </ITEM>
+ <ITEM href = "mlgugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascumfg_C2/bascumfg0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0002.htm" reference = "yes" title = "Resources"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0003.htm" reference = "yes" title = "Operation"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0004.htm" reference = "yes" title = "Output"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0005.htm" reference = "yes" title = "Program"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0006.htm" reference = "yes" title = "Photo/Video"/>
+ </ITEM>
+ <ITEM href = "mlgugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "mlgugrf0100.htm" reference = "yes" title = "Multi-Slide Lathe Machine"/>
+  <ITEM href = "mlgugrf0200.htm" reference = "yes" title = "Syntaxes for Multi-Axis Lathe Machine Environment"/>
+  <ITEM href = "mlgugrf0300.htm" reference = "yes" title = "Axis Systems for Part and Turning Tool"/>
+  <ITEM href = "mlgugrf0500.htm" reference = "yes" title = "B-Axis and C-Axis Management"/>
+ </ITEM>
+ <ITEM href = "mlgugmt0000.htm" reference = "yes" title = "Methodology"/>
+ <ITEM href = "mlguggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "mlgugix.htm" reference = "yes" title = "Index"/>
+</Root>

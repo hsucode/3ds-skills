@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugdataviewsut0000.htm" reference = "yes" title = "Common Data Views Functionalities">
+  <ITEM href = "cfyugdataviewsut0100.htm" reference = "yes" title = "Showing the PPR Tree and the 3D View"/>
+  <ITEM href = "cfyugdataviewsut0105.htm" reference = "yes" title = "Using the PERT Chart"/>
+  <ITEM href = "cfyugdataviewsut0110.htm" reference = "yes" title = "Using the Precedent Viewer"/>
+  <ITEM href = "cfyugdataviewsganttfeatures.htm" reference = "yes" title = "Using the Gantt Chart">
+   <ITEM href = "cfyugdataviewsut0115.htm" reference = "yes" title = "Opening the Gantt Chart"/>
+   <ITEM href = "cfyugdataviewscnfggantt.htm" reference = "yes" title = "Configuring Gantt Columns"/>
+   <ITEM href = "cfyugdataviewssetunitsgantt.htm" reference = "yes" title = "Setting the Units on the Gantt Chart"/>
+   <ITEM href = "cfyugdataviewsganttsearch.htm" reference = "yes" title = "Searching the Gantt Chart"/>
+   <ITEM href = "cfyugdataviewsut0123.htm" reference = "yes" title = "Displaying Relations in the Gantt Chart"/>
+   <ITEM href = "cfyugdataviewsut0122.htm" reference = "yes" title = "Selecting Colors for Processes in the Gantt Chart"/>
+   <ITEM href = "cfyugdataviewsganttact.htm" reference = "yes" title = "Tips for Manipulating Activities from the Gantt Viewer"/>
+   <ITEM href = "cfyugdataviewsut0120.htm" reference = "yes" title = "Monitoring Resources with the Resource Gantt Chart"/>
+   <ITEM href = "cfyugdataviewsut0121.htm" reference = "yes" title = "Displaying the Utilization of Resources in the Resource Gantt Chart"/>
+  </ITEM>
+  <ITEM href = "cfyugdataviewsut0125.htm" reference = "yes" title = "Listing Activities\, Products\, Resources and Hyperlinks"/>
+ </ITEM>
+</Root>

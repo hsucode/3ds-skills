@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugdradmingvs0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "cfyugdradmingvs0100.htm" reference = "yes" title = "What You Need to Know About Generative View Styles"/>
+  <ITEM href = "cfyugdradmingvs0200.htm" reference = "yes" title = "Administering Generative View Styles and Standards"/>
+  <ITEM href = "cfyugdradmingvs0301.htm" reference = "yes" title = "Before You Begin Setting Generative View Style Parameters"/>
+  <ITEM href = "cfyugdradmingvs0300.htm" reference = "yes" title = "Setting General Generative View Style Parameters">
+   <ITEM href = "cfyugdradmingvs0302.htm" reference = "yes" title = "Generate Parameters"/>
+   <ITEM href = "cfyugdradmingvs0303.htm" reference = "yes" title = "View Dress-up parameters"/>
+  </ITEM>
+  <ITEM href = "cfyugdradmingvs0400.htm" reference = "yes" title = "Setting Workbench-Specific Generative View Style Parameters">
+   <ITEM href = "cfyugdradmingvsabf0000.htm" reference = "yes" title = "Automotive BiW Fastening Generative Parameters"/>
+   <ITEM href = "cfyugdradmingvscpd0000.htm" reference = "yes" title = "Composites Design Parameters"/>
+   <ITEM href = "cfyugdradmingvsehf0000.htm" reference = "yes" title = "Electrical Harness Flattening Parameters"/>
+   <ITEM href = "cfyugdradmingvsgsd0000.htm" reference = "yes" title = "Generative Shape Design Parameters"/>
+   <ITEM href = "cfyugdradmingvssmd0000.htm" reference = "yes" title = "SheetMetal Parameters"/>
+   <ITEM href = "cfyugdradmingvsucf0000.htm" reference = "yes" title = "Equipment and Systems Parameters"/>
+   <ITEM href = "cfyugdradmingvslo10002.htm" reference = "yes" title = "Common 3D Modeling Parameters"/>
+  </ITEM>
+ </ITEM>
+</Root>

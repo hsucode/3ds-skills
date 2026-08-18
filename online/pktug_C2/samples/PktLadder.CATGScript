@@ -1,0 +1,32 @@
+import Input : FilePath "E:\www\meidocr13\PktEnglish\pktug.doc\src\samples\PktLadderSketch.CATPart";// Change the path
+
+Ladder isa CATPart
+   {
+     Ladder isa Part
+          {
+	H=700mm ,  Input : Length In : `700mm, 750mm,  800mm`  ;	
+	Y=12;
+	Material="Gold";
+	PartBody isa BodyFeature
+	     {
+	          Base isa Sketch.1 { }
+	          Upright isa Pad ("Base")
+		{
+		FirstLength=?H;
+		}
+		
+	          Sk2 isa Sketch.2 {}
+	          Rung isa Pad ("Sk2")
+		{
+		FirstLength=558.8mm;
+		}
+		
+                          P isa Pattern [6,1] of Rung
+		{
+		Nb1=?Y;
+		Step1=300mm ;
+		}
+                     }
+             }
+      }
+

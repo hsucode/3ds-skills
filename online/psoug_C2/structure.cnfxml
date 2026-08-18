@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "psougssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "psougpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "psougwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "psouggs00.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "psouggs01.htm" reference = "yes" title = "Entering the Photo Studio Workbench"/>
+  <ITEM href = "psouggs02.htm" reference = "yes" title = "Defining a Scene"/>
+ </ITEM>
+ <ITEM href = "psougbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "psougbt0100.htm" reference = "yes" title = "Lighting">
+   <ITEM href = "psougbt0101.htm" reference = "yes" title = "Creating Global Illumination"/>
+   <ITEM href = "psougbt0102.htm" reference = "yes" title = "Creating Caustics"/>
+   <ITEM href = "psougbt0103.htm" reference = "yes" title = "Using Depth of Field"/>
+   <ITEM href = "psougbt0104.htm" reference = "yes" title = "Applying a Glow Effect"/>
+   <ITEM href = "psougbt0105.htm" reference = "yes" title = "Creating a Cartoon Rendering"/>
+  </ITEM>
+  <ITEM href = "psougbt0200.htm" reference = "yes" title = "Textures">
+   <ITEM href = "psougbt0207.htm" reference = "yes" title = "About 3D Textures"/>
+   <ITEM href = "psougbt0201.htm" reference = "yes" title = "Applying a 3D Marble Texture"/>
+   <ITEM href = "psougbt0202.htm" reference = "yes" title = "Applying a 3D Vein Texture"/>
+   <ITEM href = "psougbt0203.htm" reference = "yes" title = "Applying a 3D Rock Texture"/>
+   <ITEM href = "psougbt0204.htm" reference = "yes" title = "Applying a 3D Chessboard Texture"/>
+   <ITEM href = "psougbt0206.htm" reference = "yes" title = "Applying a 3D Alternate Vein Texture"/>
+   <ITEM href = "psougbt0205.htm" reference = "yes" title = "Creating a Bump Mapping for 2D Textures"/>
+  </ITEM>
+  <ITEM href = "psougbt0300.htm" reference = "yes" title = "Distributed Rendering">
+   <ITEM href = "psougbt0301.htm" reference = "yes" title = "Installing and Uninstalling Satellites on Windows"/>
+   <ITEM href = "psougbt0302.htm" reference = "yes" title = "Using Distributed Rendering"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "psouggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "psougix.htm" reference = "yes" title = "Index"/>
+</Root>

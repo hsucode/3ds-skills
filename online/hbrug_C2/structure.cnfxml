@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "hbrugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "hbrugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "hbrugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "hbruggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "../cfyughbr_C2/cfyughbrdspatt.htm" reference = "yes" title = "Changing Manikin Display Attributes"/>
+  <ITEM href = "hbruggs04.htm" reference = "yes" title = "Manikin Creation or Insertion">
+   <ITEM href = "hbruggs02.htm" reference = "yes" title = "Creating a Manikin"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrmncr.htm" reference = "yes" title = "The New Manikin Dialog box"/>
+   <ITEM href = "hbruggs05.htm" reference = "yes" title = "Saving a Manikin"/>
+   <ITEM href = "hbruggs03.htm" reference = "yes" title = "Creating an Forearm/Hand Model"/>
+   <ITEM href = "hbruggs06.htm" reference = "yes" title = "Copy/Paste/Inserting an Existing Manikin"/>
+  </ITEM>
+  <ITEM href = "hbruggs07.htm" reference = "yes" title = "Manikin Tree Organization">
+   <ITEM href = "../cfyughbr_C2/cfyughbrpprorg.htm" reference = "yes" title = "Manikin Attribute Organization"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrsubtree.htm" reference = "yes" title = "Using the Sub-Tree"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "hbrugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "hbrugbt0001.htm" reference = "yes" title = "Creating/Editing the Manikin Profiles">
+   <ITEM href = "hbrugbt0011.htm" reference = "yes" title = "Appearance">
+    <ITEM href = "hbrugbt1106.htm" reference = "yes" title = "Whole Manikin Graphical Properties"/>
+    <ITEM href = "hbrugbt1105.htm" reference = "yes" title = "Accessing the Graphical Properties Toolbar"/>
+    <ITEM href = "hbrugbt1103.htm" reference = "yes" title = "Changing the Properties of Segments"/>
+    <ITEM href = "hbrugbt1102.htm" reference = "yes" title = "Changing the Properties of Ellipses"/>
+    <ITEM href = "hbrugbt1104.htm" reference = "yes" title = "Changing the Transparency of the Surfaces"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0012.htm" reference = "yes" title = "Display">
+    <ITEM href = "hbrugbt1030.htm" reference = "yes" title = "Manikin Display"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0013.htm" reference = "yes" title = "Coloring">
+    <ITEM href = "hbrugbt1101.htm" reference = "yes" title = "Changing the Color of the Segment"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbrcolor.htm" reference = "yes" title = "Activating the Manikin Coloring Properties"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbrappearance.htm" reference = "yes" title = "Changing the Changing the Manikin Eyes\, Mouth\, and Hair Color"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0014.htm" reference = "yes" title = "Vision">
+    <ITEM href = "hbrugbt1029.htm" reference = "yes" title = "Manikin Vision"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbrvisdisp.htm" reference = "yes" title = "Window Display Tab"/>
+    <ITEM href = "hbrugbt1800.htm" reference = "yes" title = "Accessing Vision Options"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbrvis.htm" reference = "yes" title = "Edit the Vision Parameters"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbrvisbehav.htm" reference = "yes" title = "The Vision Window Behavior"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbrvisenhance.htm" reference = "yes" title = "Visual Cone"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0015.htm" reference = "yes" title = "Anthropometry">
+    <ITEM href = "hbrugbt1028.htm" reference = "yes" title = "Manikin Anthropometry"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0016.htm" reference = "yes" title = "Reports">
+    <ITEM href = "hbrugbt1031.htm" reference = "yes" title = "The Manikin Reports in the PPR Tree"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbrreportcap.htm" reference = "yes" title = "Reporting Capabilities">
+     <ITEM href = "../cfyughbr_C2/cfyughbrreportcaphb.htm" reference = "yes" title = "Human Builder Report Procedures"/>
+     <ITEM href = "../cfyughbr_C2/cfyughbrreportcaphts.htm" reference = "yes" title = "Human Task Simulation Report Procedures"/>
+    </ITEM>
+    <ITEM href = "../cfyughbr_C2/cfyughbrview.htm" reference = "yes" title = "Viewing a Report"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbrreportcapspectree.htm" reference = "yes" title = "Define Report Parameters"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "hbrugbt0002.htm" reference = "yes" title = "Creating/Editing the Manikin Settings">
+   <ITEM href = "hbrugbt0020.htm" reference = "yes" title = "Posture">
+    <ITEM href = "hbrugbt1027.htm" reference = "yes" title = "Posture of the Manikin"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0021.htm" reference = "yes" title = "Position">
+    <ITEM href = "hbrugbt1026.htm" reference = "yes" title = "Position of the Manikin"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0022.htm" reference = "yes" title = "Referential">
+    <ITEM href = "hbrugbt1500.htm" reference = "yes" title = "Redefining the Manikin Referential"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0023.htm" reference = "yes" title = "Inverse Kinematics Behaviors">
+    <ITEM href = "../cfyughbr_C2/cfyughbrikbhv.htm" reference = "yes" title = "Inverse Kinematics Behaviors"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0024.htm" reference = "yes" title = "Angular Limitations">
+    <ITEM href = "hbrugbt1024.htm" reference = "yes" title = "Angular Limitations Node in the Manikin Tree"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0025.htm" reference = "yes" title = "Preferred Angles">
+    <ITEM href = "hbrugbt1025.htm" reference = "yes" title = "Preferred Angles Node in the Manikin Tree"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0026.htm" reference = "yes" title = "Loads">
+    <ITEM href = "../cfyughbr_C2/cfyughbrloadparam.htm" reference = "yes" title = "Load Parameters"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0027.htm" reference = "yes" title = "Offsets">
+    <ITEM href = "../cfyughbr_C2/cfyughbroffstikmult.htm" reference = "yes" title = "Creating Multiple Offsets"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbroffstik.htm" reference = "yes" title = "Redefining the Segments Offset"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0028.htm" reference = "yes" title = "Attaches">
+    <ITEM href = "../cfyughbr_C2/cfyughbrattmnseg.htm" reference = "yes" title = "Attaching an Object to a Manikin Segment"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbrresattch.htm" reference = "yes" title = "Restoring an Attached Position"/>
+   </ITEM>
+   <ITEM href = "hbrugbt0029.htm" reference = "yes" title = "Constraints">
+    <ITEM href = "../cfyughbr_C2/cfyughbrmncnst.htm" reference = "yes" title = "Using Manikin Constraints"/>
+    <ITEM href = "../cfyughbr_C2/cfyughbrresettarg.htm" reference = "yes" title = "Resetting the Target function for Fix and Fix On Constraints"/>
+   </ITEM>
+   <ITEM href = "../cfyughbr_C2/cfyughbrtbrautogrsp.htm" reference = "yes" title = "Manikin Hand Grasping"/>
+  </ITEM>
+  <ITEM href = "hbrugbt0004.htm" reference = "yes" title = "Positioning the Manikin">
+   <ITEM href = "hbrugbt1900.htm" reference = "yes" title = "Making the Manikin Stand"/>
+   <ITEM href = "hbrugbt0700.htm" reference = "yes" title = "Positioning the Manikin with the Compass"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrplcmd.htm" reference = "yes" title = "Using the Place Mode"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrplcmdz.htm" reference = "yes" title = "Using the Place Mode (Z only)"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrplntlayoutarea.htm" reference = "yes" title = "Positioning objects on a Area Surface"/>
+  </ITEM>
+  <ITEM href = "hbrugbt0003.htm" reference = "yes" title = "Performing Operations on the Manikin Tree">
+   <ITEM href = "hbrugbt1001.htm" reference = "yes" title = "The Manikin Contextual Window"/>
+   <ITEM href = "hbrugbt1003.htm" reference = "yes" title = "Local Posture Reset"/>
+   <ITEM href = "hbrugbt1004.htm" reference = "yes" title = "Local Posture Mirror Copy"/>
+   <ITEM href = "hbrugbt1005.htm" reference = "yes" title = "Local Posture Swap"/>
+   <ITEM href = "hbrugbt1002.htm" reference = "yes" title = "Global Posture Swap"/>
+   <ITEM href = "hbrugbt1006.htm" reference = "yes" title = "Vision Posture Reset"/>
+   <ITEM href = "hbrugbt1007.htm" reference = "yes" title = "Generate a Status Report"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrpaste.htm" reference = "yes" title = "Using the Copy/Paste Function"/>
+  </ITEM>
+  <ITEM href = "hbrugbt0005.htm" reference = "yes" title = "Defining the Manikin Posture">
+   <ITEM href = "../cfyughbr_C2/cfyughbrfkin.htm" reference = "yes" title = "Using Forward Kinematics"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrposed.htm" reference = "yes" title = "Using the Posture Editor"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbriprch.htm" reference = "yes" title = "Interactive Positioning with the Reach Mode"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrikmds.htm" reference = "yes" title = "Using the Inverse Kinematics Modes"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrstdpos.htm" reference = "yes" title = "Applying Standard Poses"/>
+   <ITEM href = "hbrugbt1300.htm" reference = "yes" title = "Using Posture Undo/Redo"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrheadvision.htm" reference = "yes" title = "Eyes following the compass with IK and Reach Mode"/>
+  </ITEM>
+  <ITEM href = "../cfyughbr_C2/cfyughbrassgndscpt.htm" reference = "yes" title = "Adds a Description to a Manikin Object"/>
+  <ITEM href = "hbrugbt1400.htm" reference = "yes" title = "Retrieving Center of Gravity Coordinates"/>
+  <ITEM href = "hbrugbt0008.htm" reference = "yes" title = "Accessing Other Human Workbenches">
+   <ITEM href = "hbrugbt2200.htm" reference = "yes" title = "Access the Human Posture workbench"/>
+   <ITEM href = "hbrugbt0019.htm" reference = "yes" title = "The Manikin Workbench Access Toolbar"/>
+  </ITEM>
+  <ITEM href = "../cfyughbr_C2/cfyughbrmancat.htm" reference = "yes" title = "Manikin Catalog Management">
+   <ITEM href = "../cfyughbr_C2/cfyughbrmancatcr.htm" reference = "yes" title = "Creating a New Catalog"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrmancatop.htm" reference = "yes" title = "Loading and Reusing Manikin Attributes from a Catalog File"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrmancatsv.htm" reference = "yes" title = "Saving Manikin Attributes in a Catalog File"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrmancatcv.htm" reference = "yes" title = "Converting .swl Library Files into Catalog Files"/>
+  </ITEM>
+  <ITEM href = "hbrugbt0006.htm" reference = "yes" title = "Using the Manikin Simulation Commands">
+   <ITEM href = "../cfyughbr_C2/cfyughbrsimshut.htm" reference = "yes" title = "Using the Shuttle Command"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrsimsim.htm" reference = "yes" title = "Using the Simulation Command"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrsimcomp.htm" reference = "yes" title = "Using the Generate Replay Simulation Command"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrsimvideo.htm" reference = "yes" title = "Using the Generate Video Command"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrsimtrack.htm" reference = "yes" title = "Using the Track Command"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrsimplysim.htm" reference = "yes" title = "Using the Play Simulation Command"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0306.htm" reference = "yes" title = "Using the Replay Command"/>
+  </ITEM>
+  <ITEM href = "hbrugbt0007.htm" reference = "yes" title = "Measuring the Manikin Workspace">
+   <ITEM href = "hbrugat1000.htm" reference = "yes" title = "Manikin Workspace Analysis"/>
+  </ITEM>
+  <ITEM href = "hbrugbt0009.htm" reference = "yes" title = "Safe Saving into Enovia LCA from CATIA V5">
+   <ITEM href = "hbrugatSafeSave.htm" reference = "yes" title = "How to Do a Safe Save in ENOVIA LCA from CATIA V5"/>
+  </ITEM>
+  <ITEM href = "../cfyughbr_C2/cfyughbrglbcoll.htm" reference = "yes" title = "Using Global Collision Detection"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrrchenv.htm" reference = "yes" title = "Using the Reach Envelope"/>
+  <ITEM href = "../cfyugsimanl_C2/cfyugsimanlut0105.htm" reference = "yes" title = "Creating a Clash (Interference) Check"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrsweptvol.htm" reference = "yes" title = "Swept Volume for Manikin Simulation">
+   <ITEM href = "../cfyughbr_C2/cfyughbrsweptvolb.htm" reference = "yes" title = "Swept Volume Using the Segments of an Manikin"/>
+   <ITEM href = "../cfyughbr_C2/cfyughbrsweptvolc.htm" reference = "yes" title = "Swept Volume with Segments Moving with an Attached or Picked Object"/>
+  </ITEM>
+  <ITEM href = "../cfyughbr_C2/cfyughbrautograsp.htm" reference = "yes" title = "Using the Auto Grasp"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrstdposhndgrsp.htm" reference = "yes" title = "Keeping the Settings of a Hand Grasp"/>
+  <ITEM href = "../cfyughbrcat_C2/cfyughbrcatut0000.htm" reference = "yes" title = "Human Data Catalogs"/>
+ </ITEM>
+ <ITEM href = "hbrugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "hbrugwd0100.htm" reference = "yes" title = "Human Builder Menu Bar"/>
+  <ITEM href = "hbrugwd0400.htm" reference = "yes" title = "Manikin Workbench Access Toolbar"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrconstr.htm" reference = "yes" title = "Manikin Constraints Toolbar"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrupdate.htm" reference = "yes" title = "Update Toolbar"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrsimtb.htm" reference = "yes" title = "Manikin Simulation Toolbar"/>
+  <ITEM href = "hbrugwd0600.htm" reference = "yes" title = "Manikin Workspace Analysis Toolbar"/>
+  <ITEM href = "hbrugwd0700.htm" reference = "yes" title = "Manikin Tools Toolbar"/>
+  <ITEM href = "../cfyughbr_C2/cfyughbrpost.htm" reference = "yes" title = "Manikin Posture Toolbar"/>
+  <ITEM href = "../cfyughbrvoa_C2/cfyughbrvoawd0100.htm" reference = "yes" title = "Vehicle Occupant Accomodation Toolbar"/>
+ </ITEM>
+ <ITEM href = "hbrugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuhbr_C2/bascuhbr0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuhbr_C2/bascuhbr0002.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "../bascuhbr_C2/bascuhbr0003.htm" reference = "yes" title = "Vehicle Occupant Accommodation">
+   <ITEM href = "../bascuhbr_C2/bascuhbr0013.htm" reference = "yes" title = "Adding a User Defined Method Based on Cascade"/>
+   <ITEM href = "../bascuhbr_C2/bascuhbr0023.htm" reference = "yes" title = "Adding a User-Defined Method Based on Optimization Using Seat Back Angle"/>
+   <ITEM href = "../bascuhbr_C2/bascuhbr0033.htm" reference = "yes" title = "Adding a User-Defined Method     Based on Optimization Using Thoracic and   Lumbar Angle"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "hbruggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "hbrugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+<meta content="en-us" http-equiv="Content-Language" />
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+<title>Untitled 1</title>
+<style type="text/css">
+h1 { font-family: Verdana, Helvetica, sans serif; 
+	font-size: 20pt; 
+	font-weight: normal; 
+	color: #353a90; 
+	text-align: center; }
+A { font-family: Verdana, Helvetica, sans-serif; 
+	text-decoration: none; }
+table { border-collapse: collapse }
+td { font-family: Verdana, Helvetica, sans serif; 
+	font-size: 10pt; 
+	font-weight: normal; }
+ol.task {font-family: Verdana, Helvetica, sans serif; 
+	color: #003399; 
+	font-size: 10pt; 
+	font-weight: bold; }
+
+ol { font-family: Verdana, Helvetica, sans serif; 
+	font-size: 10pt; }
+p.task {font-family: Verdana, Helvetica, sans serif; 
+	font-weight: normal; 
+	font-size: 10pt; 
+	margin-top:5pt; 
+	margin-bottom: 3pt; 
+	line-height: 12pt; 
+	color:black; }
+p { font-family: Verdana, Helvetica, sans serif; 
+	font-size: 10pt; 
+	font-weight: normal; 
+	margin-bottom: 2pt; }
+kbd { font-family: Verdana, Helvetica, sans serif; 
+	font-size: 10pt; 
+	letter-spacing: -0.05em; 
+	font-weight: bold; 
+	color: #666666}
+.style1 {
+	font-weight: bold;
+	color: #666666;
+}
+.style3 {
+	font-family: Verdana, Helvetica, sans serif;
+	font-size: 10pt;
+	background: #FFFFFF;
+	text-decoration: none;
+}
+.style5 {
+	color: #000000;
+	background-color: #FFFFFF;
+}
+.style2 {
+	background-color: #FFFFFF;
+}
+.style4 {
+	color: #000000;
+}
+ul { font-family: Verdana, Helvetica, sans serif; 
+	font-size: 10pt; 
+	list-style-image: url('../../../ICONS/icons.doc/src/common/ul1.gif'); 
+	margin-top : 2pt; 
+	margin-left: 13pt; 
+	margin-bottom : -5pt; }
+ul li {padding-bottom : 5pt; } 
+
+.auto-style1 {
+	font-weight: normal;
+}
+</style>
+</head>
+
+<body>
+
+ <h1>
+     Harmonizing Base Meshes</h1>
+
+ <table border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse" bordercolor="#111111" id="table1" width="0">
+   <tr>
+     <td valign="top" width="0" align="Default">
+     <img src="../icons_C2/common/atarget.gif" width="32" height="32"></td>
+     <td rowspan="1" width="0">You can harmonize a base mesh or a selected area 
+	 of the base mesh by applying a grid-based regularization.<br></td>
+   </tr>
+     <tr>
+     <td valign="top" width="0" align="Default">
+     <img src="../icons_C2/common/aprereq.gif" width="32" height="32"></td>
+     <td width="0">
+     <p style="margin-top: 0; margin-bottom: 0">Create a subdivision surface.</td>
+     </tr>
+   <tr>
+     <td valign="top" width="0" align="Default">
+     <img src="../icons_C2/common/ascenari.gif" width="32" height="32"></td>
+     <td width="0">
+     <ol class="task">
+       <li>
+       <p class="task">From the <strong>Modification</strong> workbench, click
+	   <strong>Harmonize</strong> <strong>a mesh </strong>
+	   <img alt="" height="22" src="images/DesHarmonize.png" width="22"/>. </li>
+		 <li>
+         <p class="task">Select the surface. 
+       </li>
+       <li>
+       <p class="task">In the <strong>Tools</strong> <strong>Palette</strong>, 
+	   define the propagation mode and action.<br />
+	   For more information, see <a href="imaugbt0381.htm">Propagating Elements</a>.</li>
+     	<li>
+		<p class="task">Select one of the following harmonization modes and 
+		adjust the harmonization intensity using the slider.<br />
+		<table style="width: 100%">
+			<tr>
+				<td class="style2" style="height: 22px; width: 326px">Option</td>
+				<td class="style2" style="height: 22px">Description</td>
+			</tr>
+			<tr>
+				<td class="style1" valign="top" style="width: 326px">
+				&nbsp;<kbd><img alt="" height="22" src="images/DesHarmoBlend.png" width="22"/> Blend </kbd>Harmonization</td>
+				<td class="style1" valign="top">
+				<img alt="" height="421" src="images/Harmonize01.png" width="479"/></td>
+			</tr>
+			<tr>
+				<td class="style1" valign="top" style="width: 326px">
+				&nbsp;<kbd><img alt="" height="22" src="images/DesHarmoMean.png" width="22"/> Mean Harmonization</kbd></td>
+				<td class="style1" valign="top">
+				<img alt="" height="418" src="images/Harmonize02.png" width="480"/></td>
+			</tr>
+			<tr>
+				<td class="style1" valign="top" style="width: 326px">
+				&nbsp;<kbd><img alt="" height="22" src="images/DesHarmoSweep.png" width="22"/> Sweep Harmonization</kbd></td>
+				<td class="style1" valign="top"><span class="auto-style1">
+				<img alt="" height="427" src="images/Harmonize03.png" width="480"/><br />
+				<br />
+				Select
+				<strong>Swap Curves</strong>
+					<img alt="" height="22" src="images/SwapCurves.png" width="22"/> 
+					to swap the guides and profiles. Select <strong>Fixed 
+				<img alt="" height="22" src="images/Fixed.png" width="22"/> </strong>sequentially to fix either the profile start, end, or both.<br />
+				</span><br />
+				</td>
+			</tr>
+			</table>
+		 </li>
+     </ol>
+     </td>
+   </tr>
+   <tr>
+     <td valign="top" width="0" align="Default">
+     &nbsp;</td>
+     <td width="0">
+     &nbsp;</td>
+   </tr>
+   <tr>
+     <td valign="top" colspan="2" width="0" align="Default">
+     <p align="center">
+     <img src="../icons_C2/common/aendtask.gif" width="64" height="32"></td>
+   </tr>
+ </table>
+
+ </body>
+
+</html>

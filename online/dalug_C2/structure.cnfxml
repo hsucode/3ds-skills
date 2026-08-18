@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dalugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dalugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "dalugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "dalugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dalugbt0100.htm" reference = "yes" title = "Requirements"/>
+  <ITEM href = "dalugbt0200.htm" reference = "yes" title = "Methodologies and Advice"/>
+  <ITEM href = "dalugbt0300.htm" reference = "yes" title = "Initializing the Environment"/>
+  <ITEM href = "dalugbt0400.htm" reference = "yes" title = "Importing Data">
+   <ITEM href = "dalugbt0401.htm" reference = "yes" title = "Importing Part Files Interactively"/>
+   <ITEM href = "dalugbt0402.htm" reference = "yes" title = "Importing an Acis Part File Interactively in 3d com"/>
+   <ITEM href = "dalugbt0403.htm" reference = "yes" title = "Interactively Loading an Acis File into DMU via 3d com"/>
+  </ITEM>
+  <ITEM href = "dalugbt0600.htm" reference = "yes" title = "Improved Associativity Support on Multi-CAD Data"/>
+  <ITEM href = "dalugbt0500.htm" reference = "yes" title = "Translating Files from the Command Line"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxsnap.htm" reference = "yes" title = "Snapping Imported Components"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxcheckupdate.htm" reference = "yes" title = "Checking and Updating the Status of Assemblies"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxreplacelink.htm" reference = "yes" title = "Replacing MultiCAD Links"/>
+  <ITEM href = "../cfyugcax_C2/cfyugtroubleshooting.htm" reference = "yes" title = "TroubleShooting"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxreport.htm" reference = "yes" title = "About Report and Error Files"/>
+ </ITEM>
+ <ITEM href = "dalugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascugen_C2/bascucompatibility0700.htm" reference = "yes" title = "External Formats"/>
+ </ITEM>
+ <ITEM href = "dalugix.htm" reference = "yes" title = "Index"/>
+</Root>

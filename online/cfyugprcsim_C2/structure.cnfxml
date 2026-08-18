@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugprcsimcapimg.htm" reference = "yes" title = "Capturing Images">
+  <ITEM href = "cfyugprcsimenbimgcap.htm" reference = "yes" title = "Enabling Image Capture"/>
+ </ITEM>
+ <ITEM href = "cfyugprcsimtp200.htm" reference = "yes" title = "Running Simulations">
+  <ITEM href = "cfyugprcsimut0200.htm" reference = "yes" title = "Viewing a Simulation"/>
+  <ITEM href = "cfyugprcsimut0205.htm" reference = "yes" title = "Viewing Information Boxes during Simulations"/>
+  <ITEM href = "cfyugprcsimut0210.htm" reference = "yes" title = "Using Activity Filtering and Other Options for a Specific Simulation"/>
+  <ITEM href = "cfyugprcsimut0220.htm" reference = "yes" title = "Running the Simulation in Real Time"/>
+  <ITEM href = "cfyugprcsimut0215.htm" reference = "yes" title = "Using Activity Options"/>
+  <ITEM href = "cfyugprcsimut0225.htm" reference = "yes" title = "Using Visualization Options"/>
+  <ITEM href = "cfyugprcsimut0240.htm" reference = "yes" title = "Using Instant Replay"/>
+  <ITEM href = "cfyugprcsimut0230.htm" reference = "yes" title = "Observing Other Process Views with a Simulation"/>
+  <ITEM href = "cfyugprcsimut0235.htm" reference = "yes" title = "Simulating Processes with Tasks Assigned to Resources"/>
+  <ITEM href = "cfyugprcsimut0245.htm" reference = "yes" title = "About Resource Simulation"/>
+ </ITEM>
+ <ITEM href = "cfyugprcsimtp300.htm" reference = "yes" title = "Modifying Simulations">
+  <ITEM href = "cfyugprcsimut0300.htm" reference = "yes" title = "Saving and Restoring the Initial State"/>
+  <ITEM href = "cfyugprcsimut0310.htm" reference = "yes" title = "Updating Cycle Times"/>
+  <ITEM href = "cfyugprcsimut0315.htm" reference = "yes" title = "Using Automatic Synchronization"/>
+  <ITEM href = "cfyugprcsimut0320.htm" reference = "yes" title = "Compiling a Simulation into a Replay">
+   <ITEM href = "cfyugprcsimut0324.htm" reference = "yes" title = "About Retain Initial State"/>
+  </ITEM>
+  <ITEM href = "cfyugprcsimut0323.htm" reference = "yes" title = "Compiling a Video Simulation"/>
+  <ITEM href = "cfyugprcsimut0325.htm" reference = "yes" title = "Turning On/Off Design Model Updates"/>
+ </ITEM>
+ <ITEM href = "cfyugprcsimut0400.htm" reference = "yes" title = "Choosing a Selection Mode"/>
+ <ITEM href = "cfyugprcsimworldcoord.htm" reference = "yes" title = "Seeing the World Coordinate System"/>
+ <ITEM href = "cfyugprcsimrefframes.htm" reference = "yes" title = "Seeing Reference Frames"/>
+ <ITEM href = "cfyugprcsimasmconstr.htm" reference = "yes" title = "Seeing Assembly Constraints"/>
+</Root>

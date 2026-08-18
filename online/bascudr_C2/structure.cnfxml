@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascudr0000.htm" reference = "yes" title = "Customizing for Drafting">
+  <ITEM href = "bascudr0002.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascudr0005.htm" reference = "yes" title = "Layout"/>
+  <ITEM href = "bascudr0009.htm" reference = "yes" title = "View"/>
+  <ITEM href = "bascudr0003.htm" reference = "yes" title = "Generation"/>
+  <ITEM href = "bascudr0004.htm" reference = "yes" title = "Geometry"/>
+  <ITEM href = "bascudr0001.htm" reference = "yes" title = "Dimension"/>
+  <ITEM href = "bascudr0006.htm" reference = "yes" title = "Manipulators"/>
+  <ITEM href = "bascudr0007.htm" reference = "yes" title = "Annotation and Dress-Up"/>
+  <ITEM href = "bascudr0008.htm" reference = "yes" title = "Administration"/>
+ </ITEM>
+ <ITEM href = "bascudr0010.htm" reference = "yes" title = "Customizing Toolbars"/>
+</Root>

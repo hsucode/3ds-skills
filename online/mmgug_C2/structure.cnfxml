@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "mmgugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "mmgugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "mmgugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "mmguggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "mmguggs02.htm" reference = "yes" title = "Open the Part to Machine"/>
+  <ITEM href = "mmguggs05.htm" reference = "yes" title = "Create a Multi-Axis Sweeping Operation"/>
+  <ITEM href = "mmguggs06.htm" reference = "yes" title = "Replay the Toolpath"/>
+  <ITEM href = "mmguggs07.htm" reference = "yes" title = "Create a Multi-Axis Contour Driven Operation"/>
+  <ITEM href = "mmguggs08.htm" reference = "yes" title = "Create a Multi-Axis Curve Machining Operation"/>
+  <ITEM href = "mmguggs10.htm" reference = "yes" title = "Generate NC Code"/>
+ </ITEM>
+ <ITEM href = "mmgugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "mmgugbt0100.htm" reference = "yes" title = "Multi-Axis Milling Operations">
+   <ITEM href = "mmgugbt0101.htm" reference = "yes" title = "Multi-Axis Sweeping: Lead and Tilt"/>
+   <ITEM href = "mmgugbt0108.htm" reference = "yes" title = "Multi-Axis Sweeping: Fixed"/>
+   <ITEM href = "mmgugbt0109.htm" reference = "yes" title = "Multi-Axis Sweeping: Thru a Point"/>
+   <ITEM href = "mmgugbt0110.htm" reference = "yes" title = "Multi-Axis Sweeping: Normal to Line"/>
+   <ITEM href = "mmgugbt0111.htm" reference = "yes" title = "Multi-Axis Sweeping: 4-Axis Lead/Lag"/>
+   <ITEM href = "mmgugbt0112.htm" reference = "yes" title = "Multi-Axis Sweeping: Optimized Lead"/>
+   <ITEM href = "mmgugbt0117.htm" reference = "yes" title = "Multi-Axis Tube Machining:Around Guide"/>
+   <ITEM href = "mmgugbt0119.htm" reference = "yes" title = "Multi-Axis Tube Machining Operation: Cavity Zone: Inside and Outside"/>
+   <ITEM href = "mmgugbt0114.htm" reference = "yes" title = "Multi-Axis Isoparametric Machining: Lead and Tilt"/>
+   <ITEM href = "mmgugbt0115.htm" reference = "yes" title = "Multi-Axis Isoparametric Machining: 4-Axis Lead/Lag"/>
+   <ITEM href = "mmgugbt0113.htm" reference = "yes" title = "Multi-Axis Isoparametric Machining: Interpolation"/>
+   <ITEM href = "mmgugbt0103.htm" reference = "yes" title = "Multi-Axis Contour Driven: Between Contours"/>
+   <ITEM href = "mmgugbt0104.htm" reference = "yes" title = "Multi-axis Contour Driven: Parallel Contours"/>
+   <ITEM href = "mmgugbt0105.htm" reference = "yes" title = "Multi-Axis Contour Driven: Spine Contour"/>
+   <ITEM href = "mmgugbt0118.htm" reference = "yes" title = "Multi-Axis Spiral Milling"/>
+   <ITEM href = "mmgugbt0102.htm" reference = "yes" title = "Multi-Axis Curve Machining: Contact"/>
+   <ITEM href = "mmgugbt0106.htm" reference = "yes" title = "Multi-Axis Curve Machining: Between 2 curves with Tool Axis Interpolation"/>
+   <ITEM href = "mmgugbt0116.htm" reference = "yes" title = "Multi-Axis Curve Machining: Between 2 curves with Tangent Axis Guidance"/>
+   <ITEM href = "mmgugbt0107.htm" reference = "yes" title = "Multi-Axis Curve Machining: Between curve and part"/>
+  </ITEM>
+  <ITEM href = "mmgugbt0300.htm" reference = "yes" title = "Auxiliary Operations"/>
+  <ITEM href = "mmgugbt0500.htm" reference = "yes" title = "Part Operations\, Manufacturing Programs and Machining Processes"/>
+  <ITEM href = "mmgugbt0200.htm" reference = "yes" title = "NC Manufacturing Entities"/>
+  <ITEM href = "mmgugbt0400.htm" reference = "yes" title = "Verification\, Simulation and Program Output"/>
+ </ITEM>
+ <ITEM href = "mmgugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "mmgugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "mmgugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "mmgugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "mmgugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascumfg_C2/bascumfg0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0002.htm" reference = "yes" title = "Resources"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0003.htm" reference = "yes" title = "Operation"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0004.htm" reference = "yes" title = "Output"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0005.htm" reference = "yes" title = "Program"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0006.htm" reference = "yes" title = "Photo/Video"/>
+ </ITEM>
+ <ITEM href = "mmgugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "mmgugrf0300.htm" reference = "yes" title = "Multi-Axis Sweeping"/>
+  <ITEM href = "mmgugrf0600.htm" reference = "yes" title = "Multi-Axis Tube Machining"/>
+  <ITEM href = "mmgugrf0200.htm" reference = "yes" title = "Multi-Axis Isoparametric Machining"/>
+  <ITEM href = "mmgugrf0500.htm" reference = "yes" title = "Multi-Axis Contour Driven"/>
+  <ITEM href = "mmgugrf0700.htm" reference = "yes" title = "Multi-Axis Spiral Milling"/>
+  <ITEM href = "mmgugrf0400.htm" reference = "yes" title = "Multi-Axis Curve Machining"/>
+  <ITEM href = "mmgugrf0100.htm" reference = "yes" title = "Collision Checking"/>
+ </ITEM>
+ <ITEM href = "mmgugmt0000.htm" reference = "yes" title = "Methodology"/>
+ <ITEM href = "mmguggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "mmgugix.htm" reference = "yes" title = "Index"/>
+</Root>

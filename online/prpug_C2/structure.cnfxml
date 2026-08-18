@@ -1,0 +1,265 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "prpugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "prpugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "prpugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "prpuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "prpuggs03.htm" reference = "yes" title = "Starting a Session"/>
+  <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0100.htm" reference = "yes" title = "Loading Products and Resources"/>
+  <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0105.htm" reference = "yes" title = "Removing Products and Resources from the PPR Environment"/>
+ </ITEM>
+ <ITEM href = "prpugbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "prpugbt0100.htm" reference = "yes" title = "Managing a Process Document with Process Libraries">
+   <ITEM href = "prpugbt0101.htm" reference = "yes" title = "Understanding Processes and Process Libraries"/>
+   <ITEM href = "prpugbt0102.htm" reference = "yes" title = "Locating Where a Process Library is Stored"/>
+   <ITEM href = "prpugbt0103.htm" reference = "yes" title = "Re-establishing the Link with a Process Library File"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0105.htm" reference = "yes" title = "Adding a Process Library File to Use for the Current Process"/>
+  </ITEM>
+  <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0120.htm" reference = "yes" title = "Creating a Basic Process Library">
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0121.htm" reference = "yes" title = "Adding Attributes to an Activity"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0122.htm" reference = "yes" title = "Synchronizing the Attributes of an Activity Subtype"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0123.htm" reference = "yes" title = "Setting the Associated Operator for an Activity"/>
+  </ITEM>
+  <ITEM href = "prpugbt0300.htm" reference = "yes" title = "Creating a Process Plan">
+   <ITEM href = "prpugbt0301.htm" reference = "yes" title = "Creating an Empty Process"/>
+  </ITEM>
+  <ITEM href = "prpugbt0400.htm" reference = "yes" title = "Editing a Process Plan">
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0110.htm" reference = "yes" title = "Adding Activities to a Process"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0115.htm" reference = "yes" title = "Linking Activities"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0125.htm" reference = "yes" title = "Assigning Products and Resources"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtreordrprdres.htm" reference = "yes" title = "Reordering Product or Resource Lists"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0135.htm" reference = "yes" title = "Specify Attribute Values"/>
+   <ITEM href = "prpugat1334.htm" reference = "yes" title = "Replacing Already Assigned Products"/>
+   <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsreplacingtopprd.htm" reference = "yes" title = "Replacing the Top Product Node"/>
+   <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0110.htm" reference = "yes" title = "Reparenting Activities and Resources"/>
+   <ITEM href = "prpugbt0408.htm" reference = "yes" title = "Copying Elements across Documents"/>
+   <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0100.htm" reference = "yes" title = "Creating Resources"/>
+   <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0101.htm" reference = "yes" title = "Replacing Resources"/>
+   <ITEM href = "prpugbt0406.htm" reference = "yes" title = "Working With Multiple Instances of the Same Products or Resources"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0130.htm" reference = "yes" title = "Deleting Relations in the Process Hierarchy"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0409.htm" reference = "yes" title = "Assigning Products as Process First Processes Product"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0407.htm" reference = "yes" title = "Assigning an Output Product to an Activity"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0116.htm" reference = "yes" title = "Synchronizing the End and Start Times for Processes"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut825.htm" reference = "yes" title = "Cross-Highlighting Assigned Objects"/>
+  </ITEM>
+  <ITEM href = "prpugbt0500.htm" reference = "yes" title = "Changing Activity Properties">
+   <ITEM href = "prpugbt0501.htm" reference = "yes" title = "Adding Attributes using Knowledgeware"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut800.htm" reference = "yes" title = "Managing Precedence Constraints"/>
+  </ITEM>
+  <ITEM href = "prpugbt0900.htm" reference = "yes" title = "Managing PPR Representations"/>
+  <ITEM href = "prpugbt0600.htm" reference = "yes" title = "Adding Documents and Images to a Process">
+   <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0125.htm" reference = "yes" title = "Documenting a Process Plan"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut830.htm" reference = "yes" title = "Adding Images to Activities"/>
+  </ITEM>
+  <ITEM href = "prpugbt0700.htm" reference = "yes" title = "Viewing the Process">
+   <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsut0100.htm" reference = "yes" title = "Showing the PPR Tree and the 3D View"/>
+   <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsut0105.htm" reference = "yes" title = "Opening the PERT Chart"/>
+   <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0130.htm" reference = "yes" title = "Recentering the PERT Chart on an Activity"/>
+   <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsganttfeatures.htm" reference = "yes" title = "Using the Gantt Chart Features">
+    <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsut0115.htm" reference = "yes" title = "Opening the Gantt Chart"/>
+    <ITEM href = "../cfyugdataviews_C2/cfyugdataviewscnfggantt.htm" reference = "yes" title = "Configuring Gantt Columns"/>
+    <ITEM href = "../cfyugdataviews_C2/cfyugdataviewssetunitsgantt.htm" reference = "yes" title = "Setting the Units on the Gantt Chart"/>
+    <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsganttsearch.htm" reference = "yes" title = "Searching the Gantt Chart"/>
+    <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsut0123.htm" reference = "yes" title = "Displaying Relations in the Gantt Chart"/>
+    <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsut0122.htm" reference = "yes" title = "Selecting Colors for Processes in the Gantt Chart"/>
+    <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsganttact.htm" reference = "yes" title = "Tips for Manipulating Activities from the Gantt Viewer"/>
+    <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsut0120.htm" reference = "yes" title = "Monitoring Resources with the Resource Gantt Chart"/>
+    <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsut0121.htm" reference = "yes" title = "Displaying the Utilization of Resources in the Resource Gantt Chart"/>
+   </ITEM>
+   <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsut0125.htm" reference = "yes" title = "Listing Activities\, Products\, Resources and Hyperlinks"/>
+   <ITEM href = "prpugbt0710.htm" reference = "yes" title = "Using the Search Command"/>
+   <ITEM href = "../cfyugdataviews_C2/cfyugdataviewsut0110.htm" reference = "yes" title = "Using the Precedent Viewer"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut815.htm" reference = "yes" title = "Using Process Constraint Verification for the Display of Products and Resources">
+    <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut820.htm" reference = "yes" title = "Assigning a Process ID Using VB Script Processes"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0120.htm" reference = "yes" title = "Checking the Process Model"/>
+  <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0205.htm" reference = "yes" title = "Verifying the Process">
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0210.htm" reference = "yes" title = "About the Process Verification Buttons"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0220.htm" reference = "yes" title = "About the Process Verification Options">
+    <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0240.htm" reference = "yes" title = "Product Visibility in Process Verification"/>
+    <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0260.htm" reference = "yes" title = "Cross Highlighting during Process Verification"/>
+   </ITEM>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0215.htm" reference = "yes" title = "About the Activity Information Box"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0225.htm" reference = "yes" title = "About Shared Associated Operators"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0235.htm" reference = "yes" title = "About Tag Handling in Process Verification"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0230.htm" reference = "yes" title = "Examples of Process Verification"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0250.htm" reference = "yes" title = "Displaying Engineering Requirements in Process Verification"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0280.htm" reference = "yes" title = "Verifying Resource Behaviors"/>
+  </ITEM>
+  <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsSaveCGR.htm" reference = "yes" title = "Saving Selected Product Data as CGR"/>
+  <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsSaveCATProd.htm" reference = "yes" title = "Saving Selected Product Data as a CATProduct"/>
+ </ITEM>
+ <ITEM href = "prpugat0000.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0100.htm" reference = "yes" title = "3D State Management">
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0105.htm" reference = "yes" title = "Creating Manufacturing Positions"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0110.htm" reference = "yes" title = "Changing Manufacturing Positions"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0115.htm" reference = "yes" title = "Viewing Manufacturing Positions"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0120.htm" reference = "yes" title = "Restoring the Original Design Position"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0130.htm" reference = "yes" title = "Creating 3D States"/>
+   <ITEM href = "../cfyugstatemgmt_C2/cfyugstatemgmtut0135.htm" reference = "yes" title = "Defining Conditions"/>
+  </ITEM>
+  <ITEM href = "prpugat0300.htm" reference = "yes" title = "Using and Saving Data from VPM or ENOVIA">
+   <ITEM href = "prpugat0301.htm" reference = "yes" title = "Saving Data to VPM"/>
+  </ITEM>
+  <ITEM href = "prpugat0400.htm" reference = "yes" title = "Using Process Results in Another Process"/>
+  <ITEM href = "prpugat1600.htm" reference = "yes" title = "Creating a Manufacturing Assembly">
+   <ITEM href = "prpugat1610.htm" reference = "yes" title = "Assigning Versions to Manufacturing Assemblies"/>
+   <ITEM href = "prpugat1620.htm" reference = "yes" title = "Exporting Manufacturing Assemblies"/>
+   <ITEM href = "prpugat0906.htm" reference = "yes" title = "Automation Interface to Access Manufacturing Assembly"/>
+  </ITEM>
+  <ITEM href = "prpugat1650.htm" reference = "yes" title = "Creating A Manufacturing Kit"/>
+  <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0115.htm" reference = "yes" title = "Renumbering Activities"/>
+  <ITEM href = "prpugat0700.htm" reference = "yes" title = "Editing Product Documents within the Process">
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0701.htm" reference = "yes" title = "Adding Hyperlinks to an Activity"/>
+   <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0702.htm" reference = "yes" title = "Going to Hyperlinks"/>
+  </ITEM>
+  <ITEM href = "prpugat0800.htm" reference = "yes" title = "Importing Legacy Data"/>
+  <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0135.htm" reference = "yes" title = "Compare a Modified Process"/>
+  <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0150.htm" reference = "yes" title = "Comparing Manufacturing Assemblies"/>
+  <ITEM href = "prpugat0900.htm" reference = "yes" title = "DPM Programming Interfaces">
+   <ITEM href = "prpugat0901.htm" reference = "yes" title = "Creating Activity-to-Product/Weld/Resource Relationships"/>
+   <ITEM href = "prpugat0902.htm" reference = "yes" title = "About Accessing Activities in the PERT Chart"/>
+   <ITEM href = "prpugat0904.htm" reference = "yes" title = "Setting PERT Chart Icons"/>
+   <ITEM href = "prpugat0903.htm" reference = "yes" title = "Documenting Processes"/>
+   <ITEM href = "prpugat0905.htm" reference = "yes" title = "Working with Precedence Constraints"/>
+  </ITEM>
+  <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut1300.htm" reference = "yes" title = "Creating the Camera within a Product"/>
+  <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut0600.htm" reference = "yes" title = "Altering PERT Chart Layout"/>
+  <ITEM href = "../cfyugactmgmt_C2/cfyugactmgmtut1700.htm" reference = "yes" title = "Viewing and Exporting an MBOM"/>
+  <ITEM href = "../cfyugpprtools_C2/cfyugpprtoolsut0165.htm" reference = "yes" title = "Insert AST"/>
+  <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0000.htm" reference = "yes" title = "Using the Manufacturing Hub">
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0100.htm" reference = "yes" title = "Manufacturing Hub Configuration and Requirements">
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0110.htm" reference = "yes" title = "Version Requirements"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0120.htm" reference = "yes" title = "Client Setup"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0130.htm" reference = "yes" title = "Setup for Multiple Clients">
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0131.htm" reference = "yes" title = "PPR Server: DCOM Setup"/>
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0132.htm" reference = "yes" title = "PPR Client: Registry Setup"/>
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0133.htm" reference = "yes" title = "DPM Client: DCOM Setup"/>
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0134.htm" reference = "yes" title = "Installing Multiple PPR Servers"/>
+    </ITEM>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0140.htm" reference = "yes" title = "Requirements for Oracle Users"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0150.htm" reference = "yes" title = "Upgrading Legacy Detailing Data"/>
+   </ITEM>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0200.htm" reference = "yes" title = "Overview of Process Engineer - DPM Integration">
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0210.htm" reference = "yes" title = "What is Loaded from the Manufacturing Hub into DPM"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0220.htm" reference = "yes" title = "What gets Locked when a Process is Loaded"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0230.htm" reference = "yes" title = "Loading Locators and Fasteners"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0240.htm" reference = "yes" title = "Supported Process Relationship Types"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0250.htm" reference = "yes" title = "Attribute Mapping"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0260.htm" reference = "yes" title = "Determining the Graphical Representation of Imported Objects"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0270.htm" reference = "yes" title = "What is Saved Back to the Manufacturing Hub"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2700.htm" reference = "yes" title = "Validation Pattern For Property Pages"/>
+   </ITEM>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0300.htm" reference = "yes" title = "Retrieving Objects from the Manufacturing Hub">
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0310.htm" reference = "yes" title = "Loading a PPR from a Project">
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0311.htm" reference = "yes" title = "Selecting a Project from the Manufacturing Hub"/>
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0312.htm" reference = "yes" title = "Applying Filters"/>
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0313.htm" reference = "yes" title = "Change Management Control and Planning States"/>
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0314.htm" reference = "yes" title = "Browsing the Project"/>
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0315.htm" reference = "yes" title = "Selecting the BOM"/>
+    </ITEM>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0320.htm" reference = "yes" title = "Loading a PPR from a Search Result"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0330.htm" reference = "yes" title = "Loading Multiple PPRs in a Single DPM Session"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0350.htm" reference = "yes" title = "Loading Products from other Processes"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0360.htm" reference = "yes" title = "Loading the Manufacturing Context"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0365.htm" reference = "yes" title = "Loading and Saving the Volumetric Context"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0366.htm" reference = "yes" title = "Loading User Context"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0370.htm" reference = "yes" title = "Opening a Project in Read Only or Partial Read Only Mode"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0380.htm" reference = "yes" title = "Engineering Hub Integration"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0390.htm" reference = "yes" title = "Inserting a Product\, Resource\, Manufacturing Assembly or Manufacturing Kit from the Project"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0395.htm" reference = "yes" title = "Inserting a Work System Component"/>
+   </ITEM>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0400.htm" reference = "yes" title = "Removing Products and Resources"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0500.htm" reference = "yes" title = "Deleting Detailing Data"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0600.htm" reference = "yes" title = "Viewing and Editing Current Manufacturing Hub Session Data">
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0610.htm" reference = "yes" title = "Changing the Modification Statement"/>
+   </ITEM>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2600.htm" reference = "yes" title = "Batch Utility to Compute Manufacturing Context"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0700.htm" reference = "yes" title = "Viewing and Modifying Manufacturing Hub Attributes"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0800.htm" reference = "yes" title = "Viewing Modified Parts"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut0900.htm" reference = "yes" title = "Changing Manufacturing Context Appearance"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1000.htm" reference = "yes" title = "Saving a Project">
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1010.htm" reference = "yes" title = "Saving with Detailing Data"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1020.htm" reference = "yes" title = "Saving without Detailing Data"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1030.htm" reference = "yes" title = "Creating a PackNGo Dataset"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1040.htm" reference = "yes" title = "Creating a Quick Access Link"/>
+   </ITEM>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1100.htm" reference = "yes" title = "Version and Alternative Management">
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1110.htm" reference = "yes" title = "Creating New Versions and Alternatives"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1120.htm" reference = "yes" title = "Creating a New Copy of a Process"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1130.htm" reference = "yes" title = "Change Order Management"/>
+   </ITEM>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1200.htm" reference = "yes" title = "Copying Processes and Resources">
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1210.htm" reference = "yes" title = "Copying Standard Processes from the Project Library"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1220.htm" reference = "yes" title = "Inserting Processes\, Resources and Manufacturing Assemblies from Templates"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1230.htm" reference = "yes" title = "Copying Standard Resources from the Project Library"/>
+   </ITEM>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1800.htm" reference = "yes" title = "Using the Manufacturing Hub Search Command">
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1810.htm" reference = "yes" title = "Search for a Product\, Resource or Work Station Component"/>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1820.htm" reference = "yes" title = "Saving and Loading Search Criteria"/>
+   </ITEM>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1300.htm" reference = "yes" title = "Editing User Attributes Defined in Process Engineer"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1400.htm" reference = "yes" title = "Hyperlinks and Process Engineer Attachments"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1500.htm" reference = "yes" title = "Creating a New Manufacturing Hub Resource"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1600.htm" reference = "yes" title = "Creating and Marking Alternative Resources"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1700.htm" reference = "yes" title = "Viewing and Changing Alternative Filters"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut1900.htm" reference = "yes" title = "Using a Security Overlay"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2000.htm" reference = "yes" title = "Starting Process and Resource Definition from a Process Engineer Session"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2100.htm" reference = "yes" title = "Lock Management and User Rights">
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2110.htm" reference = "yes" title = "Lock Management">
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2111.htm" reference = "yes" title = "DPM Lock Behavior"/>
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2112.htm" reference = "yes" title = "Displaying the Edit Status of Read-Only Objects"/>
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2113.htm" reference = "yes" title = "Viewing a List of All Locked PPR Objects"/>
+     <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2114.htm" reference = "yes" title = "Unlocking Selected Objects"/>
+    </ITEM>
+    <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2120.htm" reference = "yes" title = "User Rights"/>
+   </ITEM>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2200.htm" reference = "yes" title = "Error Logging"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2300.htm" reference = "yes" title = "Accessing Non-geometric VPM and ENOVIA Data"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2400.htm" reference = "yes" title = "Collaborative Simulation"/>
+   <ITEM href = "../cfyugmfghub_C2/cfyugmfghubut2500.htm" reference = "yes" title = "Verifying Detailing Data Integrity"/>
+  </ITEM>
+  <ITEM href = "../cfyugengreq_C2/cfyugengrequt0100.htm" reference = "yes" title = "Engineering Requirements Planning">
+   <ITEM href = "../cfyugengreq_C2/cfyugengrequt0105.htm" reference = "yes" title = "Loading Engineering Requirements"/>
+   <ITEM href = "../cfyugengreq_C2/cfyugengrequt0110.htm" reference = "yes" title = "Assigning Engineering Requirements">
+    <ITEM href = "../cfyugengreq_C2/cfyugengrequt0115.htm" reference = "yes" title = "Designating Assignment Types"/>
+   </ITEM>
+   <ITEM href = "../cfyugengreq_C2/cfyugengrequt0120.htm" reference = "yes" title = "Reconciling Engineering Requirements"/>
+   <ITEM href = "../cfyugengreq_C2/cfyugengrequt0130.htm" reference = "yes" title = "Automatic Re-planning"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "prpugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "prpugwd1000.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "prpugwd0100.htm" reference = "yes" title = "Activity Management Toolbar"/>
+  <ITEM href = "prpugwd0200.htm" reference = "yes" title = "Data Views and Select Toolbars"/>
+  <ITEM href = "prpugwd0400.htm" reference = "yes" title = "Logical Activities Creation and Process Library Creation Toolbars"/>
+  <ITEM href = "prpugwd0500.htm" reference = "yes" title = "PERT Tools Toolbar"/>
+  <ITEM href = "prpugwd0600.htm" reference = "yes" title = "URL Toolbar"/>
+  <ITEM href = "prpugwd0700.htm" reference = "yes" title = "Manufacturing Hub Commands and Publish Position Toolbars"/>
+  <ITEM href = "prpugwd1100.htm" reference = "yes" title = "DPM Planner Tools Toolbar"/>
+  <ITEM href = "prpugwd0800.htm" reference = "yes" title = "PPR Tools Toolbar"/>
+  <ITEM href = "prpugwd1200.htm" reference = "yes" title = "MBOM Tools Toolbar"/>
+  <ITEM href = "prpugwd1300.htm" reference = "yes" title = "Engineering Requirements Planner Toolbar"/>
+  <ITEM href = "prpugwd0300.htm" reference = "yes" title = "State Management Tools Toolbar"/>
+  <ITEM href = "prpugwd1400.htm" reference = "yes" title = "Process Context Builder Toolbar"/>
+ </ITEM>
+ <ITEM href = "prpugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuprp_C2/bascuprp0100.htm" reference = "yes" title = "Tree"/>
+  <ITEM href = "../bascuprp_C2/bascuprp0200.htm" reference = "yes" title = "Libraries"/>
+  <ITEM href = "../bascuprp_C2/bascuprp0900.htm" reference = "yes" title = "Compare Tool"/>
+  <ITEM href = "../bascuprp_C2/bascuprp0300.htm" reference = "yes" title = "GANTT Chart"/>
+  <ITEM href = "../bascuprp_C2/bascuprp0500.htm" reference = "yes" title = "Manufacturing Hub"/>
+  <ITEM href = "../bascuprp_C2/bascuprp0800.htm" reference = "yes" title = "MBOM"/>
+  <ITEM href = "../bascuprp_C2/bascuprp1000.htm" reference = "yes" title = "Part Consumption"/>
+  <ITEM href = "../bascuprp_C2/bascuprp0400.htm" reference = "yes" title = "PERT Chart"/>
+  <ITEM href = "../bascuprp_C2/bascuprp1200.htm" reference = "yes" title = "PPR Navigator"/>
+  <ITEM href = "../bascuprp_C2/bascuprp0700.htm" reference = "yes" title = "Product Flow Editor"/>
+  <ITEM href = "../bascuprp_C2/bascuprp1100.htm" reference = "yes" title = "State Management"/>
+  <ITEM href = "../bascuprp_C2/bascuprp0600.htm" reference = "yes" title = "Verification"/>
+ </ITEM>
+ <ITEM href = "prpuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "prpugix.htm" reference = "yes" title = "Index"/>
+</Root>

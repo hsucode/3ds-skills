@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "plougssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "plougpr01.htm" reference = "yes" title = "Preface">
+  <ITEM href = "plougpr02.htm" reference = "yes" title = "Using This Guide"/>
+ </ITEM>
+ <ITEM href = "plougwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "plouggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "plouggs07.htm" reference = "yes" title = "Enter the Workbench"/>
+  <ITEM href = "plouggs03.htm" reference = "yes" title = "Create a Plant Site"/>
+  <ITEM href = "plouggs04.htm" reference = "yes" title = "Create a Building"/>
+  <ITEM href = "plouggs05.htm" reference = "yes" title = "Create an Equipment Reservation"/>
+  <ITEM href = "plouggs06.htm" reference = "yes" title = "Create a Walkway"/>
+  <ITEM href = "../ucfug_C2/ucfuggs03.htm" reference = "yes" title = "Set Correct Working Units and Grid"/>
+  <ITEM href = "../ucfug_C2/ucfuggs10.htm" reference = "yes" title = "Changing the Current Axis"/>
+  <ITEM href = "../ucfug_C2/ucfuggs12.htm" reference = "yes" title = "Saving Documents"/>
+  <ITEM href = "../ucfug_C2/ucfuggs14.htm" reference = "yes" title = "Updating Documents"/>
+ </ITEM>
+ <ITEM href = "plougbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "plougbt0100.htm" reference = "yes" title = "Basic Layout Tools">
+   <ITEM href = "../ucfug_C2/ucfugbt5102.htm" reference = "yes" title = "Making an Element Active"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1701.htm" reference = "yes" title = "Aligning Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt5107.htm" reference = "yes" title = "Creating a Temporary Axis"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1708.htm" reference = "yes" title = "Analyzing Object Information and Attributes"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1709.htm" reference = "yes" title = "Disable/Enable Manipulation Handles"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1714.htm" reference = "yes" title = "Activating the Product or Parent"/>
+   <ITEM href = "../ucfug_C2/ucfuggs15.htm" reference = "yes" title = "Using the Step Input Box and Construction Elements"/>
+  </ITEM>
+  <ITEM href = "plougbt0200.htm" reference = "yes" title = "Using Areas">
+   <ITEM href = "plougbt0201.htm" reference = "yes" title = "Create Area by Size and Location"/>
+   <ITEM href = "plougbt0202.htm" reference = "yes" title = "Creating an Area by Defining Two Corners"/>
+   <ITEM href = "plougbt0203.htm" reference = "yes" title = "Create an Area by Selecting inside Boundary"/>
+   <ITEM href = "plougbt0204.htm" reference = "yes" title = "Create an Area by Selecting the Lines of a Boundary"/>
+   <ITEM href = "plougbt0205.htm" reference = "yes" title = "Moving a Rectangular Contour of an Area"/>
+   <ITEM href = "plougbt0206.htm" reference = "yes" title = "Resizing the Contour of an Area"/>
+   <ITEM href = "plougbt0207.htm" reference = "yes" title = "Moving an Area"/>
+   <ITEM href = "plougbt0208.htm" reference = "yes" title = "Saving an Area in a Separate Document"/>
+   <ITEM href = "plougbt0209.htm" reference = "yes" title = "Making an Area Pickable"/>
+  </ITEM>
+  <ITEM href = "plougbt0300.htm" reference = "yes" title = "Using Boundaries">
+   <ITEM href = "plougbt0301.htm" reference = "yes" title = "Creating a Boundary"/>
+   <ITEM href = "plougbt0302.htm" reference = "yes" title = "Stretching a Boundary"/>
+  </ITEM>
+  <ITEM href = "plougbt0400.htm" reference = "yes" title = "Using Item Reservations">
+   <ITEM href = "plougbt0401.htm" reference = "yes" title = "Creating an Item Reservation"/>
+   <ITEM href = "plougbt0402.htm" reference = "yes" title = "Moving an Item Reservation"/>
+   <ITEM href = "plougbt0403.htm" reference = "yes" title = "Resizing an Item Reservation"/>
+   <ITEM href = "plougbt0404.htm" reference = "yes" title = "Rotate Item Reservation with Definition Dialog Box"/>
+   <ITEM href = "plougbt0405.htm" reference = "yes" title = "Create Item Reservation at Compass Base Plane"/>
+   <ITEM href = "plougbt0406.htm" reference = "yes" title = "Save Item Reservation in Separate Document"/>
+   <ITEM href = "plougbt0407.htm" reference = "yes" title = "Creating an Item Reservation Over a Resource"/>
+   <ITEM href = "plougbt0408.htm" reference = "yes" title = "Creating an Item Reservation on a Defined Plane"/>
+   <ITEM href = "plougbt0409.htm" reference = "yes" title = "Copying an Item Reservation"/>
+  </ITEM>
+  <ITEM href = "plougbt0500.htm" reference = "yes" title = "Using Resources">
+   <ITEM href = "plougbt0502.htm" reference = "yes" title = "Place Resource Exact Distance from Another"/>
+   <ITEM href = "../ucfug_C2/ucfugbt5505.htm" reference = "yes" title = "Placing Parts in a CATProduct Drawing"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2002.htm" reference = "yes" title = "Detecting Clash in Parts Placement"/>
+   <ITEM href = "plougbt0506.htm" reference = "yes" title = "Placing Resources on Different Planes"/>
+   <ITEM href = "../ucfug_C2/ucfugbt5508.htm" reference = "yes" title = "Creating a Parent-Child Relationship"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1702.htm" reference = "yes" title = "Rotate Resource Using the Definition Dialog Box"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1703.htm" reference = "yes" title = "Snap Resources Together"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1704.htm" reference = "yes" title = "Snap and Rotate a Resource"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1707.htm" reference = "yes" title = "Quick Snap Resources"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1710.htm" reference = "yes" title = "Using Quick Translate to Move Objects"/>
+  </ITEM>
+  <ITEM href = "plougbt0600.htm" reference = "yes" title = "Creating a Path Reservation">
+   <ITEM href = "plougbt0601.htm" reference = "yes" title = "Creating a Path Reservation"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1412.htm" reference = "yes" title = "Routing with Defined Nodes"/>
+   <ITEM href = "plougbt0605.htm" reference = "yes" title = "Routing From the End of a Routable"/>
+   <ITEM href = "plougbt0606.htm" reference = "yes" title = "Branching a Path Reservation"/>
+  </ITEM>
+  <ITEM href = "plougbt0900.htm" reference = "yes" title = "Using Routables">
+   <ITEM href = "../ucfug_C2/ucfugbt1617.htm" reference = "yes" title = "Using the Definition Dialog Box"/>
+   <ITEM href = "plougbt0901.htm" reference = "yes" title = "Positioning a Branch"/>
+   <ITEM href = "plougbt0902.htm" reference = "yes" title = "Routing Using the Compass Base Plane"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1101.htm" reference = "yes" title = "Connecting Routables"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1102.htm" reference = "yes" title = "Disconnecting Routables"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1613.htm" reference = "yes" title = "Create a Closed Loop Run"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1614.htm" reference = "yes" title = "Open a Closed Run"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1601.htm" reference = "yes" title = "Changing a Section"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1602.htm" reference = "yes" title = "Changing the Angle of a Segment"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1603.htm" reference = "yes" title = "Moving Nodes"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1619.htm" reference = "yes" title = "Inserting Nodes"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1408.htm" reference = "yes" title = "Display Information About Routables"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1610.htm" reference = "yes" title = "Fit Segment for Parts Assembly"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1611.htm" reference = "yes" title = "Position Segment Relative to a Plane"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1616.htm" reference = "yes" title = "Transfer Run to Another Document"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1618.htm" reference = "yes" title = "Breaking a Run"/>
+  </ITEM>
+  <ITEM href = "plougbt1000.htm" reference = "yes" title = "Managing Systems">
+   <ITEM href = "plougbt1001.htm" reference = "yes" title = "Creating a System Assembly"/>
+   <ITEM href = "plougbt1002.htm" reference = "yes" title = "Creating a Network"/>
+   <ITEM href = "plougbt1003.htm" reference = "yes" title = "Saving in Separate Document"/>
+   <ITEM href = "plougbt1004.htm" reference = "yes" title = "Creating a Logical Set"/>
+  </ITEM>
+  <ITEM href = "plougat0100.htm" reference = "yes" title = "More Layout Tools">
+   <ITEM href = "../ucfug_C2/ucfugbt1706.htm" reference = "yes" title = "Using Offset Planes and Advanced Offset Planes"/>
+   <ITEM href = "plougat0101.htm" reference = "yes" title = "Using Construction Planes"/>
+   <ITEM href = "plougat0103.htm" reference = "yes" title = "Moving Multiple Elements"/>
+   <ITEM href = "plougat0104.htm" reference = "yes" title = "Changing the Properties of Multiple Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1705.htm" reference = "yes" title = "Distributing Elements"/>
+   <ITEM href = "plougat0106.htm" reference = "yes" title = "Mirroring Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugat5105.htm" reference = "yes" title = "Rearranging the Specifications Tree"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2501.htm" reference = "yes" title = "Measuring Distance Between Elements"/>
+  </ITEM>
+  <ITEM href = "plougat0200.htm" reference = "yes" title = "Tasks for Path Reservations">
+   <ITEM href = "plougat0201.htm" reference = "yes" title = "Routing Path Reservations With a Slope"/>
+   <ITEM href = "plougat0202.htm" reference = "yes" title = "Routing Path Reservations in Any Direction"/>
+   <ITEM href = "plougat0203.htm" reference = "yes" title = "Routing from an Item Reservation"/>
+   <ITEM href = "../ucfug_C2/ucfugat0105.htm" reference = "yes" title = "Fixing Broken Routables"/>
+   <ITEM href = "../ucfug_C2/ucfugat0106.htm" reference = "yes" title = "Edgeline: Routing Parallel to a Run"/>
+  </ITEM>
+  <ITEM href = "plougat0300.htm" reference = "yes" title = "Tasks for Areas">
+   <ITEM href = "../ucfug_C2/ucfugat5106.htm" reference = "yes" title = "Performing an Inclusion Analysis"/>
+   <ITEM href = "plougat0302.htm" reference = "yes" title = "Generating a Footprint Report"/>
+   <ITEM href = "plougat0305.htm" reference = "yes" title = "Creating Area with Multiple Contours"/>
+  </ITEM>
+  <ITEM href = "plougat0600.htm" reference = "yes" title = "Creating and Modifying Connectors">
+   <ITEM href = "../ucfug_C2/ucfugat1501.htm" reference = "yes" title = "Create Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1502.htm" reference = "yes" title = "Use the Compass to Manipulate Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1503.htm" reference = "yes" title = "Modifying or Deleting Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1504.htm" reference = "yes" title = "Creating Duplicate Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1505.htm" reference = "yes" title = "Using the Plane Manipulator"/>
+   <ITEM href = "plougat0607.htm" reference = "yes" title = "Place Connector on Hole in V4 Model"/>
+  </ITEM>
+  <ITEM href = "plougat0700.htm" reference = "yes" title = "Resources">
+   <ITEM href = "plougat0701.htm" reference = "yes" title = "Change the Reference File for a Part"/>
+   <ITEM href = "plougat0702.htm" reference = "yes" title = "Change the Parameters of a Part"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "plougcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "plougcu0800.htm" reference = "yes" title = "Customizing Settings">
+   <ITEM href = "../bascuE-S_C2/bascugeneral0803.htm" reference = "yes" title = "General"/>
+   <ITEM href = "../bascuE-S_C2/bascudisplay0801.htm" reference = "yes" title = "Display"/>
+  </ITEM>
+  <ITEM href = "plougcu0200.htm" reference = "yes" title = "Creating Custom Reports">
+   <ITEM href = "../ucfug_C2/ucfugcu0203.htm" reference = "yes" title = "Defining the Report Format"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0204.htm" reference = "yes" title = "Generating a Report"/>
+  </ITEM>
+  <ITEM href = "plougcu1700.htm" reference = "yes" title = "Cache Mode">
+   <ITEM href = "../ucfug_C2/ucfugcu1701.htm" reference = "yes" title = "Working in Cache Mode"/>
+  </ITEM>
+  <ITEM href = "plougcu0300.htm" reference = "yes" title = "Customizing the Dictionary of Types">
+   <ITEM href = "plougcu0301.htm" reference = "yes" title = "Customizing: Example"/>
+   <ITEM href = "plougcu0302.htm" reference = "yes" title = "Customizing: Procedure"/>
+   <ITEM href = "plougcu0303.htm" reference = "yes" title = "Searching User-Created Dictionary Entries"/>
+  </ITEM>
+  <ITEM href = "plougcu0100.htm" reference = "yes" title = "Customizing the Specifications Tree Display"/>
+  <ITEM href = "plougcu0400.htm" reference = "yes" title = "Creating a Catalog">
+   <ITEM href = "plougcu0401.htm" reference = "yes" title = "Creating Parts"/>
+   <ITEM href = "plougcu0402.htm" reference = "yes" title = "Creating a Catalog"/>
+   <ITEM href = "plougcu0403.htm" reference = "yes" title = "Making a Catalog Accessible"/>
+   <ITEM href = "plougcu0404.htm" reference = "yes" title = "Catalog Keywords"/>
+  </ITEM>
+  <ITEM href = "plougcu0500.htm" reference = "yes" title = "Resource Properties for Objects"/>
+ </ITEM>
+ <ITEM href = "plougwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "plougwd0101.htm" reference = "yes" title = "Plant Layout Toolbar"/>
+  <ITEM href = "plougwd0102.htm" reference = "yes" title = "General Design Toolbar"/>
+  <ITEM href = "plougwd0103.htm" reference = "yes" title = "General Environment Toolbar"/>
+  <ITEM href = "plougwd0104.htm" reference = "yes" title = "Product Placement Toolbar"/>
+ </ITEM>
+ <ITEM href = "plouggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "plougix.htm" reference = "yes" title = "Index"/>
+</Root>

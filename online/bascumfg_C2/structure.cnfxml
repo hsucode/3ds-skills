@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascumfg0000.htm" reference = "yes" title = "Machining">
+  <ITEM href = "bascumfg0001.htm" reference = "yes" title = "Customize General Settings"/>
+  <ITEM href = "bascumfg0002.htm" reference = "yes" title = "Customize Resource Settings"/>
+  <ITEM href = "bascumfg0003.htm" reference = "yes" title = "Customize Operation Settings"/>
+  <ITEM href = "bascumfg0004.htm" reference = "yes" title = "Customize Output Settings"/>
+  <ITEM href = "bascumfg0005.htm" reference = "yes" title = "Customize Program Settings"/>
+  <ITEM href = "bascumfg0006.htm" reference = "yes" title = "Customize Photo/Video Settings"/>
+ </ITEM>
+</Root>

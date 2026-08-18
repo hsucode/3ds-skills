@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cbdugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cbdugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "cbdugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "cbduggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "cbduggs02.htm" reference = "yes" title = "Accessing the Circuit Board Workbench"/>
+  <ITEM href = "cbduggs00.htm" reference = "yes" title = "Creating a Board"/>
+  <ITEM href = "cbduggs03.htm" reference = "yes" title = "Pocket and Holes"/>
+  <ITEM href = "cbduggs04.htm" reference = "yes" title = "Constraint Area"/>
+  <ITEM href = "cbduggs05.htm" reference = "yes" title = "Exporting Data"/>
+  <ITEM href = "cbduggs06.htm" reference = "yes" title = "Importing Data"/>
+ </ITEM>
+ <ITEM href = "cbdugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cbdugbt1000.htm" reference = "yes" title = "Accessing the Circuit Board Workbench"/>
+  <ITEM href = "cbdugbt1100.htm" reference = "yes" title = "Creating a Panel (IDF 3.0)">
+   <ITEM href = "cbdugbt1101.htm" reference = "yes" title = "From Scratch"/>
+   <ITEM href = "cbdugbt1102.htm" reference = "yes" title = "Importing (IDF 3.0)"/>
+  </ITEM>
+  <ITEM href = "cbdugbt0100.htm" reference = "yes" title = "Creating a Board">
+   <ITEM href = "cbdugbt0102.htm" reference = "yes" title = "From Scratch"/>
+   <ITEM href = "cbdugbt0101.htm" reference = "yes" title = "From Previously Created Part"/>
+   <ITEM href = "cbdugbt0104.htm" reference = "yes" title = "Automatic Recognition"/>
+   <ITEM href = "../cfyug_C2/cfyugaxissystem.htm" reference = "yes" title = "Defining an Axis System"/>
+  </ITEM>
+  <ITEM href = "cbdugbt0600.htm" reference = "yes" title = "Constraint Areas">
+   <ITEM href = "cbdugbt0601.htm" reference = "yes" title = "Creating Constraint Areas"/>
+   <ITEM href = "cbdugbt0604.htm" reference = "yes" title = "Creating a Multi-Domain Constraint Area"/>
+   <ITEM href = "cbdugbt0602.htm" reference = "yes" title = "Working With Constraint Area Properties"/>
+   <ITEM href = "cbdugbt0603.htm" reference = "yes" title = "Color Settings"/>
+  </ITEM>
+  <ITEM href = "cbdugbt0800.htm" reference = "yes" title = "Creating Pocket and Holes"/>
+  <ITEM href = "cbdugbt0700.htm" reference = "yes" title = "Patterns">
+   <ITEM href = "cbdugbt0701.htm" reference = "yes" title = "Create Pattern"/>
+   <ITEM href = "cbdugbt0705.htm" reference = "yes" title = "Create Pattern of Pattern"/>
+   <ITEM href = "cbdugbt0703.htm" reference = "yes" title = "Pattern Usage"/>
+   <ITEM href = "cbdugbt0704.htm" reference = "yes" title = "Move Pattern"/>
+   <ITEM href = "cbdugbt0702.htm" reference = "yes" title = "Delete Pattern"/>
+  </ITEM>
+  <ITEM href = "cbdugbt0300.htm" reference = "yes" title = "Managing Components">
+   <ITEM href = "cbdugbt0301.htm" reference = "yes" title = "Component Creation"/>
+   <ITEM href = "cbdugbt0304.htm" reference = "yes" title = "Multi-representation Management"/>
+   <ITEM href = "cbdugbt0302.htm" reference = "yes" title = "Component Properties"/>
+   <ITEM href = "cbdugbt0303.htm" reference = "yes" title = "Components and Constraints"/>
+  </ITEM>
+  <ITEM href = "cbdugbt0900.htm" reference = "yes" title = "Exporting Data">
+   <ITEM href = "cbdugbt0901.htm" reference = "yes" title = "Exporting Data"/>
+   <ITEM href = "cbdugbt0902.htm" reference = "yes" title = "IDF 3.0"/>
+  </ITEM>
+  <ITEM href = "cbdugbt0200.htm" reference = "yes" title = "Importing">
+   <ITEM href = "cbdugbt0202.htm" reference = "yes" title = "Open an IDF File"/>
+   <ITEM href = "cbdugbt0201.htm" reference = "yes" title = "Importing in Context"/>
+   <ITEM href = "cbdugbt0205.htm" reference = "yes" title = "IDF 3.0"/>
+   <ITEM href = "cbdugbt0203.htm" reference = "yes" title = "File extension Imp/Exp."/>
+   <ITEM href = "cbdugbt0204.htm" reference = "yes" title = "Error File Report"/>
+   <ITEM href = "cbdugbt0206.htm" reference = "yes" title = "Annotations (IDF 3.0)"/>
+   <ITEM href = "cbdugbt0207.htm" reference = "yes" title = "Filter Holes"/>
+   <ITEM href = "cbdugbt0208.htm" reference = "yes" title = "Drill Holes"/>
+  </ITEM>
+  <ITEM href = "cbdugbt0500.htm" reference = "yes" title = "Working with Catalogs">
+   <ITEM href = "cbdugbt0501.htm" reference = "yes" title = "Catalog Creation"/>
+   <ITEM href = "cbdugbt0502.htm" reference = "yes" title = "Import with Catalog"/>
+   <ITEM href = "cbdugbt0503.htm" reference = "yes" title = "Catalog"/>
+   <ITEM href = "cbdugbt0504.htm" reference = "yes" title = "csv File"/>
+  </ITEM>
+  <ITEM href = "cbdugbt0400.htm" reference = "yes" title = "Workbench Integration">
+   <ITEM href = "cbdugbt0401.htm" reference = "yes" title = "Assembly"/>
+   <ITEM href = "cbdugbt0402.htm" reference = "yes" title = "CATIA-DMU Space Analysis"/>
+  </ITEM>
+  <ITEM href = "cbdugat0100.htm" reference = "yes" title = "Import in Context with Reconciliation"/>
+ </ITEM>
+ <ITEM href = "cbdugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "cbdugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "cbdugwd0200.htm" reference = "yes" title = "Circuit Board Design Toolbar"/>
+  <ITEM href = "cbdugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "cbdugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascucbd_C2/bascucbd0100.htm" reference = "yes" title = "Graphic"/>
+  <ITEM href = "../bascucbd_C2/bascucbd0200.htm" reference = "yes" title = "Components"/>
+ </ITEM>
+ <ITEM href = "cbduggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "cbdugix.htm" reference = "yes" title = "Index"/>
+</Root>

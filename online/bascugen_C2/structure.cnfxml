@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascugeneral0000.htm" reference = "yes" title = "Customizing For General Settings">
+  <ITEM href = "bascugeneral0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascuhelp0000.htm" reference = "yes" title = "Help"/>
+  <ITEM href = "bascushareable0000.htm" reference = "yes" title = "Shareable Products"/>
+  <ITEM href = "basculicensing0000.htm" reference = "yes" title = "Licensing"/>
+  <ITEM href = "bascudocument0000.htm" reference = "yes" title = "Document"/>
+  <ITEM href = "bascumacros0000.htm" reference = "yes" title = "Macros"/>
+  <ITEM href = "bascuperformances0000.htm" reference = "yes" title = "PCS"/>
+  <ITEM href = "bascuprinters0000.htm" reference = "yes" title = "Printers"/>
+  <ITEM href = "bascusearch0000.htm" reference = "yes" title = "Search"/>
+  <ITEM href = "bascuservermanager0100.htm" reference = "yes" title = "Server Manager"/>
+  <ITEM href = "bascustatistics0000.htm" reference = "yes" title = "Statistics"/>
+  <ITEM href = "bascudisplay0000.htm" reference = "yes" title = "Display">
+   <ITEM href = "bascudisplay0500.htm" reference = "yes" title = "Tree Appearance"/>
+   <ITEM href = "bascudisplay0800.htm" reference = "yes" title = "Tree Manipulation"/>
+   <ITEM href = "bascudisplay0200.htm" reference = "yes" title = "Navigation"/>
+   <ITEM href = "bascudisplay0300.htm" reference = "yes" title = "Performance"/>
+   <ITEM href = "bascudisplay0600.htm" reference = "yes" title = "Visualization"/>
+   <ITEM href = "bascudisplay0700.htm" reference = "yes" title = "Layer Filter"/>
+   <ITEM href = "bascudisplay0400.htm" reference = "yes" title = "Thickness and Font"/>
+   <ITEM href = "bascudisplay0100.htm" reference = "yes" title = "Linetype"/>
+  </ITEM>
+  <ITEM href = "bascucompatibility0000.htm" reference = "yes" title = "Compatibility">
+   <ITEM href = "../bascuint_C2/bascuint0100.htm" reference = "yes" title = "V4 Data Reading"/>
+   <ITEM href = "../bascuint_C2/bascuint0200.htm" reference = "yes" title = "Saving as V4 Data"/>
+   <ITEM href = "../bascuint_C2/bascuint0300.htm" reference = "yes" title = "V4/V5 DRAW"/>
+   <ITEM href = "../bascuint_C2/bascuint0400.htm" reference = "yes" title = "V4/V5 SPACE"/>
+   <ITEM href = "../bascuint_C2/bascuint0500.htm" reference = "yes" title = "V4/V5 SPEC"/>
+   <ITEM href = "../bascuint_C2/bascuint0700.htm" reference = "yes" title = "V4/V5 TUBING"/>
+   <ITEM href = "../bascuint_C2/bascuint0600.htm" reference = "yes" title = "Migration Batch"/>
+   <ITEM href = "bascucompatibility0100.htm" reference = "yes" title = "3D XML"/>
+   <ITEM href = "../bascuddl_C2/bascuddl0100.htm" reference = "yes" title = "DELMIA D5"/>
+   <ITEM href = "../bascuitf_C2/bascuitf0300.htm" reference = "yes" title = "DXF"/>
+   <ITEM href = "bascucompatibility1100.htm" reference = "yes" title = "Electrical Migration"/>
+   <ITEM href = "bascucompatibility1500.htm" reference = "yes" title = "ENOVIA V5"/>
+   <ITEM href = "bascucompatibility0700.htm" reference = "yes" title = "External Formats"/>
+   <ITEM href = "bascucompatibility1000.htm" reference = "yes" title = "Graphics Formats"/>
+   <ITEM href = "../bascuitf_C2/bascuitf0400.htm" reference = "yes" title = "IGES"/>
+   <ITEM href = "../bascuitf_C2/bascuitf0200.htm" reference = "yes" title = "IGES 2D"/>
+   <ITEM href = "../bascucwi_C2/bascucwi0100.htm" reference = "yes" title = "SMARTEAM (CWI)"/>
+   <ITEM href = "../bascuitf_C2/bascuitf0100.htm" reference = "yes" title = "STEP"/>
+   <ITEM href = "bascucompatibility0600.htm" reference = "yes" title = "VRML"/>
+   <ITEM href = "bascucompatibility1600.htm" reference = "yes" title = "ICEM External I/O"/>
+   <ITEM href = "bascucompatibility1800.htm" reference = "yes" title = "ENOVIAV6 /3DEXPERIENCE"/>
+  </ITEM>
+  <ITEM href = "bascuparameasure0000.htm" reference = "yes" title = "Parameters and Measure">
+   <ITEM href = "../bascukwr_C2/bascuparameasure0100.htm" reference = "yes" title = "Knowledge"/>
+   <ITEM href = "bascuscale0000.htm" reference = "yes" title = "Scale"/>
+   <ITEM href = "../bascukwr_C2/bascuparameasure0400.htm" reference = "yes" title = "Units"/>
+   <ITEM href = "../bascukwr_C2/bascuparameasure0600.htm" reference = "yes" title = "Knowledge Environment"/>
+   <ITEM href = "../bascukwr_C2/bascuparameasure0700.htm" reference = "yes" title = "Report Generation"/>
+   <ITEM href = "../bascukwr_C2/bascuparameasure0200.htm" reference = "yes" title = "Parameter Tolerance"/>
+   <ITEM href = "bascuparameasure0500.htm" reference = "yes" title = "Measure Tools"/>
+   <ITEM href = "bascuparameasure0300.htm" reference = "yes" title = "Constraints and Dimensions"/>
+  </ITEM>
+  <ITEM href = "bascudevicesvr0000.htm" reference = "yes" title = "Devices and Virtual Reality">
+   <ITEM href = "bascudevicesvr0200.htm" reference = "yes" title = "Devices"/>
+   <ITEM href = "bascudevicesvr0100.htm" reference = "yes" title = "Tablet Support"/>
+  </ITEM>
+ </ITEM>
+</Root>

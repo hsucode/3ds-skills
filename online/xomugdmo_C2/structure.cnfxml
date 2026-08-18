@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomugdmoxm0000.htm" reference = "yes" title = "DMU Optimizer Interoperability">
+  <ITEM href = "xomugdmoxm0100.htm" reference = "yes" title = "ENOVIA V5">
+   <ITEM href = "xomugdmoxm0101.htm" reference = "yes" title = "Optimal PLM Usability for DMU Optimizer"/>
+   <ITEM href = "xomugdmoxm0102.htm" reference = "yes" title = "Recommended Methodology for Working with ENOVIA V5"/>
+  </ITEM>
+  <ITEM href = "xomugdmoxm0201.htm" reference = "yes" title = "Working with DMU Optimizer Using VPM Navigator"/>
+  <ITEM href = "xomugdmoxm0300.htm" reference = "yes" title = "Working with ENOVIAVPM: Managing Alternate Shapes"/>
+ </ITEM>
+</Root>

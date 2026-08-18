@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "sheugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "sheugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "sheugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "sheuggs00.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "sheuggs01.htm" reference = "yes" title = "Opening an Existing Sheet Metal Part and Entering the Workbench"/>
+  <ITEM href = "sheuggs03.htm" reference = "yes" title = "Defining the Sheet Metal Parameters"/>
+  <ITEM href = "sheuggs04.htm" reference = "yes" title = "Creating the Side Walls"/>
+  <ITEM href = "sheuggs05.htm" reference = "yes" title = "Creating a Cutout"/>
+  <ITEM href = "sheuggs06.htm" reference = "yes" title = "Creating Automatic Bends"/>
+  <ITEM href = "sheuggs07.htm" reference = "yes" title = "Extracting Drawings from the Sheet Metal Part"/>
+ </ITEM>
+ <ITEM href = "sheugbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "sheugbt0100.htm" reference = "yes" title = "Managing the Default Parameters">
+   <ITEM href = "../cfyugparameters_C2/cfyugparameterssheetmetal01.htm" reference = "yes" title = "Editing the Sheet and Tool Parameters"/>
+   <ITEM href = "../cfyugparameters_C2/cfyugparameterssheetmetal02.htm" reference = "yes" title = "Modifying the Bend Extremities"/>
+   <ITEM href = "../cfyugparameters_C2/cfyugparameterssheetmetal03.htm" reference = "yes" title = "Defining the Bend Corner Relief"/>
+   <ITEM href = "../cfyugparameters_C2/cfyugparameterssheetmetal04.htm" reference = "yes" title = "Computing the Bend Allowance"/>
+  </ITEM>
+  <ITEM href = "sheugbt0800.htm" reference = "yes" title = "Creating Walls">
+   <ITEM href = "sheugbt0801.htm" reference = "yes" title = "Creating Walls From a Sketch"/>
+   <ITEM href = "sheugbt0803.htm" reference = "yes" title = "Creating Tangent Walls"/>
+   <ITEM href = "sheugbt0802.htm" reference = "yes" title = "Creating Walls From An Edge"/>
+  </ITEM>
+  <ITEM href = "sheugbt0201.htm" reference = "yes" title = "Recognizing Walls From an Existing Part"/>
+  <ITEM href = "sheugbt1100.htm" reference = "yes" title = "Extruding"/>
+  <ITEM href = "sheugbt1701.htm" reference = "yes" title = "Isolating Walls"/>
+  <ITEM href = "sheugbt1000.htm" reference = "yes" title = "Creating Rolled Walls"/>
+  <ITEM href = "sheugbt0200.htm" reference = "yes" title = "Creating Bends on Walls">
+   <ITEM href = "sheugbt0202.htm" reference = "yes" title = "Manually Creating Bends from Walls"/>
+   <ITEM href = "sheugbt0206.htm" reference = "yes" title = "Generating Bends Automatically"/>
+   <ITEM href = "sheugbt0204.htm" reference = "yes" title = "Creating Conical Bends"/>
+   <ITEM href = "sheugbt0205.htm" reference = "yes" title = "Creating Bends From a Line"/>
+  </ITEM>
+  <ITEM href = "sheugbt0600.htm" reference = "yes" title = "Creating Swept Walls">
+   <ITEM href = "sheugbt0601.htm" reference = "yes" title = "Creating a Flange"/>
+   <ITEM href = "sheugbt0602.htm" reference = "yes" title = "Creating a Hem"/>
+   <ITEM href = "sheugbt0606.htm" reference = "yes" title = "Creating a Tear Drop"/>
+   <ITEM href = "sheugbt0603.htm" reference = "yes" title = "Creating a Swept Flange"/>
+   <ITEM href = "sheugbt0604.htm" reference = "yes" title = "Redefining Swept Wall Limits"/>
+  </ITEM>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding00.htm" reference = "yes" title = "Unfolding">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding01.htm" reference = "yes" title = "Folded/Unfolded View Access"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding02.htm" reference = "yes" title = "Concurrent Access"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding03.htm" reference = "yes" title = "Deactivating Views"/>
+  </ITEM>
+  <ITEM href = "sheugbt1600.htm" reference = "yes" title = "Pockets">
+   <ITEM href = "sheugbt1601.htm" reference = "yes" title = "Creating a Cutout"/>
+   <ITEM href = "sheugbt1602.htm" reference = "yes" title = "Splitting Geometry"/>
+  </ITEM>
+  <ITEM href = "sheugbt0700.htm" reference = "yes" title = "Stamping">
+   <ITEM href = "sheugbt0710.htm" reference = "yes" title = "Creating Standard Stamping Features">
+    <ITEM href = "sheugbt0714.htm" reference = "yes" title = "Creating a Point Stamp"/>
+    <ITEM href = "sheugbt0715.htm" reference = "yes" title = "Creating an Extruded Hole"/>
+    <ITEM href = "sheugbt0716.htm" reference = "yes" title = "Creating a Curve Stamp"/>
+    <ITEM href = "sheugbt0717.htm" reference = "yes" title = "Creating a Surface Stamp"/>
+    <ITEM href = "sheugbt0711.htm" reference = "yes" title = "Creating a Bridge"/>
+    <ITEM href = "sheugbt0713.htm" reference = "yes" title = "Creating a Louver"/>
+    <ITEM href = "sheugbt0712.htm" reference = "yes" title = "Creating a Stiffening Rib"/>
+   </ITEM>
+   <ITEM href = "sheugbt0720.htm" reference = "yes" title = "Creating User-Defined Stamping Features">
+    <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaluserstamps01.htm" reference = "yes" title = "Creating a Punch with a Die"/>
+    <ITEM href = "sheugbt0721.htm" reference = "yes" title = "Opening and Cutting Faces"/>
+    <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaluserstamps03.htm" reference = "yes" title = "Editing User-Defined Stamps"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpatterning00.htm" reference = "yes" title = "Patterning">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpatterning01.htm" reference = "yes" title = "Creating Rectangular Patterns"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpatterning02.htm" reference = "yes" title = "Creating Circular Patterns"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpatterning03.htm" reference = "yes" title = "Creating User-Defined Patterns"/>
+  </ITEM>
+  <ITEM href = "sheugbt0910.htm" reference = "yes" title = "Corner Relief">
+   <ITEM href = "sheugbt0900.htm" reference = "yes" title = "Redefining an Automatic Corner Relief"/>
+   <ITEM href = "sheugbt0911.htm" reference = "yes" title = "Creating a Local Corner Relief"/>
+  </ITEM>
+  <ITEM href = "sheugbt1501.htm" reference = "yes" title = "Creating Corners"/>
+  <ITEM href = "sheugbt1502.htm" reference = "yes" title = "Creating Chamfers"/>
+  <ITEM href = "sheugbt1503.htm" reference = "yes" title = "Mapping Elements"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalsavingasdxf.htm" reference = "yes" title = "Saving As DXF"/>
+  <ITEM href = "sheugat0400.htm" reference = "yes" title = "Interoperability With Wireframe">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "sheugat0000.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpartdesignintegration.htm" reference = "yes" title = "Integration With Part Design"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalwelddesignintegration.htm" reference = "yes" title = "Integration With Weld Design"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaldraftingintegration.htm" reference = "yes" title = "Integration with Generative Drafting"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaldesignincontext00.htm" reference = "yes" title = "Designing in Context">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaldesignincontext01.htm" reference = "yes" title = "Designing in Context"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaldesignincontext02.htm" reference = "yes" title = "Modifying the Design"/>
+  </ITEM>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpowercopies00.htm" reference = "yes" title = "Managing PowerCopies">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpowercopies01.htm" reference = "yes" title = "Creating PowerCopies Features"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpowercopies02.htm" reference = "yes" title = "Instantiating PowerCopies Features"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpowercopies03.htm" reference = "yes" title = "Saving PowerCopies Features"/>
+  </ITEM>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalbrowsingthecatalog.htm" reference = "yes" title = "Browsing the Sheet Metal Catalog"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetallookingforfeatures.htm" reference = "yes" title = "Looking For Sheet Metal Features"/>
+ </ITEM>
+ <ITEM href = "sheugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "sheugwd0101.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "sheugwd0102.htm" reference = "yes" title = "Sheet Metal Toolbar"/>
+  <ITEM href = "sheugwd0103.htm" reference = "yes" title = "Constraints Toolbar"/>
+  <ITEM href = "sheugwd0104.htm" reference = "yes" title = "Reference Elements Toolbar"/>
+  <ITEM href = "sheugwd0105.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "sheuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "sheugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "elbugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "elbugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "elbugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "elbuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "elbuggs05.htm" reference = "yes" title = "Entering the Electrical Part Design Workbench"/>
+  <ITEM href = "elbuggs08.htm" reference = "yes" title = "Defining a Single Insert Connector"/>
+  <ITEM href = "elbuggs09.htm" reference = "yes" title = "Defining a Cavity Connection Point"/>
+  <ITEM href = "elbuggs02.htm" reference = "yes" title = "Entering Electrical Assembly Design Workbench"/>
+  <ITEM href = "elbuggs03.htm" reference = "yes" title = "Accessing Data Through a Catalog"/>
+  <ITEM href = "elbuggs04.htm" reference = "yes" title = "Connecting Electrical Devices"/>
+  <ITEM href = "elbuggs07.htm" reference = "yes" title = "Adding Electrical Behavior to Element Within the Assembly"/>
+  <ITEM href = "elbuggs06.htm" reference = "yes" title = "Inserting New Electrical Part"/>
+ </ITEM>
+ <ITEM href = "elbugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "elbugbt0100.htm" reference = "yes" title = "Using Electrical Library">
+   <ITEM href = "elbugbt0101.htm" reference = "yes" title = "Entering the Electrical Assembly Design Workbench"/>
+   <ITEM href = "elbugbt0102.htm" reference = "yes" title = "Entering the Electrical Part Design Workbench"/>
+  </ITEM>
+  <ITEM href = "elbugbt1100.htm" reference = "yes" title = "Creating Wires">
+   <ITEM href = "elbugbt1107.htm" reference = "yes" title = "Creating Wire References Interactively"/>
+   <ITEM href = "elbugbt1102.htm" reference = "yes" title = "Creating Wire References Using Macros"/>
+   <ITEM href = "elbugbt1108.htm" reference = "yes" title = "Creating Wires Group References"/>
+   <ITEM href = "elbugbt1106.htm" reference = "yes" title = "Creating Catalogs"/>
+   <ITEM href = "elbugbt1103.htm" reference = "yes" title = "Describing the CSV File"/>
+   <ITEM href = "elbugbt1104.htm" reference = "yes" title = "Editing Wire Properties"/>
+  </ITEM>
+  <ITEM href = "elbugbt0200.htm" reference = "yes" title = "Defining Electrical Devices">
+   <ITEM href = "elbugbt0201.htm" reference = "yes" title = "Defining an Equipment"/>
+   <ITEM href = "elbugbt0203.htm" reference = "yes" title = "Defining an Electrical Connector"/>
+   <ITEM href = "elbugbt0205.htm" reference = "yes" title = "Defining a Filler Plug"/>
+   <ITEM href = "elbugbt0204.htm" reference = "yes" title = "Defining a Contact"/>
+   <ITEM href = "elbugbt0202.htm" reference = "yes" title = "Defining a Shell"/>
+   <ITEM href = "elbugbt0206.htm" reference = "yes" title = "Defining a Back Shell"/>
+   <ITEM href = "elbugbt0207.htm" reference = "yes" title = "Defining a Mounting Equipment"/>
+  </ITEM>
+  <ITEM href = "elbugbt0300.htm" reference = "yes" title = "Defining Electrical Connection Points">
+   <ITEM href = "elbugbt0301.htm" reference = "yes" title = "Defining a Cavity"/>
+   <ITEM href = "elbugbt0302.htm" reference = "yes" title = "Defining a Termination"/>
+   <ITEM href = "elbugbt0303.htm" reference = "yes" title = "Defining a Connector Connection Point"/>
+   <ITEM href = "elbugbt0304.htm" reference = "yes" title = "Defining a Bundle Connection Point"/>
+   <ITEM href = "elbugbt0305.htm" reference = "yes" title = "Defining a Cavity Connection Point"/>
+   <ITEM href = "elbugbt0306.htm" reference = "yes" title = "Defining a Back Shell Connection Point"/>
+   <ITEM href = "elbugbt0307.htm" reference = "yes" title = "Defining a Shell Connection Point"/>
+  </ITEM>
+  <ITEM href = "elbugbt0800.htm" reference = "yes" title = "Creating Supports">
+   <ITEM href = "elbugbt0810.htm" reference = "yes" title = "Creating Standard Supports"/>
+   <ITEM href = "elbugbt0820.htm" reference = "yes" title = "Creating Retainers"/>
+   <ITEM href = "../cfyugelec_C2/cfyugelecadaptativepart.htm" reference = "yes" title = "Creating an Adaptative Part"/>
+  </ITEM>
+  <ITEM href = "elbugbt0900.htm" reference = "yes" title = "Creating Protective Coverings">
+   <ITEM href = "elbugbt0901.htm" reference = "yes" title = "Defining Protection Products"/>
+   <ITEM href = "elbugbt0902.htm" reference = "yes" title = "Defining Protection Parts"/>
+  </ITEM>
+  <ITEM href = "elbugbt0400.htm" reference = "yes" title = "Connecting/Disconnecting Devices">
+   <ITEM href = "elbugbt0401.htm" reference = "yes" title = "Connecting Electrical Devices"/>
+   <ITEM href = "../cfyugelec_C2/cfyugeleccomponenttocomponentconnection.htm" reference = "yes" title = "More about Component to Component Connection"/>
+   <ITEM href = "elbugbt0402.htm" reference = "yes" title = "Disconnecting Electrical Devices"/>
+  </ITEM>
+  <ITEM href = "elbugbt1000.htm" reference = "yes" title = "Working with External Systems">
+   <ITEM href = "../cfyugelec_C2/cfyugelecselectiveloading.htm" reference = "yes" title = "Selective Loading in Electrical Products"/>
+   <ITEM href = "elbugbt0601.htm" reference = "yes" title = "Importing Electrical External Data for 3D Implementation"/>
+   <ITEM href = "elbugbt0600.htm" reference = "yes" title = "Selecting Systems from External Data"/>
+   <ITEM href = "elbugbt0706.htm" reference = "yes" title = "Reconciling External Systems and Physical data"/>
+   <ITEM href = "elbugbt0702.htm" reference = "yes" title = "Managing Links from External Data">
+    <ITEM href = "elbugbt0704.htm" reference = "yes" title = "Removing a Link to a Device"/>
+   </ITEM>
+   <ITEM href = "elbugbt0708.htm" reference = "yes" title = "Linking Devices from External Data"/>
+   <ITEM href = "elbugbt0707.htm" reference = "yes" title = "Replacing a Device from External Data"/>
+   <ITEM href = "elbugbt0505.htm" reference = "yes" title = "Placing Internal Splice by Drag and Drop"/>
+   <ITEM href = "elbugbt0709.htm" reference = "yes" title = "Displaying Location Information from External Electrical Specification"/>
+  </ITEM>
+  <ITEM href = "elbugbt0700.htm" reference = "yes" title = "Working with Electrical Functional Definition">
+   <ITEM href = "elbugbt0705.htm" reference = "yes" title = "Placing Physical Devices from Functional Data"/>
+   <ITEM href = "elbugbt0701.htm" reference = "yes" title = "Removing Functional Link"/>
+   <ITEM href = "elbugbt0703.htm" reference = "yes" title = "Adding Link to Component from Functional Data"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata01.htm" reference = "yes" title = "Electrical Integration from External Data">
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata02.htm" reference = "yes" title = "Environment Settings"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata03.htm" reference = "yes" title = "Setting up the Electrical Process Interfacing"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata04.htm" reference = "yes" title = "Selecting Systems from External Data"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata05.htm" reference = "yes" title = "Placing Devices from External Data"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata06.htm" reference = "yes" title = "Creating the Cable Harness"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata07.htm" reference = "yes" title = "Placing Internal Splices"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata08.htm" reference = "yes" title = "Automatic Routing"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata09.htm" reference = "yes" title = "Exporting Data from CATIA"/>
+  </ITEM>
+  <ITEM href = "elbugbt0500.htm" reference = "yes" title = "Using Catalogs">
+   <ITEM href = "elbugbt0501.htm" reference = "yes" title = "Storing Devices"/>
+   <ITEM href = "elbugbt0507.htm" reference = "yes" title = "Refining the Catalog Mapping for the Device Storage"/>
+   <ITEM href = "elbugbt0503.htm" reference = "yes" title = "Connecting Device by Drag &amp; Drop at Placement"/>
+   <ITEM href = "elbugbt0502.htm" reference = "yes" title = "Connecting Contacts/Filler Plugs by Drag &amp; Drop at Placement"/>
+   <ITEM href = "elbugbt0504.htm" reference = "yes" title = "Using Smart Placement from Catalog"/>
+   <ITEM href = "elbugbt0506.htm" reference = "yes" title = "Using Smart Move"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugelecproperties.htm" reference = "yes" title = "Editing Electrical Properties"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecrelatedobjects.htm" reference = "yes" title = "Viewing Related Objects"/>
+  <ITEM href = "../cfyugelecK_C2/cfyugelecK0000.htm" reference = "yes" title = "Electrical and Knowledge">
+   <ITEM href = "../cfyugelecK_C2/cfyugelecKUserFunctions.htm" reference = "yes" title = "Electrical User Functions"/>
+   <ITEM href = "../cfyugelecK_C2/cfyugelecKPackage.htm" reference = "yes" title = "Electrical Package in Knowledge Expert"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "elbugxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "../xomugelec_C2/xomugelecxm0100.htm" reference = "yes" title = "ENOVIA V5 Interoperability Using VPM Navigator">
+   <ITEM href = "../xomugelec_C2/xomugelecxm0101.htm" reference = "yes" title = "Working with Electrical Data"/>
+   <ITEM href = "../xomugelec_C2/xomugelecxm0102.htm" reference = "yes" title = "Optimal CATIA PLM Usability"/>
+   <ITEM href = "../xomugelec_C2/xomugelecxm0103.htm" reference = "yes" title = "Updating Bundle Segment-to-Support Link"/>
+  </ITEM>
+  <ITEM href = "../xomugelec_C2/xomugelecxm0200.htm" reference = "yes" title = "Using ENOVIA Catalogs for Electrical Mapping"/>
+  <ITEM href = "../xomugelec_C2/xomugelecxm0400.htm" reference = "yes" title = "Using VPM V4 Catalogs for Electrical Mapping"/>
+  <ITEM href = "../xomugelec_C2/xomugelecxm0300.htm" reference = "yes" title = "Loading an iXF Document with VPM Navigator"/>
+ </ITEM>
+ <ITEM href = "elbugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "elbugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "elbugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecspectree.htm" reference = "yes" title = "Electrical Workbench Specification Tree"/>
+ </ITEM>
+ <ITEM href = "elbugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuelb_C2/bascuelb0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuelb_C2/bascuelb0002.htm" reference = "yes" title = "Electrical Library Access"/>
+  <ITEM href = "../bascuE-S_C2/bascuelecmapping.htm" reference = "yes" title = "Electrical Mapping"/>
+  <ITEM href = "../bascuE-S_C2/bascuelecexternaldata.htm" reference = "yes" title = "Electrical Process Interfacing"/>
+  <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata10.htm" reference = "yes" title = "Electrical Data Exchange Format">
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata11.htm" reference = "yes" title = "Describing the iXF Electrical Schema"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata12.htm" reference = "yes" title = "Considering the iXF Schema in Greater Depth"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "elbugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "../cfyugelec_C2/cfyugelecHmt0000.htm" reference = "yes" title = "Protective Coverings of Given Length - Methodology">
+   <ITEM href = "../cfyugelec_C2/cfyugelecHmt0100.htm" reference = "yes" title = "Creating a Protective Covering of Given Length"/>
+   <ITEM href = "../cfyugelec_C2/cfyugelecHmt0200.htm" reference = "yes" title = "Instantiating a Protective Covering of Given Length"/>
+  </ITEM>
+  <ITEM href = "elbugmt0100.htm" reference = "yes" title = "Using Back Shells as Guiding Supports"/>
+ </ITEM>
+ <ITEM href = "elbuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "elbugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugstructmfgut0200.htm" reference = "yes" title = "Detailing Joining Operations">
+  <ITEM href = "cfyugstructmfgut0201.htm" reference = "yes" title = "Managing Weld Information and Marking Lines"/>
+  <ITEM href = "cfyugstructmfgut0202.htm" reference = "yes" title = "Adding Reference Lines"/>
+  <ITEM href = "cfyugstructmfgut0203.htm" reference = "yes" title = "Adding Material"/>
+  <ITEM href = "cfyugstructmfgut0204.htm" reference = "yes" title = "Defining Fit-up"/>
+  <ITEM href = "cfyugstructmfgut0205.htm" reference = "yes" title = "Preparing Edges"/>
+  <ITEM href = "cfyugstructmfgut0206.htm" reference = "yes" title = "Generating Pin Jig Resource Data"/>
+  <ITEM href = "cfyugstructmfgut0207.htm" reference = "yes" title = "Generating Girth Table Resource Data"/>
+ </ITEM>
+ <ITEM href = "cfyugstructmfgut0300.htm" reference = "yes" title = "Detailing Initial Marking and Cutting Operations">
+  <ITEM href = "cfyugstructmfgut0301.htm" reference = "yes" title = "Editing the Burnside Up"/>
+  <ITEM href = "cfyugstructmfgut0302.htm" reference = "yes" title = "Preparing Openings"/>
+ </ITEM>
+ <ITEM href = "cfyugstructmfgut0400.htm" reference = "yes" title = "Detailing Plate Forming Operations">
+  <ITEM href = "cfyugstructmfgut0401.htm" reference = "yes" title = "Generating Roll Lines"/>
+  <ITEM href = "cfyugstructmfgut0402.htm" reference = "yes" title = "Check and Control Distortion"/>
+  <ITEM href = "cfyugstructmfgut0403.htm" reference = "yes" title = "Create a Set of Templates and Plate Distortion Data"/>
+ </ITEM>
+ <ITEM href = "cfyugstructmfgut0500.htm" reference = "yes" title = "Detailing Profile Bending Operations"/>
+ <ITEM href = "cfyugstructmfgut0600.htm" reference = "yes" title = "Locating Related Products and Activities"/>
+ <ITEM href = "cfyugstructmfgut1000.htm" reference = "yes" title = "Working with Workshop Documents">
+  <ITEM href = "cfyugstructmfgut1010.htm" reference = "yes" title = "Workshop Document Appearance">
+   <ITEM href = "cfyugstructmfgut0801.htm" reference = "yes" title = "Using Generative View Styles"/>
+   <ITEM href = "cfyugstructmfgut0802.htm" reference = "yes" title = "Browsing GVS Parameters"/>
+   <ITEM href = "cfyugstructmfgut1040.htm" reference = "yes" title = "Defining Document Style"/>
+   <ITEM href = "cfyugstructmfgut1050.htm" reference = "yes" title = "Assigning Text and Data to Layers"/>
+   <ITEM href = "cfyugstructmfgut1060.htm" reference = "yes" title = "Creating Multiple Text Templates"/>
+  </ITEM>
+  <ITEM href = "cfyugstructmfgut0800.htm" reference = "yes" title = "Extracting Workshop Documents">
+   <ITEM href = "cfyugstructmfgut0806.htm" reference = "yes" title = "Extracting Plate Fabrication Sketches and DXF files"/>
+   <ITEM href = "cfyugstructmfgut0807.htm" reference = "yes" title = "Extracting Profile/Shape Fabrication Sketches and Profile XML Data"/>
+   <ITEM href = "cfyugstructmfgut0805.htm" reference = "yes" title = "Extracting Inverse Bending Curve and Plate Distortion Data in XML File"/>
+   <ITEM href = "cfyugstructmfgut0809.htm" reference = "yes" title = "Extracting Plate Template Sketches"/>
+   <ITEM href = "cfyugstructmfgut0810.htm" reference = "yes" title = "Extracting Profile Template Sketches"/>
+   <ITEM href = "cfyugstructmfgut0812.htm" reference = "yes" title = "Extracting Profile Data in XML File"/>
+   <ITEM href = "cfyugstructmfgut0813.htm" reference = "yes" title = "Extracting Pin Jig Data in XML File"/>
+   <ITEM href = "cfyugstructmfgut0814.htm" reference = "yes" title = "Extracting Girth Table Data in XML File"/>
+   <ITEM href = "cfyugstructmfgut0815.htm" reference = "yes" title = "Extracting Pin Jig Resource Sketches"/>
+   <ITEM href = "cfyugstructmfgut0816.htm" reference = "yes" title = "Extracting Girth Table Resource Sketches"/>
+   <ITEM href = "cfyugstructmfgut0818.htm" reference = "yes" title = "Extracting an Assembly Drawing"/>
+   <ITEM href = "cfyugstructmfgut0811.htm" reference = "yes" title = "Extracting Texts in Sketches"/>
+   <ITEM href = "cfyugstructmfgut0804.htm" reference = "yes" title = "Typical Examples"/>
+  </ITEM>
+  <ITEM href = "cfyugstructmfgut1020.htm" reference = "yes" title = "Batch Extraction of Workshop Documents"/>
+  <ITEM href = "cfyugstructmfgut1030.htm" reference = "yes" title = "Opening Workshop Documents"/>
+  <ITEM href = "cfyugstructmfgut1035.htm" reference = "yes" title = "Generating a Job Order Report"/>
+ </ITEM>
+ <ITEM href = "cfyugstructmfgSetCatalog.htm" reference = "yes" title = "Setting Up the Symbols Catalog"/>
+ <ITEM href = "cfyugstructmfgAttachLineCatalog.htm" reference = "yes" title = "Adding to the Attachment Line Catalog"/>
+ <ITEM href = "cfyugstructmfgEdgePrepCatalog.htm" reference = "yes" title = "Adding to the Edge Preparation Catalog"/>
+</Root>

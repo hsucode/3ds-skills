@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascugeneral0803.htm" reference = "yes" title = "General"/>
+ <ITEM href = "bascudisplay0801.htm" reference = "yes" title = "Display"/>
+ <ITEM href = "bascudiagrams.htm" reference = "yes" title = "Diagrams"/>
+ <ITEM href = "bascuelecmapping.htm" reference = "yes" title = "Electrical Mapping"/>
+ <ITEM href = "bascucriteria0802.htm" reference = "yes" title = "Design Criteria Settings"/>
+ <ITEM href = "bascuelecexternaldata.htm" reference = "yes" title = "Electrical Process Interfacing"/>
+ <ITEM href = "bascustandards0804.htm" reference = "yes" title = "Standards"/>
+ <ITEM href = "bascustructurecustomdwg.htm" reference = "yes" title = "Structure Drawing"/>
+</Root>

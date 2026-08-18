@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugspabt0200.htm" reference = "yes" title = "Sectioning">
+  <ITEM href = "cfyugspabt0209.htm" reference = "yes" title = "About Sectioning"/>
+  <ITEM href = "cfyugspabt0201.htm" reference = "yes" title = "Creating Section Planes"/>
+  <ITEM href = "cfyugspabt0211.htm" reference = "yes" title = "Changing Section Graphic Properties"/>
+  <ITEM href = "cfyugspabt0207.htm" reference = "yes" title = "Creating Section Slices"/>
+  <ITEM href = "cfyugspabt0208.htm" reference = "yes" title = "Creating Section Boxes"/>
+  <ITEM href = "cfyugspabt0206.htm" reference = "yes" title = "More About the Section Results Window"/>
+  <ITEM href = "cfyugspabt0202.htm" reference = "yes" title = "Creating 3D Section Cuts"/>
+  <ITEM href = "cfyugspabt0203.htm" reference = "yes" title = "Manipulating Planes Directly"/>
+  <ITEM href = "cfyugspabt0205.htm" reference = "yes" title = "Positioning Planes Using the Edit Position and Dimensions Command"/>
+  <ITEM href = "cfyugspabt0204.htm" reference = "yes" title = "Positioning Planes On a Geometric Target"/>
+  <ITEM href = "cfyugspabt0215.htm" reference = "yes" title = "Snapping Section Boxes to Planes"/>
+  <ITEM href = "cfyugspabt0216.htm" reference = "yes" title = "Snapping Planes to Points and/or Lines"/>
+  <ITEM href = "cfyugspabt0210.htm" reference = "yes" title = "Exporting Section Results"/>
+  <ITEM href = "cfyugspabt0217.htm" reference = "yes" title = "Capturing Section Results"/>
+  <ITEM href = "cfyugspabt0218.htm" reference = "yes" title = "Annotating Generated Sections"/>
+  <ITEM href = "cfyugspabt0212.htm" reference = "yes" title = "Managing the Update of Section Results"/>
+  <ITEM href = "cfyugspabt0214.htm" reference = "yes" title = "More About the Contextual Menu"/>
+ </ITEM>
+ <ITEM href = "cfyugspabt0219.htm" reference = "yes" title = "Optimzing Rule-basd Clash Rules"/>
+ <ITEM href = "cfyugspabt0100.htm" reference = "yes" title = "Distance and Band Analysis">
+  <ITEM href = "cfyugspabt0103.htm" reference = "yes" title = "About Distance &amp; Band Analysis"/>
+  <ITEM href = "cfyugspabt0101.htm" reference = "yes" title = "Measuring Minimum Distances and Distances Along X\,Y\,Z"/>
+  <ITEM href = "cfyugspabt0102.htm" reference = "yes" title = "Running Band Analysis"/>
+  <ITEM href = "cfyugspabt0104.htm" reference = "yes" title = "Exporting and Publishing Distance Results"/>
+ </ITEM>
+</Root>

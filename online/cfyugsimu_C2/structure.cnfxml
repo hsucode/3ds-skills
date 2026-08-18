@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugsimuut0700.htm" reference = "yes" title = "Creating Annotation and Review Annotation Activities"/>
+ <ITEM href = "cfyugsimuut0404.htm" reference = "yes" title = "Generating a Sequence from an Exploded View"/>
+ <ITEM href = "cfyugsimuut0403.htm" reference = "yes" title = "Exploding a Shuttle"/>
+ <ITEM href = "cfyugsimuut0402.htm" reference = "yes" title = "Exploding a Constrained Assembly"/>
+ <ITEM href = "cfyugsimuut0401.htm" reference = "yes" title = "Exploding a Product"/>
+ <ITEM href = "cfyugsimuut0400.htm" reference = "yes" title = "Exploding"/>
+ <ITEM href = "cfyugsimuut0306.htm" reference = "yes" title = "Replaying a Compiled Simulation"/>
+ <ITEM href = "cfyugsimuut0305.htm" reference = "yes" title = "Generating a Replay"/>
+ <ITEM href = "cfyugsimuut0301.htm" reference = "yes" title = "Recording a Simulation"/>
+ <ITEM href = "cfyugsimuut0205.htm" reference = "yes" title = "About Color Determination"/>
+ <ITEM href = "cfyugsimuut0204.htm" reference = "yes" title = "Defining a Sequence"/>
+ <ITEM href = "cfyugsimuut0203.htm" reference = "yes" title = "Displaying a Gantt Chart"/>
+ <ITEM href = "cfyugsimuut0202.htm" reference = "yes" title = "Using the Sequence Editor"/>
+ <ITEM href = "cfyugsimuut0201.htm" reference = "yes" title = "About Sequence Capabilities"/>
+ <ITEM href = "cfyugsimuut0109.htm" reference = "yes" title = "Modifying a Track"/>
+ <ITEM href = "cfyugsimuut0108.htm" reference = "yes" title = "Copying and Pasting Tracks"/>
+ <ITEM href = "cfyugsimuut0107.htm" reference = "yes" title = "Editing Time Line in Tracks"/>
+ <ITEM href = "cfyugsimuut0105.htm" reference = "yes" title = "Analyzing in Track Context"/>
+ <ITEM href = "cfyugsimuut0104.htm" reference = "yes" title = "About Track Operators"/>
+ <ITEM href = "cfyugsimuut0103.htm" reference = "yes" title = "About Player"/>
+ <ITEM href = "cfyugsimuut0102.htm" reference = "yes" title = "Using Track Editor and Recorder"/>
+ <ITEM href = "cfyugsimuut0101.htm" reference = "yes" title = "About Track Capabilities"/>
+ <ITEM href = "cfyugsimupthfndrmsg.htm" reference = "yes" title = "About Path Finder Messages"/>
+ <ITEM href = "cfyugsimudynsmrttrgt.htm" reference = "yes" title = "Using Dynamic Smart Target"/>
+ <ITEM href = "cfyugsimuabtswptvolfiltr.htm" reference = "yes" title = "About Filtering and Relative Swept Volume"/>
+</Root>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugcatdua00.htm" reference = "yes" title = "Using the Data Upward Assistant (CATDUA V5)">
+  <ITEM href = "cfyugcatdua01.htm" reference = "yes" title = "Running CATDUA V5 from a V5 Session"/>
+  <ITEM href = "cfyugcatdua02.htm" reference = "yes" title = "Running CATDUA V5 in Batch Mode"/>
+  <ITEM href = "cfyugcatdua04.htm" reference = "yes" title = "Viewing the Results of CATDUA V5 Execution"/>
+  <ITEM href = "cfyugcatdua05.htm" reference = "yes" title = "Table of Detected Return Codes"/>
+  <ITEM href = "cfyugcatdua06.htm" reference = "yes" title = "List of Detected Return Codes"/>
+  <ITEM href = "cfyugcatdua07.htm" reference = "yes" title = "Administering the Error List"/>
+ </ITEM>
+</Root>

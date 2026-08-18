@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "asmugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "asmugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "asmugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "asmuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "asmuggs02.htm" reference = "yes" title = "Entering Assembly Design Workbench and Opening a CATProduct Document"/>
+  <ITEM href = "asmuggs03.htm" reference = "yes" title = "Fixing a Component"/>
+  <ITEM href = "asmuggs04.htm" reference = "yes" title = "Inserting an Existing Component"/>
+  <ITEM href = "asmuggs05.htm" reference = "yes" title = "Setting Constraints Between Components"/>
+  <ITEM href = "asmuggs06.htm" reference = "yes" title = "Moving Constrained Components Using the Compass"/>
+  <ITEM href = "asmuggs07.htm" reference = "yes" title = "Adding and Renaming a New Component"/>
+  <ITEM href = "asmuggs08.htm" reference = "yes" title = "Designing a Part in an Assembly Context"/>
+  <ITEM href = "asmuggs09.htm" reference = "yes" title = "Editing a Parameter"/>
+  <ITEM href = "asmuggs10.htm" reference = "yes" title = "Replacing a Component"/>
+  <ITEM href = "asmuggs11.htm" reference = "yes" title = "Analyzing Assembly Constraints"/>
+  <ITEM href = "asmuggs12.htm" reference = "yes" title = "Reconnecting a Broken Constraint"/>
+  <ITEM href = "asmuggs13.htm" reference = "yes" title = "Detecting Clashes"/>
+  <ITEM href = "asmuggs14.htm" reference = "yes" title = "Editing a Component"/>
+  <ITEM href = "asmuggs16.htm" reference = "yes" title = "Exploding the Assembly"/>
+ </ITEM>
+ <ITEM href = "asmugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "asmugbt0100.htm" reference = "yes" title = "Creating an Assembly Document"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut0200.htm" reference = "yes" title = "Updating an Assembly"/>
+  <ITEM href = "asmugbt0600.htm" reference = "yes" title = "Analyzing an Assembly">
+   <ITEM href = "asmugbt0601.htm" reference = "yes" title = "Computing a Clash"/>
+   <ITEM href = "asmugbt0602.htm" reference = "yes" title = "Computing a Clearance"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut1500.htm" reference = "yes" title = "Analyzing Constraints"/>
+   <ITEM href = "asmugbt0607.htm" reference = "yes" title = "Analyzing Dependencies"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut1600.htm" reference = "yes" title = "Analyzing Updates"/>
+   <ITEM href = "asmugbt0608.htm" reference = "yes" title = "Analyzing Degrees of Freedom"/>
+   <ITEM href = "../cfyugpst_C2/cfyugpst0100.htm" reference = "yes" title = "Displaying the Bill of Material (BOM)"/>
+  </ITEM>
+  <ITEM href = "asmugbt0312.htm" reference = "yes" title = "Defining a Multi-Instantiation"/>
+  <ITEM href = "asmugbt0313.htm" reference = "yes" title = "Fast Multi-Instantiation"/>
+  <ITEM href = "asmugbt0400.htm" reference = "yes" title = "Inserting an Existing Component with Positioning"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut0300.htm" reference = "yes" title = "Managing Constraints">
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0301.htm" reference = "yes" title = "Managing Coincidence Constraint"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0302.htm" reference = "yes" title = "Creating a Contact Constraint"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0303.htm" reference = "yes" title = "Managing Offset Constraint"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0304.htm" reference = "yes" title = "Creating an Angle Constraint"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0305.htm" reference = "yes" title = "Fixing a Component"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0306.htm" reference = "yes" title = "Fixing Components Together"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0307.htm" reference = "yes" title = "Using the Quick Constraint"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0308.htm" reference = "yes" title = "Changing Constraints"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0309.htm" reference = "yes" title = "Deactivating or Activating Constraints"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0310.htm" reference = "yes" title = "Selecting the Constraints of Given Components"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0311.htm" reference = "yes" title = "Editing Constraints"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0312.htm" reference = "yes" title = "Updating One Constraint Only"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0313.htm" reference = "yes" title = "Modifying the Properties of a Constraint"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0315.htm" reference = "yes" title = "Setting a Constraint Creation Mode"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0316.htm" reference = "yes" title = "Inconsistent or Overconstrained Assembly"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0317.htm" reference = "yes" title = "Searching for URLs Associated with Constraints"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0318.htm" reference = "yes" title = "Reordering Constraints in the Specification Tree"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0319.htm" reference = "yes" title = "Refreshing Constraints"/>
+  </ITEM>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut0400.htm" reference = "yes" title = "Moving Components">
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0401.htm" reference = "yes" title = "Translating Components"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0402.htm" reference = "yes" title = "Rotating Components"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0403.htm" reference = "yes" title = "Manipulating Components"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0404.htm" reference = "yes" title = "Snapping Components"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0405.htm" reference = "yes" title = "Smart Move"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0406.htm" reference = "yes" title = "Smart Move with Viewer"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0407.htm" reference = "yes" title = "Exploding a Constrained Assembly"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0408.htm" reference = "yes" title = "Stop Manipulation on Clash"/>
+  </ITEM>
+  <ITEM href = "asmugbt0800.htm" reference = "yes" title = "Using Assembly Tools">
+   <ITEM href = "asmugbt0802.htm" reference = "yes" title = "Managing Products in an Assembly"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtpublish.htm" reference = "yes" title = "Publishing Elements"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut1400.htm" reference = "yes" title = "Using a Standard Part Contained in a Parametric Standard Part Catalog"/>
+  </ITEM>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtut0200.htm" reference = "yes" title = "Creating Annotations">
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0206.htm" reference = "yes" title = "Symbols for Welding"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0203.htm" reference = "yes" title = "Creating Weld Features"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0204.htm" reference = "yes" title = "Creating Texts"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0205.htm" reference = "yes" title = "Creating Flag Notes"/>
+  </ITEM>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut1200.htm" reference = "yes" title = "Annotation Planes">
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0101.htm" reference = "yes" title = "Using a View/Annotation Plane"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0102.htm" reference = "yes" title = "Creating a Front View"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0103.htm" reference = "yes" title = "Creating a Section View/Annotation Plane"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0104.htm" reference = "yes" title = "Creating a Section Cut View/Annotation Plane"/>
+  </ITEM>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut0700.htm" reference = "yes" title = "Detecting Clashes">
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0701.htm" reference = "yes" title = "Detecting Interferences"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0702.htm" reference = "yes" title = "Reading Clash Command Results"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0703.htm" reference = "yes" title = "Viewing Results in a Dedicated Window"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0704.htm" reference = "yes" title = "Export Clash Results"/>
+  </ITEM>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut1300.htm" reference = "yes" title = "Sectioning">
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0209.htm" reference = "yes" title = "About Sectioning"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0201.htm" reference = "yes" title = "Creating Section Planes"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0202.htm" reference = "yes" title = "Creating 3D Section Cuts"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0203.htm" reference = "yes" title = "Manipulating Planes Directly"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0204.htm" reference = "yes" title = "Positioning Planes On a Geometric Target"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0205.htm" reference = "yes" title = "Positioning Planes Using the Edit Position and Dimensions Command"/>
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0206.htm" reference = "yes" title = "More About the Section Viewer"/>
+  </ITEM>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut0800.htm" reference = "yes" title = "Measuring Minimum Distances"/>
+  <ITEM href = "asmugbt1300.htm" reference = "yes" title = "Improving Performance"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut0600.htm" reference = "yes" title = "Generating CATPart from Product"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut1000.htm" reference = "yes" title = "Displaying the Assembly Mass Properties"/>
+  <ITEM href = "asmugat0100.htm" reference = "yes" title = "Modifying an Assembly">
+   <ITEM href = "asmugat0103.htm" reference = "yes" title = "Replacing Components"/>
+   <ITEM href = "asmugat0101.htm" reference = "yes" title = "Reconnecting a Replaced Representation"/>
+   <ITEM href = "asmugat0102.htm" reference = "yes" title = "Reconnecting Constraints"/>
+  </ITEM>
+  <ITEM href = "asmugat0300.htm" reference = "yes" title = "Editing a CATPart in an Assembly Design Context"/>
+  <ITEM href = "asmugat0500.htm" reference = "yes" title = "Assembly Features">
+   <ITEM href = "asmugat0501.htm" reference = "yes" title = "Assembly Split"/>
+   <ITEM href = "asmugat0502.htm" reference = "yes" title = "Assembly Hole"/>
+   <ITEM href = "asmugat0506.htm" reference = "yes" title = "Using Hole Series"/>
+   <ITEM href = "asmugat0503.htm" reference = "yes" title = "Assembly Pocket"/>
+   <ITEM href = "asmugat0505.htm" reference = "yes" title = "Assembly Remove"/>
+   <ITEM href = "asmugat0504.htm" reference = "yes" title = "Assembly Add"/>
+  </ITEM>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut0100.htm" reference = "yes" title = "Assembly Symmetry">
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0101.htm" reference = "yes" title = "Performing a Symmetry"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0102.htm" reference = "yes" title = "Modifying a Symmetry"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0103.htm" reference = "yes" title = "Rotating a Component by Using the Symmetry Command"/>
+  </ITEM>
+  <ITEM href = "asmugbt1400.htm" reference = "yes" title = "Associativity"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut1700.htm" reference = "yes" title = "Assembly Variant"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut0500.htm" reference = "yes" title = "Flexible Sub-Assemblies"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut0900.htm" reference = "yes" title = "Reusing a Part Design Pattern"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0000.htm" reference = "yes" title = "Managing Part and Assembly Templates">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0006.htm" reference = "yes" title = "About Part and Assembly Templates"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0046.htm" reference = "yes" title = "About the Document Template Definition Window"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0042.htm" reference = "yes" title = "Creating a Part Template"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0043.htm" reference = "yes" title = "Creating a Document Template Containing Meta Inputs"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0047.htm" reference = "yes" title = "Instantiating a Part Template"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0004.htm" reference = "yes" title = "Adding an External Document to a Document Template"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0044.htm" reference = "yes" title = "Instantiating a Document Template Containing Meta Inputs"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0005.htm" reference = "yes" title = "Document Templates: Methodology"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0007.htm" reference = "yes" title = "Document Templates: Limitations"/>
+  </ITEM>
+  <ITEM href = "../cfyugscene_C2/cfyugscene1000.htm" reference = "yes" title = "Managing Enhanced Scenes">
+   <ITEM href = "../cfyugscene_C2/cfyugscene0001.htm" reference = "yes" title = "About Enhanced Scenes"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0002.htm" reference = "yes" title = "Creating an Enhanced Scene"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0012.htm" reference = "yes" title = "Generating an Enhanced Scene from an Old Scene"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0015.htm" reference = "yes" title = "Browsing Enhanced Scenes using the Scenes Browser"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0013.htm" reference = "yes" title = "Activating an Enhanced Scene"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0003.htm" reference = "yes" title = "Exploding an Assembly"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0004.htm" reference = "yes" title = "Overloading Product Position in Enhanced Scene Context"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0017.htm" reference = "yes" title = "Managing Attributes Overloads"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0005.htm" reference = "yes" title = "Adding\, Replacing and Deleting Components in the Assembly"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0006.htm" reference = "yes" title = "Checking Component Position"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0007.htm" reference = "yes" title = "Saving a Viewpoint in Enhanced Scene Context"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0008.htm" reference = "yes" title = "Creating an Enhanced Scene Macro"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0009.htm" reference = "yes" title = "Applying an Enhanced Scene Context to an Assembly"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0010.htm" reference = "yes" title = "Applying an Assembly Context to an Enhanced Scene"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0016.htm" reference = "yes" title = "Automating Enhanced Scene Context Application Using User-defined   Attributes"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0011.htm" reference = "yes" title = "Saving an Enhanced Scene in ENOVIAVPM"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0014.htm" reference = "yes" title = "Exiting Enhanced Scene Context"/>
+  </ITEM>
+  <ITEM href = "../cfyugdmu_C2/cfyugdmu0008.htm" reference = "yes" title = "Reordering Applicative Data"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmut1100.htm" reference = "yes" title = "Selecting Using a Filter"/>
+ </ITEM>
+ <ITEM href = "asmugxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "../cfyugasm_C2/cfyugasmxm0100.htm" reference = "yes" title = "Opening a CATIA Version 4 Assembly Document"/>
+  <ITEM href = "../xomugasm_C2/xomugasmxm0100.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Assembly Design"/>
+  <ITEM href = "../xomugasm_C2/xomugasmxm0200.htm" reference = "yes" title = "Assembly Constraints in ENOVIA LCA Context"/>
+  <ITEM href = "../xomugasm_C2/xomugasmxm0300.htm" reference = "yes" title = "About Constraints in Visualization Mode"/>
+ </ITEM>
+ <ITEM href = "asmugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "asmugwd0100.htm" reference = "yes" title = "File Menu"/>
+  <ITEM href = "asmugwd0200.htm" reference = "yes" title = "Edit Menu"/>
+  <ITEM href = "asmugwd0300.htm" reference = "yes" title = "Insert Menu"/>
+  <ITEM href = "asmugwd0400.htm" reference = "yes" title = "Tools Menu"/>
+  <ITEM href = "asmugwd0500.htm" reference = "yes" title = "Analyze Menu"/>
+  <ITEM href = "asmugwd1100.htm" reference = "yes" title = "Product Structure Tools Toolbar"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmwd0400.htm" reference = "yes" title = "Move Toolbar"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmwd0300.htm" reference = "yes" title = "Update Toolbar"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmwd0100.htm" reference = "yes" title = "Constraints Toolbar"/>
+  <ITEM href = "asmugwd0700.htm" reference = "yes" title = "Constraint Creation Toolbar"/>
+  <ITEM href = "asmugwd0900.htm" reference = "yes" title = "Assembly Features Toolbar"/>
+  <ITEM href = "asmugwd1200.htm" reference = "yes" title = "Assembly Variant Toolbar"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmwd0500.htm" reference = "yes" title = "Annotations Toolbar"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmwd0600.htm" reference = "yes" title = "Space Analysis Toolbar"/>
+  <ITEM href = "asmugwd0600.htm" reference = "yes" title = "Scenes Toolbar"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmwd0200.htm" reference = "yes" title = "User Selection Filter Toolbar"/>
+  <ITEM href = "../cfyugprt_C2/cfyugprtsymbol2.htm" reference = "yes" title = "Miscellaneous Symbols"/>
+  <ITEM href = "../cfyugpst_C2/cfyugpstsymbol3.htm" reference = "yes" title = "Product Structure Symbols">
+   <ITEM href = "../cfyugpst_C2/cfyugpstkwxproductpackage.htm" reference = "yes" title = "Product Structure Package"/>
+  </ITEM>
+  <ITEM href = "../cfyugprt_C2/cfyugprtsymbol4.htm" reference = "yes" title = "Symbols Reflecting an Incident in the Geometry Building"/>
+  <ITEM href = "../cfyugprt_C2/cfyugprtsymbol6.htm" reference = "yes" title = "Referenced Geometry"/>
+ </ITEM>
+ <ITEM href = "asmugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuasm_C2/bascuasm0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuasm_C2/bascuasm0200.htm" reference = "yes" title = "Constraints"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0400.htm" reference = "yes" title = "DMU Clash - Process"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0200.htm" reference = "yes" title = "DMU Sectioning"/>
+  <ITEM href = "../bascugen_C2/bascuparameasure0300.htm" reference = "yes" title = "Constraints and Dimensions"/>
+  <ITEM href = "../bascufdt_C2/bascufdtinf0100.htm" reference = "yes" title = "Tolerancing"/>
+  <ITEM href = "../bascufdt_C2/bascufdtinf0200.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "../bascufdt_C2/bascufdtinf0300.htm" reference = "yes" title = "Manipulators"/>
+  <ITEM href = "../bascufdt_C2/bascufdtinf0400.htm" reference = "yes" title = "Annotation"/>
+  <ITEM href = "../bascufdt_C2/bascufdtinf0500.htm" reference = "yes" title = "View Annotation Plane"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmcu0100.htm" reference = "yes" title = "Cache Management for CATProduct and CATProcess Document"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtcu0100.htm" reference = "yes" title = "Cgr Management for 3D Annotation"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmcu0300.htm" reference = "yes" title = "Cgr Management for Density"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmcu0200.htm" reference = "yes" title = "Loading of Referenced Document"/>
+ </ITEM>
+ <ITEM href = "asmugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "../cfyugasm_C2/cfyugasmrf0200.htm" reference = "yes" title = "Assembly Update"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmrf0100.htm" reference = "yes" title = "Constraints">
+   <ITEM href = "../cfyugasm_C2/cfyugasmrf0101.htm" reference = "yes" title = "About Assembly Constraints"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmrf0102.htm" reference = "yes" title = "Coincidence Constraints"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmrf0103.htm" reference = "yes" title = "Contact Constraints"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmrf0104.htm" reference = "yes" title = "Offset Constraints"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmrf0105.htm" reference = "yes" title = "Angle Constraints"/>
+  </ITEM>
+  <ITEM href = "asmugrf0200.htm" reference = "yes" title = "Design in Assembly Context"/>
+  <ITEM href = "asmugrf0300.htm" reference = "yes" title = "Assembly Features"/>
+  <ITEM href = "asmugrf0100.htm" reference = "yes" title = "Batches and Macros">
+   <ITEM href = "asmugrf0101.htm" reference = "yes" title = "Data Upgrade for Large Assemblies Performance"/>
+   <ITEM href = "asmugrf0102.htm" reference = "yes" title = "Looking for Broken Constraints in Assembly"/>
+  </ITEM>
+  <ITEM href = "../cfyugasm_C2/cfyugasmrf0300.htm" reference = "yes" title = "About Interference Analysis"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmrf0400.htm" reference = "yes" title = "Assembly Snaps"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmrf0500.htm" reference = "yes" title = "Assembly Design Properties">
+   <ITEM href = "../cfyugasm_C2/cfyugasmrf0501.htm" reference = "yes" title = "Constraint"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmrf0502.htm" reference = "yes" title = "Mechanical"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "asmuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "asmugix.htm" reference = "yes" title = "Index"/>
+</Root>

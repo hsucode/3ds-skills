@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugstampbead.htm" reference = "yes" title = "Creating a Bead"/>
+ <ITEM href = "cfyugstampbridge.htm" reference = "yes" title = "Creating a Bridge"/>
+ <ITEM href = "cfyugstampcurve.htm" reference = "yes" title = "Creating a Curve Stamp"/>
+ <ITEM href = "cfyugstampdowel.htm" reference = "yes" title = "Creating a Dowel"/>
+ <ITEM href = "cfyugstampflangedcutout.htm" reference = "yes" title = "Creating a Flanged Cutout"/>
+ <ITEM href = "cfyugstampflangedhole.htm" reference = "yes" title = "Creating a Flanged Hole"/>
+ <ITEM href = "cfyugstamphalfpierce.htm" reference = "yes" title = "Creating a Half Pierce Stamp"/>
+ <ITEM href = "cfyugstamplouver.htm" reference = "yes" title = "Creating a Louver"/>
+ <ITEM href = "cfyugstamppoint.htm" reference = "yes" title = "Creating a Circular Stamp"/>
+ <ITEM href = "cfyugstampstiffeningrib.htm" reference = "yes" title = "Creating a Stiffening Rib"/>
+ <ITEM href = "cfyugstampsurface.htm" reference = "yes" title = "Creating a Surface Stamp"/>
+</Root>

@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "elfugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "elfugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "elfugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "elfugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "elfugbt0001.htm" reference = "yes" title = "Which Licenses to Perform these Scenarios?"/>
+  <ITEM href = "elfugbt0100.htm" reference = "yes" title = "Static Analysis">
+   <ITEM href = "elfugbt0108.htm" reference = "yes" title = "Space Structure on Elastic Supports"/>
+   <ITEM href = "elfugbt0101.htm" reference = "yes" title = "Cylindrical Roof Under its Own Weight"/>
+   <ITEM href = "elfugbt0109.htm" reference = "yes" title = "Hemispherical Shell under Concentrated Load"/>
+   <ITEM href = "elfugbt0105.htm" reference = "yes" title = "Morley's Problem"/>
+   <ITEM href = "elfugbt0110.htm" reference = "yes" title = "Pinched Cylinder"/>
+   <ITEM href = "elfugbt0112.htm" reference = "yes" title = "Simply-supported Square Plate"/>
+   <ITEM href = "elfugbt0111.htm" reference = "yes" title = "Thick Beam"/>
+   <ITEM href = "elfugbt0107.htm" reference = "yes" title = "Twisted Beam"/>
+   <ITEM href = "elfugbt0102.htm" reference = "yes" title = "Bending of a Beam"/>
+   <ITEM href = "elfugbt0106.htm" reference = "yes" title = "Thick Cylinder"/>
+   <ITEM href = "elfugbt0103.htm" reference = "yes" title = "Rotation Loading"/>
+   <ITEM href = "elfugbt0113.htm" reference = "yes" title = "Periodicity"/>
+   <ITEM href = "elfugbt0114.htm" reference = "yes" title = "Self-Balancing"/>
+   <ITEM href = "elfugbt0115.htm" reference = "yes" title = "Articulated Truss Under a Ponctual Load"/>
+   <ITEM href = "elfugbt0116.htm" reference = "yes" title = "Center of Torsion of a Thin U-Beam"/>
+   <ITEM href = "elfugbt0117.htm" reference = "yes" title = "Thin Arc Clamped in Plane Bending"/>
+   <ITEM href = "elfugbt0118.htm" reference = "yes" title = "Cylindrical Coil Spring"/>
+   <ITEM href = "elfugbt0119.htm" reference = "yes" title = "Comparison between Bolt and Virtual Spring Bolt"/>
+  </ITEM>
+  <ITEM href = "elfugbt0200.htm" reference = "yes" title = "Frequency/Modal Analysis">
+   <ITEM href = "elfugbt0207.htm" reference = "yes" title = "Simply-supported Thick Beam"/>
+   <ITEM href = "elfugbt0203.htm" reference = "yes" title = "Plane Vibrations of a Simply-supported Double Cross"/>
+   <ITEM href = "elfugbt0206.htm" reference = "yes" title = "Modal Analysis of a Beam with Axial Load"/>
+   <ITEM href = "elfugbt0210.htm" reference = "yes" title = "Slender Beam with Variable Cross Section"/>
+   <ITEM href = "elfugbt0208.htm" reference = "yes" title = "Cantilever Beam with Eccentric Point Masses"/>
+   <ITEM href = "elfugbt0202.htm" reference = "yes" title = "Free Thin Square Plate"/>
+   <ITEM href = "elfugbt0204.htm" reference = "yes" title = "Free Vibrations of a Simply-supported Thin Square Plate"/>
+   <ITEM href = "elfugbt0201.htm" reference = "yes" title = "Free Vibrations of a Compressor Blade"/>
+   <ITEM href = "elfugbt0209.htm" reference = "yes" title = "Cantilever Thin Square Plate"/>
+   <ITEM href = "elfugbt0205.htm" reference = "yes" title = "Deep Simply-supported Solid Beam"/>
+  </ITEM>
+  <ITEM href = "elfugbt0300.htm" reference = "yes" title = "Buckling Analysis">
+   <ITEM href = "elfugbt0302.htm" reference = "yes" title = "Buckling of a Straight Beam (Out-of-Plane Buckling)"/>
+   <ITEM href = "elfugbt0301.htm" reference = "yes" title = "Buckling of a Straight Beam (In-Plane Buckling)"/>
+   <ITEM href = "elfugbt0303.htm" reference = "yes" title = "Lateral Buckling of Narrow Rectangular Beam"/>
+  </ITEM>
+  <ITEM href = "elfugbt0500.htm" reference = "yes" title = "Dynamic Response Analysis">
+   <ITEM href = "elfugbt0505.htm" reference = "yes" title = "Harmonic Forced Vibration of a Plane Grid"/>
+   <ITEM href = "elfugbt0502.htm" reference = "yes" title = "Harmonic Forced Vibration of a Simply-supported Thin Square Plate"/>
+   <ITEM href = "elfugbt0503.htm" reference = "yes" title = "Transient Forced Vibration of a Simply-supported Thin Square Plate"/>
+   <ITEM href = "elfugbt0104.htm" reference = "yes" title = "Transient Dynamic Response of a Clamp Beam with Different Inertia"/>
+   <ITEM href = "elfugbt0504.htm" reference = "yes" title = "Transient Response of a Spring-mass System with Imposed Acceleration"/>
+  </ITEM>
+  <ITEM href = "elfugbt0600.htm" reference = "yes" title = "Thermo Mechanical Analysis">
+   <ITEM href = "elfugbt0601.htm" reference = "yes" title = "Thermal Expansion of a Beam"/>
+   <ITEM href = "elfugbt0602.htm" reference = "yes" title = "Data Mapping"/>
+  </ITEM>
+  <ITEM href = "elfugbt0700.htm" reference = "yes" title = "Analysis of an Assembly">
+   <ITEM href = "elfugbt0702.htm" reference = "yes" title = "Smooth Connection on a Free Thin Square Plate"/>
+   <ITEM href = "elfugbt0703.htm" reference = "yes" title = "Fastened Connections on Braced Plates"/>
+   <ITEM href = "elfugbt0701.htm" reference = "yes" title = "Fastened Connection on Beams"/>
+  </ITEM>
+  <ITEM href = "elfugbt0800.htm" reference = "yes" title = "Composites">
+   <ITEM href = "elfugbt0801.htm" reference = "yes" title = "Bonded Blades in Compression"/>
+   <ITEM href = "elfugbt0802.htm" reference = "yes" title = "Isotropic Biased and Orthotropic Analog Plates"/>
+   <ITEM href = "elfugbt0803.htm" reference = "yes" title = "Simply-supported Sandwich Plate"/>
+   <ITEM href = "elfugbt0804.htm" reference = "yes" title = "Thermal Expansion of a Composite Plate"/>
+   <ITEM href = "elfugbt0805.htm" reference = "yes" title = "Laminated Plates with Orientation"/>
+   <ITEM href = "elfugbt0806.htm" reference = "yes" title = "Vibration of Simply Supported Laminated Plates"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "elfugix.htm" reference = "yes" title = "Index"/>
+</Root>

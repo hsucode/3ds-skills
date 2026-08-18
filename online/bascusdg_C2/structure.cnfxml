@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascusdg0000.htm" reference = "yes" title = "Generative Shape Design">
+  <ITEM href = "bascusdg0100.htm" reference = "yes" title = "General Settings"/>
+  <ITEM href = "bascusdg0200.htm" reference = "yes" title = "Working with a Support"/>
+ </ITEM>
+</Root>

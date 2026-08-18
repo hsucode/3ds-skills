@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuasm0000.htm" reference = "yes" title = "Customizing for Assembly Design">
+  <ITEM href = "bascuasm0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascuasm0200.htm" reference = "yes" title = "Constraints"/>
+ </ITEM>
+</Root>

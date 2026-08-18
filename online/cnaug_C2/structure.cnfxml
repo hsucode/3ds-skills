@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cnaugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cnaugpr01.htm" reference = "yes" title = "Preface">
+  <ITEM href = "cnaugpr02.htm" reference = "yes" title = "Using This Guide"/>
+ </ITEM>
+ <ITEM href = "cnaugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "cnauggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "cnauggs02.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "../ucfug_C2/ucfuggs03.htm" reference = "yes" title = "Set Correct Working Units and Grid"/>
+  <ITEM href = "../ucfug_C2/ucfuggs12.htm" reference = "yes" title = "Saving Documents"/>
+ </ITEM>
+ <ITEM href = "cnaugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cnaugut0800.htm" reference = "yes" title = "Creating and Modifying Compartments and Boundaries">
+   <ITEM href = "cnaugut0801.htm" reference = "yes" title = "Creating Compartments"/>
+   <ITEM href = "cnaugut0802.htm" reference = "yes" title = "Modifying Compartments"/>
+   <ITEM href = "cnaugut0803.htm" reference = "yes" title = "Splitting Compartments"/>
+   <ITEM href = "cnaugut0804.htm" reference = "yes" title = "Creating Complex Compartments"/>
+   <ITEM href = "cnaugut0805.htm" reference = "yes" title = "Creating Boundaries"/>
+  </ITEM>
+  <ITEM href = "cnaugut0100.htm" reference = "yes" title = "Creating/Modifying Wall Systems">
+   <ITEM href = "cnaugut0101.htm" reference = "yes" title = "Building a Wall System Part"/>
+   <ITEM href = "cnaugut0104.htm" reference = "yes" title = "Intersecting a Wall System with a Surface"/>
+   <ITEM href = "cnaugut0102.htm" reference = "yes" title = "Generating the Walls of a Wall System"/>
+   <ITEM href = "cnaugut0103.htm" reference = "yes" title = "Updating a Wall System"/>
+  </ITEM>
+  <ITEM href = "cnaugut0200.htm" reference = "yes" title = "Compartments and Boundaries">
+   <ITEM href = "cnaugut0204.htm" reference = "yes" title = "Selecting Compartments to Generate"/>
+   <ITEM href = "cnaugut0201.htm" reference = "yes" title = "Generating Compartments from a Wall System"/>
+   <ITEM href = "cnaugut0202.htm" reference = "yes" title = "Modifying a Compartment User Type"/>
+   <ITEM href = "cnaugut0203.htm" reference = "yes" title = "Modifying Compartments"/>
+  </ITEM>
+  <ITEM href = "cnaugut2200.htm" reference = "yes" title = "Managing Compartment Membership">
+   <ITEM href = "../ucfug_C2/ucfugbt2201.htm" reference = "yes" title = "Updating Compartment Membership"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2202.htm" reference = "yes" title = "Resolving Membership Conflicts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2203.htm" reference = "yes" title = "Querying Compartment Membership"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2204.htm" reference = "yes" title = "Locking Compartment Membership"/>
+  </ITEM>
+  <ITEM href = "cnaugut0300.htm" reference = "yes" title = "Placing Access Objects">
+   <ITEM href = "cnaugut0301.htm" reference = "yes" title = "Placing a Door or Hatch on a Compartment"/>
+   <ITEM href = "cnaugut0302.htm" reference = "yes" title = "Placing a Ladder on a Compartment"/>
+   <ITEM href = "cnaugut0306.htm" reference = "yes" title = "Placing an Access Part Using the Compass"/>
+   <ITEM href = "cnaugut0303.htm" reference = "yes" title = "Moving an Access Object"/>
+   <ITEM href = "cnaugut0305.htm" reference = "yes" title = "Creating an Opening"/>
+   <ITEM href = "cnaugut0307.htm" reference = "yes" title = "Managing and Updating Openings"/>
+   <ITEM href = "cnaugut0304.htm" reference = "yes" title = "Connect/Disconnect Objects"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2010.htm" reference = "yes" title = "Adding and Managing Loose Parts"/>
+  </ITEM>
+  <ITEM href = "cnaugut0400.htm" reference = "yes" title = "Building Parts">
+   <ITEM href = "cnaugut0403.htm" reference = "yes" title = "Creating a Part with a Specified Type"/>
+   <ITEM href = "cnaugut0404.htm" reference = "yes" title = "Defining Graphic Representations for a Part"/>
+   <ITEM href = "cnaugut0406.htm" reference = "yes" title = "Creating an Opening for an Access Part"/>
+   <ITEM href = "cnaugut0405.htm" reference = "yes" title = "Defining Properties for a Part"/>
+   <ITEM href = "cnaugut0402.htm" reference = "yes" title = "Change the Parameters of a Part"/>
+   <ITEM href = "../ucfug_C2/ucfugat0407.htm" reference = "yes" title = "Defining the Part Type"/>
+   <ITEM href = "../ucfug_C2/ucfugat0408.htm" reference = "yes" title = "Building a New Unique Reference"/>
+   <ITEM href = "../ucfug_C2/ucfugat0410.htm" reference = "yes" title = "Generating Resolved Parts from Parametric Parts"/>
+  </ITEM>
+  <ITEM href = "cnaugut3000.htm" reference = "yes" title = "Using ENOVIA">
+   <ITEM href = "../ucfug_C2/ucfugbt3001.htm" reference = "yes" title = "Creating a Product"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3002.htm" reference = "yes" title = "Importing a Product"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3005.htm" reference = "yes" title = "Using Work Packages"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3006.htm" reference = "yes" title = "Saving a Work Package"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3007.htm" reference = "yes" title = "Organizing Work Packages"/>
+  </ITEM>
+  <ITEM href = "cnaugut0500.htm" reference = "yes" title = "Connectors">
+   <ITEM href = "../ucfug_C2/ucfugat1501.htm" reference = "yes" title = "Create Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat0406.htm" reference = "yes" title = "Associate Attributes to a Connector"/>
+   <ITEM href = "../ucfug_C2/ucfugat1502.htm" reference = "yes" title = "Use the Compass to Manipulate Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1503.htm" reference = "yes" title = "Modifying or Deleting Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1504.htm" reference = "yes" title = "Creating Duplicate Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1505.htm" reference = "yes" title = "Using the Plane Manipulator"/>
+  </ITEM>
+  <ITEM href = "cnaugut0700.htm" reference = "yes" title = "Query/Modify Object Properties">
+   <ITEM href = "../ucfug_C2/ucfugbt1801.htm" reference = "yes" title = "Edit or Display Properties of an Object"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1806.htm" reference = "yes" title = "Changing the Display Order of Properties"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1802.htm" reference = "yes" title = "Filter Shown Properties of an Object"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1803.htm" reference = "yes" title = "Rename an Object"/>
+  </ITEM>
+  <ITEM href = "cnaugut0900.htm" reference = "yes" title = "Drawing Production">
+   <ITEM href = "../ucfug_C2/ucfugat1601.htm" reference = "yes" title = "Drawing Production Settings"/>
+   <ITEM href = "../ucfug_C2/ucfugat1602.htm" reference = "yes" title = "Generating a Drawing"/>
+   <ITEM href = "cnaugut0901.htm" reference = "yes" title = "Attribute Driven Graphic Replacement"/>
+  </ITEM>
+  <ITEM href = "cnaugut1400.htm" reference = "yes" title = "Transferring a Document to Another Site"/>
+  <ITEM href = "cnaugut1500.htm" reference = "yes" title = "Generate a Report">
+   <ITEM href = "../ucfug_C2/ucfugcu0203.htm" reference = "yes" title = "Defining the Report Format"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0204.htm" reference = "yes" title = "Generating a Report"/>
+  </ITEM>
+  <ITEM href = "../ucfug_C2/ucfugbt0609.htm" reference = "yes" title = "Search for Objects in a Document"/>
+  <ITEM href = "cnaugut1300.htm" reference = "yes" title = "Computed Attributes">
+   <ITEM href = "../ucfug_C2/ucfugat1404.htm" reference = "yes" title = "Plant Ship"/>
+   <ITEM href = "../ucfug_C2/ucfugat1409.htm" reference = "yes" title = "Compartment Access"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cnaugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "cnaugcu0800.htm" reference = "yes" title = "Customizing Settings">
+   <ITEM href = "../bascuE-S_C2/bascugeneral0803.htm" reference = "yes" title = "General"/>
+   <ITEM href = "../bascuE-S_C2/bascudisplay0801.htm" reference = "yes" title = "Display"/>
+   <ITEM href = "../bascuE-S_C2/bascucriteria0802.htm" reference = "yes" title = "Design Criteria"/>
+   <ITEM href = "../bascumar_C2/bascumar0805.htm" reference = "yes" title = "Compartment &amp; Access"/>
+  </ITEM>
+  <ITEM href = "../ucfug_C2/ucfugcu1000.htm" reference = "yes" title = "(3-D) Setting Up the Application"/>
+  <ITEM href = "cnaugcu0700.htm" reference = "yes" title = "Project Resource Management">
+   <ITEM href = "../ucfug_C2/ucfugcu0701.htm" reference = "yes" title = "Using the PRM Command"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0703.htm" reference = "yes" title = "Understanding Project Resource Management"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0702.htm" reference = "yes" title = "Checking a PRM File for Errors"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0704.htm" reference = "yes" title = "Organizing Resources in PRM File"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0705.htm" reference = "yes" title = "List of PRM Resources and Flags"/>
+  </ITEM>
+  <ITEM href = "../ucfug_C2/ucfugcu1200.htm" reference = "yes" title = "Finding Sample Data on Various Platforms"/>
+  <ITEM href = "cnaugcu0100.htm" reference = "yes" title = "Feature Dictionary: Creating Classes and Attributes">
+   <ITEM href = "../ucfug_C2/ucfugcu0108.htm" reference = "yes" title = "Mapping the Functional Physical Classes"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0109.htm" reference = "yes" title = "Defining User Names for Classes and Attributes"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0110.htm" reference = "yes" title = "Comparing Feature Dictionaries"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0111.htm" reference = "yes" title = "Opening a Document Without CATfct File"/>
+  </ITEM>
+  <ITEM href = "cnaugcu1700.htm" reference = "yes" title = "Cache Mode">
+   <ITEM href = "../ucfug_C2/ucfugcu1701.htm" reference = "yes" title = "Working in Cache Mode"/>
+  </ITEM>
+  <ITEM href = "cnaugcu1100.htm" reference = "yes" title = "Customizing Dialog">
+   <ITEM href = "cnaugcu1101.htm" reference = "yes" title = "Defining Dialog for Parts Placement"/>
+  </ITEM>
+  <ITEM href = "cnaugcu0400.htm" reference = "yes" title = "Catalogs">
+   <ITEM href = "../ucfug_C2/ucfugcu0402.htm" reference = "yes" title = "Creating a Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0407.htm" reference = "yes" title = "Modifying a Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0408.htm" reference = "yes" title = "Creating Sub-Catalogs"/>
+   <ITEM href = "../ucfug_C2/ucfugat0414.htm" reference = "yes" title = "Generating a Part Catalog Report"/>
+  </ITEM>
+  <ITEM href = "cnaugcu0500.htm" reference = "yes" title = "Design Rules">
+   <ITEM href = "../ucfug_C2/ucfugcu0502.htm" reference = "yes" title = "Modifying Design Rules"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0503.htm" reference = "yes" title = "Modifying the Object Naming Rules"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0507.htm" reference = "yes" title = "Add Computed Attribute to Object Name"/>
+  </ITEM>
+  <ITEM href = "cnaugcu4000.htm" reference = "yes" title = "Working With ENOVIA">
+   <ITEM href = "../ucfug_C2/ucfugcu4001.htm" reference = "yes" title = "Setup for Enovia"/>
+   <ITEM href = "../ucfug_C2/ucfugcu4005.htm" reference = "yes" title = "Using Catalogs"/>
+   <ITEM href = "../ucfug_C2/ucfugcu4007.htm" reference = "yes" title = "Resources That Must be Placed in ENOVIA"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cnaugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "cnaugwd0100.htm" reference = "yes" title = "Wall System Toolbar"/>
+  <ITEM href = "cnaugwd0107.htm" reference = "yes" title = "General Environment Toolbar"/>
+  <ITEM href = "cnaugwd0101.htm" reference = "yes" title = "Design Modify Toolbar"/>
+  <ITEM href = "cnaugwd0102.htm" reference = "yes" title = "Part Creation Toolbar"/>
+  <ITEM href = "cnaugwd0103.htm" reference = "yes" title = "Part Placement Toolbar"/>
+  <ITEM href = "cnaugwd0105.htm" reference = "yes" title = "Update Toolbar"/>
+  <ITEM href = "cnaugwd0106.htm" reference = "yes" title = "Opening Management Toolbar"/>
+ </ITEM>
+ <ITEM href = "cnauggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "cnaugix.htm" reference = "yes" title = "Index"/>
+</Root>

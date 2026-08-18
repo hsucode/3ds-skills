@@ -1,0 +1,25 @@
+Language="VBSCRIPT"
+'*********************************************************
+' Purpose:  This macro can be used interactively to invert (DMU Invert) the selection.
+'*********************************************************
+Sub CATMain()
+
+  ' Find the workbench
+  Dim TheNavigatorWorkbench As Workbench
+  Set TheNavigatorWorkbench = CATIA.ActiveDocument.GetWorkbench ( "NavigatorWorkbench" )
+
+  ' Retrieve the groups collection
+  Dim TheGroups As Groups
+  Set TheGroups = TheNavigatorWorkbench.Groups
+
+  ' Create a group with selected products
+  Dim SelGroup As Group
+  Set SelGroup = TheGroups.AddFromSel
+
+  ' Fill the selection
+  SelGroup.FillSelWithInvert
+
+  ' Delete the group
+  TheGroups.Remove SelGroup.Name
+
+End Sub

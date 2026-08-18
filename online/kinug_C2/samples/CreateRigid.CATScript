@@ -1,0 +1,112 @@
+'COPYRIGHT DASSAULT SYSTEMES 2000
+ Option Explicit
+Dim Language as String
+Language="VBSCRIPT"
+
+'*****************************************************************************
+' Purpose:      This macro creates a mechanism with a planar joint
+'               in a specific product document
+'               It is a test macro for Kinematics' VB.
+' Assumptions:  The product document is called "PourLaMacro.CATProduct".
+'               It contains a root product called Product1,
+'               and (at least) two instances of a part called "toto".
+'               In turn "toto.CATPart" contains at least a line called Line.1
+' Author:       JCS
+' Languages:    VBScript
+' Version:      V5R6
+' Reg.Settings: English (United States)
+'*****************************************************************************
+
+Sub CATMain()
+
+    '------------------------------------------------------------------
+    ' manage transparent in-process // out-process (to be tested)
+    '------------------------------------------------------------------
+    ' Dim CATIA
+    ' set CATIA=GetObject(,"CATIA.Application")
+
+
+    '------------------------------------------------------------------
+    ' Deactivate file alert (avoid "read-only" message)
+    '------------------------------------------------------------------
+    Dim FileAlertSave As Boolean
+    FileAlertSave = CATIA.DisplayFileAlerts
+    CATIA.DisplayFileAlerts = False
+    
+
+    '------------------------------------------------------------------
+    ' Open the right file to start from, based on environment variables
+    '------------------------------------------------------------------
+    Dim odt_in    As String
+    Dim odt_slash As String
+    Dim File      As String
+    odt_in = CATIA.SystemService.Environ("ADL_ODT_IN")
+    odt_slash = CATIA.SystemService.Environ("ADL_ODT_SLASH")
+    File = odt_in + odt_slash + "PourLaMacro.CATProduct"
+
+    Dim ProductDocument As Document
+    Set ProductDocument = CATIA.Documents.Open(File)
+
+
+    '------------------------------------------------------------------
+    ' Find the workbench and the Mechanisms collection
+    '------------------------------------------------------------------
+    Dim WbName As String
+    WbName = "KinematicsWorkbench"
+    Dim TheKinWorkbench As Workbench
+    Set TheKinWorkbench = CATIA.ActiveDocument.GetWorkbench ( WbName )
+    Dim TheMechanisms As Mechanisms
+    Set TheMechanisms = TheKinWorkbench.Mechanisms
+
+
+    '------------------------------------------------------------------
+    ' Alternative, through TechnologicalObject (fails today)
+    '------------------------------------------------------------------
+    'Dim RootProduct As AnyObject
+    'Set RootProduct = CATIA.ActiveDocument.Product
+    'Dim TheMechanisms As AnyObject
+    'Set TheMechanisms = RootProduct.GetTechnologicalObject("Mechanisms")
+    
+
+    '------------------------------------------------------------------
+    ' Create a new empty mechanism
+    '------------------------------------------------------------------
+    Dim NewMechanism As Mechanism
+    Set NewMechanism = TheMechanisms.Add()
+
+
+    '------------------------------------------------------------------
+    ' put the root product in Design Mode
+    '------------------------------------------------------------------
+    Dim RootProduct As AnyObject
+    Set RootProduct = CATIA.ActiveDocument.Product
+    RootProduct.ApplyWorkMode DESIGN_MODE
+
+    '------------------------------------------------------------------
+    ' create a revolute joint in this mechanism
+    '------------------------------------------------------------------
+
+    Dim RefName As String
+    RefName =  "Product1/toto.1/!"
+    Dim Reference1 As Reference
+    Set Reference1 = RootProduct.CreateReferenceFromName  ( RefName ) 
+    RefName =  "Product1/toto.2/!"
+    Dim Reference2 As Reference
+    Set Reference2 = RootProduct.CreateReferenceFromName  ( RefName )
+    
+    Dim var1(1)
+    Set var1(0) = Reference1
+    Set var1(1) = Reference2
+
+    Dim NewJoint as Joint
+    Set NewJoint = NewMechanism.AddJoint("CATKinRigidJoint",var1)
+
+
+    '------------------------------------------------------------------
+    ' Restore file alert and quit CATIA
+    '------------------------------------------------------------------
+    CATIA.DisplayFileAlerts = FileAlertSave
+    CATIA.Quit
+
+
+End Sub

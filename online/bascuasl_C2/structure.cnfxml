@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuasl0000.htm" reference = "yes" title = "Customizing Settings">
+  <ITEM href = "bascuasl0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascuasl0002.htm" reference = "yes" title = "Display"/>
+ </ITEM>
+ <ITEM href = "bascuasl0100.htm" reference = "yes" title = "Customizing Standards Files To Define Design Tables"/>
+ <ITEM href = "bascuasl0300.htm" reference = "yes" title = "Customizing Standards Files To Define Methods for Compensations"/>
+</Root>

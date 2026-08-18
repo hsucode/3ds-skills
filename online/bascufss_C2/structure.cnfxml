@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascufss0000.htm" reference = "yes" title = "FreeStyle">
+  <ITEM href = "bascufss0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascufss0200.htm" reference = "yes" title = "Freeform"/>
+ </ITEM>
+</Root>

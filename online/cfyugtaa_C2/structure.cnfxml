@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugtaarf0100.htm" reference = "yes" title = "Statistic Laws">
+  <ITEM href = "cfyugtaarf0101.htm" reference = "yes" title = "Normal Law"/>
+  <ITEM href = "cfyugtaarf0102.htm" reference = "yes" title = "Uniform Law"/>
+  <ITEM href = "cfyugtaarf0103.htm" reference = "yes" title = "Constant Law"/>
+  <ITEM href = "cfyugtaarf0104.htm" reference = "yes" title = "Pearson Law"/>
+  <ITEM href = "cfyugtaarf0105.htm" reference = "yes" title = "Poisson Law"/>
+  <ITEM href = "cfyugtaarf0106.htm" reference = "yes" title = "Snedecor Law"/>
+ </ITEM>
+</Root>

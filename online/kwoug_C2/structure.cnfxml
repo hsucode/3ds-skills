@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "kwougssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "kwougpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "kwougwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "kwouggs01.htm" reference = "yes" title = "Getting Started"/>
+ <ITEM href = "kwougbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "kwougat0028.htm" reference = "yes" title = "Using the Optimization Function">
+   <ITEM href = "kwougat0008.htm" reference = "yes" title = "About the Optimization Dialog Box">
+    <ITEM href = "kwougat0022.htm" reference = "yes" title = "The Problem Tab"/>
+    <ITEM href = "kwougat0023.htm" reference = "yes" title = "The Constraints Tab"/>
+    <ITEM href = "kwougat0020.htm" reference = "yes" title = "The Computations Results Tab"/>
+    <ITEM href = "kwougat0025.htm" reference = "yes" title = "About the Computations Results Tab"/>
+   </ITEM>
+   <ITEM href = "kwougat0011.htm" reference = "yes" title = "Defining an Optimization"/>
+   <ITEM href = "kwougat0012.htm" reference = "yes" title = "Specifying the Algorithm to Be Run"/>
+   <ITEM href = "kwougat2000.htm" reference = "yes" title = "Searching for a Maximum Value"/>
+   <ITEM href = "kwougat3000.htm" reference = "yes" title = "Searching for a Minimum Value"/>
+   <ITEM href = "kwougat0017.htm" reference = "yes" title = "Using the Gradient Based Algorithm to Optimize Problems With Non Satisfied Constraints"/>
+   <ITEM href = "kwougat4000.htm" reference = "yes" title = "Using Constraints"/>
+   <ITEM href = "kwougat0024.htm" reference = "yes" title = "Running a Constrained Optimization With Weights"/>
+   <ITEM href = "kwougat0004.htm" reference = "yes" title = "About Algorithms for Derivatives Providers"/>
+   <ITEM href = "kwougat0006.htm" reference = "yes" title = "Using a Dedicated Algorithm for Derivatives Providers"/>
+   <ITEM href = "kwougat0005.htm" reference = "yes" title = "Valuating the Ranges of Free Parameters Using Relations"/>
+   <ITEM href = "kwougat0007.htm" reference = "yes" title = "Optimizations: Methodology"/>
+  </ITEM>
+  <ITEM href = "kwougat0031.htm" reference = "yes" title = "Using the Constraint Satisfaction Function">
+   <ITEM href = "kwougat0019.htm" reference = "yes" title = "About the Constraints Satisfaction Editor"/>
+   <ITEM href = "kwougat0018.htm" reference = "yes" title = "Using the Constraint Satisfaction Function"/>
+   <ITEM href = "kwougat0027.htm" reference = "yes" title = "Using Measured Parameters in a Constraint Satisfaction Computation"/>
+   <ITEM href = "kwougat0009.htm" reference = "yes" title = "Constraint Satisfaction: Methodology"/>
+  </ITEM>
+  <ITEM href = "kwougat0030.htm" reference = "yes" title = "Using the Design of Experiments Tool">
+   <ITEM href = "kwougat6000.htm" reference = "yes" title = "About the Design of Experiments Tool"/>
+   <ITEM href = "kwougat7000.htm" reference = "yes" title = "About the Design of Experiments Window"/>
+   <ITEM href = "kwougat5000.htm" reference = "yes" title = "Using the Design of Experiments Tool"/>
+  </ITEM>
+  <ITEM href = "kwougat0015.htm" reference = "yes" title = "Tips and Tricks"/>
+  <ITEM href = "kwougat0010.htm" reference = "yes" title = "PEO Quick Reference"/>
+ </ITEM>
+ <ITEM href = "kwougat0000.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "kwougat0013.htm" reference = "yes" title = "Interpreting Results"/>
+  <ITEM href = "kwougat0016.htm" reference = "yes" title = "Useful Tips"/>
+ </ITEM>
+ <ITEM href = "kwougxm0000.htm" reference = "yes" title = "Product Engineering Optimizer Interoperability">
+  <ITEM href = "../xomugkwo_C2/xomugkwoxm0200.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Product Engineering Optimizer"/>
+  <ITEM href = "../xomugkwo_C2/xomugkwoxm0100.htm" reference = "yes" title = "Storing Optimizations at the Product Level in ENOVIA LCA"/>
+ </ITEM>
+ <ITEM href = "kwougwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "kwougwd0100.htm" reference = "yes" title = "Toolbars"/>
+ </ITEM>
+ <ITEM href = "kwougcu0000.htm" reference = "yes" title = "Customizing for Product Engineering Optimizer">
+  <ITEM href = "../bascukwr_C2/bascuparameasure0100.htm" reference = "yes" title = "Knowledge"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0400.htm" reference = "yes" title = "Units"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0600.htm" reference = "yes" title = "Knowledge Environment"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0700.htm" reference = "yes" title = "Report Generation"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0200.htm" reference = "yes" title = "Parameter Tolerance"/>
+  <ITEM href = "../bascukwr_C2/bascukwr0007.htm" reference = "yes" title = "Part Infrastructure for Knowledgeware Applications"/>
+ </ITEM>
+ <ITEM href = "kwouggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "kwougix.htm" reference = "yes" title = "Index"/>
+</Root>

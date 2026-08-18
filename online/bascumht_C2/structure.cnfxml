@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascumht0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "bascumht0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascumht0200.htm" reference = "yes" title = "Cut Copy Paste"/>
+  <ITEM href = "bascumht0300.htm" reference = "yes" title = "Human Task Display"/>
+  <ITEM href = "bascumht0400.htm" reference = "yes" title = "Joint Speed"/>
+ </ITEM>
+</Root>

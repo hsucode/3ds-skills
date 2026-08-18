@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascufit0000.htm" reference = "yes" title = "Customizing for DMU Space Analysis">
+  <ITEM href = "bascufit0100.htm" reference = "yes" title = "DMU Fitting Settings"/>
+  <ITEM href = "bascufit0200.htm" reference = "yes" title = "DMU Manipulation Settings"/>
+ </ITEM>
+</Root>

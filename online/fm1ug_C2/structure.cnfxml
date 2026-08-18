@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "fm1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "fm1ugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "fm1ugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "fm1uggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "fm1uggs02.htm" reference = "yes" title = "Entering the Functional Molded Part Workbench"/>
+  <ITEM href = "fm1uggs03.htm" reference = "yes" title = "Defining the Main Shell"/>
+  <ITEM href = "fm1uggs04.htm" reference = "yes" title = "Editing the Shell Properties"/>
+  <ITEM href = "fm1uggs05.htm" reference = "yes" title = "Removing Volumes from the Part While Creating Walls"/>
+  <ITEM href = "fm1uggs06.htm" reference = "yes" title = "Piercing the Main Shape"/>
+  <ITEM href = "fm1uggs07.htm" reference = "yes" title = "Adding Strength to the Shelled Body"/>
+  <ITEM href = "fm1uggs08.htm" reference = "yes" title = "Applying a Styling Surface Onto the Shelled Body"/>
+  <ITEM href = "fm1uggs09.htm" reference = "yes" title = "Finalizing the Part Shape"/>
+ </ITEM>
+ <ITEM href = "fm1ugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "fm1ugbt1700.htm" reference = "yes" title = "Display Body Under Functional Features"/>
+  <ITEM href = "fm1ugbt0500.htm" reference = "yes" title = "Organizing Functional Specifications">
+   <ITEM href = "fm1ugbt0504.htm" reference = "yes" title = "What You Should Know"/>
+   <ITEM href = "fm1ugbt0501.htm" reference = "yes" title = "Inserting a Solid Functional Set"/>
+   <ITEM href = "fm1ugbt0502.htm" reference = "yes" title = "Setting Shell Properties"/>
+   <ITEM href = "fm1ugbt0503.htm" reference = "yes" title = "Setting Draft Properties"/>
+   <ITEM href = "fm1ugbt0505.htm" reference = "yes" title = "Inserting a Functional Set"/>
+   <ITEM href = "fm1ugbt0506.htm" reference = "yes" title = "Moving Features from a Solid Functional Set to Another One"/>
+   <ITEM href = "fm1ugbt0507.htm" reference = "yes" title = "Removing a Functional Set"/>
+   <ITEM href = "fm1ugbt0508.htm" reference = "yes" title = "Reordering Features within a Solid Functional Set or a Functional Set"/>
+   <ITEM href = "fm1ugbt0509.htm" reference = "yes" title = "Visualizing Functional Features"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt0200.htm" reference = "yes" title = "Creating Shape Features">
+   <ITEM href = "fm1ugbt0201.htm" reference = "yes" title = "Shellable Feature"/>
+   <ITEM href = "fm1ugbt0202.htm" reference = "yes" title = "External Feature"/>
+   <ITEM href = "fm1ugbt0203.htm" reference = "yes" title = "Added Feature"/>
+   <ITEM href = "fm1ugbt0204.htm" reference = "yes" title = "Protected Feature"/>
+   <ITEM href = "fm1ugbt0205.htm" reference = "yes" title = "Internal Feature"/>
+   <ITEM href = "fm1ugbt0206.htm" reference = "yes" title = "Core Feature"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt0100.htm" reference = "yes" title = "Creating Functional Features">
+   <ITEM href = "fm1ugbt0101.htm" reference = "yes" title = "Cutout"/>
+   <ITEM href = "fm1ugbt0108.htm" reference = "yes" title = "Push"/>
+   <ITEM href = "fm1ugbt0102.htm" reference = "yes" title = "Pocket"/>
+   <ITEM href = "fm1ugbt0103.htm" reference = "yes" title = "Boss"/>
+   <ITEM href = "fm1ugbt0109.htm" reference = "yes" title = "Pull"/>
+   <ITEM href = "fm1ugbt0104.htm" reference = "yes" title = "Rib"/>
+   <ITEM href = "fm1ugbt0105.htm" reference = "yes" title = "Rest"/>
+   <ITEM href = "fm1ugbt0106.htm" reference = "yes" title = "Grill"/>
+   <ITEM href = "fm1ugbt0107.htm" reference = "yes" title = "Reinforcement"/>
+   <ITEM href = "fm1ugbt0110.htm" reference = "yes" title = "Fitting"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthole1.htm" reference = "yes" title = "Creating holes"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthole2.htm" reference = "yes" title = "Locating Holes"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprthole3.htm" reference = "yes" title = "Creating Threaded Holes"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt0400.htm" reference = "yes" title = "Using and understanding Feature Modifiers">
+   <ITEM href = "fm1ugbt0430.htm" reference = "yes" title = "Inserting a Local Modifier in a chain of Local Modifiers"/>
+   <ITEM href = "fm1ugbt0405.htm" reference = "yes" title = "Cut"/>
+   <ITEM href = "fm1ugbt0406.htm" reference = "yes" title = "Remove"/>
+   <ITEM href = "fm1ugbt0407.htm" reference = "yes" title = "Intersect"/>
+   <ITEM href = "fm1ugbt0413.htm" reference = "yes" title = "Transform Translation"/>
+   <ITEM href = "fm1ugbt0419.htm" reference = "yes" title = "Transform Rotation"/>
+   <ITEM href = "fm1ugbt0420.htm" reference = "yes" title = "Transform Scaling"/>
+   <ITEM href = "fm1ugbt0421.htm" reference = "yes" title = "Transform Symmetry"/>
+   <ITEM href = "fm1ugbt0424.htm" reference = "yes" title = "Transform Affinity"/>
+   <ITEM href = "fm1ugbt0425.htm" reference = "yes" title = "Transform Axis to Axis"/>
+   <ITEM href = "fm1ugbt0412.htm" reference = "yes" title = "Mirror"/>
+   <ITEM href = "fm1ugbt0426.htm" reference = "yes" title = "Offset"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtthickness.htm" reference = "yes" title = "Thicknesses"/>
+   <ITEM href = "fm1ugbt0409.htm" reference = "yes" title = "Pattern Rectangular"/>
+   <ITEM href = "fm1ugbt0410.htm" reference = "yes" title = "Circular Pattern"/>
+   <ITEM href = "fm1ugbt0422.htm" reference = "yes" title = "User Pattern"/>
+   <ITEM href = "fm1ugbt0411.htm" reference = "yes" title = "Edge Fillet (as a Feature Modifier)"/>
+   <ITEM href = "fm1ugbt0414.htm" reference = "yes" title = "Variable Radius Fillet"/>
+   <ITEM href = "fm1ugbt0415.htm" reference = "yes" title = "Face - Face Fillet"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtchordalfillet.htm" reference = "yes" title = "Chordal Fillet"/>
+   <ITEM href = "fm1ugbt0416.htm" reference = "yes" title = "Tritangent Fillet"/>
+   <ITEM href = "fm1ugbt0417.htm" reference = "yes" title = "Chamfer"/>
+   <ITEM href = "fm1ugbt0418.htm" reference = "yes" title = "Draft Angle"/>
+   <ITEM href = "fm1ugbt0423.htm" reference = "yes" title = "Variable Angle Draft"/>
+   <ITEM href = "fm1ugbt0429.htm" reference = "yes" title = "Draft Reflect Line"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt0800.htm" reference = "yes" title = "Creating Multi-Body Features">
+   <ITEM href = "fm1ugbt0801.htm" reference = "yes" title = "Divide"/>
+   <ITEM href = "fm1ugbt0802.htm" reference = "yes" title = "Lip"/>
+   <ITEM href = "fm1ugbt0804.htm" reference = "yes" title = "Flange"/>
+   <ITEM href = "fm1ugbt0803.htm" reference = "yes" title = "Join"/>
+   <ITEM href = "fm1ugbt0805.htm" reference = "yes" title = "Snap Lock"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt1600.htm" reference = "yes" title = "Scanning a Part and Defining Current Objects"/>
+  <ITEM href = "../cfyugprt_C2/cfyugprtdynamicsectioning.htm" reference = "yes" title = "About Dynamic Sectioning Using Section Plane"/>
+  <ITEM href = "../cfyugprt_C2/cfyugint0025.htm" reference = "yes" title = "About Analyzing Wall Thicknesses"/>
+  <ITEM href = "../cfyugprt_C2/cfyugint0026.htm" reference = "yes" title = "Analyzing Wall Thicknesses"/>
+  <ITEM href = "fm1ugbt2200.htm" reference = "yes" title = "Modifying Features Using Local Work"/>
+  <ITEM href = "fm1ugbt2400.htm" reference = "yes" title = "Working with the Functional Import Wizard"/>
+  <ITEM href = "fm1ugbt2100.htm" reference = "yes" title = "Visualizing and Selecting Protected\, Internal and Core Features"/>
+  <ITEM href = "fm1ugbt1100.htm" reference = "yes" title = "Using Functional Extraction">
+   <ITEM href = "fm1ugbt1101.htm" reference = "yes" title = "Extraction Properties"/>
+   <ITEM href = "fm1ugbt1102.htm" reference = "yes" title = "Core Extraction"/>
+   <ITEM href = "fm1ugbt1103.htm" reference = "yes" title = "Cavity Extraction"/>
+   <ITEM href = "fm1ugbt1104.htm" reference = "yes" title = "Volumes Extraction (Protected)"/>
+   <ITEM href = "fm1ugbt1106.htm" reference = "yes" title = "Volumes Extraction (Grill)"/>
+   <ITEM href = "fm1ugbt1105.htm" reference = "yes" title = "Behavior Extraction"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt1300.htm" reference = "yes" title = "Using the Display Only Parents Option to Retrieve a Creation Context"/>
+  <ITEM href = "fm1ugbt1400.htm" reference = "yes" title = "Reference Elements">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt1500.htm" reference = "yes" title = "Using Surfaces and Curves">
+   <ITEM href = "../cfyug_C2/cfyugjoin.htm" reference = "yes" title = "Joining Surfaces or Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugextrapolsurfaces.htm" reference = "yes" title = "Extrapolating Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugextract.htm" reference = "yes" title = "Extracting Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugintersections.htm" reference = "yes" title = "Creating Intersections"/>
+   <ITEM href = "../cfyug_C2/cfyugprojections.htm" reference = "yes" title = "Creating Projections"/>
+   <ITEM href = "../cfyug_C2/cfyugboundary.htm" reference = "yes" title = "Creating Boundaries"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt0600.htm" reference = "yes" title = "Using PowerCopies">
+   <ITEM href = "fm1ugbt0601.htm" reference = "yes" title = "Creating PowerCopies"/>
+   <ITEM href = "fm1ugbt0602.htm" reference = "yes" title = "Instantiating PowerCopies"/>
+   <ITEM href = "fm1ugbt0603.htm" reference = "yes" title = "Saving PowerCopies into a Catalog"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt1200.htm" reference = "yes" title = "Using Dress-Up Features">
+   <ITEM href = "fm1ugbt2300.htm" reference = "yes" title = "Creating Functional Edge Fillets"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtintersectionfillet.htm" reference = "yes" title = "Filleting Intersection Edges"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt1000.htm" reference = "yes" title = "Working in a Multi-Document Environment">
+   <ITEM href = "fm1ugbt1001.htm" reference = "yes" title = "Copying Bodies including Functional Solids and Detailed Features"/>
+   <ITEM href = "fm1ugbt1002.htm" reference = "yes" title = "Copying Functional Bodies"/>
+   <ITEM href = "fm1ugbt1900.htm" reference = "yes" title = "Importing a Single Specification "/>
+   <ITEM href = "fm1ugbt1800.htm" reference = "yes" title = "Creating Technological Results"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt0700.htm" reference = "yes" title = "Recommendations">
+   <ITEM href = "fm1ugbt0701.htm" reference = "yes" title = "Wireframe Geometry and Functional Features"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtupdate.htm" reference = "yes" title = "Updating Parts"/>
+  </ITEM>
+  <ITEM href = "fm1ugbt0900.htm" reference = "yes" title = "Changing Functional Behaviors"/>
+ </ITEM>
+ <ITEM href = "fm1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "fm1ugwd0101.htm" reference = "yes" title = "Functional Molded Part Menu Bar"/>
+  <ITEM href = "fm1ugwd0202.htm" reference = "yes" title = "Basic Features Toolbar"/>
+  <ITEM href = "fm1ugwd0201.htm" reference = "yes" title = "Functional Features Toolbar"/>
+  <ITEM href = "fm1ugwd0204.htm" reference = "yes" title = "Dress-up and Modifiers Toolbar"/>
+  <ITEM href = "fm1ugwd0203.htm" reference = "yes" title = "Mold Design Properties Toolbar"/>
+  <ITEM href = "fm1ugwd0205.htm" reference = "yes" title = "Multi-Body Features Toolbar"/>
+  <ITEM href = "fm1ugwd0206.htm" reference = "yes" title = "Functional Extraction Toolbar"/>
+ </ITEM>
+ <ITEM href = "fm1ugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "fm1ugbt0401.htm" reference = "yes" title = "Prism"/>
+  <ITEM href = "fm1ugbt0402.htm" reference = "yes" title = "Sweep"/>
+  <ITEM href = "fm1ugbt0403.htm" reference = "yes" title = "Revolve"/>
+  <ITEM href = "fm1ugbt0404.htm" reference = "yes" title = "Thick Surface"/>
+  <ITEM href = "fm1ugbt0408.htm" reference = "yes" title = "External Shape"/>
+  <ITEM href = "fm1ugbt0427.htm" reference = "yes" title = "Helping Pictures"/>
+  <ITEM href = "fm1ugbt0428.htm" reference = "yes" title = "Extend across removed Faces option"/>
+ </ITEM>
+ <ITEM href = "fm1ugadm0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "../cfyugprt_C2/cfyugint0027.htm" reference = "yes" title = "Creating Thread Standards"/>
+  <ITEM href = "../cfyugprt_C2/cfyugint0028.htm" reference = "yes" title = "Creating Hole Standards"/>
+  <ITEM href = "../cfyugprt_C2/cfyugint0029.htm" reference = "yes" title = "Thread Standards Management"/>
+  <ITEM href = "../cfyugprt_C2/cfyugint0030.htm" reference = "yes" title = "Migrating Thread Standards Files to XML"/>
+ </ITEM>
+ <ITEM href = "fm1uggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "fm1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

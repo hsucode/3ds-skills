@@ -1,0 +1,43 @@
+Language="VBSCRIPT"
+
+Sub CATMain()
+
+Dim productDocument1 As Document
+Set productDocument1 = CATIA.ActiveDocument
+
+Dim product1 As Product
+Set product1 = productDocument1.Product
+
+Dim groups1 As CATBaseDispatch
+Set groups1 = product1.GetTechnologicalObject("Groups")
+
+Dim group1 As Group
+Set group1 = groups1.Add()
+
+group1.AddExplicit product1
+
+Dim dMOThicknesses1 As CATBaseDispatch
+Set dMOThicknesses1 = product1.GetTechnologicalObject("Thicknesses")
+
+Dim arrayOfVariantOfDouble1(0)
+arrayOfVariantOfDouble1(0) = 0.000000
+Dim document1 As Document
+Set document1 = dMOThicknesses1.ComputeThickness(group1, 2.000000, 2.000000, 0, arrayOfVariantOfDouble1)
+
+Dim optimizerWorkBench1 As Workbench
+Set optimizerWorkBench1 = productDocument1.GetWorkbench("OptimizerWorkBench")
+
+Dim long1 As Long
+long1 = group1.CountExplicit()
+
+group1.RemoveExplicit 1
+
+groups1.Remove group1
+
+document1.Activate 
+
+document1.SaveAs "./Product_THICKNESS.cgr"
+
+productDocument1.Activate 
+
+End Sub

@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "ehfugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "ehfugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "ehfugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "ehfuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "ehfuggs02.htm" reference = "yes" title = "Accessing the Electrical Harness Flattening Workbench"/>
+  <ITEM href = "ehfuggs03.htm" reference = "yes" title = "Defining Harness Flattening Parameters"/>
+  <ITEM href = "ehfuggs06.htm" reference = "yes" title = "Extracting Data"/>
+  <ITEM href = "ehfuggs07.htm" reference = "yes" title = "Flattening the Harness"/>
+  <ITEM href = "ehfuggs04.htm" reference = "yes" title = "Generating a Drawing"/>
+  <ITEM href = "ehfuggs05.htm" reference = "yes" title = "Synchronizing Bundle Segments"/>
+ </ITEM>
+ <ITEM href = "ehfugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "ehfugbt0100.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "ehfugbt0200.htm" reference = "yes" title = "Defining Harness Flattening Parameters">
+   <ITEM href = "ehfugbt0201.htm" reference = "yes" title = "General Parameters"/>
+   <ITEM href = "ehfugbt0202.htm" reference = "yes" title = "Flattening Orientation"/>
+   <ITEM href = "ehfugbt0205.htm" reference = "yes" title = "Scaling Options while Flattening"/>
+   <ITEM href = "ehfugbt0203.htm" reference = "yes" title = "Synchronization"/>
+   <ITEM href = "ehfugbt0206.htm" reference = "yes" title = "Link Options"/>
+   <ITEM href = "ehfugbt0204.htm" reference = "yes" title = "Drawing"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugelecnetworkassistant.htm" reference = "yes" title = "Using the Network Assistant"/>
+  <ITEM href = "ehfugbt0400.htm" reference = "yes" title = "Flattening the Harness">
+   <ITEM href = "ehfugbt0404.htm" reference = "yes" title = "About Flattening the Harness"/>
+   <ITEM href = "ehfugbt0401.htm" reference = "yes" title = "Flattening the Entire Harness"/>
+   <ITEM href = "ehfugbt0402.htm" reference = "yes" title = "Partially Flattening the Harness"/>
+   <ITEM href = "ehfugbt0403.htm" reference = "yes" title = "Methodology"/>
+  </ITEM>
+  <ITEM href = "ehfugbt1100.htm" reference = "yes" title = "Arranging Junctions">
+   <ITEM href = "ehfugbt1101.htm" reference = "yes" title = "Arranging Branches in an Equal Angle Pattern"/>
+   <ITEM href = "ehfugbt1102.htm" reference = "yes" title = "Arranging Branches in an Umbrella-like Pattern"/>
+  </ITEM>
+  <ITEM href = "ehfugbt0601.htm" reference = "yes" title = "Rotating Bundle Segments"/>
+  <ITEM href = "ehfugbt0602.htm" reference = "yes" title = "Bending Bundle Segments"/>
+  <ITEM href = "ehfugbt0603.htm" reference = "yes" title = "Quick Rolling Bundle Segments"/>
+  <ITEM href = "ehfugbt0500.htm" reference = "yes" title = "Rolling Bundle Segments Within the Active Plane"/>
+  <ITEM href = "ehfugbt0700.htm" reference = "yes" title = "Straightening Bundle Segments"/>
+  <ITEM href = "ehfugbt1206.htm" reference = "yes" title = "Length Management">
+   <ITEM href = "ehfugbt1204.htm" reference = "yes" title = "Applying Length Tolerance"/>
+   <ITEM href = "ehfugbt1205.htm" reference = "yes" title = "Removing Length Tolerance"/>
+  </ITEM>
+  <ITEM href = "ehfugbt0800.htm" reference = "yes" title = "Scaling"/>
+  <ITEM href = "ehfugbt1200.htm" reference = "yes" title = "Mapping  Flattened Harness Views and 3D Harness Documents">
+   <ITEM href = "ehfugbt1201.htm" reference = "yes" title = "Manually Updating Flatten Links"/>
+   <ITEM href = "ehfugbt1202.htm" reference = "yes" title = "Removing Flatten Links"/>
+   <ITEM href = "ehfugbt1203.htm" reference = "yes" title = "Automatically Updating Flatten Links"/>
+  </ITEM>
+  <ITEM href = "ehfugbt0900.htm" reference = "yes" title = "Synchronizing the Environment">
+   <ITEM href = "ehfugbt0901.htm" reference = "yes" title = "Generating the HTML Report during Synchronization"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugelecrelatedobjects.htm" reference = "yes" title = "Viewing Related Objects"/>
+  <ITEM href = "ehfugbt1000.htm" reference = "yes" title = "Using Drawing Capabilities">
+   <ITEM href = "ehfugbt1003.htm" reference = "yes" title = "Customizing a Drawing View"/>
+   <ITEM href = "ehfugbt1001.htm" reference = "yes" title = "Distinguishing Overlapping Protective Coverings"/>
+   <ITEM href = "ehfugbt1002.htm" reference = "yes" title = "Creating Wire Annotations"/>
+   <ITEM href = "ehfugbt1004.htm" reference = "yes" title = "Integrating Generative View Styles (GVS)"/>
+   <ITEM href = "../cfyugdradmingvs_C2/cfyugdradmingvsehf0000.htm" reference = "yes" title = "Electrical Harness Flattening Parameters"/>
+   <ITEM href = "ehfugbt1005.htm" reference = "yes" title = "Automatically Generating Dress-up Features"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrfeatdim03.htm" reference = "yes" title = "Creating Intra-Technological Feature Dimensions"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrtexttemplate01.htm" reference = "yes" title = "Creating Text Templates"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrfeatdim02.htm" reference = "yes" title = "Creating Inter-Technological Feature Dimensions"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrtexttemplate03.htm" reference = "yes" title = "Annotating Drawings Using Text Templates"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugElecFiltering01.htm" reference = "yes" title = "Filtering Wires Based on External Configuration System"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecreport0203.htm" reference = "yes" title = "Defining the Report Format"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecreport0204.htm" reference = "yes" title = "Generating a Report"/>
+  <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata01.htm" reference = "yes" title = "Electrical Integration from External Data">
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata02.htm" reference = "yes" title = "Environment Settings"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata03.htm" reference = "yes" title = "Setting up the Electrical Process Interfacing"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata04.htm" reference = "yes" title = "Selecting Systems from External Data"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata05.htm" reference = "yes" title = "Placing Devices from External Data"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata06.htm" reference = "yes" title = "Creating the Cable Harness"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata07.htm" reference = "yes" title = "Placing Internal Splices"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata08.htm" reference = "yes" title = "Automatic Routing"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata09.htm" reference = "yes" title = "Exporting Data from CATIA"/>
+  </ITEM>
+  <ITEM href = "../cfyugelecK_C2/cfyugelecK0000.htm" reference = "yes" title = "Electrical and Knowledge">
+   <ITEM href = "../cfyugelecK_C2/cfyugelecKUserFunctions.htm" reference = "yes" title = "Electrical User Functions"/>
+   <ITEM href = "../cfyugelecK_C2/cfyugelecKPackage.htm" reference = "yes" title = "Electrical Package in Knowledge Expert"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "ehfugxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "../xomugelec_C2/xomugelecxm0100.htm" reference = "yes" title = "ENOVIA V5 Interoperability Using VPM Navigator">
+   <ITEM href = "../xomugelec_C2/xomugelecxm0101.htm" reference = "yes" title = "Working with Electrical Data"/>
+   <ITEM href = "../xomugelec_C2/xomugelecxm0102.htm" reference = "yes" title = "Optimal CATIA PLM Usability"/>
+   <ITEM href = "../xomugelec_C2/xomugelecxm0103.htm" reference = "yes" title = "Updating Bundle Segment-to-Support Link"/>
+  </ITEM>
+  <ITEM href = "../xomugelec_C2/xomugelecxm0200.htm" reference = "yes" title = "Using ENOVIA Catalogs for Electrical Mapping"/>
+  <ITEM href = "../xomugelec_C2/xomugelecxm0300.htm" reference = "yes" title = "Loading an iXF Document with VPM Navigator"/>
+ </ITEM>
+ <ITEM href = "ehfugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "ehfugwd0001.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "ehfugwd0002.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecspectree.htm" reference = "yes" title = "Electrical Workbench Specification Tree"/>
+ </ITEM>
+ <ITEM href = "ehfugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuehf_C2/bascuehf0000.htm" reference = "yes" title = "Electrical Harness Flattening"/>
+  <ITEM href = "ehfugcu0100.htm" reference = "yes" title = "Cache Management"/>
+  <ITEM href = "ehfugcu0300.htm" reference = "yes" title = "Administration"/>
+  <ITEM href = "ehfugcu0200.htm" reference = "yes" title = "Creating a Line Type Standard for Protective Coverings"/>
+ </ITEM>
+ <ITEM href = "ehfuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "ehfugix.htm" reference = "yes" title = "Index"/>
+</Root>

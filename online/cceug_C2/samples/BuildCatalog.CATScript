@@ -1,0 +1,21 @@
+Language="VBSCRIPT"
+Sub CATMain()
+' Defines the absolute path of the input csv or text file
+InputFile ="E:\Catalog\BuildFiles\SCREWS.csv"
+
+' Defines the absolute path of the output catalog file
+OutputFile ="E:\Catalog\SCREWS.catalog"
+
+
+' Creates a document document of type CatalogDocument
+Dim Catalog As Document
+Set Catalog=CATIA.Documents.Add("CatalogDocument")
+
+
+' Calls the CreateCatalogFromcsv method on Catalog to create the catalog
+Catalog.CreateCatalogFromcsv InputFile , OutputFile
+
+
+' Closes the document
+Catalog.Close
+End Sub

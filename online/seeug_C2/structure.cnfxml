@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "seeugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "seeugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "seeugwn.htm" reference = "yes" title = "What's New"/>
+ <ITEM href = "seeuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "seeuggs02.htm" reference = "yes" title = "Displaying the Reconcile Window"/>
+  <ITEM href = "seeuggs03.htm" reference = "yes" title = "Identifying the Targeted SmarTeam Documents"/>
+  <ITEM href = "seeuggs04.htm" reference = "yes" title = "Defining Reconciliation Rules"/>
+  <ITEM href = "seeuggs05.htm" reference = "yes" title = "Applying Reconciliation Rules"/>
+  <ITEM href = "seeuggs06.htm" reference = "yes" title = "Saving and Checking In all the Documents in SmarTeam"/>
+ </ITEM>
+ <ITEM href = "seeugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "seeugut0100.htm" reference = "yes" title = "Identifying SmarTeam Documents">
+   <ITEM href = "seeugut0110.htm" reference = "yes" title = "Performing a Query by Latest Available Revision"/>
+   <ITEM href = "seeugut0120.htm" reference = "yes" title = "Performing an Interactive Query"/>
+   <ITEM href = "seeugut0150.htm" reference = "yes" title = "Performing an Easy Query"/>
+   <ITEM href = "seeugut0130.htm" reference = "yes" title = "Identifying the Documents Globally"/>
+   <ITEM href = "seeugut0140.htm" reference = "yes" title = "Undoing Document Mapping"/>
+  </ITEM>
+  <ITEM href = "seeugut0200.htm" reference = "yes" title = "Defining Reconciliation Rules">
+   <ITEM href = "seeugut0210.htm" reference = "yes" title = "Defining the Reconciliation Rule You Need"/>
+   <ITEM href = "seeugut0220.htm" reference = "yes" title = "Automating the Valuation of Reconciliation Rules"/>
+   <ITEM href = "seeugut0230.htm" reference = "yes" title = "Resetting Reconciliation Rules"/>
+  </ITEM>
+  <ITEM href = "seeugut0400.htm" reference = "yes" title = "Using Reconciliation Tools">
+   <ITEM href = "seeugut0330.htm" reference = "yes" title = "Managing Broken Links"/>
+   <ITEM href = "seeugut0310.htm" reference = "yes" title = "Using the Locate Tool"/>
+   <ITEM href = "seeugut0320.htm" reference = "yes" title = "Using the Sort Tool"/>
+   <ITEM href = "seeugut0350.htm" reference = "yes" title = "Using the Viewers"/>
+   <ITEM href = "seeugut0360.htm" reference = "yes" title = "Showing Profile Cards"/>
+  </ITEM>
+  <ITEM href = "seeugut0500.htm" reference = "yes" title = "Automating Reconcilications Using the Automatic Preselection Command"/>
+  <ITEM href = "seeugut0700.htm" reference = "yes" title = "Using One Click Reconciliation"/>
+  <ITEM href = "seeugut0300.htm" reference = "yes" title = "Automating Reconcilications Using the CATStiReconcileBatch Batch Tool"/>
+  <ITEM href = "seeugut0600.htm" reference = "yes" title = "Generating a Reconciliation Report"/>
+ </ITEM>
+ <ITEM href = "seeugut0800.htm" reference = "yes" title = "Supporting Documents">
+  <ITEM href = "seeugut0240.htm" reference = "yes" title = "CGR Documents"/>
+ </ITEM>
+ <ITEM href = "seeugwd0000.htm" reference = "yes" title = "Interface Description">
+  <ITEM href = "seeugwd0100.htm" reference = "yes" title = "Actions Toolbar"/>
+  <ITEM href = "seeugwd0200.htm" reference = "yes" title = "CATIA View Tab"/>
+  <ITEM href = "seeugwd0300.htm" reference = "yes" title = "Query\, Global Set Tabs"/>
+  <ITEM href = "seeugwd0400.htm" reference = "yes" title = "List View\, 3D Viewer and CATIA 2D View Tabs"/>
+ </ITEM>
+ <ITEM href = "seeugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "seeugcu0300.htm" reference = "yes" title = "Customizing your Environment"/>
+  <ITEM href = "seeugcu0100.htm" reference = "yes" title = "Customizing Reconciliator Queries"/>
+  <ITEM href = "seeugcu0150.htm" reference = "yes" title = "Customizing Easy Queries"/>
+  <ITEM href = "seeugcu0200.htm" reference = "yes" title = "Customizing Query Results Display"/>
+  <ITEM href = "seeugcu0500.htm" reference = "yes" title = "Customizing Report Layouts"/>
+  <ITEM href = "seeugcu0450.htm" reference = "yes" title = "Creating a Link for Tracking Documents with New Identifiers"/>
+  <ITEM href = "seeugcu0600.htm" reference = "yes" title = "Customizing Pre-V5R18 Databases to use Automatic Pre-selection"/>
+  <ITEM href = "seeugcu0400.htm" reference = "yes" title = "Customizing your Environment for Reconciling ENOVIA Data"/>
+ </ITEM>
+ <ITEM href = "seeugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "seeugmt0300.htm" reference = "yes" title = "Exporting Data"/>
+  <ITEM href = "seeugmt0200.htm" reference = "yes" title = "Internal Intellectual Property (I.P.) Protection - Integrating Subsets of Data"/>
+  <ITEM href = "seeugmt0100.htm" reference = "yes" title = "Exchanging Modified Documents Only"/>
+  <ITEM href = "seeugmt0400.htm" reference = "yes" title = "Reconciling ENOVIA Data with SmarTeam Documents"/>
+  <ITEM href = "seeugmt0500.htm" reference = "yes" title = "Reconciling ENOVIA Data Saved in Structured Exposed Mode"/>
+  <ITEM href = "seeugmt0600.htm" reference = "yes" title = "Reconciling an Assembly Containing a Contextual Part"/>
+ </ITEM>
+ <ITEM href = "seeuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "seeugix.htm" reference = "yes" title = "Index"/>
+</Root>

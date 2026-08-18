@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuelb0000.htm" reference = "yes" title = "Electrical Library">
+  <ITEM href = "bascuelb0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "bascuelb0002.htm" reference = "yes" title = "Electrical Library Access"/>
+ </ITEM>
+</Root>

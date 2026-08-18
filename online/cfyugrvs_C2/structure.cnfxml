@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugrvsmeshdrawing.htm" reference = "yes" title = "Creating a Drawing from Meshes"/>
+ <ITEM href = "cfyugrvsZLevelgvs.htm" reference = "yes" title = "Setting GVS Parameters for ZLevel Maps"/>
+ <ITEM href = "cfyugrvsMeshDraftinggvs.htm" reference = "yes" title = "Setting GVS Parameters for Mesh Drawings"/>
+ <ITEM href = "cfyugrvscldactivate.htm" reference = "yes" title = "Activating a Portion of a Cloud"/>
+ <ITEM href = "cfyugrvscldselectionparam.htm" reference = "yes" title = "Parameters for the Activate\, Remove and Split dialog boxes"/>
+ <ITEM href = "cfyugrvsclouddisplayoptions.htm" reference = "yes" title = "Applying Display Modes"/>
+ <ITEM href = "cfyugrvsproperties.htm" reference = "yes" title = "Properties"/>
+ <ITEM href = "cfyugrvsmodifycellproperties.htm" reference = "yes" title = "Modifying Cells Properties"/>
+ <ITEM href = "cfyugrvscloudimport.htm" reference = "yes" title = "Importing One Digit File"/>
+ <ITEM href = "cfyugrvscloudimportmultiple.htm" reference = "yes" title = "Importing Several Digit Files"/>
+ <ITEM href = "cfyugrvscloudimportparameters.htm" reference = "yes" title = "Digit Files Import Parameters"/>
+ <ITEM href = "cfyugrvscloudinfo.htm" reference = "yes" title = "Displaying Information"/>
+ <ITEM href = "cfyugrvsdeviationanalysis.htm" reference = "yes" title = "Performing a Deviation Analysis"/>
+ <ITEM href = "cfyugrvscurveonmesh.htm" reference = "yes" title = "Creating a 3D Curve on Mesh"/>
+ <ITEM href = "cfyugrvscurvesonmeshparam.htm" reference = "yes" title = "Parameters for Curve on Mesh"/>
+ <ITEM href = "cfyugrvscreatetriangles.htm" reference = "yes" title = "Creating Triangles Interactively"/>
+ <ITEM href = "cfyugrvscurvesfromscan.htm" reference = "yes" title = "Creating Curves from Scans"/>
+ <ITEM href = "cfyugrvscurvesfromscanparam.htm" reference = "yes" title = "Parameters for Curve from Scan"/>
+ <ITEM href = "cfyugrvscurvesoncloud.htm" reference = "yes" title = "Projecting Curves"/>
+ <ITEM href = "cfyugrvsdecimate.htm" reference = "yes" title = "Decimating Meshes"/>
+ <ITEM href = "cfyugrvsexport.htm" reference = "yes" title = "Exporting Clouds of Points or Meshes"/>
+ <ITEM href = "cfyugrvsfillholes.htm" reference = "yes" title = "Filling Holes on Meshes"/>
+ <ITEM href = "cfyugrvsflipedges.htm" reference = "yes" title = "Flipping Edges"/>
+ <ITEM href = "cfyugrvsfreeedges.htm" reference = "yes" title = "Creating Free Edges"/>
+ <ITEM href = "cfyugrvsfuzzyoffset.htm" reference = "yes" title = "Creating a Rough Offset"/>
+ <ITEM href = "cfyugrvsmeshcleaner.htm" reference = "yes" title = "Cleaning a Mesh"/>
+ <ITEM href = "cfyugrvsmeshmerge.htm" reference = "yes" title = "Merging Meshes"/>
+ <ITEM href = "cfyugrvsmeshstrimsplit.htm" reference = "yes" title = "Trimming or Splitting a Mesh"/>
+ <ITEM href = "cfyugrvsoptimizepolygon.htm" reference = "yes" title = "Optimizing Meshes"/>
+ <ITEM href = "cfyugrvsplanarsections.htm" reference = "yes" title = "Creating Planar Sections"/>
+ <ITEM href = "cfyugrvsplanarsectionsXYZ.htm" reference = "yes" title = "Creating Automatic  Planar Sections"/>
+ <ITEM href = "cfyugrvsremovefromcloud.htm" reference = "yes" title = "Removing Elements from a Cloud of Points"/>
+ <ITEM href = "cfyugrvssplitpolygon.htm" reference = "yes" title = "Splitting Meshes"/>
+ <ITEM href = "cfyugrvssmoothpolygon.htm" reference = "yes" title = "Smoothing Meshes"/>
+ <ITEM href = "cfyugrvstessellation.htm" reference = "yes" title = "Creating a Mesh"/>
+</Root>

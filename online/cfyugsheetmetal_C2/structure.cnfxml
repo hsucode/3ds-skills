@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugsheetmetaldraftingintegration.htm" reference = "yes" title = "Integration with Generative Drafting"/>
+ <ITEM href = "cfyugsheetmetalunfolding00.htm" reference = "yes" title = "Unfolding">
+  <ITEM href = "cfyugsheetmetalunfolding01.htm" reference = "yes" title = "Folded/Unfolded View Access"/>
+  <ITEM href = "cfyugsheetmetalunfolding02.htm" reference = "yes" title = "Concurrent Access"/>
+  <ITEM href = "cfyugsheetmetalunfolding03.htm" reference = "yes" title = "Deactivating Views"/>
+ </ITEM>
+ <ITEM href = "cfyugsheetmetalchamfer.htm" reference = "yes" title = "Creating Chamfers"/>
+ <ITEM href = "cfyugsheetmetalcorner.htm" reference = "yes" title = "Creating Corners"/>
+ <ITEM href = "cfyugsheetmetalmultihole.htm" reference = "yes" title = "Creating Multiple Holes"/>
+ <ITEM href = "cfyugsheetmetalpatterning00.htm" reference = "yes" title = "Patterning">
+  <ITEM href = "cfyugsheetmetalpatterning01.htm" reference = "yes" title = "Creating Rectangular Patterns"/>
+  <ITEM href = "cfyugsheetmetalpatterning02.htm" reference = "yes" title = "Creating Circular Patterns"/>
+  <ITEM href = "cfyugsheetmetalpatterning03.htm" reference = "yes" title = "Creating User-Defined Patterns"/>
+ </ITEM>
+ <ITEM href = "cfyugsheetmetalcornerrelief.htm" reference = "yes" title = "Creating a Local Corner Relief"/>
+ <ITEM href = "cfyugsheetmetal01.htm" reference = "yes" title = "Browsing the Sheetmetal Catalog"/>
+ <ITEM href = "cfyugsheetmetaldesignincontext00.htm" reference = "yes" title = "Designing in Context">
+  <ITEM href = "cfyugsheetmetaldesignincontext01.htm" reference = "yes" title = "Designing in Context"/>
+  <ITEM href = "cfyugsheetmetaldesignincontext02.htm" reference = "yes" title = "Modifying the Design"/>
+ </ITEM>
+ <ITEM href = "cfyugsheetmetalpowercopies00.htm" reference = "yes" title = "Managing PowerCopies">
+  <ITEM href = "cfyugsheetmetalpowercopies01.htm" reference = "yes" title = "Creating PowerCopies Features"/>
+  <ITEM href = "cfyugsheetmetalpowercopies02.htm" reference = "yes" title = "Instantiating PowerCopies Features"/>
+  <ITEM href = "cfyugsheetmetalpowercopies03.htm" reference = "yes" title = "Saving PowerCopies Features"/>
+ </ITEM>
+ <ITEM href = "cfyugsheetmetalbrowsingthecatalog.htm" reference = "yes" title = "Browsing the Sheet Metal Catalog"/>
+ <ITEM href = "cfyugsheetmetallookingforfeatures.htm" reference = "yes" title = "Looking For Sheet Metal Features"/>
+ <ITEM href = "cfyugsheetmetalsavingasdxf.htm" reference = "yes" title = "Saving As DXF"/>
+ <ITEM href = "cfyugsheetmetalpartdesignintegration.htm" reference = "yes" title = "Integration With Part Design"/>
+ <ITEM href = "cfyugsheetmetalwelddesignintegration.htm" reference = "yes" title = "Integration With Weld Design"/>
+ <ITEM href = "cfyugsheetmetaldrawing.htm" reference = "yes" title = "Producing Drawings"/>
+ <ITEM href = "cfyugsheetmetaldrawingwithgvs.htm" reference = "yes" title = "Producing Drawings with Generative View Styles"/>
+ <ITEM href = "cfyugsheetmetaluserstamps01.htm" reference = "yes" title = "Creating a Punch with a Die"/>
+ <ITEM href = "cfyugsheetmetaluserstamps02.htm" reference = "yes" title = "Creating a Punch with Opening Faces"/>
+ <ITEM href = "cfyugsheetmetaluserstamps03.htm" reference = "yes" title = "Editing User-Defined Stamps"/>
+ <ITEM href = "cfyugsheetmetalkwxsharedpackage.htm" reference = "yes" title = "Sheet Metal Shared Package"/>
+ <ITEM href = "cfyugsheetmetalkwxaeropackage.htm" reference = "yes" title = "Aerospace Sheet Metal Design Package"/>
+</Root>

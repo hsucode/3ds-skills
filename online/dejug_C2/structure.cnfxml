@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dejugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dejugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "dejugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "dejugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dejugbt0100.htm" reference = "yes" title = "Requirements"/>
+  <ITEM href = "dejugbt0200.htm" reference = "yes" title = "Methodologies and Advice"/>
+  <ITEM href = "dejugbt0300.htm" reference = "yes" title = "Initializing the Environment"/>
+  <ITEM href = "dejugbt0400.htm" reference = "yes" title = "Importing Part Files Interactively"/>
+  <ITEM href = "dejugbt0500.htm" reference = "yes" title = "Translating Files from the Command Line"/>
+  <ITEM href = "dejugbt0600.htm" reference = "yes" title = "Improved Associativity Support on Multi-CAD Data"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxsnap.htm" reference = "yes" title = "Snapping Imported Components"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxcheckupdate.htm" reference = "yes" title = "Checking and Updating the Status of Assemblies"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxreplacelink.htm" reference = "yes" title = "Replacing MultiCAD Links"/>
+  <ITEM href = "../cfyugcax_C2/cfyugtroubleshooting.htm" reference = "yes" title = "TroubleShooting"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxreport.htm" reference = "yes" title = "About Report and Error Files"/>
+ </ITEM>
+ <ITEM href = "dejugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascugen_C2/bascucompatibility0700.htm" reference = "yes" title = "External Formats"/>
+ </ITEM>
+ <ITEM href = "dejugix.htm" reference = "yes" title = "Index"/>
+</Root>

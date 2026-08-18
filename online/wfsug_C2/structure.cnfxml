@@ -1,0 +1,149 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "wfsugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "wfsugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "wfsugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "wfsuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "wfsuggs02.htm" reference = "yes" title = "Entering the Wireframe and Surface Workbench"/>
+  <ITEM href = "wfsuggs03.htm" reference = "yes" title = "Creating Wireframe Geometry"/>
+  <ITEM href = "wfsuggs04.htm" reference = "yes" title = "Creating a First Multi-Sections Surface"/>
+  <ITEM href = "wfsuggs05.htm" reference = "yes" title = "Creating Swept Surfaces"/>
+  <ITEM href = "wfsuggs08.htm" reference = "yes" title = "Creating Second Multi-Sections Surface"/>
+  <ITEM href = "wfsuggs06.htm" reference = "yes" title = "Joining the Surfaces"/>
+  <ITEM href = "wfsuggs07.htm" reference = "yes" title = "Closing the Surfaces"/>
+ </ITEM>
+ <ITEM href = "wfsugbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "wfsugbt0100.htm" reference = "yes" title = "Creating Wireframe Geometry">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugmultiple.htm" reference = "yes" title = "Creating Multiple Points"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugaxis.htm" reference = "yes" title = "Creating an Axis"/>
+   <ITEM href = "wfsugbt0122.htm" reference = "yes" title = "Creating Polylines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+   <ITEM href = "wfsugbt0119.htm" reference = "yes" title = "Creating Planes Between Other Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugcircle3D.htm" reference = "yes" title = "Creating Circles"/>
+   <ITEM href = "wfsugbt0102.htm" reference = "yes" title = "Creating Splines"/>
+   <ITEM href = "wfsugbt0113.htm" reference = "yes" title = "Creating a Helix"/>
+   <ITEM href = "wfsugbt0111.htm" reference = "yes" title = "Creating Corners"/>
+   <ITEM href = "wfsugbt0117.htm" reference = "yes" title = "Creating Connect Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugprojections.htm" reference = "yes" title = "Creating Projections"/>
+   <ITEM href = "../cfyug_C2/cfyugintersections.htm" reference = "yes" title = "Creating Intersections"/>
+  </ITEM>
+  <ITEM href = "wfsugbt0200.htm" reference = "yes" title = "Creating Surfaces">
+   <ITEM href = "../cfyug_C2/cfyugextrude.htm" reference = "yes" title = "Creating Extruded Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugrevolution.htm" reference = "yes" title = "Creating Revolution Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugsphere.htm" reference = "yes" title = "Creating Spherical Surfaces"/>
+   <ITEM href = "../cfyug_C2/cfyugcylinder.htm" reference = "yes" title = "Creating Cylindrical Surfaces"/>
+   <ITEM href = "wfsugbt0204.htm" reference = "yes" title = "Creating Offset Surfaces"/>
+   <ITEM href = "wfsugbt0206.htm" reference = "yes" title = "Creating Filling Surfaces"/>
+   <ITEM href = "wfsugbt0203.htm" reference = "yes" title = "Creating Swept Surfaces"/>
+   <ITEM href = "wfsugbt0205.htm" reference = "yes" title = "Creating Multi-Sections Surfaces"/>
+   <ITEM href = "wfsugbt0202.htm" reference = "yes" title = "Creating Blended Surfaces"/>
+  </ITEM>
+  <ITEM href = "wfsugbt0400.htm" reference = "yes" title = "Performing Operations">
+   <ITEM href = "wfsugbt0403.htm" reference = "yes" title = "Joining Surface or Curves"/>
+   <ITEM href = "wfsugbt0414.htm" reference = "yes" title = "Healing Geometry"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0401.htm" reference = "yes" title = "Restoring a Surface"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0402.htm" reference = "yes" title = "Disassembling Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugsplitGSD.htm" reference = "yes" title = "Splitting Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugtrimGSD.htm" reference = "yes" title = "Trimming Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugboundary.htm" reference = "yes" title = "Creating Boundary Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugextract.htm" reference = "yes" title = "Extracting Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugrotateGSD.htm" reference = "yes" title = "Rotating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugtranslateGSD.htm" reference = "yes" title = "Translating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugsymmetryGSD.htm" reference = "yes" title = "Performing a Symmetry on Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugscaling.htm" reference = "yes" title = "Transforming Geometry by Scaling"/>
+   <ITEM href = "../cfyug_C2/cfyugaffinity.htm" reference = "yes" title = "Transforming Geometry by Affinity"/>
+   <ITEM href = "../cfyug_C2/cfyugaxistoaxis.htm" reference = "yes" title = "Transforming Elements From an Axis to Another"/>
+   <ITEM href = "../cfyug_C2/cfyuginvert.htm" reference = "yes" title = "Inverting the Orientation of Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugnear.htm" reference = "yes" title = "Creating the Nearest Entity or the Farthest Entity of a Multiple Element"/>
+   <ITEM href = "../cfyug_C2/cfyugextrapolcurves.htm" reference = "yes" title = "Extrapolating Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugextrapolsurfaces.htm" reference = "yes" title = "Extrapolating Surfaces"/>
+  </ITEM>
+  <ITEM href = "wfsugbt0500.htm" reference = "yes" title = "Editing Surfaces and Wireframe Geometry">
+   <ITEM href = "../cfyug_C2/cfyugedit.htm" reference = "yes" title = "Editing Definitions"/>
+   <ITEM href = "../cfyug_C2/cfyugreplace.htm" reference = "yes" title = "Replacing Profiles"/>
+   <ITEM href = "../cfyug_C2/cfyugexternalfile.htm" reference = "yes" title = "Creating Elements From an External File"/>
+   <ITEM href = "../cfyug_C2/cfyugimplicit.htm" reference = "yes" title = "Selecting Implicit Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugorientation.htm" reference = "yes" title = "Managing the Orientation of Geometry"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtdelete.htm" reference = "yes" title = "Deleting Features"/>
+   <ITEM href = "../cfyug_C2/cfyugdeactivate.htm" reference = "yes" title = "Deactivating Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugisolate.htm" reference = "yes" title = "Isolating Geometric Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugparameters.htm" reference = "yes" title = "Editing Parameters"/>
+   <ITEM href = "../cfyug_C2/cfyugupgrade.htm" reference = "yes" title = "Upgrading Features"/>
+  </ITEM>
+  <ITEM href = "wfsugbt0300.htm" reference = "yes" title = "Using Tools">
+   <ITEM href = "../cfyugprt_C2/cfyugprtparent.htm" reference = "yes" title = "Displaying Parents and Children"/>
+   <ITEM href = "../cfyug_C2/cfyugscan.htm" reference = "yes" title = "Scanning a Part and Defining In Work Objects"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtupdate.htm" reference = "yes" title = "Updating Parts"/>
+   <ITEM href = "../cfyug_C2/cfyugaxissystem.htm" reference = "yes" title = "Defining an Axis System"/>
+   <ITEM href = "../cfyug_C2/cfyugsupport.htm" reference = "yes" title = "Working with a Support"/>
+   <ITEM href = "../cfyug_C2/cfyug2Dmode.htm" reference = "yes" title = "Managing the Background Visualization"/>
+   <ITEM href = "../cfyug_C2/cfyugdatum.htm" reference = "yes" title = "Creating Datums"/>
+   <ITEM href = "../cfyug_C2/cfyugkeepnokeep.htm" reference = "yes" title = "Keeping the Initial Element"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut_implicitmode_0311.htm" reference = "yes" title = "Connect Checker">
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0302.htm" reference = "yes" title = "Checking Connections Between Surfaces"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0303.htm" reference = "yes" title = "Checking Connections Between Curves"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut_curve_surface_Projection.htm" reference = "yes" title = "Checking Connections Between Curves and Surfaces"/>
+    <ITEM href = "../cfyugfss_C2/cfyugfssut0313.htm" reference = "yes" title = "Tolerances"/>
+   </ITEM>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0306.htm" reference = "yes" title = "Performing a Draft Analysis"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0301.htm" reference = "yes" title = "Performing a Surfacic Curvature Analysis"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0305.htm" reference = "yes" title = "Analyzing Distances Between Two Sets of Elements"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0304.htm" reference = "yes" title = "Performing a Curvature Analysis"/>
+   <ITEM href = "../cfyugrendering_C2/cfyugrenderingapplymaterial.htm" reference = "yes" title = "Applying a Material"/>
+   <ITEM href = "../cfyug_C2/cfyugparameterization.htm" reference = "yes" title = "Analyzing Using Parameterization"/>
+   <ITEM href = "../cfyug_C2/cfyuggroups.htm" reference = "yes" title = "Managing Groups"/>
+   <ITEM href = "../cfyug_C2/cfyugrepeat.htm" reference = "yes" title = "Repeating Objects"/>
+   <ITEM href = "../cfyug_C2/cfyugstackingcommands.htm" reference = "yes" title = "Stacking Commands"/>
+   <ITEM href = "../cfyug_C2/cfyugmultioutput.htm" reference = "yes" title = "Selecting Using Multi-Output"/>
+   <ITEM href = "../cfyug_C2/cfyugmultiresult.htm" reference = "yes" title = "Managing Multi-Result Operations"/>
+   <ITEM href = "../cfyug_C2/cfyugwarnings.htm" reference = "yes" title = "Managing Warnings"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtinterrupt.htm" reference = "yes" title = "Interrupting Computations"/>
+   <ITEM href = "../cfyug_C2/cfyugmanualupdate.htm" reference = "yes" title = "Manually Updating a Part"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "wfsugat0000.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "wfsugat0500.htm" reference = "yes" title = "Managing Geometrical Sets and Ordered Geometrical Sets">
+   <ITEM href = "../cfyug_C2/cfyuggeomsets.htm" reference = "yes" title = "Managing Geometrical Sets"/>
+   <ITEM href = "../cfyug_C2/cfyugorderedgeomsets.htm" reference = "yes" title = "Managing Ordered Geometrical Sets"/>
+   <ITEM href = "../cfyug_C2/cfyughideshow.htm" reference = "yes" title = "Hiding/Showing Geometrical Feature Sets"/>
+  </ITEM>
+  <ITEM href = "wfsugat0200.htm" reference = "yes" title = "Managing Power Copies">
+   <ITEM href = "wfsugat0201.htm" reference = "yes" title = "Creating Power Copies"/>
+   <ITEM href = "../cfyug_C2/cfyugPC04.htm" reference = "yes" title = "Instantiating Power Copies"/>
+   <ITEM href = "../cfyug_C2/cfyugPC03.htm" reference = "yes" title = "Instantiating Power Copies Using the Catalog"/>
+   <ITEM href = "../cfyug_C2/cfyugPCsave.htm" reference = "yes" title = "Saving Power Copies into a Catalog"/>
+  </ITEM>
+  <ITEM href = "wfsugat0400.htm" reference = "yes" title = "Working With The Developed Shapes Workbench">
+   <ITEM href = "../cfyug_C2/cfyugdevelop.htm" reference = "yes" title = "Developing Wires and Points"/>
+   <ITEM href = "../cfyug_C2/cfyugunfold.htm" reference = "yes" title = "Unfolding a Surface"/>
+  </ITEM>
+  <ITEM href = "wfsugat0100.htm" reference = "yes" title = "Measure Tools"/>
+ </ITEM>
+ <ITEM href = "wfsugat0300.htm" reference = "yes" title = "Wireframe and Surface and Knowledge">
+  <ITEM href = "wfsugat0310.htm" reference = "yes" title = "Wireframe and Surface and Knowledge Advisor">
+   <ITEM href = "../cfyug_C2/cfyugkwrpoint.htm" reference = "yes" title = "Point Constructors"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrline.htm" reference = "yes" title = "Line Constructors"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrcircle.htm" reference = "yes" title = "Circle Constructors"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrdirection.htm" reference = "yes" title = "Direction Constructors"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrmeasures.htm" reference = "yes" title = "Measures"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrsurface.htm" reference = "yes" title = "Surface Constructors"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrwireframe.htm" reference = "yes" title = "Wireframe Constructors"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrplane.htm" reference = "yes" title = "Plane Constructors"/>
+   <ITEM href = "../cfyug_C2/cfyugkwroperation.htm" reference = "yes" title = "Operation Constructors"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "wfsugxm0000.htm" reference = "yes" title = "Wireframe and Surface Interoperability">
+  <ITEM href = "../xomugwfs_C2/xomugwfsxm0000.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Wireframe and Surface"/>
+ </ITEM>
+ <ITEM href = "wfsugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "wfsugwd0200.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "wfsugwd0100.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "wfsugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "wfsuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "wfsugix.htm" reference = "yes" title = "Index"/>
+</Root>

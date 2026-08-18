@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dmougssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dmougpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "dmougwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "dmouggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "dmouggs02.htm" reference = "yes" title = "Starting a Session"/>
+  <ITEM href = "dmouggs03.htm" reference = "yes" title = "Generating a Silhouette"/>
+  <ITEM href = "dmouggs04.htm" reference = "yes" title = "Generating a Wrapping"/>
+  <ITEM href = "dmouggs05.htm" reference = "yes" title = "Generating a Thickness"/>
+  <ITEM href = "dmouggs06.htm" reference = "yes" title = "Generating an Offset"/>
+  <ITEM href = "dmouggs07.htm" reference = "yes" title = "Generating a Free Space"/>
+ </ITEM>
+ <ITEM href = "dmougbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dmougbt0100.htm" reference = "yes" title = "Simplifying a Representation">
+   <ITEM href = "dmougbt0103.htm" reference = "yes" title = "About Representation Simplification"/>
+   <ITEM href = "dmougbt0101.htm" reference = "yes" title = "Generating a Silhouette"/>
+   <ITEM href = "dmougbt0108.htm" reference = "yes" title = "Generating a Silhouette using a Reference Product"/>
+   <ITEM href = "dmougbt0104.htm" reference = "yes" title = "More about Silhouette"/>
+   <ITEM href = "dmougbt0102.htm" reference = "yes" title = "Generating a Wrapping"/>
+   <ITEM href = "dmougbt0105.htm" reference = "yes" title = "More about Wrapping"/>
+   <ITEM href = "dmougbt0106.htm" reference = "yes" title = "Using Simplification Command"/>
+   <ITEM href = "dmougbt0107.htm" reference = "yes" title = "More about Simplification"/>
+   <ITEM href = "dmougbt0800.htm" reference = "yes" title = "Merging Tree Representations"/>
+  </ITEM>
+  <ITEM href = "dmougbt0200.htm" reference = "yes" title = "Thickness and Offset">
+   <ITEM href = "dmougbt0201.htm" reference = "yes" title = "Generating a Thickness"/>
+   <ITEM href = "dmougbt0203.htm" reference = "yes" title = "More about Thickness"/>
+   <ITEM href = "dmougbt0202.htm" reference = "yes" title = "Generating an Offset along Normal Vectors"/>
+   <ITEM href = "dmougbt0204.htm" reference = "yes" title = "More About Offset Along Normal Vectors"/>
+   <ITEM href = "dmougbt0205.htm" reference = "yes" title = "Generating an Offset along Fixed Vectors"/>
+   <ITEM href = "dmougbt0206.htm" reference = "yes" title = "More about Offset along Fixed Vectors"/>
+  </ITEM>
+  <ITEM href = "dmougbt0300.htm" reference = "yes" title = "Swept Volume">
+   <ITEM href = "dmougbt0301.htm" reference = "yes" title = "Creating a Swept Volume"/>
+   <ITEM href = "dmougbt0302.htm" reference = "yes" title = "Creating a Swept Volume from a Moving Reference"/>
+   <ITEM href = "dmougbt0305.htm" reference = "yes" title = "Using Wrapping and Simplification in Swept Volume"/>
+   <ITEM href = "dmougbt0303.htm" reference = "yes" title = "Filtering Swept Volume Positions"/>
+   <ITEM href = "dmougbt0306.htm" reference = "yes" title = "More about Spatial Split Option"/>
+   <ITEM href = "../cfyugdmu_C2/cfyugdmu0017.htm" reference = "yes" title = "More About Swept Volume"/>
+  </ITEM>
+  <ITEM href = "dmougbt0500.htm" reference = "yes" title = "Vibration Volume">
+   <ITEM href = "dmougbt0501.htm" reference = "yes" title = "Generating a Vibration Volume"/>
+   <ITEM href = "dmougbt0502.htm" reference = "yes" title = "Generating a Vibration Volume from a Track"/>
+   <ITEM href = "dmougbt0503.htm" reference = "yes" title = "More about Vibration Volume"/>
+  </ITEM>
+  <ITEM href = "dmougbt0400.htm" reference = "yes" title = "Calculating the available Space in a Model (Free Space)"/>
+  <ITEM href = "dmougbt0600.htm" reference = "yes" title = "About Saving Operations"/>
+  <ITEM href = "dmougbt0700.htm" reference = "yes" title = "Cutting Through a Model (3D Cut)"/>
+  <ITEM href = "dmougat0200.htm" reference = "yes" title = "Automating Tasks"/>
+  <ITEM href = "../cfyugdmu_C2/cfyugdmu0011.htm" reference = "yes" title = "Working with CGRs in DMU"/>
+ </ITEM>
+ <ITEM href = "dmougwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "dmougwd0100.htm" reference = "yes" title = "DMU Menu Bar"/>
+  <ITEM href = "dmougwd0200.htm" reference = "yes" title = "DMU Optimizer Toolbar"/>
+  <ITEM href = "dmougwd0300.htm" reference = "yes" title = "Sectioning Toolbar">
+   <ITEM href = "../cfyugspa_C2/cfyugspabt0200.htm" reference = "yes" title = "Sectioning">
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0209.htm" reference = "yes" title = "About Sectioning"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0201.htm" reference = "yes" title = "Creating Section Planes"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0211.htm" reference = "yes" title = "Changing Section Graphic Properties"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0207.htm" reference = "yes" title = "Creating Section Slices"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0208.htm" reference = "yes" title = "Creating Section Boxes"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0206.htm" reference = "yes" title = "More About the Section Results Window"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0202.htm" reference = "yes" title = "Creating 3D Section Cuts"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0203.htm" reference = "yes" title = "Manipulating Planes Directly"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0205.htm" reference = "yes" title = "Positioning Planes Using the Edit Position and Dimensions Command"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0204.htm" reference = "yes" title = "Positioning Planes On a Geometric Target"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0215.htm" reference = "yes" title = "Snapping Section Boxes to Planes"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0216.htm" reference = "yes" title = "Snapping Planes to Points and/or Lines"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0210.htm" reference = "yes" title = "Exporting Section Results"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0217.htm" reference = "yes" title = "Capturing Section Results"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0218.htm" reference = "yes" title = "Annotating Generated Sections"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0212.htm" reference = "yes" title = "Managing the Update of Section Results"/>
+    <ITEM href = "../cfyugspa_C2/cfyugspabt0214.htm" reference = "yes" title = "More About the Contextual Menu"/>
+   </ITEM>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "dmougxm0000.htm" reference = "yes" title = "DMU Optimizer Interoperability">
+  <ITEM href = "../xomugdmo_C2/xomugdmoxm0100.htm" reference = "yes" title = "Working with ENOVIA V5">
+   <ITEM href = "../xomugdmo_C2/xomugdmoxm0101.htm" reference = "yes" title = "Optimal PLM Usability for DMU Optimizer"/>
+   <ITEM href = "../xomugdmo_C2/xomugdmoxm0102.htm" reference = "yes" title = "Recommended Methodology for Working with ENOVIA V5"/>
+  </ITEM>
+  <ITEM href = "../xomugdmo_C2/xomugdmoxm0201.htm" reference = "yes" title = "Performing DMU Optimizer Tasks with VPM Navigator"/>
+ </ITEM>
+ <ITEM href = "dmougcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascudmo_C2/bascudmo0100.htm" reference = "yes" title = "DMU Optimizer"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0200.htm" reference = "yes" title = "DMU Sectioning"/>
+  <ITEM href = "dmougcu0001.htm" reference = "yes" title = "General DMU Settings"/>
+  <ITEM href = "../bascupst_C2/bascupst0100.htm" reference = "yes" title = "Cache Management"/>
+  <ITEM href = "../bascupst_C2/bascupst0600.htm" reference = "yes" title = "Product Visualization"/>
+ </ITEM>
+ <ITEM href = "dmougix.htm" reference = "yes" title = "Index"/>
+</Root>

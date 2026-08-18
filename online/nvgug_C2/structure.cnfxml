@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "nvgugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "nvgugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "nvgugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "nvgugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "nvgugbt0100.htm" reference = "yes" title = "Accessing NC Manufacturing Verification"/>
+  <ITEM href = "nvgugbt0200.htm" reference = "yes" title = "Comparing the Machined Stock Part and the Design Part"/>
+  <ITEM href = "nvgugbt0500.htm" reference = "yes" title = "Analyzing Pick Points in a Video Simulation"/>
+  <ITEM href = "nvgugbt0600.htm" reference = "yes" title = "Detecting Collisions in Video Simulations"/>
+  <ITEM href = "nvgugbt0700.htm" reference = "yes" title = "Cross-Referencing Collision Information"/>
+  <ITEM href = "nvgugbt0300.htm" reference = "yes" title = "Creating a Report on the Material Removal Video"/>
+  <ITEM href = "nvgugbt0400.htm" reference = "yes" title = "Using Geometric Analysis">
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween03.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomize.htm" reference = "yes" title = "Customizing Measure Between"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween02.htm" reference = "yes" title = "Measuring Angles"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecursors.htm" reference = "yes" title = "Measure Cursors"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasuredialogbox.htm" reference = "yes" title = "More about the Measure Between Dialog Box"/>
+   </ITEM>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitem.htm" reference = "yes" title = "Measuring Properties">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureproperties.htm" reference = "yes" title = "Measuring Properties"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomizeitem.htm" reference = "yes" title = "Customizing Measure Item"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitmedialogbox.htm" reference = "yes" title = "More about the Measure Item Dialog Box"/>
+   </ITEM>
+   <ITEM href = "nvgugbt0440.htm" reference = "yes" title = "Measuring with Arc through 3 Points"/>
+   <ITEM href = "nvgugbt0450.htm" reference = "yes" title = "Using Point Hide/Show"/>
+  </ITEM>
+  <ITEM href = "nvgugbt1000.htm" reference = "yes" title = "Using Video Measure Analysis"/>
+  <ITEM href = "nvgugbt0900.htm" reference = "yes" title = "Removing Detached Material in a Video Simulation"/>
+  <ITEM href = "nvgugbt0800.htm" reference = "yes" title = "Defining Maximum Machining Feedrate"/>
+ </ITEM>
+ <ITEM href = "nvgugwd0000.htm" reference = "yes" title = "User Interface Description">
+  <ITEM href = "nvgugwd0200.htm" reference = "yes" title = "Video Commands"/>
+  <ITEM href = "nvgugwd0300.htm" reference = "yes" title = "Analysis Commands"/>
+  <ITEM href = "nvgugwd0400.htm" reference = "yes" title = "Reporting Commands"/>
+ </ITEM>
+ <ITEM href = "nvguggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "nvgugix.htm" reference = "yes" title = "Index"/>
+</Root>

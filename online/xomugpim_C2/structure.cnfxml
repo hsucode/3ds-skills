@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomugpimxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "xomugpimxm0100.htm" reference = "yes" title = "ENOVIA LCA/CATIA Interoperability- Introduction"/>
+  <ITEM href = "xomugpimxm0200.htm" reference = "yes" title = "Computing Clashes with CATIA V5 and Sending them to ENOVIA LCA"/>
+  <ITEM href = "xomugpimxm0300.htm" reference = "yes" title = "Sending ENOVIA Clashes to CATIA V5"/>
+ </ITEM>
+</Root>

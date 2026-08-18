@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cprugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cprugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "cprugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "cpruggs01.htm" reference = "yes" title = "Getting Started"/>
+ <ITEM href = "cprugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cprugut0010.htm" reference = "yes" title = "Analyzing">
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdonthefly.htm" reference = "yes" title = "Displaying Information on the Fly"/>
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdnumanalysis.htm" reference = "yes" title = "Performing a Numerical Analysis"/>
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdcoresampling.htm" reference = "yes" title = "Creating a Core Sampling"/>
+   <ITEM href = "../cfyugcpd_C2/cfyugproducibilityinspection.htm" reference = "yes" title = "Inspecting the Producibility"/>
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdfiberdirection.htm" reference = "yes" title = "Displaying the Fiber Direction"/>
+   <ITEM href = "../cfyugcpd_C2/cfyStackMgt00.htm" reference = "yes" title = "Using the Stacking Management">
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt01.htm" reference = "yes" title = "Using the Stacking Management 2D Viewer and Options"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt08.htm" reference = "yes" title = "Selecting Plies in Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt09.htm" reference = "yes" title = "Selecting Cores in Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt02.htm" reference = "yes" title = "Displaying Information in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt03.htm" reference = "yes" title = "Filtering Rows in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt04.htm" reference = "yes" title = "Editing Rows in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt05.htm" reference = "yes" title = "Performing Cut/Copy/Paste in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt11.htm" reference = "yes" title = "Moving Rows in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt06.htm" reference = "yes" title = "Previewing Entities in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt07.htm" reference = "yes" title = "Using the Stacking Management in Selection Mode"/>
+   </ITEM>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cprugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "cprugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "cprugwd0200.htm" reference = "yes" title = "Toolbars"/>
+ </ITEM>
+ <ITEM href = "cpruggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "cprugix.htm" reference = "yes" title = "Index"/>
+</Root>

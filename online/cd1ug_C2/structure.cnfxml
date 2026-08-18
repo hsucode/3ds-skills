@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cd1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cd1ugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "cd1ugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "cd1uggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "cd1uggs02.htm" reference = "yes" title = "How Does CATIA Instant Collaborative Design Work?"/>
+  <ITEM href = "cd1uggs03.htm" reference = "yes" title = "Accessing CATIA Instant Collaborative Design"/>
+ </ITEM>
+ <ITEM href = "cd1ugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cd1ugut0001.htm" reference = "yes" title = "Peer-to-Peer Collaboration: Working in a 3D Conference">
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0001.htm" reference = "yes" title = "Creating a Business Card"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0002.htm" reference = "yes" title = "Connecting to the Community"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0003.htm" reference = "yes" title = "Searching for People in the Community"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0004.htm" reference = "yes" title = "Creating a Group"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0005.htm" reference = "yes" title = "Joining a Group"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0006.htm" reference = "yes" title = "Inviting other People to Join a Group"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0021.htm" reference = "yes" title = "Declaring your Availability Status"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0022.htm" reference = "yes" title = "Chatting with another Person"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0023.htm" reference = "yes" title = "Creating a 3D Conference"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0024.htm" reference = "yes" title = "Joining a 3D Conference"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0007.htm" reference = "yes" title = "Chatting with other People"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0008.htm" reference = "yes" title = "Publishing Viewpoints"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0009.htm" reference = "yes" title = "Receiving Viewpoints"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0010.htm" reference = "yes" title = "Sharing Documents"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0011.htm" reference = "yes" title = "Receiving Documents"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0012.htm" reference = "yes" title = "Publishing Snapshots"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab1201.htm" reference = "yes" title = "Sharing the Mouse Pointer"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab1202.htm" reference = "yes" title = "Sharing Highlight"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab1203.htm" reference = "yes" title = "Sharing Annotated Views"/>
+   <ITEM href = "cd1ugut0003.htm" reference = "yes" title = "Sharing Design"/>
+  </ITEM>
+  <ITEM href = "cd1ugut0022.htm" reference = "yes" title = "Use Cases">
+   <ITEM href = "cd1ugut0023.htm" reference = "yes" title = "Use Case: Creating an Engine Head and its Mold"/>
+   <ITEM href = "cd1ugut0017.htm" reference = "yes" title = "Use Case: Quick Share\, Auto Share and Auto Merge"/>
+   <ITEM href = "cd1ugut0025.htm" reference = "yes" title = "Use Case: Share and Merge Assistant"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cd1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "cd1ugwd0001.htm" reference = "yes" title = "CATIA Instant Collaborative Design Toolbars"/>
+ </ITEM>
+ <ITEM href = "cd1ugcu0000.htm" reference = "yes" title = "Customizing Instant Collaborative Design">
+  <ITEM href = "../bascucollab_C2/bascucollab0100.htm" reference = "yes" title = "Network"/>
+  <ITEM href = "../bascucollab_C2/bascucollab0200.htm" reference = "yes" title = "Identification"/>
+  <ITEM href = "cd1ugcu0100.htm" reference = "yes" title = "Collaborative Design"/>
+ </ITEM>
+ <ITEM href = "cd1ugfq0000.htm" reference = "yes" title = "Frequently Asked Questions">
+  <ITEM href = "cd1ugfq0100.htm" reference = "yes" title = "Configuration/Connection"/>
+  <ITEM href = "cd1ugfq0300.htm" reference = "yes" title = "Collaborative Design"/>
+  <ITEM href = "cd1ugfq0400.htm" reference = "yes" title = "Frequent Error Messages"/>
+  <ITEM href = "cd1ugfq0500.htm" reference = "yes" title = "Miscellaneous"/>
+ </ITEM>
+ <ITEM href = "cd1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

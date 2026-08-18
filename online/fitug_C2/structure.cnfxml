@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "fitugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "fitugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "fitugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "fituggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "fituggs21.htm" reference = "yes" title = "Starting a Session"/>
+  <ITEM href = "fituggs20.htm" reference = "yes" title = "Using Tracks">
+   <ITEM href = "fituggs22.htm" reference = "yes" title = "Recording a Track"/>
+   <ITEM href = "fituggs23.htm" reference = "yes" title = "Using Automatic Path Finder"/>
+   <ITEM href = "fituggs24.htm" reference = "yes" title = "Using the Smooth Command"/>
+   <ITEM href = "fituggs25.htm" reference = "yes" title = "Updating a Track"/>
+   <ITEM href = "fituggs26.htm" reference = "yes" title = "Replaying a Track"/>
+   <ITEM href = "fituggs27.htm" reference = "yes" title = "Defining a Swept Volume"/>
+  </ITEM>
+  <ITEM href = "fituggs30.htm" reference = "yes" title = "Using Shuttles">
+   <ITEM href = "fituggs32.htm" reference = "yes" title = "Exploding a Product"/>
+   <ITEM href = "fituggs33.htm" reference = "yes" title = "Defining a Shuttle"/>
+   <ITEM href = "fituggs34.htm" reference = "yes" title = "Recording a Simulation"/>
+   <ITEM href = "fituggs35.htm" reference = "yes" title = "Replaying the Simulation"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "fitugbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "fitugbt0200.htm" reference = "yes" title = "Shuttle">
+   <ITEM href = "fitugbt0102.htm" reference = "yes" title = "Defining a Shuttle"/>
+   <ITEM href = "fitugbt0201.htm" reference = "yes" title = "About Shuttles"/>
+   <ITEM href = "fitugbt0203.htm" reference = "yes" title = "Editing a Shuttle"/>
+   <ITEM href = "fitugbt0204.htm" reference = "yes" title = "Snapping Objects"/>
+   <ITEM href = "fitugbt0202.htm" reference = "yes" title = "About the Manipulation Toolbar"/>
+  </ITEM>
+  <ITEM href = "fitugbt0300.htm" reference = "yes" title = "Mono-Shuttle Fitting Simulation">
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0301.htm" reference = "yes" title = "Recording a Simulation"/>
+   <ITEM href = "fitugbt0302.htm" reference = "yes" title = "Recording a Simulation Automatically"/>
+   <ITEM href = "fitugbt0303.htm" reference = "yes" title = "Using the Smooth Command"/>
+   <ITEM href = "fitugbt0304.htm" reference = "yes" title = "Animating a Viewpoint"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0305.htm" reference = "yes" title = "Generating a Replay"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0306.htm" reference = "yes" title = "Replaying a Compiled Simulation"/>
+  </ITEM>
+  <ITEM href = "fitugbt0400.htm" reference = "yes" title = "Target and Snap Capabilities">
+   <ITEM href = "fitugbt0404.htm" reference = "yes" title = "Moving the Shuttle"/>
+   <ITEM href = "fitugbt0401.htm" reference = "yes" title = "Using Smart Target in Design Mode"/>
+   <ITEM href = "fitugbt0402.htm" reference = "yes" title = "Using Smart Target"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimudynsmrttrgt.htm" reference = "yes" title = "Using Dynamic Smart Target"/>
+  </ITEM>
+  <ITEM href = "fitugbt0500.htm" reference = "yes" title = "Tracks">
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0101.htm" reference = "yes" title = "About Track Capabilities"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0103.htm" reference = "yes" title = "About Player"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0104.htm" reference = "yes" title = "About Track Operators"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0102.htm" reference = "yes" title = "Using Track Editor and Recorder"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0109.htm" reference = "yes" title = "Modifying a Track"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0108.htm" reference = "yes" title = "Copying and Pasting Tracks"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0105.htm" reference = "yes" title = "Analyzing in Track Context"/>
+   <ITEM href = "fitugbt0504.htm" reference = "yes" title = "Generating a Track Using Edges"/>
+   <ITEM href = "fitugut0506.htm" reference = "yes" title = "Associating Sections with Tracks"/>
+   <ITEM href = "fitugbt0506.htm" reference = "yes" title = "Exporting/Importing Tracks in Neutral Format"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0107.htm" reference = "yes" title = "Editing Time Line in Tracks"/>
+  </ITEM>
+  <ITEM href = "fitugbt0600.htm" reference = "yes" title = "Sequences">
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0201.htm" reference = "yes" title = "About Sequence Capabilities"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0202.htm" reference = "yes" title = "Using the Sequence Editor"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0204.htm" reference = "yes" title = "Defining a Sequence"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0203.htm" reference = "yes" title = "Displaying a Gantt Chart"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0205.htm" reference = "yes" title = "About Color Determination"/>
+  </ITEM>
+  <ITEM href = "fitugbt0700.htm" reference = "yes" title = "Generating Animations">
+   <ITEM href = "fitugbt0702.htm" reference = "yes" title = "Generating a Video Using Standard Tools"/>
+   <ITEM href = "../cfyugdmu_C2/cfyugdmu0014.htm" reference = "yes" title = "Generating a Video using DMU-Dedicated Tool"/>
+  </ITEM>
+  <ITEM href = "../cfyugsimu_C2/cfyugsimuut0400.htm" reference = "yes" title = "Exploding"/>
+  <ITEM href = "../cfyugdmu_C2/cfyugdmu0013.htm" reference = "yes" title = "Defining Groups"/>
+ </ITEM>
+ <ITEM href = "fitugat0000.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "fitugat0100.htm" reference = "yes" title = "Using Multiple Shuttles">
+   <ITEM href = "fitugat0101.htm" reference = "yes" title = "Defining Several Shuttles"/>
+   <ITEM href = "fitugat0102.htm" reference = "yes" title = "Defining a Shuttle Made of Shuttles"/>
+   <ITEM href = "fitugat0103.htm" reference = "yes" title = "Recording a Multiple Shuttle Simulation"/>
+   <ITEM href = "fitugat0104.htm" reference = "yes" title = "Defining a Shuttle Motion using another Shuttle as Reference"/>
+   <ITEM href = "fitugat0105.htm" reference = "yes" title = "Defining a Shuttle Motion Using a Product as Reference"/>
+   <ITEM href = "fitugat0106.htm" reference = "yes" title = "Adding a Shuttle in a Simulation"/>
+  </ITEM>
+  <ITEM href = "fitugat0200.htm" reference = "yes" title = "Using Track and Sequence Capabilities">
+   <ITEM href = "fitugat0201.htm" reference = "yes" title = "Dismounting the Chainsaw Handle"/>
+   <ITEM href = "fitugat0202.htm" reference = "yes" title = "Illustrating the Dismounting Operation"/>
+   <ITEM href = "fitugat0203.htm" reference = "yes" title = "Finalizing the Dismounting Operation"/>
+   <ITEM href = "fitugat0204.htm" reference = "yes" title = "Generating a Film"/>
+  </ITEM>
+  <ITEM href = "fitugat0300.htm" reference = "yes" title = "Converting a Simulation into a Sequence"/>
+  <ITEM href = "fitugat0400.htm" reference = "yes" title = "Using Path Finder">
+   <ITEM href = "fitugat0401.htm" reference = "yes" title = "Using Path Finder in Interactive Mode"/>
+   <ITEM href = "fitugat0402.htm" reference = "yes" title = "Writing a Path Finder Macro"/>
+   <ITEM href = "fitugat0403.htm" reference = "yes" title = "Publishing Path Finder Results"/>
+   <ITEM href = "fitugat0404.htm" reference = "yes" title = "About Path Finder and Its Parameters"/>
+   <ITEM href = "fitugat0405.htm" reference = "yes" title = "About Path Finder and Smooth Operations"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimupthfndrmsg.htm" reference = "yes" title = "About Path Finder Messages"/>
+  </ITEM>
+  <ITEM href = "fitugat0500.htm" reference = "yes" title = "Validating a Motion">
+   <ITEM href = "fitugat0501.htm" reference = "yes" title = "Validating Positions Automatically"/>
+   <ITEM href = "fitugat0502.htm" reference = "yes" title = "Measuring Distances"/>
+   <ITEM href = "fitugat0503.htm" reference = "yes" title = "Detecting Clashes"/>
+   <ITEM href = "fitugat0504.htm" reference = "yes" title = "Performing an Experiment and Generating a Report"/>
+  </ITEM>
+  <ITEM href = "fitugat0600.htm" reference = "yes" title = "Using Swept Volume">
+   <ITEM href = "fitugat0601.htm" reference = "yes" title = "Defining a Swept Volume"/>
+   <ITEM href = "fitugat0602.htm" reference = "yes" title = "Filtering Swept Volume Positions"/>
+   <ITEM href = "fitugat0603.htm" reference = "yes" title = "Defining a Swept Volume from any Moving Reference"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuabtswptvolfiltr.htm" reference = "yes" title = "About Filtering and Relative Swept Volume"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "fitugIntOp.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "fitugat0800.htm" reference = "yes" title = "Interoperability with CATIA V4">
+   <ITEM href = "fitugat0801.htm" reference = "yes" title = "Writing Axis Systems From a V5 Track to a V4 Model"/>
+   <ITEM href = "fitugat0802.htm" reference = "yes" title = "Reading a V4 Route and Sequence in V5"/>
+  </ITEM>
+  <ITEM href = "fitugatSafeSave.htm" reference = "yes" title = "How to Do a Safe Save in ENOVIA LCA from CATIA V5"/>
+  <ITEM href = "fitugatSafeSaveVPM.htm" reference = "yes" title = "How to Do a Safe Save in ENOVIA VPM from CATIA V5"/>
+ </ITEM>
+ <ITEM href = "fitugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "fitugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "fitugwd0200.htm" reference = "yes" title = "DMU Simulation Toolbar"/>
+  <ITEM href = "fitugwd0300.htm" reference = "yes" title = "DMU Check Toolbar"/>
+  <ITEM href = "fitugwd0600.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "fitugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascufit_C2/bascufit0100.htm" reference = "yes" title = "DMU Fitting Settings"/>
+  <ITEM href = "../bascufit_C2/bascufit0200.htm" reference = "yes" title = "DMU Manipulation"/>
+  <ITEM href = "../bascudmn_C2/bascudmn0100.htm" reference = "yes" title = "DMU Navigator"/>
+  <ITEM href = "../bascudmr_C2/bascudmr0200.htm" reference = "yes" title = "Analysis"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0300.htm" reference = "yes" title = "DMU Clash"/>
+  <ITEM href = "../bascuspa_C2/bascuspa0500.htm" reference = "yes" title = "DMU Clash -- Detailed Calculations"/>
+ </ITEM>
+ <ITEM href = "fituggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "fitugix.htm" reference = "yes" title = "Index"/>
+</Root>

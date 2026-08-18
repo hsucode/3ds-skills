@@ -1,0 +1,119 @@
+Language="VBSCRIPT"
+' Description: Test Macro for Kinematics
+'***************************************
+' Purpose: This macro is a sample of 
+'          calling the kinematics solver
+'          and creating a replay from it
+'***************************************
+Sub CATMain()
+
+    '------------------------------------------------------------------
+    ' manage transparent in-process // out-process (to be tested)
+    '------------------------------------------------------------------
+    ' Dim CATIA
+    ' set CATIA=GetObject(,"CATIA.Application")
+
+
+    '------------------------------------------------------------------
+    ' Deactivate file alert (avoid "read-only" message)
+    '------------------------------------------------------------------
+'    Dim FileAlertSave As Boolean
+'    FileAlertSave = CATIA.DisplayFileAlerts
+'    CATIA.DisplayFileAlerts = False
+    
+
+    '------------------------------------------------------------------
+    ' Open the right file to start from, based on environment variables
+    '------------------------------------------------------------------
+'    Dim odt_in    As String
+'    Dim odt_slash As String
+'    Dim File      As String
+'    odt_in = CATIA.SystemService.Environ("ADL_ODT_IN")
+'    odt_slash = CATIA.SystemService.Environ("ADL_ODT_SLASH")
+'    File = odt_in + odt_slash + "cubes_simulable.CATProduct"
+'
+'    Dim ProductDocument As Document
+'    Set ProductDocument = CATIA.Documents.Open(File)
+'
+
+    '------------------------------------------------------------------
+    ' Find the workbenches and the Mechanisms collection
+    '------------------------------------------------------------------
+    Dim WbKinName As String
+    WbKinName = "KinematicsWorkbench"
+    Dim TheKinWorkbench As Workbench
+    Set TheKinWorkbench = CATIA.ActiveDocument.GetWorkbench ( WbKinName )
+    Dim TheMechanisms As Mechanisms
+    Set TheMechanisms = TheKinWorkbench.Mechanisms
+
+    Dim WbReplayName As String
+    WbReplayName = "ReplayWorkbench"
+    Dim TheReplayWorkbench As Workbench
+    Set TheReplayWorkbench = CATIA.ActiveDocument.GetWorkbench ( WbReplayName )
+
+
+    '------------------------------------------------------------------
+    ' Take 1st mechanism found, analyze it a little
+    '------------------------------------------------------------------
+    Dim FirstMechanism As Mechanism
+    Set FirstMechanism = TheMechanisms.Item(1)
+
+    Dim nbCmd As Integer
+    nbCmd = FirstMechanism.NbCommands
+    Dim nbProd As Integer
+    nbProd = FirstMechanism.NbProducts
+
+
+    '------------------------------------------------------------------
+    ' Create a replay and its channels based on mechanism's properties
+    '------------------------------------------------------------------
+    Dim leReplay As Replay
+    Set leReplay = TheReplayWorkbench.Replays.Add ("ReplayOfAKin")
+
+  
+    Dim iC As Integer
+    Dim leProdA(2) As Product
+    Dim AChannel(2) As Long
+
+    For iC = 1 to nbProd
+        Set leProdA(iC) = FirstMechanism.GetProduct(iC)
+        AChannel(iC) = leReplay.AddProductMotion(leProdA(iC)) 
+    Next
+
+
+    '------------------------------------------------------------------
+    ' Prepare for simulation
+    '------------------------------------------------------------------
+    Dim valcmd(1) As Double
+    FirstMechanism.GetCommandValues valcmd
+
+    Dim iStep As Integer
+    Dim xTime As Double
+
+    Dim iP As Integer
+    Dim leMove(11) As Double
+
+    '------------------------------------------------------------------
+    ' Simulate over a number of steps and store result in the Replay
+    '------------------------------------------------------------------
+    For iStep = 0 to 10
+
+        xTime = Cdbl(5*iStep)
+        valcmd(0) = Cdbl(iStep*(10-iStep)*4)
+        FirstMechanism.PutCommandValues valcmd
+	
+        For iP = 1 to nbProd
+            FirstMechanism.GetProductMotion leProdA(iP),leMove
+            leReplay.AddSample AChannel(iP),xTime,leMove
+        Next
+
+    Next
+
+    '------------------------------------------------------------------
+    ' Restore file alert and quit CATIA
+    '------------------------------------------------------------------
+'    CATIA.DisplayFileAlerts = FileAlertSave
+'    CATIA.Quit
+
+
+End Sub

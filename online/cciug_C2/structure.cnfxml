@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cciugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cciugpr01.htm" reference = "yes" title = "Preface"/>
+ <ITEM href = "cciugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "cciuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "cciuggs02.htm" reference = "yes" title = "Methodology"/>
+  <ITEM href = "cciuggs03.htm" reference = "yes" title = "CCD to V5 Mapping">
+   <ITEM href = "cciuggs04.htm" reference = "yes" title = "Structural Elements"/>
+   <ITEM href = "cciuggs05.htm" reference = "yes" title = "Geometric Elements"/>
+   <ITEM href = "cciuggs06.htm" reference = "yes" title = "Non-Text Elements"/>
+   <ITEM href = "cciuggs07.htm" reference = "yes" title = "Text-Based Elements"/>
+   <ITEM href = "cciuggs08.htm" reference = "yes" title = "Dimensions and Dimension Properties"/>
+  </ITEM>
+  <ITEM href = "cciuggs09.htm" reference = "yes" title = "V5 to CCD Mapping">
+   <ITEM href = "cciuggs10.htm" reference = "yes" title = "Structural Elements"/>
+   <ITEM href = "cciuggs11.htm" reference = "yes" title = "Geometric Elements"/>
+   <ITEM href = "cciuggs12.htm" reference = "yes" title = "Non-Text Elements"/>
+   <ITEM href = "cciuggs13.htm" reference = "yes" title = "Text-Based Elements"/>
+   <ITEM href = "cciuggs14.htm" reference = "yes" title = "Dimensions and Dimension Properties"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cciugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "../bascumar_C2/bascumar0808.htm" reference = "yes" title = "Setting Options"/>
+  <ITEM href = "cciugbt0201.htm" reference = "yes" title = "Opening a CCD Model in V5"/>
+  <ITEM href = "cciugbt0301.htm" reference = "yes" title = "Saving V5 to CCD"/>
+  <ITEM href = "cciugbt0401.htm" reference = "yes" title = "Setting System Variable to Allow V5 to CCD Translation"/>
+  <ITEM href = "cciugat0101.htm" reference = "yes" title = "Preparing a CCD Model"/>
+ </ITEM>
+ <ITEM href = "cciuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "cciugix.htm" reference = "yes" title = "Index"/>
+</Root>

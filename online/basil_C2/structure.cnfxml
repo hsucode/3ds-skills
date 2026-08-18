@@ -1,0 +1,161 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "basilssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "basilpr01.htm" reference = "yes" title = "Installation and Deployment Roadmap">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "basilwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "basilbt0000.htm" reference = "yes" title = "Installing and Deploying Version 5">
+  <ITEM href = "basilgsWindows.htm" reference = "yes" title = "Installing Version 5 Products on Windows">
+   <ITEM href = "basilLCADatabasePrereqsWindows.htm" reference = "yes" title = "Setting Up Databases for the ENOVIA Version 5 Server on Windows"/>
+   <ITEM href = "basilUnloadCodeWindows.htm" reference = "yes" title = "Unloading Your Product Code on Windows"/>
+   <ITEM href = "basilPLMDBSetup_Windows.htm" reference = "yes" title = "Setting Up the PLM Database"/>
+   <ITEM href = "basilVaultServerSetup_Windows.htm" reference = "yes" title = "Setting Up the Vault Server"/>
+   <ITEM href = "basilLCAInstallClientWindows.htm" reference = "yes" title = "Installing the LCA Classic on Windows"/>
+  </ITEM>
+  <ITEM href = "basilgsUNIX.htm" reference = "yes" title = "Installing Version 5 Products on UNIX">
+   <ITEM href = "basilLCADatabasePrereqsUNIX.htm" reference = "yes" title = "Setting Up Databases for the ENOVIA Version 5 Server on UNIX"/>
+   <ITEM href = "basilUnloadCodeUNIX.htm" reference = "yes" title = "Unloading Your Product Code on UNIX"/>
+   <ITEM href = "basilPLMDBSetup_UNIX.htm" reference = "yes" title = "Setting Up the PLM Database"/>
+   <ITEM href = "basilVaultServerSetup_UNIX.htm" reference = "yes" title = "Setting Up the Vault Server"/>
+   <ITEM href = "basilLCAInstallClientUNIX.htm" reference = "yes" title = "Installing the ENOVIA VPM Product Editor on UNIX"/>
+  </ITEM>
+  <ITEM href = "basilInstallWebApplis.htm" reference = "yes" title = "Deploying ENOVIA Applications">
+   <ITEM href = "basilOverviewWebtopWintop.htm" reference = "yes" title = "Deploying Webtop and Wintop Applications">
+    <ITEM href = "basilLCAFinalSSOSteps.htm" reference = "yes" title = "Preparing the ENOVIA V5 VPM Server Environment"/>
+    <ITEM href = "basilModLaunchServers_02.htm" reference = "yes" title = "Starting and Stopping the HTTP\, Websphere Application and LDAP Servers"/>
+    <ITEM href = "basilWASDeploy.htm" reference = "yes" title = "Deploying the Web Application in an Application Server">
+     <ITEM href = "basilLCAPersistency.htm" reference = "yes" title = "Creating a Database for Settings Persistency">
+      <ITEM href = "basilWASCreateDB2Database.htm" reference = "yes" title = "Creating a DB2 Database for Settings Persistency"/>
+      <ITEM href = "basilWASCreateOracleDatabase.htm" reference = "yes" title = "Creating an Oracle Database for Settings Persistency"/>
+     </ITEM>
+     <ITEM href = "basilLCADeployWebAppli.htm" reference = "yes" title = "Deploying the Web Application in the WAS">
+      <ITEM href = "basilWASCreateEAR.htm" reference = "yes" title = "Creating the Enterprise Archive File"/>
+      <ITEM href = "basilConfigureLDAPSSO.htm" reference = "yes" title = "Configuring and Customizing the LDAP Repository"/>
+      <ITEM href = "basilWASSecure.htm" reference = "yes" title = "Securing the WebSphere Application Server"/>
+      <ITEM href = "basilRegenWebserver.htm" reference = "yes" title = "Regenerating the Web Server Plug-In"/>
+      <ITEM href = "basilWASLCALaunchWebAppli.htm" reference = "yes" title = "Checking that the Web Application Is Running"/>
+     </ITEM>
+     <ITEM href = "basilLCAConfigureSSO.htm" reference = "yes" title = "Configuring Single Sign-On">
+      <ITEM href = "basilWASSingleSignOn.htm" reference = "yes" title = "Configuring Credential Sets for Single Sign-On"/>
+      <ITEM href = "basilWASActivateSSO.htm" reference = "yes" title = "Activating Single Sign-On"/>
+     </ITEM>
+    </ITEM>
+    <ITEM href = "basilGroupLicensing.htm" reference = "yes" title = "Using Group Licensing"/>
+    <ITEM href = "basilJavaPlugin.htm" reference = "yes" title = "Deploying the Java Plugin"/>
+   </ITEM>
+   <ITEM href = "basilWASVIC.htm" reference = "yes" title = "Deploying Instant Collaboration in IBM WebSphere Application Server"/>
+   <ITEM href = "basilWASVICandCD1.htm" reference = "yes" title = "Deploying CATIA Instant Collaborative Design into IBM WebSphere Application Server"/>
+   <ITEM href = "basilDeployENOVIAVPMV5.htm" reference = "yes" title = "Deploying ENOVIA VPM Navigator"/>
+   <ITEM href = "basilWASCAAWebServices.htm" reference = "yes" title = "Deploying ENOVIA Web Services"/>
+   <ITEM href = "basilCrossingFirewall.htm" reference = "yes" title = "Crossing a Wide Area Network (WAN)">
+    <ITEM href = "basilCrossingFirewallOverview.htm" reference = "yes" title = "Overview"/>
+    <ITEM href = "basilCrossingFirewallBasicSetup.htm" reference = "yes" title = "Basic Setup">
+     <ITEM href = "basilHTTPTunnelEV5VPM.htm" reference = "yes" title = "Crossing a Wide Area Network (WAN) Using HTTP Tunneling for ENOVIA V5 VPM"/>
+    </ITEM>
+    <ITEM href = "basilCrossingFirewallAdvanced.htm" reference = "yes" title = "Advanced Setup">
+     <ITEM href = "basilCrossingFirewallProxies.htm" reference = "yes" title = "Setting Up Forward and Reverse Proxies"/>
+     <ITEM href = "basilSSLTunneling.htm" reference = "yes" title = "Activating Secured Tunneling Mode (SSL)"/>
+    </ITEM>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "basilLCAInstallClashServer.htm" reference = "yes" title = "Installing the Clash Server"/>
+  <ITEM href = "basilStartProducts.htm" reference = "yes" title = "Starting Your Product After the Installation">
+   <ITEM href = "basilStartCATIADELMIADMU.htm" reference = "yes" title = "Starting CATIA\, DELMIA or ENOVIA DMU Navigator"/>
+   <ITEM href = "basilStartENOVIA.htm" reference = "yes" title = "Starting ENOVIA Products"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "basilat0000.htm" reference = "yes" title = "Common Installation and Administration Tools">
+  <ITEM href = "basilMiscInstall.htm" reference = "yes" title = "Miscellaneous Installation Tasks">
+   <ITEM href = "basilInstallSPK.htm" reference = "yes" title = "Installing a Service Pack"/>
+   <ITEM href = "basilInstallBatch.htm" reference = "yes" title = "Installing in Batch Mode"/>
+   <ITEM href = "basilInstallAddProducts.htm" reference = "yes" title = "Installing Additional Products"/>
+   <ITEM href = "basilInstallDoc.htm" reference = "yes" title = "Installing the Online Documentation After Installing the Software"/>
+   <ITEM href = "basilUninstall.htm" reference = "yes" title = "Uninstalling Version 5"/>
+  </ITEM>
+  <ITEM href = "basilDistributingCode.htm" reference = "yes" title = "Distributing Code">
+   <ITEM href = "basilat0200.htm" reference = "yes" title = "Distributing Version 5 on Windows">
+    <ITEM href = "basilat0201.htm" reference = "yes" title = "About Distributing Version 5 on Windows"/>
+    <ITEM href = "basilat0203.htm" reference = "yes" title = "Distributing the Software To a Single Client Computer"/>
+    <ITEM href = "basilat0206.htm" reference = "yes" title = "Distributing the Software in Compressed Form"/>
+    <ITEM href = "basilCATDeltaInstall.htm" reference = "yes" title = "Distributing a Service Pack From an Archive File on Windows"/>
+   </ITEM>
+   <ITEM href = "basilat0300.htm" reference = "yes" title = "Distributing Version 5 on UNIX">
+    <ITEM href = "basilat0301.htm" reference = "yes" title = "About Distributing Version 5 on UNIX"/>
+    <ITEM href = "basilat0302.htm" reference = "yes" title = "Setting Up the Server"/>
+    <ITEM href = "basilat0303.htm" reference = "yes" title = "Distributing the Software To A Client Workstation"/>
+    <ITEM href = "basilat0304.htm" reference = "yes" title = "Enabling User Access to the Software Over the Network"/>
+    <ITEM href = "basilCATDeltaInstallUNIX.htm" reference = "yes" title = "Distributing a Service Pack From an Archive File on UNIX"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "basilgsVault.htm" reference = "yes" title = "Setting Up Vault Servers and Clients">
+   <ITEM href = "basilLCAVaultConcepts.htm" reference = "yes" title = "Vault Server and Client Concepts"/>
+   <ITEM href = "basilLCASetupVaultManually.htm" reference = "yes" title = "Installing the Vault Server Manually"/>
+   <ITEM href = "basilInstallVaultClientBatch.htm" reference = "yes" title = "Installing a Vault Client in Batch Mode"/>
+   <ITEM href = "basilLCASetupVaultServerCache.htm" reference = "yes" title = "Setting Up the Vault Server Cache"/>
+   <ITEM href = "basilLCAInstallFullTextServer.htm" reference = "yes" title = "Activating the Full Text Server on Vault Servers"/>
+   <ITEM href = "basilLCASetupVaultNFSMode.htm" reference = "yes" title = "How to Set Up File Transfer Mode for the Vault"/>
+   <ITEM href = "basilLCASetupVaultAdminTools.htm" reference = "yes" title = "Vault Administration Tools"/>
+   <ITEM href = "basilLCASetupVaultBackupRestore.htm" reference = "yes" title = "Analyzing and Repairing Vault Links"/>
+   <ITEM href = "basilLCASetupVaultDB2DataLink.htm" reference = "yes" title = "Setting Up a DB2 DATALINK Vault Server"/>
+  </ITEM>
+  <ITEM href = "basil3dSDAMFCS.htm" reference = "yes" title = "SDAM and FCS Integration">
+   <ITEM href = "basil3dcomSetupSDAMWindows.htm" reference = "yes" title = "Setting Up the SDAM Environment"/>
+   <ITEM href = "basil3dcomInstallFCSWindows.htm" reference = "yes" title = "Installing File Collaboration Server"/>
+   <ITEM href = "basil3dcomSetupFCSWindows.htm" reference = "yes" title = "Setting Up the File Collaboration Server"/>
+   <ITEM href = "basil3dmigratevaulttofcs.htm" reference = "yes" title = "Migrating Vault Data to File Collaboration Server"/>
+  </ITEM>
+  <ITEM href = "basilMigrateENOVIADatabase.htm" reference = "yes" title = "Migrating an Existing ENOVIA Server">
+   <ITEM href = "basilLCAMigrationWindows.htm" reference = "yes" title = "Migrating from ENOVIA V5 VPM V5R20 to ENOVIA V5 VPM V5R21 on Windows"/>
+   <ITEM href = "basilLCAMigration.htm" reference = "yes" title = "Migrating from ENOVIA V5 VPM V5R20 to ENOVIA V5 VPM V5R21 in UNIX"/>
+  </ITEM>
+  <ITEM href = "basillicensing.htm" reference = "yes" title = "Licensing">
+   <ITEM href = "basilLicensingMechanism.htm" reference = "yes" title = "Licensing Overview"/>
+   <ITEM href = "basilLicensingTools.htm" reference = "yes" title = "Licensing Tools">
+    <ITEM href = "basilLicensingEnrollNodelockDSLS.htm" reference = "yes" title = "Enrolling DSLS Nodelock Licenses After the Installation"/>
+    <ITEM href = "basilLicensingReserveStatic.htm" reference = "yes" title = "Reserving Static Licenses Using the License Manager"/>
+    <ITEM href = "basilLicensingReserveDynamic.htm" reference = "yes" title = "Reserving Shareable Product Licenses Dynamically"/>
+    <ITEM href = "basilLicensingDemoMode.htm" reference = "yes" title = "Running in Demo Mode"/>
+    <ITEM href = "basilLicensingOfflineDSLS.htm" reference = "yes" title = "Enabling DSLS Concurrent Offline Licensing"/>
+    <ITEM href = "basilLicensingServerAvailabilityTool.htm" reference = "yes" title = "Checking DS License Server Availability"/>
+   </ITEM>
+   <ITEM href = "basilLicensingNetwork.htm" reference = "yes" title = "Setting Up Network Licensing">
+    <ITEM href = "basilLicensingNetworkSetupLUMServer.htm" reference = "yes" title = "Setting Up Your Network License Server"/>
+    <ITEM href = "basilLicensingNetworkSetupDSLSClient.htm" reference = "yes" title = "Setting Up Your Network License Clients for DSLS"/>
+    <ITEM href = "basilLicensingNetworkSetupLUM_HAL.htm" reference = "yes" title = "Using High-Availability Licensing"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "basilEnvironments.htm" reference = "yes" title = "Managing Environments">
+   <ITEM href = "basilgs12.htm" reference = "yes" title = "About the Environment Created on Your Computer on Windows"/>
+   <ITEM href = "basilgs14.htm" reference = "yes" title = "About the Environment Created on Your Workstation on UNIX"/>
+   <ITEM href = "basilat0401.htm" reference = "yes" title = "What Is An Environment?"/>
+   <ITEM href = "basilat0402.htm" reference = "yes" title = "Customizing Your Environment on Windows"/>
+   <ITEM href = "basilat0403.htm" reference = "yes" title = "Customizing Your Environment on UNIX"/>
+  </ITEM>
+  <ITEM href = "basilSoftwareMgt.htm" reference = "yes" title = "Managing Software">
+   <ITEM href = "basilat0902.htm" reference = "yes" title = "Committing and Rolling Back Service Packs"/>
+   <ITEM href = "basilat0904.htm" reference = "yes" title = "Getting Information About Installed Software"/>
+   <ITEM href = "basilat0903.htm" reference = "yes" title = "Checking Integrity and Prerequisites"/>
+   <ITEM href = "basilat0905.htm" reference = "yes" title = "Getting System Information (Windows Only)"/>
+   <ITEM href = "basilat0906.htm" reference = "yes" title = "Using Software Management Tools in Batch Mode"/>
+   <ITEM href = "basilMQSeriesBatchMonitor.htm" reference = "yes" title = "Setting Up Batch Monitoring"/>
+  </ITEM>
+  <ITEM href = "basilSettings.htm" reference = "yes" title = "Managing Settings">
+   <ITEM href = "basilAboutSettings.htm" reference = "yes" title = "About Settings"/>
+   <ITEM href = "basilcu0205.htm" reference = "yes" title = "Locking Settings"/>
+   <ITEM href = "basilcuReset.htm" reference = "yes" title = "Resetting Default Settings">
+    <ITEM href = "basilcuReset01.htm" reference = "yes" title = "Resetting Default Settings Without Locks"/>
+    <ITEM href = "basilcuReset02.htm" reference = "yes" title = "Settings Locked by One Administrator Level"/>
+    <ITEM href = "basilcuReset03.htm" reference = "yes" title = "Settings Locked by Two Administrator Levels"/>
+   </ITEM>
+   <ITEM href = "basilInheritingSettings.htm" reference = "yes" title = "Detailed Scenario Illustrating Concatenation and Inheritance Mechanisms"/>
+   <ITEM href = "basilcuDLNameBatch01.htm" reference = "yes" title = "Administrating Data Using the DLName Mechanism">
+    <ITEM href = "basilcuDLNameBatch02.htm" reference = "yes" title = "Setting Up DLNames in Administrator Mode"/>
+    <ITEM href = "basilcuDLNameBatch03.htm" reference = "yes" title = "Importing DLName Settings in Batch Mode"/>
+    <ITEM href = "basilcuDLNameBatch04.htm" reference = "yes" title = "Migrating Documents to Use DLNames"/>
+   </ITEM>
+   <ITEM href = "basilXMLSettings.htm" reference = "yes" title = "Importing and Exporting Settings Files to/from XML Format"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "basilix.htm" reference = "yes" title = "Index"/>
+</Root>

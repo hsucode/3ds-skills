@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascupst0000.htm" reference = "yes" title = "Product Structure">
+  <ITEM href = "bascupst0100.htm" reference = "yes" title = "Cache Management"/>
+  <ITEM href = "bascupst0800.htm" reference = "yes" title = "Cgr Management"/>
+  <ITEM href = "bascupst0200.htm" reference = "yes" title = "ENOVIA VPM"/>
+  <ITEM href = "bascupst0300.htm" reference = "yes" title = "Nodes Customization"/>
+  <ITEM href = "bascupst0400.htm" reference = "yes" title = "Product Structure"/>
+  <ITEM href = "bascupst0600.htm" reference = "yes" title = "Product Visualization"/>
+  <ITEM href = "bascupst0700.htm" reference = "yes" title = "Reconciliation"/>
+  <ITEM href = "bascupst0500.htm" reference = "yes" title = "Tree Customization"/>
+  <ITEM href = "bascupst1100.htm" reference = "yes" title = "WorkPackage Managemet"/>
+ </ITEM>
+</Root>

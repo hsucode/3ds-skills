@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "itfugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "itfugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "itfugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "itfugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "itfugbt0100.htm" reference = "yes" title = "STEP">
+   <ITEM href = "itfugbt0101.htm" reference = "yes" title = "STEP: Import"/>
+   <ITEM href = "itfugbt0102.htm" reference = "yes" title = "STEP: Export"/>
+   <ITEM href = "itfugbt0103.htm" reference = "yes" title = "STEP: Converting Files For Preview"/>
+   <ITEM href = "itfugat0101.htm" reference = "yes" title = "STEP: Trouble Shooting"/>
+   <ITEM href = "itfugat0102.htm" reference = "yes" title = "STEP: Best Practices"/>
+   <ITEM href = "itfugat0103.htm" reference = "yes" title = "STEP: FAQ"/>
+   <ITEM href = "itfugat0104.htm" reference = "yes" title = "STEP: VBScript macros"/>
+  </ITEM>
+  <ITEM href = "itfugbt0800.htm" reference = "yes" title = "3D IGES">
+   <ITEM href = "itfugbt0801.htm" reference = "yes" title = "3D IGES: Import"/>
+   <ITEM href = "itfugbt0802.htm" reference = "yes" title = "3D IGES: Export"/>
+   <ITEM href = "itfugat0201.htm" reference = "yes" title = "3D IGES: Trouble Shooting"/>
+   <ITEM href = "itfugat0202.htm" reference = "yes" title = "3D IGES: Best Practices"/>
+   <ITEM href = "itfugat0203.htm" reference = "yes" title = "3D IGES: FAQ"/>
+   <ITEM href = "itfugat0204.htm" reference = "yes" title = "3D IGES: VBScript Macros"/>
+  </ITEM>
+  <ITEM href = "itfugbt0200.htm" reference = "yes" title = "2D IGES">
+   <ITEM href = "itfugbt0201.htm" reference = "yes" title = "2D IGES: Import"/>
+   <ITEM href = "itfugbt0202.htm" reference = "yes" title = "2D IGES: Export"/>
+   <ITEM href = "../cfyugitf_C2/cfyugitfig2tolo1.htm" reference = "yes" title = "Importing IGES 2D to 2D Layout for 3D Design"/>
+   <ITEM href = "itfugbt0203.htm" reference = "yes" title = "2D IGES: Report File"/>
+   <ITEM href = "itfugat0401.htm" reference = "yes" title = "2D IGES: Trouble Shooting"/>
+   <ITEM href = "itfugat0402.htm" reference = "yes" title = "2D IGES: Best Practices"/>
+   <ITEM href = "itfugat0403.htm" reference = "yes" title = "2D IGES: FAQ"/>
+   <ITEM href = "itfugat0404.htm" reference = "yes" title = "2D IGES: VBScript Macros"/>
+  </ITEM>
+  <ITEM href = "itfugbt0300.htm" reference = "yes" title = "DXF/DWG">
+   <ITEM href = "itfugbt0301.htm" reference = "yes" title = "DXF/DWG: Import"/>
+   <ITEM href = "itfugbt0302.htm" reference = "yes" title = "DXF/DWG: Export"/>
+   <ITEM href = "../cfyugitf_C2/cfyugitfdxftolo1.htm" reference = "yes" title = "Importing DXF to 2D Layout for 3D Design"/>
+   <ITEM href = "itfugbt0303.htm" reference = "yes" title = "DXF/DWG: Report File"/>
+   <ITEM href = "itfugat0301.htm" reference = "yes" title = "DXF/DWG: Trouble Shooting"/>
+   <ITEM href = "itfugat0302.htm" reference = "yes" title = "DXF/DWG: Best Practices"/>
+   <ITEM href = "itfugat0303.htm" reference = "yes" title = "DXF/DWG: FAQ"/>
+   <ITEM href = "itfugat0304.htm" reference = "yes" title = "DXF/DWG: VBScript Macros"/>
+  </ITEM>
+  <ITEM href = "itfugbt0900.htm" reference = "yes" title = "DXF-IGES-STEP Batch"/>
+  <ITEM href = "itfugbt0400.htm" reference = "yes" title = "CGM">
+   <ITEM href = "itfugbt0401.htm" reference = "yes" title = "CGM: Insertion"/>
+   <ITEM href = "itfugbt0402.htm" reference = "yes" title = "CGM: Export"/>
+  </ITEM>
+  <ITEM href = "itfugbt0500.htm" reference = "yes" title = "STL: Export"/>
+  <ITEM href = "../bascugen_C2/bascucompatibility0600.htm" reference = "yes" title = "VRML"/>
+  <ITEM href = "itfugbt0700.htm" reference = "yes" title = "TDG"/>
+ </ITEM>
+ <ITEM href = "itfugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuitf_C2/bascuitf0100.htm" reference = "yes" title = "STEP"/>
+  <ITEM href = "../bascuitf_C2/bascuitf0103.htm" reference = "yes" title = "License Requirements for STEP"/>
+  <ITEM href = "../bascuitf_C2/bascuitf0102.htm" reference = "yes" title = "About Validation Properties"/>
+  <ITEM href = "../bascuitf_C2/bascuitf0101.htm" reference = "yes" title = "About 3D Annotations in Graphic Mode"/>
+  <ITEM href = "../bascuitf_C2/bascuitf0104.htm" reference = "yes" title = "About 3D Annotations in Authorable and Graphic Mode"/>
+  <ITEM href = "../bascuitf_C2/bascuitf0400.htm" reference = "yes" title = "IGES 3D"/>
+  <ITEM href = "../bascuitf_C2/bascuitf0200.htm" reference = "yes" title = "IGES 2D"/>
+  <ITEM href = "../bascuitf_C2/bascuitf0300.htm" reference = "yes" title = "DXF"/>
+ </ITEM>
+ <ITEM href = "itfugbt1000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "itfugbt1001.htm" reference = "yes" title = "Administering Standards">
+   <ITEM href = "../bascuitf_C2/bascuitf0500.htm" reference = "yes" title = "About DXF Standards"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "itfuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "itfugix.htm" reference = "yes" title = "Index"/>
+</Root>

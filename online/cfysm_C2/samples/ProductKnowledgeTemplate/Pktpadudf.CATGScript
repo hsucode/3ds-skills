@@ -1,0 +1,12 @@
+
+PartDesign isa Package
+{
+	padudf isa MechanicalFeature
+	{
+		NLSName = UserFeature1;
+		Pad.1\Face.4 = 0 , Type : Feature ;
+		Point.1 = 0 , Type : Feature ;
+		Offset = 0 , Type : LENGTH ;
+		Radius = 0 , Type : LENGTH ;
+	}
+}

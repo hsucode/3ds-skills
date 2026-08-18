@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "mtdugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "mtdugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "mtdugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "mtduggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "mtduggs02.htm" reference = "yes" title = "Entering the Mold Design Workbench"/>
+  <ITEM href = "mtduggs03.htm" reference = "yes" title = "Retrieving Part"/>
+  <ITEM href = "mtduggs04.htm" reference = "yes" title = "Defining the Mold Base"/>
+  <ITEM href = "mtduggs06.htm" reference = "yes" title = "Splitting the Core and the Cavity"/>
+  <ITEM href = "mtduggs07.htm" reference = "yes" title = "Inserting Components"/>
+  <ITEM href = "mtduggs08.htm" reference = "yes" title = "Positioning Ejector Pins on a Mold Base"/>
+  <ITEM href = "mtduggs09.htm" reference = "yes" title = "Creating a Gate"/>
+  <ITEM href = "mtduggs10.htm" reference = "yes" title = "Creating a Runner"/>
+  <ITEM href = "mtduggs11.htm" reference = "yes" title = "Creating a Coolant Channel"/>
+  <ITEM href = "mtduggs12.htm" reference = "yes" title = "Saving Data"/>
+ </ITEM>
+ <ITEM href = "mtdugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "mtdugbt0500.htm" reference = "yes" title = "Preparing the Part to Mold">
+   <ITEM href = "mtdugbt0101.htm" reference = "yes" title = "Creating a User-defined Mold Base"/>
+  </ITEM>
+  <ITEM href = "mtdugbt0100.htm" reference = "yes" title = "Creating a Mold Base">
+   <ITEM href = "mtdugbt0102.htm" reference = "yes" title = "Creating a Standard Mold Base"/>
+   <ITEM href = "mtdugbt0103.htm" reference = "yes" title = "Adding a Plate"/>
+   <ITEM href = "mtdugbt0105.htm" reference = "yes" title = "Replacing a Plate in a Mold"/>
+   <ITEM href = "mtdugbt0104.htm" reference = "yes" title = "Adding an Insert"/>
+  </ITEM>
+  <ITEM href = "mtdugbt0200.htm" reference = "yes" title = "Standard Mold Components">
+   <ITEM href = "mtdugbt0201.htm" reference = "yes" title = "Component and their Parameters"/>
+   <ITEM href = "mtdugbt0207.htm" reference = "yes" title = "Adding Components"/>
+   <ITEM href = "mtdugbt0202.htm" reference = "yes" title = "Contextual Menu of Components"/>
+   <ITEM href = "mtdugbt0204.htm" reference = "yes" title = "User Component Requirements"/>
+   <ITEM href = "mtdugbt0205.htm" reference = "yes" title = "Positioning a Slider"/>
+   <ITEM href = "mtdugbt0213.htm" reference = "yes" title = "Adapting the Geometrical Parameters of a Component"/>
+   <ITEM href = "mtdugbt0210.htm" reference = "yes" title = "Replacing a Reference"/>
+   <ITEM href = "mtdugbt0211.htm" reference = "yes" title = "Isolating a Component"/>
+   <ITEM href = "mtdugbt0206.htm" reference = "yes" title = "Splitting Components"/>
+   <ITEM href = "mtdugbt0212.htm" reference = "yes" title = "Synchronizing Split Components"/>
+   <ITEM href = "mtdugbt0208.htm" reference = "yes" title = "Adding or Removing Material around a Component"/>
+  </ITEM>
+  <ITEM href = "mtdugbt0300.htm" reference = "yes" title = "Injection features">
+   <ITEM href = "mtdugbt0209.htm" reference = "yes" title = "Modifying the Geometry of Components"/>
+   <ITEM href = "mtdugbt0301.htm" reference = "yes" title = "Creating Gates"/>
+   <ITEM href = "mtdugbt0302.htm" reference = "yes" title = "Creating Runners"/>
+   <ITEM href = "mtdugbt0303.htm" reference = "yes" title = "Creating Coolant Channels"/>
+  </ITEM>
+  <ITEM href = "mtdugbt1000.htm" reference = "yes" title = "Holes">
+   <ITEM href = "mtdugbt1001.htm" reference = "yes" title = "Analyzing Holes in Plates"/>
+   <ITEM href = "mtdugbt1003.htm" reference = "yes" title = "Drilling Components"/>
+   <ITEM href = "mtdugbt1005.htm" reference = "yes" title = "Creating Distributed Drill Component"/>
+   <ITEM href = "mtdugbt1004.htm" reference = "yes" title = "Drilling Lists"/>
+  </ITEM>
+  <ITEM href = "mtdugbt0800.htm" reference = "yes" title = "Catalogs">
+   <ITEM href = "mtdugbt0804.htm" reference = "yes" title = "Catalogs Updates"/>
+   <ITEM href = "mtdugbt0801.htm" reference = "yes" title = "Adding your Catalog"/>
+   <ITEM href = "mtdugbt0802.htm" reference = "yes" title = "Linking your Catalog to Another"/>
+   <ITEM href = "mtdugbt0803.htm" reference = "yes" title = "Using your Catalog"/>
+  </ITEM>
+  <ITEM href = "mtdugbt1100.htm" reference = "yes" title = "Generating the Bill of Material"/>
+  <ITEM href = "mtdugbt1200.htm" reference = "yes" title = "Analyzing a Tooling Structure"/>
+  <ITEM href = "mtdugbt1400.htm" reference = "yes" title = "Splitting Untrimmed Ejectors"/>
+  <ITEM href = "mtdugbt1300.htm" reference = "yes" title = "Viewing Tooling Elements"/>
+  <ITEM href = "mtdugbt0700.htm" reference = "yes" title = "Displaying Technological Results"/>
+  <ITEM href = "mtdugbt0701.htm" reference = "yes" title = "Creating a Drilling Hole Table"/>
+  <ITEM href = "mtdugbt0600.htm" reference = "yes" title = "Saving Data"/>
+  <ITEM href = "mtdugbt0900.htm" reference = "yes" title = "Using other Workbenches">
+   <ITEM href = "mtdugbt0901.htm" reference = "yes" title = "Mold Kinematics"/>
+   <ITEM href = "mtdugbt0905.htm" reference = "yes" title = "Checking Clash and Clearance"/>
+   <ITEM href = "mtdugbt0902.htm" reference = "yes" title = "Using Drafting Functionalities"/>
+   <ITEM href = "mtdugbt0903.htm" reference = "yes" title = "Using Prismatic Machining Functionalities"/>
+   <ITEM href = "mtdugbt0904.htm" reference = "yes" title = "Using Surface Machining Functionalities"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "mtdugwd0000.htm" reference = "yes" title = "Mold Tooling Design Workbench Description">
+  <ITEM href = "mtdugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "mtdugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "mtdugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "mtdugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascumtd_C2/bascumtd0100.htm" reference = "yes" title = "Catalogs"/>
+  <ITEM href = "../bascumtd_C2/bascumtd0300.htm" reference = "yes" title = "Add/Remove"/>
+  <ITEM href = "../bascumtd_C2/bascumtd0200.htm" reference = "yes" title = "Component"/>
+  <ITEM href = "../bascumtd_C2/bascumtd0400.htm" reference = "yes" title = "Split"/>
+  <ITEM href = "../bascumtd_C2/bascumtd0500.htm" reference = "yes" title = "Miscellaneous"/>
+  <ITEM href = "../bascumtd_C2/bascumtd0600.htm" reference = "yes" title = "Viewer Mapping"/>
+ </ITEM>
+ <ITEM href = "mtdugad0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "mtdugad0100.htm" reference = "yes" title = "Customizing Icons"/>
+ </ITEM>
+ <ITEM href = "mtdugrf000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "mtdugrf0100.htm" reference = "yes" title = "Tooling Concepts"/>
+  <ITEM href = "mtdugrf0800.htm" reference = "yes" title = "Replacing a Component"/>
+  <ITEM href = "mtdugrf0500.htm" reference = "yes" title = "Split with Surface Reduction"/>
+  <ITEM href = "mtdugrf0200.htm" reference = "yes" title = "Description of the Generic Dialog Box"/>
+  <ITEM href = "mtdugrf0300.htm" reference = "yes" title = "Working Modes"/>
+  <ITEM href = "mtdugrf0400.htm" reference = "yes" title = "Constraints"/>
+  <ITEM href = "mtdugmt0500.htm" reference = "yes" title = "Component Manipulation Restrictions"/>
+  <ITEM href = "mtdugrf0600.htm" reference = "yes" title = "Generating Final Holes and Pads"/>
+ </ITEM>
+ <ITEM href = "mtdugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "mtdugmt0600.htm" reference = "yes" title = "Technological Results"/>
+  <ITEM href = "mtdugmt0700.htm" reference = "yes" title = "SmarTeam: Managing Editability of Impacts"/>
+  <ITEM href = "mtdugmt0100.htm" reference = "yes" title = "Inserting a Loose Core"/>
+  <ITEM href = "mtdugmt0200.htm" reference = "yes" title = "Using a Rule"/>
+  <ITEM href = "mtdugmt0400.htm" reference = "yes" title = "Using Assembled Components"/>
+  <ITEM href = "mtdugmt0800.htm" reference = "yes" title = "Resolving Tooling Catalogs of Standards Components"/>
+ </ITEM>
+ <ITEM href = "mtduggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "mtdugix.htm" reference = "yes" title = "Index"/>
+</Root>

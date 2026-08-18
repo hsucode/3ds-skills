@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "srfugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "srfugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "srfugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "srfugbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "srfugbt1100.htm" reference = "yes" title = "Tools">
+   <ITEM href = "../cfyug_C2/cfyugbodies.htm" reference = "yes" title = "Selecting Bodies"/>
+   <ITEM href = "../cfyug_C2/cfyuggraph.htm" reference = "yes" title = "Using the Historical Graph"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0104.htm" reference = "yes" title = "Displaying a Part Symmetrically"/>
+   <ITEM href = "../cfyug_C2/cfyugbt1102.htm" reference = "yes" title = "Parellel Command Session"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0101.htm" reference = "yes" title = "Managing the Compass"/>
+   <ITEM href = "../cfyug_C2/cfugywysiwyg.htm" reference = "yes" title = "Working With the WYSIWYG Mode"/>
+  </ITEM>
+  <ITEM href = "srfugbt0100.htm" reference = "yes" title = "Creating and Modifying Features">
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0202.htm" reference = "yes" title = "Creating Associative 3D Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0203.htm" reference = "yes" title = "Creating Associative 3D Curves on a Scan"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0204.htm" reference = "yes" title = "Creating Associative 3D Curves on a Cloud of Points"/>
+   <ITEM href = "../icmug_C2/icmugbt0106.htm" reference = "yes" title = "Creating Blend Curves"/>
+   <ITEM href = "../icmug_C2/icmugbt0304.htm" reference = "yes" title = "Converting Curves"/>
+   <ITEM href = "../icmug_C2/icmugbt0209.htm" reference = "yes" title = "Creating a Patch from Curves"/>
+   <ITEM href = "../icmug_C2/icmugbt0212.htm" reference = "yes" title = "Creating a Patch from Patches"/>
+   <ITEM href = "../icmug_C2/icmugbt0308.htm" reference = "yes" title = "Converting Surfaces"/>
+   <ITEM href = "../icmug_C2/icmugbt0206.htm" reference = "yes" title = "Creating Blend Surfaces"/>
+   <ITEM href = "../icmug_C2/icmugbt0203.htm" reference = "yes" title = "Creating a Flange"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0711.htm" reference = "yes" title = "Creating a Styling Fillet"/>
+   <ITEM href = "../icmug_C2/icmugbt1010.htm" reference = "yes" title = "Extrapolating Curves and Surfaces"/>
+   <ITEM href = "../icmug_C2/icmugbt1005.htm" reference = "yes" title = "Feature Modeling"/>
+   <ITEM href = "../cfyug_C2/cfyugmatching.htm" reference = "yes" title = "Creating a Matching Constrain"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfsswd0100.htm" reference = "yes" title = "Tools Dashboard"/>
+  </ITEM>
+  <ITEM href = "srfugbt0200.htm" reference = "yes" title = "Analyzing Surfaces">
+   <ITEM href = "srfugbt0504.htm" reference = "yes" title = "About Multiple Mapping Analyses"/>
+   <ITEM href = "../icmug_C2/icmugbt0410.htm" reference = "yes" title = "Analyzing Using Highlights"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0314.htm" reference = "yes" title = "Using Dynamic Cutting Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugspecializedtesselation.htm" reference = "yes" title = "Specialized Tesselation"/>
+   <ITEM href = "../icmug_C2/icmugbt0408.htm" reference = "yes" title = "Creating Iso Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0111.htm" reference = "yes" title = "Displaying and Modifying Dress-Up Features"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "srfugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "srfugwd1700.htm" reference = "yes" title = "Mechanical Surface Refinement Menu Bar"/>
+  <ITEM href = "srfugwd0100.htm" reference = "yes" title = "Features Toolbar"/>
+  <ITEM href = "srfugwd0200.htm" reference = "yes" title = "Advanced Analysis Toolbar"/>
+  <ITEM href = "../cfyug_C2/cfyugwd0100.htm" reference = "yes" title = "Display Lists Toolbar"/>
+  <ITEM href = "srfugwd0300.htm" reference = "yes" title = "ISD Global Tools Toolbar"/>
+  <ITEM href = "srfugwd0400.htm" reference = "yes" title = "Selection Toolbars"/>
+  <ITEM href = "../icmug_C2/icmugwd1000.htm" reference = "yes" title = "View Toolbar"/>
+  <ITEM href = "../icmug_C2/icmugbt0305.htm" reference = "yes" title = "Approximation tab"/>
+  <ITEM href = "../icmug_C2/icmugbt0306.htm" reference = "yes" title = "Output tab"/>
+  <ITEM href = "../icmug_C2/icmugbt0307.htm" reference = "yes" title = "Output Result"/>
+ </ITEM>
+ <ITEM href = "srfugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuicm_C2/bascusrf0000.htm" reference = "yes" title = "Mechanical Surface Refinement"/>
+  <ITEM href = "../bascuicm_C2/bascuicm0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuicm_C2/bascuicm0600.htm" reference = "yes" title = "Approximation"/>
+  <ITEM href = "../bascuicm_C2/bascuicm0400.htm" reference = "yes" title = "Associativity"/>
+  <ITEM href = "../bascuicm_C2/bascuicm0200.htm" reference = "yes" title = "Manipulators"/>
+  <ITEM href = "../bascuicm_C2/bascuicm0300.htm" reference = "yes" title = "Tolerance"/>
+  <ITEM href = "../bascuicm_C2/bascuicm0500.htm" reference = "yes" title = "Topology"/>
+ </ITEM>
+ <ITEM href = "srfugix.htm" reference = "yes" title = "Index"/>
+</Root>

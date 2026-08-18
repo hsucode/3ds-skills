@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugstatemgmtut0000.htm" reference = "yes" title = "Common State Management Functionalities">
+  <ITEM href = "cfyugstatemgmtut0270.htm" reference = "yes" title = "Hiding/Showing All Items Not Assigned"/>
+  <ITEM href = "cfyugstatemgmtut0100.htm" reference = "yes" title = "3D State Management">
+   <ITEM href = "cfyugstatemgmtut0105.htm" reference = "yes" title = "Creating Manufacturing Positions"/>
+   <ITEM href = "cfyugstatemgmtut0110.htm" reference = "yes" title = "Changing Manufacturing Positions"/>
+   <ITEM href = "cfyugstatemgmtut0115.htm" reference = "yes" title = "Viewing Manufacturing Positions"/>
+   <ITEM href = "cfyugstatemgmtut0120.htm" reference = "yes" title = "Restoring the Original Design Position"/>
+   <ITEM href = "cfyugstatemgmtut0130.htm" reference = "yes" title = "Creating 3D States"/>
+   <ITEM href = "cfyugstatemgmtut0135.htm" reference = "yes" title = "Defining Conditions"/>
+  </ITEM>
+  <ITEM href = "cfyugstatemgmtut0205.htm" reference = "yes" title = "Verifying the Process">
+   <ITEM href = "cfyugstatemgmtut0210.htm" reference = "yes" title = "About the Process Verification Buttons"/>
+   <ITEM href = "cfyugstatemgmtut0220.htm" reference = "yes" title = "About the Process Verification Options">
+    <ITEM href = "cfyugstatemgmtut0240.htm" reference = "yes" title = "Product Visibility in Process Verification"/>
+    <ITEM href = "cfyugstatemgmtut0260.htm" reference = "yes" title = "Cross Highlighting during Process Verification"/>
+   </ITEM>
+   <ITEM href = "cfyugstatemgmtut0215.htm" reference = "yes" title = "About the Activity Information Box"/>
+   <ITEM href = "cfyugstatemgmtut0225.htm" reference = "yes" title = "About Shared Associated Operators"/>
+   <ITEM href = "cfyugstatemgmtut0235.htm" reference = "yes" title = "About Tag Handling in Process Verification"/>
+   <ITEM href = "cfyugstatemgmtut0230.htm" reference = "yes" title = "Examples of Process Verification"/>
+   <ITEM href = "cfyugstatemgmtut0250.htm" reference = "yes" title = "Displaying Engineering Requirements in Process Verification"/>
+   <ITEM href = "cfyugstatemgmtut0280.htm" reference = "yes" title = "Verifying Resource Behaviors"/>
+  </ITEM>
+ </ITEM>
+</Root>

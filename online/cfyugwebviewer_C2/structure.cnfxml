@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugwebviewer0000.htm" reference = "yes" title = "Web Viewer">
+  <ITEM href = "cfyugwebviewer0100.htm" reference = "yes" title = "Navigating"/>
+  <ITEM href = "cfyugwebviewer0200.htm" reference = "yes" title = "Printing"/>
+  <ITEM href = "cfyugwebviewer0300.htm" reference = "yes" title = "Annotating"/>
+  <ITEM href = "cfyugwebviewer0400.htm" reference = "yes" title = "Measuring"/>
+  <ITEM href = "cfyugwebviewer0500.htm" reference = "yes" title = "Sectioning"/>
+  <ITEM href = "cfyugwebviewer0600.htm" reference = "yes" title = "Managing Products"/>
+  <ITEM href = "cfyugwebviewer0001.htm" reference = "yes" title = "Modifying 3D Viewer Settings"/>
+  <ITEM href = "cfyugwebviewer0002.htm" reference = "yes" title = "Modifying 2D Viewer Settings"/>
+  <ITEM href = "cfyugwebviewer0003.htm" reference = "yes" title = "Customizing Toolbar Layout"/>
+  <ITEM href = "cfyugwebviewer0004.htm" reference = "yes" title = "Tablet PC Support"/>
+  <ITEM href = "cfyugwebviewer0005.htm" reference = "yes" title = "Web Viewer Toolbars"/>
+  <ITEM href = "cfyugwebviewer0006.htm" reference = "yes" title = "Web Viewer Shortcut Menu"/>
+  <ITEM href = "cfyugwebviewer0007.htm" reference = "yes" title = "Accessing Tessellation Error Messages"/>
+ </ITEM>
+</Root>

@@ -1,0 +1,181 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "hgrugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "hgrugpr01.htm" reference = "yes" title = "Preface">
+  <ITEM href = "hgrugpr02.htm" reference = "yes" title = "Using This Guide"/>
+ </ITEM>
+ <ITEM href = "hgrugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "hgruggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "hgruggs02.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "hgruggs08.htm" reference = "yes" title = "Placing a Hanger"/>
+  <ITEM href = "../ucfug_C2/ucfuggs03.htm" reference = "yes" title = "Set Correct Working Units and Grid"/>
+  <ITEM href = "../ucfug_C2/ucfuggs10.htm" reference = "yes" title = "Changing the Current Axis"/>
+  <ITEM href = "../ucfug_C2/ucfuggs12.htm" reference = "yes" title = "Saving Documents"/>
+  <ITEM href = "../ucfug_C2/ucfuggs14.htm" reference = "yes" title = "Updating Documents"/>
+  <ITEM href = "../ucfug_C2/ucfuggs15.htm" reference = "yes" title = "Using the Step Input Box and Construction Elements"/>
+ </ITEM>
+ <ITEM href = "hgrugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "hgrugbt0100.htm" reference = "yes" title = "Placing Hangers">
+   <ITEM href = "hgrugbt0101.htm" reference = "yes" title = "Placing a Hanger in Free Space"/>
+   <ITEM href = "hgrugbt0102.htm" reference = "yes" title = "Placing a Hanger Parallel to Another"/>
+   <ITEM href = "hgrugbt0109.htm" reference = "yes" title = "Placing a Hanger at an Angle to Another"/>
+   <ITEM href = "hgrugbt0104.htm" reference = "yes" title = "Placing a Hanger on a Run"/>
+   <ITEM href = "hgrugbt0103.htm" reference = "yes" title = "Placing a Hanger on a Loft"/>
+   <ITEM href = "hgrugbt0108.htm" reference = "yes" title = "Placing a Hanger on a Connector"/>
+   <ITEM href = "hgrugbt0105.htm" reference = "yes" title = "Orienting a Hanger"/>
+   <ITEM href = "hgrugbt0106.htm" reference = "yes" title = "Switching Graphic Representations"/>
+   <ITEM href = "hgrugbt0107.htm" reference = "yes" title = "Flipping a Part"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2002.htm" reference = "yes" title = "Detecting Clash in Parts Placement"/>
+   <ITEM href = "../ucfug_C2/ucfugbt0203.htm" reference = "yes" title = "Display Connector Flow Direction"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2010.htm" reference = "yes" title = "Adding and Managing Loose Parts"/>
+  </ITEM>
+  <ITEM href = "hgrugbt2200.htm" reference = "yes" title = "Managing Compartment Membership">
+   <ITEM href = "../ucfug_C2/ucfugbt2201.htm" reference = "yes" title = "Updating Compartment Membership"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2202.htm" reference = "yes" title = "Resolving Membership Conflicts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2203.htm" reference = "yes" title = "Querying Compartment Membership"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2204.htm" reference = "yes" title = "Locking Compartment Membership"/>
+  </ITEM>
+  <ITEM href = "hgrugbt1100.htm" reference = "yes" title = "Connecting Elements">
+   <ITEM href = "hgrugbt1101.htm" reference = "yes" title = "Attaching/Detaching Hangers"/>
+   <ITEM href = "hgrugbt1102.htm" reference = "yes" title = "Analyzing Hanger Connections"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1105.htm" reference = "yes" title = "Connections Between Work Packages"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1106.htm" reference = "yes" title = "Managing Logical Publications and Connections"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1107.htm" reference = "yes" title = "Managing Document Links"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1108.htm" reference = "yes" title = "Understanding Connection Types"/>
+  </ITEM>
+  <ITEM href = "hgrugbt1200.htm" reference = "yes" title = "Cable Layout">
+   <ITEM href = "hgrugbt1201.htm" reference = "yes" title = "Viewing Cable Layout"/>
+   <ITEM href = "hgrugbt1205.htm" reference = "yes" title = "Resize a Hanger"/>
+   <ITEM href = "hgrugbt1207.htm" reference = "yes" title = "Analyzing the Cable Layout"/>
+  </ITEM>
+  <ITEM href = "hgrugbt1700.htm" reference = "yes" title = "Manipulating Objects">
+   <ITEM href = "../ucfug_C2/ucfugbt0609.htm" reference = "yes" title = "Search for Objects in a Document"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1701.htm" reference = "yes" title = "Aligning Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1705.htm" reference = "yes" title = "Distributing Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1702.htm" reference = "yes" title = "Rotate Resource Using the Definition Dialog Box"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1703.htm" reference = "yes" title = "Snap Resources Together"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1707.htm" reference = "yes" title = "Quick Snap Resources"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1704.htm" reference = "yes" title = "Snap and Rotate a Resource"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1706.htm" reference = "yes" title = "Using Offset Planes and Advanced Offset Planes"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1710.htm" reference = "yes" title = "Using Quick Translate to Move Objects"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1714.htm" reference = "yes" title = "Activating the Product or Parent"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1711.htm" reference = "yes" title = "Moving In-Line Parts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1716.htm" reference = "yes" title = "Rotating In-Line Parts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1717.htm" reference = "yes" title = "Snapping Parts to a Run"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1718.htm" reference = "yes" title = "Defining the Rotation Axis in Free Space"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1719.htm" reference = "yes" title = "Activating the Plane System Grid"/>
+  </ITEM>
+  <ITEM href = "hgrugbt1800.htm" reference = "yes" title = "Query/Modify Properties of an Object">
+   <ITEM href = "../ucfug_C2/ucfugbt1801.htm" reference = "yes" title = "Edit or Display Properties of an Object"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1806.htm" reference = "yes" title = "Changing the Display Order of Properties"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1802.htm" reference = "yes" title = "Filter Shown Properties of an Object"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1803.htm" reference = "yes" title = "Rename an Object"/>
+   <ITEM href = "../ucfug_C2/ucfugat0502.htm" reference = "yes" title = "Viewing Related Objects"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1805.htm" reference = "yes" title = "How Values are Assigned to Parts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1809.htm" reference = "yes" title = "Copying Attributes"/>
+  </ITEM>
+  <ITEM href = "hgrugat0400.htm" reference = "yes" title = "Building Hangers">
+   <ITEM href = "hgrugat0403.htm" reference = "yes" title = "Create a Hanger"/>
+   <ITEM href = "hgrugat0404.htm" reference = "yes" title = "Create Graphic Representations for a Part"/>
+   <ITEM href = "hgrugat0407.htm" reference = "yes" title = "Requirements for Building Hangers and Cable Penetration Parts"/>
+   <ITEM href = "hgrugat0405.htm" reference = "yes" title = "Define Properties for a Part"/>
+   <ITEM href = "hgrugat0406.htm" reference = "yes" title = "Associate Attributes to a Connector"/>
+   <ITEM href = "hgrugat0402.htm" reference = "yes" title = "Change the Parameters of a Part"/>
+   <ITEM href = "../ucfug_C2/ucfugat0407.htm" reference = "yes" title = "Defining the Part Type"/>
+   <ITEM href = "../ucfug_C2/ucfugat0408.htm" reference = "yes" title = "Building a New Unique Reference"/>
+   <ITEM href = "hgrugat0409.htm" reference = "yes" title = "Definition of Hanger Attributes"/>
+   <ITEM href = "../ucfug_C2/ucfugat0414.htm" reference = "yes" title = "Generating a Part Catalog Report"/>
+  </ITEM>
+  <ITEM href = "hgrugbt2600.htm" reference = "yes" title = "Measuring Distance">
+   <ITEM href = "../ucfug_C2/ucfugbt2501.htm" reference = "yes" title = "Measuring Distance Between Elements"/>
+  </ITEM>
+  <ITEM href = "hgrugat0300.htm" reference = "yes" title = "Design Validation">
+   <ITEM href = "../ucfug_C2/ucfugat0301.htm" reference = "yes" title = "Using the Design Validation Tool"/>
+   <ITEM href = "../ucfug_C2/ucfugat0302.htm" reference = "yes" title = "Design Validation - Enovia Requirements"/>
+   <ITEM href = "../ucfug_C2/ucfugat0303.htm" reference = "yes" title = "Validation Checks Explained"/>
+   <ITEM href = "../ucfug_C2/ucfugat0304.htm" reference = "yes" title = "Impacted Documents Explained"/>
+  </ITEM>
+  <ITEM href = "hgrugbt3000.htm" reference = "yes" title = "Using ENOVIA">
+   <ITEM href = "../ucfug_C2/ucfugbt3001.htm" reference = "yes" title = "Creating a Product"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3002.htm" reference = "yes" title = "Importing a Product"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3005.htm" reference = "yes" title = "Using Work Packages"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3006.htm" reference = "yes" title = "Saving a Work Package"/>
+   <ITEM href = "../ucfug_C2/ucfugbt3007.htm" reference = "yes" title = "Organizing Work Packages"/>
+  </ITEM>
+  <ITEM href = "hgrugat2100.htm" reference = "yes" title = "Transferring a Document to Another Site"/>
+  <ITEM href = "hgrugat1500.htm" reference = "yes" title = "Creating and Modifying Connectors">
+   <ITEM href = "hgrugat1501.htm" reference = "yes" title = "Creating Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1502.htm" reference = "yes" title = "Use the Compass to Manipulate Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1503.htm" reference = "yes" title = "Modifying or Deleting Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1504.htm" reference = "yes" title = "Creating Duplicate Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1505.htm" reference = "yes" title = "Using the Plane Manipulator"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1713.htm" reference = "yes" title = "Hide/Show Connectors"/>
+  </ITEM>
+  <ITEM href = "hgrugat0600.htm" reference = "yes" title = "Using Knowledgeware Checks">
+   <ITEM href = "../ucfug_C2/ucfugat0607.htm" reference = "yes" title = "Using Knowledgeware Packages"/>
+   <ITEM href = "../ucfug_C2/ucfugat0601.htm" reference = "yes" title = "Importing Checks from Knowledgeware"/>
+   <ITEM href = "../ucfug_C2/ucfugat0602.htm" reference = "yes" title = "(3D) Opening a Sample Document"/>
+   <ITEM href = "../ucfug_C2/ucfugat0603.htm" reference = "yes" title = "Checking a Document for Design Errors"/>
+  </ITEM>
+  <ITEM href = "hgrugat1200.htm" reference = "yes" title = "Penetration Management Usage"/>
+  <ITEM href = "hgrugat1400.htm" reference = "yes" title = "Computed Attributes">
+   <ITEM href = "../ucfug_C2/ucfugat1404.htm" reference = "yes" title = "Plant Ship"/>
+   <ITEM href = "../ucfug_C2/ucfugat1410.htm" reference = "yes" title = "Hangers"/>
+   <ITEM href = "../ucfug_C2/ucfugat1420.htm" reference = "yes" title = "Managing Knowledgeware Expressions"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "hgrugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "hgrugcu0800.htm" reference = "yes" title = "Customizing Settings"/>
+  <ITEM href = "hgrugcu0600.htm" reference = "yes" title = "Project Resource Management">
+   <ITEM href = "../ucfug_C2/ucfugcu0701.htm" reference = "yes" title = "Using the PRM Command"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0703.htm" reference = "yes" title = "Understanding Project Resource Management"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0702.htm" reference = "yes" title = "Checking a PRM File for Errors"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0704.htm" reference = "yes" title = "Organizing Resources in PRM File"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0705.htm" reference = "yes" title = "List of PRM Resources and Flags"/>
+  </ITEM>
+  <ITEM href = "hgrugcu0100.htm" reference = "yes" title = "Feature Dictionary: Creating Classes and Attributes">
+   <ITEM href = "hgrugcu0101.htm" reference = "yes" title = "Adding Instantiating Attributes"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0109.htm" reference = "yes" title = "Defining User Names for Classes &amp; Attributes"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0110.htm" reference = "yes" title = "Comparing Feature Dictionaries"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0111.htm" reference = "yes" title = "Opening a Document Without CATfct File"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0112.htm" reference = "yes" title = "Mapping the Functional Physical Classes"/>
+  </ITEM>
+  <ITEM href = "hgrugcu1700.htm" reference = "yes" title = "Cache Mode">
+   <ITEM href = "../ucfug_C2/ucfugcu1701.htm" reference = "yes" title = "Working in Cache Mode"/>
+  </ITEM>
+  <ITEM href = "hgrugcu0200.htm" reference = "yes" title = "Creating Custom Reports">
+   <ITEM href = "../ucfug_C2/ucfugcu0203.htm" reference = "yes" title = "Defining the Report Format"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0204.htm" reference = "yes" title = "Generating a Report"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0201.htm" reference = "yes" title = "Generating a Report from a Macro"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0202.htm" reference = "yes" title = "Creating a Toolbar Shortcut for a Macro"/>
+  </ITEM>
+  <ITEM href = "hgrugcu0400.htm" reference = "yes" title = "Catalogs">
+   <ITEM href = "../ucfug_C2/ucfugcu0402.htm" reference = "yes" title = "Creating a Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0407.htm" reference = "yes" title = "Modifying a Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0408.htm" reference = "yes" title = "Creating Sub-Catalogs"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0409.htm" reference = "yes" title = "Creating a Specifications Catalog (Parametric)"/>
+  </ITEM>
+  <ITEM href = "hgrugcu0500.htm" reference = "yes" title = "Object Naming Rules">
+   <ITEM href = "../ucfug_C2/ucfugcu0503.htm" reference = "yes" title = "Modifying the Object Naming Rules"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0507.htm" reference = "yes" title = "Add Computed Attribute to Object Name"/>
+  </ITEM>
+  <ITEM href = "hgrugcu0300.htm" reference = "yes" title = "Defining Options">
+   <ITEM href = "hgrugcu0304.htm" reference = "yes" title = "Finding Sample Data on Various Platforms"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0305.htm" reference = "yes" title = "Specifications Tree"/>
+  </ITEM>
+  <ITEM href = "hgrugcu4000.htm" reference = "yes" title = "Working with ENOVIA">
+   <ITEM href = "../ucfug_C2/ucfugcu4001.htm" reference = "yes" title = "Setup for Enovia"/>
+   <ITEM href = "../ucfug_C2/ucfugcu4005.htm" reference = "yes" title = "Using Catalogs"/>
+   <ITEM href = "../ucfug_C2/ucfugcu4007.htm" reference = "yes" title = "Resources That Must be Placed in ENOVIA"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "hgrugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "hgrugwd0103.htm" reference = "yes" title = "Build Create Toolbar"/>
+  <ITEM href = "hgrugwd0105.htm" reference = "yes" title = "Connections Toolbar"/>
+  <ITEM href = "hgrugwd0101.htm" reference = "yes" title = "General Environment Toolbar"/>
+  <ITEM href = "hgrugwd0102.htm" reference = "yes" title = "Design Modify Toolbar"/>
+  <ITEM href = "hgrugwd0104.htm" reference = "yes" title = "General Design Toolbar"/>
+ </ITEM>
+ <ITEM href = "hgruggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "hgrugix.htm" reference = "yes" title = "Index"/>
+</Root>

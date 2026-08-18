@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugparameterssheetmetal01.htm" reference = "yes" title = "Editing the Sheet and Tool Parameters"/>
+ <ITEM href = "cfyugparameterssheetmetal05.htm" reference = "yes" title = "Editing the Sheet and Tool Parameters"/>
+ <ITEM href = "cfyugparameterssheetmetal02.htm" reference = "yes" title = "Modifying the Bend Extremities"/>
+ <ITEM href = "cfyugparameterssheetmetal03.htm" reference = "yes" title = "Defining the Bend Corner Relief"/>
+ <ITEM href = "cfyugparameterssheetmetal04.htm" reference = "yes" title = "Computing the Bend Allowance"/>
+</Root>

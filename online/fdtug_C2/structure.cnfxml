@@ -1,0 +1,332 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "fdtugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "fdtugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "fdtugwn.htm" reference = "yes" title = "What's New"/>
+ <ITEM href = "fdtuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "fdtuggs02.htm" reference = "yes" title = "Entering the 3D Functional Tolerancing &amp; Annotation Workbench"/>
+  <ITEM href = "fdtuggs07.htm" reference = "yes" title = "Choosing the Standard"/>
+  <ITEM href = "fdtuggs03.htm" reference = "yes" title = "Creating Annotation Texts"/>
+  <ITEM href = "fdtuggs05.htm" reference = "yes" title = "Creating a Geometrical Tolerance"/>
+  <ITEM href = "fdtuggs10.htm" reference = "yes" title = "Filtering Annotations"/>
+  <ITEM href = "fdtuggs09.htm" reference = "yes" title = "Disabling 3D Annotations"/>
+  <ITEM href = "fdtuggs06.htm" reference = "yes" title = "Accessing the Set Properties"/>
+  <ITEM href = "fdtuggs11.htm" reference = "yes" title = "Choosing the Options for Dimensioning Using Tolerancing Advisor"/>
+  <ITEM href = "fdtuggs12.htm" reference = "yes" title = "Dimensioning and Tolerancing a Hole"/>
+  <ITEM href = "fdtuggs13.htm" reference = "yes" title = "Dimensioning and Tolerancing a Groove"/>
+  <ITEM href = "fdtuggs14.htm" reference = "yes" title = "Dimensioning and Tolerancing Pattern Holes"/>
+  <ITEM href = "fdtuggs15.htm" reference = "yes" title = "Dimensioning and Tolerancing Pattern of Non Cylindrical Holes"/>
+ </ITEM>
+ <ITEM href = "fdtugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "fdtugbt0600.htm" reference = "yes" title = "Choosing a Standard">
+   <ITEM href = "fdtugbt0601.htm" reference = "yes" title = "Defining the Standard for a New Document"/>
+   <ITEM href = "fdtugbt0602.htm" reference = "yes" title = "Updating the Standard in an Existing Document"/>
+   <ITEM href = "fdtugbt0603.htm" reference = "yes" title = "Importing an Annotation Set"/>
+   <ITEM href = "fdtugbt0604.htm" reference = "yes" title = "Duplication Rules from Existing Annotation Set"/>
+  </ITEM>
+  <ITEM href = "fdtugbt0700.htm" reference = "yes" title = "Using the Tolerancing Advisor">
+   <ITEM href = "fdtugbt0701.htm" reference = "yes" title = "Introducing the Tolerancing Advisor"/>
+   <ITEM href = "fdtugbt0702.htm" reference = "yes" title = "Dimensioning and Tolerancing Threads"/>
+   <ITEM href = "fdtugbt0704.htm" reference = "yes" title = "Dimensioning Chamfers"/>
+   <ITEM href = "fdtugbtSemGeoTolerance.htm" reference = "yes" title = "Creating Semantic Geometrical Tolerances"/>
+   <ITEM href = "fdtugbt0703.htm" reference = "yes" title = "Creating Datum on Non-Canonical Surfaces"/>
+   <ITEM href = "fdtugbt0705.htm" reference = "yes" title = "Tolerancing User Features Automatically"/>
+  </ITEM>
+  <ITEM href = "fdtugbt0800.htm" reference = "yes" title = "Tolerancing Body in White">
+   <ITEM href = "fdtugbt0801.htm" reference = "yes" title = "Creating a Datum and Datum Targets"/>
+   <ITEM href = "fdtugbt0802.htm" reference = "yes" title = "Creating Dimensions and Associated Datums"/>
+   <ITEM href = "fdtugbt0803.htm" reference = "yes" title = "Creating a Datum Reference Frame"/>
+   <ITEM href = "fdtugbt0804.htm" reference = "yes" title = "Tolerancing Body in White Holes"/>
+   <ITEM href = "fdtugbt0805.htm" reference = "yes" title = "Tolerancing Body in White Surface"/>
+  </ITEM>
+  <ITEM href = "fdtugbt0100.htm" reference = "yes" title = "Creating Annotations">
+   <ITEM href = "fdtugbt0126.htm" reference = "yes" title = "Before You Begin"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0204.htm" reference = "yes" title = "Creating Texts"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0205.htm" reference = "yes" title = "Creating Flag Notes"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0607.htm" reference = "yes" title = "Adding Frames or Sub-Frames"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0608.htm" reference = "yes" title = "Changing Frame Sizes for Fixed Frames"/>
+   <ITEM href = "fdtugbt0105.htm" reference = "yes" title = "Adding an Attribute Link"/>
+   <ITEM href = "fdtugbtGlobalAttributes.htm" reference = "yes" title = "Adding Global Attributes"/>
+   <ITEM href = "fdtugbt0101.htm" reference = "yes" title = "Creating Datums"/>
+   <ITEM href = "fdtugbt0106.htm" reference = "yes" title = "Creating Datum Targets"/>
+   <ITEM href = "fdtugbt0102.htm" reference = "yes" title = "Creating Surface Texture Symbols"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotationsTransspec0738.htm" reference = "yes" title = "Creating a Transition Specification"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0731.htm" reference = "yes" title = "Annotating the Edges of Undefined Shapes"/>
+   <ITEM href = "fdtugbtweldfeature01.htm" reference = "yes" title = "Creating a Welding Symbol"/>
+   <ITEM href = "fdtugbt0120.htm" reference = "yes" title = "Creating Isolated Annotations"/>
+   <ITEM href = "fdtugbt0103.htm" reference = "yes" title = "Creating Dimensions"/>
+   <ITEM href = "fdtugbt0122.htm" reference = "yes" title = "Setting Dimension Representations"/>
+   <ITEM href = "fdtugbt0121.htm" reference = "yes" title = "Creating Angular Dimensions"/>
+   <ITEM href = "fdtugbt0109.htm" reference = "yes" title = "Creating Basic Dimensions"/>
+   <ITEM href = "fdtugut0123.htm" reference = "yes" title = "Positioning Dimension Anchor Points on Geometries of Revolution"/>
+   <ITEM href = "fdtugbt0116.htm" reference = "yes" title = "Creating Coordinate Dimensions"/>
+   <ITEM href = "fdtugbt0117.htm" reference = "yes" title = "Creating Stacked Dimensions"/>
+   <ITEM href = "fdtugbt0118.htm" reference = "yes" title = "Creating Cumulated Dimensions"/>
+   <ITEM href = "fdtugbt0123.htm" reference = "yes" title = "Lining Up Dimensions (Free)"/>
+   <ITEM href = "fdtugbt0124.htm" reference = "yes" title = "Lining Up Dimensions (Reference)"/>
+   <ITEM href = "fdtugbt0119.htm" reference = "yes" title = "Creating Curvilinear Dimensions"/>
+   <ITEM href = "fdtugbt0125.htm" reference = "yes" title = "Interrupting Extension Lines"/>
+   <ITEM href = "fdtugbt0111.htm" reference = "yes" title = "Generating Dimensions"/>
+   <ITEM href = "fdtugbt0108.htm" reference = "yes" title = "Instantiating a Note Object Attribute"/>
+   <ITEM href = "fdtugbt0110.htm" reference = "yes" title = "Creating a Restricted Area"/>
+   <ITEM href = "fdtugbt0113.htm" reference = "yes" title = "Creating a Deviation"/>
+   <ITEM href = "fdtugbt0114.htm" reference = "yes" title = "Creating a Correlated Deviation"/>
+   <ITEM href = "fdtugbt0115.htm" reference = "yes" title = "Creating a Distance Between Two Points"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0700.htm" reference = "yes" title = "Creating Annotations on Part Instances"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0900.htm" reference = "yes" title = "Cutting\, Copying and Pasting Annotations in a Part"/>
+  </ITEM>
+  <ITEM href = "fdtugbt0200.htm" reference = "yes" title = "Managing Annotations">
+   <ITEM href = "fdtugbt0212.htm" reference = "yes" title = "Selecting Annotation/Annotation Plane"/>
+   <ITEM href = "fdtugbt0213.htm" reference = "yes" title = "Displaying Annotation in the Normal View"/>
+   <ITEM href = "fdtugbt0205.htm" reference = "yes" title = "Moving Annotations"/>
+   <ITEM href = "fdtugbt0206.htm" reference = "yes" title = "Transferring Existing Annotations"/>
+   <ITEM href = "fdtugbt0209.htm" reference = "yes" title = "Transferring Annotations During Creation"/>
+   <ITEM href = "fdtugbt0204.htm" reference = "yes" title = "Grouping Annotations During Creation"/>
+   <ITEM href = "fdtugbt0216.htm" reference = "yes" title = "Grouping Annotations Automatically"/>
+   <ITEM href = "fdtugbt0217.htm" reference = "yes" title = "Grouping and Ordering Annotations"/>
+   <ITEM href = "fdtugbt0207.htm" reference = "yes" title = "Making the Position of a Text Associative"/>
+   <ITEM href = "fdtugbt0215.htm" reference = "yes" title = "Making the Orientation of a Text Associative"/>
+   <ITEM href = "fdtugbt0208.htm" reference = "yes" title = "Marking Non-semantic Annotations"/>
+   <ITEM href = "fdtugbt0214.htm" reference = "yes" title = "Setting Annotation Parallel to the Screen"/>
+   <ITEM href = "fdtugbt0211.htm" reference = "yes" title = "Replacing a Datum Reference Frame"/>
+   <ITEM href = "fdtugbt0210.htm" reference = "yes" title = "Using a 3D Grid"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0207.htm" reference = "yes" title = "Filtering Product Annotations"/>
+   <ITEM href = "fdtugbtPrincipleComplementaryAnnotations.htm" reference = "yes" title = "Creating Principal and Complementary Annotations"/>
+   <ITEM href = "fdtugannotations01.htm" reference = "yes" title = "Finding and Replacing Text"/>
+  </ITEM>
+  <ITEM href = "fdtugbt0900.htm" reference = "yes" title = "Managing Annotation Leaders">
+   <ITEM href = "fdtugbt0907.htm" reference = "yes" title = "Before You Begin"/>
+   <ITEM href = "fdtugbt0901.htm" reference = "yes" title = "Adding Leaders and Using Breakpoints"/>
+   <ITEM href = "fdtugbt0902.htm" reference = "yes" title = "Editing the Shape of an End Manipulator"/>
+   <ITEM href = "fdtugbt0903.htm" reference = "yes" title = "Moving the End Manipulator of a Leader"/>
+   <ITEM href = "fdtugbt0904.htm" reference = "yes" title = "Adding the All Around Symbol"/>
+   <ITEM href = "fdtugbt0905.htm" reference = "yes" title = "Setting Perpendicular a Leader"/>
+   <ITEM href = "fdtugbt0906.htm" reference = "yes" title = "Adding an Interruption Leader"/>
+  </ITEM>
+  <ITEM href = "fdtugbt0400.htm" reference = "yes" title = "Managing Graphical Properties">
+   <ITEM href = "fdtugbt0401.htm" reference = "yes" title = "Setting Basic Graphical Properties"/>
+   <ITEM href = "fdtugbt0404.htm" reference = "yes" title = "Setting Advanced Graphical Properties"/>
+   <ITEM href = "fdtugbt0402.htm" reference = "yes" title = "Setting Graphical Properties as Default"/>
+   <ITEM href = "fdtugbt0403.htm" reference = "yes" title = "Copying Graphical Properties"/>
+  </ITEM>
+  <ITEM href = "fdtugbt0300.htm" reference = "yes" title = "Managing Annotations Display">
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0500.htm" reference = "yes" title = "Mirroring Annotations"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0300.htm" reference = "yes" title = "Disabling/Enabling Annotations"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0400.htm" reference = "yes" title = "Filtering Annotations"/>
+   <ITEM href = "fdtugbt0311.htm" reference = "yes" title = "Analyzing Display Mode"/>
+   <ITEM href = "fdtugbt0302.htm" reference = "yes" title = "Creating a Tolerancing Capture"/>
+   <ITEM href = "fdtugbt0309.htm" reference = "yes" title = "Naming a Tolerancing Capture"/>
+   <ITEM href = "fdtugbt0305.htm" reference = "yes" title = "Displaying a Tolerancing Capture"/>
+   <ITEM href = "fdtugbt0312.htm" reference = "yes" title = "Changing Capture Support"/>
+   <ITEM href = "fdtugbt0307.htm" reference = "yes" title = "Managing Hide/Show in Captures"/>
+   <ITEM href = "fdtugbt0304.htm" reference = "yes" title = "Editing a Capture"/>
+   <ITEM href = "fdtugbt0306.htm" reference = "yes" title = "Using the Capture Management"/>
+   <ITEM href = "fdtugbt0310.htm" reference = "yes" title = "Reordering Features in the Specification Tree"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0800.htm" reference = "yes" title = "Managing 3D Annotations in 3D XML Files"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut1000.htm" reference = "yes" title = "Managing 3D Annotations in Result Annotation Set"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtutBlannking.htm" reference = "yes" title = "Applying Blanking on Annotations"/>
+  </ITEM>
+  <ITEM href = "fdtugbt0218.htm" reference = "yes" title = "Creating an Annotation Sketch"/>
+  <ITEM href = "fdtugbt1000.htm" reference = "yes" title = "Propagating Geometry Selection for Feature Creation"/>
+  <ITEM href = "fdtugbt1100.htm" reference = "yes" title = "Working with the Cache System">
+   <ITEM href = "fdtugbt1101.htm" reference = "yes" title = "Creating Annotations in a Cache System"/>
+   <ITEM href = "fdtugbt1102.htm" reference = "yes" title = "Editing Annotations in a Cache System"/>
+  </ITEM>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtut0100.htm" reference = "yes" title = "View/Annotation Planes">
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0101.htm" reference = "yes" title = "Using a View/Annotation Plane"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0112.htm" reference = "yes" title = "Creating Principal Views"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0102.htm" reference = "yes" title = "Creating a Front View"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0103.htm" reference = "yes" title = "Creating a Section View/Annotation Plane"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0104.htm" reference = "yes" title = "Creating a Section Cut View/Annotation Plane"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0120.htm" reference = "yes" title = "View Creation Dialog Box"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0111.htm" reference = "yes" title = "Creating an Axomometric View"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0108.htm" reference = "yes" title = "Creating an Aligned Section View/Section Cut"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0109.htm" reference = "yes" title = "Creating an Offset Section View/Section Cut"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0105.htm" reference = "yes" title = "Activating and Displaying a View/Annotation Plane"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0106.htm" reference = "yes" title = "Editing View/Annotation Plane Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0107.htm" reference = "yes" title = "Managing View/Annotation Plane Associativity"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0130.htm" reference = "yes" title = "More about Change View Support Dialog Box"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0110.htm" reference = "yes" title = "Clipping Annotation Plane"/>
+  </ITEM>
+  <ITEM href = "fdtugbt0500.htm" reference = "yes" title = "Migrating Version 4 Data"/>
+  <ITEM href = "fdtugat0600.htm" reference = "yes" title = "Creating Note Object Attributes">
+   <ITEM href = "fdtugat0601.htm" reference = "yes" title = "Note Object Attribute From a Text"/>
+   <ITEM href = "fdtugat0602.htm" reference = "yes" title = "Note Object Attribute From a Ditto"/>
+   <ITEM href = "fdtugat0603.htm" reference = "yes" title = "Storing a Note Object Attribute into a Catalog"/>
+  </ITEM>
+  <ITEM href = "fdtugbt1200.htm" reference = "yes" title = "Above Geometry and 3D Annotation"/>
+  <ITEM href = "fdtugbtSheetMetalComponents.htm" reference = "yes" title = "About Annotating Generative Sheet Metal Design Components"/>
+  <ITEM href = "fdtugat0700.htm" reference = "yes" title = "Managing Annotation Connections">
+   <ITEM href = "fdtugat0701.htm" reference = "yes" title = "Using the Scope"/>
+   <ITEM href = "fdtugat0704.htm" reference = "yes" title = "Reconnecting the Broken Links"/>
+   <ITEM href = "fdtugbt0706.htm" reference = "yes" title = "About Dynamic Geometrical Link"/>
+   <ITEM href = "fdtugat0702.htm" reference = "yes" title = "Adding Geometry"/>
+   <ITEM href = "fdtugat0703.htm" reference = "yes" title = "Adding Components"/>
+  </ITEM>
+  <ITEM href = "fdtugat0300.htm" reference = "yes" title = "Re-specifying Geometry Canonicity"/>
+  <ITEM href = "fdtugat0100.htm" reference = "yes" title = "Reporting Annotations">
+   <ITEM href = "fdtugat0101.htm" reference = "yes" title = "Generating a Check Report"/>
+   <ITEM href = "fdtugat0102.htm" reference = "yes" title = "Customizing the Reporting"/>
+  </ITEM>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtut0600.htm" reference = "yes" title = "Annotation Associativity">
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0609.htm" reference = "yes" title = "Activating and Deactivating Annotation Set Update"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0601.htm" reference = "yes" title = "Applying Annotation to Several Geometrical Elements"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0602.htm" reference = "yes" title = "Querying 3D Annotations"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtut0603.htm" reference = "yes" title = "Updating Annotations After Replacing Geometry"/>
+  </ITEM>
+  <ITEM href = "fdtugbtFailureMode.htm" reference = "yes" title = "Specifying Failure Modes"/>
+  <ITEM href = "fdtugat0200.htm" reference = "yes" title = "Managing Power Copies">
+   <ITEM href = "fdtugat0201.htm" reference = "yes" title = "Creating Power Copies"/>
+   <ITEM href = "fdtugat0202.htm" reference = "yes" title = "Instantiating Power Copies"/>
+   <ITEM href = "fdtugat0203.htm" reference = "yes" title = "Saving Power Copies into a Catalog"/>
+  </ITEM>
+  <ITEM href = "fdtugat0800.htm" reference = "yes" title = "Search"/>
+  <ITEM href = "fdtugat0500.htm" reference = "yes" title = "Providing Constructed Geometry for 3D Annotations">
+   <ITEM href = "fdtugat0501.htm" reference = "yes" title = "Creating an Automatic Constructed Geometry"/>
+   <ITEM href = "fdtugat0502.htm" reference = "yes" title = "Managing Constructed Geometry"/>
+   <ITEM href = "fdtugat0503.htm" reference = "yes" title = "Creating Threads using Thread Representation Creation"/>
+   <ITEM href = "fdtugat0504.htm" reference = "yes" title = "Creating Extended Cylinder Construction Geometry"/>
+  </ITEM>
+  <ITEM href = "fdtugrfStepImportExport.htm" reference = "yes" title = "Importing and Exporting STEP Files"/>
+ </ITEM>
+ <ITEM href = "fdtugxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "../xomugfdt_C2/xomugfdtxm0100.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Functional Tolerancing and Annotation"/>
+  <ITEM href = "../xomugfdt_C2/xomugfdtxm0300.htm" reference = "yes" title = "Working with the Assembly Requirements Model"/>
+ </ITEM>
+ <ITEM href = "fdtugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "fdtugwd0100.htm" reference = "yes" title = "Functional Tolerancing &amp; Annotation Menu Bar"/>
+  <ITEM href = "fdtugwd0200.htm" reference = "yes" title = "Annotations Toolbar"/>
+  <ITEM href = "fdtugwd1700.htm" reference = "yes" title = "Annotation Set Structure in Specification Tree"/>
+  <ITEM href = "fdtugwd0900.htm" reference = "yes" title = "Dimension Properties Toolbar"/>
+  <ITEM href = "fdtugwd1800.htm" reference = "yes" title = "Numerical Properties Toolbar"/>
+  <ITEM href = "fdtugwd0700.htm" reference = "yes" title = "Reporting Toolbar"/>
+  <ITEM href = "fdtugwd0800.htm" reference = "yes" title = "Style Toolbar"/>
+  <ITEM href = "fdtugwd0300.htm" reference = "yes" title = "Text Properties Toolbar"/>
+  <ITEM href = "fdtugwd0600.htm" reference = "yes" title = "Position and Orientation Toolbar"/>
+  <ITEM href = "fdtugwd0500.htm" reference = "yes" title = "Views/Annotation Planes Toolbar"/>
+  <ITEM href = "fdtugwd0400.htm" reference = "yes" title = "Visualization Toolbar"/>
+  <ITEM href = "fdtugwd1000.htm" reference = "yes" title = "Note Object Attribute Toolbar"/>
+  <ITEM href = "fdtugwd1100.htm" reference = "yes" title = "3D Grid Toolbar"/>
+  <ITEM href = "fdtugwd1400.htm" reference = "yes" title = "Grouping Toolbar"/>
+  <ITEM href = "fdtugwd1300.htm" reference = "yes" title = "Capture Toolbar"/>
+  <ITEM href = "fdtugwd1500.htm" reference = "yes" title = "Geometry for 3D Annotations Toolbar"/>
+  <ITEM href = "fdtugwd1600.htm" reference = "yes" title = "Deviations Toolbar (Compact)"/>
+  <ITEM href = "fdtugwd2000.htm" reference = "yes" title = "User Feature Tolerances Administration Toolbar"/>
+  <ITEM href = "fdtugwd1900.htm" reference = "yes" title = "Tools Palette"/>
+  <ITEM href = "fdtugwd2100.htm" reference = "yes" title = "Assembly Annotation Set Toolbar"/>
+  <ITEM href = "fdtugwd1200.htm" reference = "yes" title = "Workshop Description">
+   <ITEM href = "fdtugwd1201.htm" reference = "yes" title = "Workbench Toolbar"/>
+   <ITEM href = "fdtugwd1202.htm" reference = "yes" title = "Capture Visualization Toolbar"/>
+   <ITEM href = "fdtugwd1203.htm" reference = "yes" title = "Capture Options Toolbar"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "fdtugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascufdt_C2/bascufdt0300.htm" reference = "yes" title = "Tolerancing"/>
+  <ITEM href = "../bascufdt_C2/bascufdt0400.htm" reference = "yes" title = "Display"/>
+  <ITEM href = "../bascufdt_C2/bascufdt0700.htm" reference = "yes" title = "Constructed Geometry"/>
+  <ITEM href = "../bascufdt_C2/bascufdt0200.htm" reference = "yes" title = "Manipulators"/>
+  <ITEM href = "../bascufdt_C2/bascufdt0100.htm" reference = "yes" title = "Dimension"/>
+  <ITEM href = "../bascufdt_C2/bascufdt0500.htm" reference = "yes" title = "Annotation"/>
+  <ITEM href = "../bascufdt_C2/bascufdt0600.htm" reference = "yes" title = "Tolerances"/>
+  <ITEM href = "../bascufdt_C2/bascufdt0800.htm" reference = "yes" title = "View/Annotation Plane"/>
+  <ITEM href = "../cfyugasm_C2/cfyugasmcu0100.htm" reference = "yes" title = "Cache Management for CATProduct and CATProcess Document"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtcu0100.htm" reference = "yes" title = "Cgr Management for 3D Annotation"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtcu0400.htm" reference = "yes" title = "Checking the Operation When Renaming"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtcu0200.htm" reference = "yes" title = "Highlighting of the Related Geometry for 3D Annotation"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtcu0300.htm" reference = "yes" title = "Exporting the 3D Annotation"/>
+  <ITEM href = "../bascufdt_C2/bascufdt0900.htm" reference = "yes" title = "Administration"/>
+ </ITEM>
+ <ITEM href = "fdtugad1000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "fdtugad1100.htm" reference = "yes" title = "About Standards"/>
+  <ITEM href = "../cfyugdr_C2/cfyugdrsa0100.htm" reference = "yes" title = "Before You Begin"/>
+  <ITEM href = "../cfyugdr_C2/cfyugdrsa0200.htm" reference = "yes" title = "Administering Standards and Generative View Styles"/>
+  <ITEM href = "../cfyugdr_C2/cfyugdrsa0300.htm" reference = "yes" title = "Upgrading Standard Files from Previous Releases"/>
+  <ITEM href = "../cfyugdr_C2/cfyugdrsa0401.htm" reference = "yes" title = "About Standards Structure and Edition"/>
+  <ITEM href = "../cfyugdr_C2/cfyugdrsa0600.htm" reference = "yes" title = "Setting Standard Parameters">
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0601.htm" reference = "yes" title = "About Standard Parameters"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0402.htm" reference = "yes" title = "General Parameters"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0403.htm" reference = "yes" title = "Dress-Up parameters"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0404.htm" reference = "yes" title = "Dimension Parameters"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0405.htm" reference = "yes" title = "Dimension Tolerance Formats"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0406.htm" reference = "yes" title = "Dimension Value Formats"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0407.htm" reference = "yes" title = "Pre-defined Formats for Tolerance and Dimension Values"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0408.htm" reference = "yes" title = "Annotation Parameters"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0409.htm" reference = "yes" title = "Frame Definition"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0410.htm" reference = "yes" title = "View Generation Definition"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0411.htm" reference = "yes" title = "Line Thicknesses Definition"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0412.htm" reference = "yes" title = "Pre-defined Styles Definition"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0413.htm" reference = "yes" title = "Pattern Definition"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0414.htm" reference = "yes" title = "Line Type Definition"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0415.htm" reference = "yes" title = "Sheet Format Definition"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0416.htm" reference = "yes" title = "Layout Views Customization"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0417.htm" reference = "yes" title = "Engineering Symbols"/>
+  </ITEM>
+  <ITEM href = "../cfyugdr_C2/cfyugdrsa0500.htm" reference = "yes" title = "Setting Standard Styles">
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0501.htm" reference = "yes" title = "About Styles"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0502.htm" reference = "yes" title = "Geometry Styles"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0503.htm" reference = "yes" title = "Annotation Styles"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0504.htm" reference = "yes" title = "Dimension Styles"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0505.htm" reference = "yes" title = "Dress-up and Dress-up Symbols Styles"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0506.htm" reference = "yes" title = "View Callout Styles"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0507.htm" reference = "yes" title = "Sheet Styles"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0508.htm" reference = "yes" title = "Dimension System Styles"/>
+  </ITEM>
+  <ITEM href = "fdtugad1200.htm" reference = "yes" title = "Tolerancing Schema Catalog"/>
+ </ITEM>
+ <ITEM href = "fdtugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "fdtugrf0500.htm" reference = "yes" title = "Standards">
+   <ITEM href = "fdtugrf0100.htm" reference = "yes" title = "Normative References"/>
+   <ITEM href = "fdtugrf0501.htm" reference = "yes" title = "Dimension Tolerance Display"/>
+   <ITEM href = "fdtugrf0502.htm" reference = "yes" title = "Dimension Numerical Display"/>
+   <ITEM href = "fdtugrf1000.htm" reference = "yes" title = "Dimension Units"/>
+  </ITEM>
+  <ITEM href = "fdtugrf1100.htm" reference = "yes" title = "Semantic Support"/>
+  <ITEM href = "fdtugrf0200.htm" reference = "yes" title = "Principles and Fundamental Rules for Geometrical Tolerancing"/>
+  <ITEM href = "fdtugrf0300.htm" reference = "yes" title = "Geometrical Tolerancing"/>
+  <ITEM href = "fdtugrf0800.htm" reference = "yes" title = "Symbols for Geometrical Tolerances"/>
+  <ITEM href = "fdtugrf0900.htm" reference = "yes" title = "Symbols for Modifiers"/>
+  <ITEM href = "fdtugrf0700.htm" reference = "yes" title = "Datum Principles"/>
+  <ITEM href = "fdtugrf0400.htm" reference = "yes" title = "Concepts">
+   <ITEM href = "fdtugrf0401.htm" reference = "yes" title = "3D Annotations and View/Annotation Planes"/>
+   <ITEM href = "fdtugrf0402.htm" reference = "yes" title = "Non-semantic and Semantic Usage"/>
+   <ITEM href = "fdtugrf0403.htm" reference = "yes" title = "Note Object Attribute"/>
+   <ITEM href = "fdtugrf0404.htm" reference = "yes" title = "Semantic Annotation on Projected Geometries"/>
+  </ITEM>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0200.htm" reference = "yes" title = "3D Functional Tolerancing &amp; Annotation Feature Properties">
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0201.htm" reference = "yes" title = "Tolerancing &amp; Annotations Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0202.htm" reference = "yes" title = "View Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0213.htm" reference = "yes" title = "3D Annotation Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0212.htm" reference = "yes" title = "Dimension Texts Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0209.htm" reference = "yes" title = "Value Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0208.htm" reference = "yes" title = "Tolerance Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0211.htm" reference = "yes" title = "Dimension Line Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0206.htm" reference = "yes" title = "Font Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0204.htm" reference = "yes" title = "Extension Line Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0203.htm" reference = "yes" title = "Numerical Display Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0210.htm" reference = "yes" title = "Text Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0207.htm" reference = "yes" title = "Display Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0205.htm" reference = "yes" title = "Visualization Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0214.htm" reference = "yes" title = "Standard Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0215.htm" reference = "yes" title = "Manufacturing Properties"/>
+   <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0216.htm" reference = "yes" title = "Numerical Properties"/>
+  </ITEM>
+  <ITEM href = "fdtugrf0600.htm" reference = "yes" title = "Text Properties">
+   <ITEM href = "fdtugrf0601.htm" reference = "yes" title = "Text Graphical Properties"/>
+   <ITEM href = "fdtugrf0602.htm" reference = "yes" title = "Text Properties Toolbar"/>
+  </ITEM>
+  <ITEM href = "../cfyugtaa_C2/cfyugtaarf0100.htm" reference = "yes" title = "Statistic Laws">
+   <ITEM href = "../cfyugtaa_C2/cfyugtaarf0101.htm" reference = "yes" title = "Normal Law"/>
+   <ITEM href = "../cfyugtaa_C2/cfyugtaarf0102.htm" reference = "yes" title = "Uniform Law"/>
+   <ITEM href = "../cfyugtaa_C2/cfyugtaarf0103.htm" reference = "yes" title = "Constant Law"/>
+   <ITEM href = "../cfyugtaa_C2/cfyugtaarf0104.htm" reference = "yes" title = "Pearson Law"/>
+   <ITEM href = "../cfyugtaa_C2/cfyugtaarf0105.htm" reference = "yes" title = "Poisson Law"/>
+   <ITEM href = "../cfyugtaa_C2/cfyugtaarf0106.htm" reference = "yes" title = "Snedecor Law"/>
+  </ITEM>
+  <ITEM href = "fdtugrf1200.htm" reference = "yes" title = "Version 4 Functional Dimensioning &amp; Tolerancing Data Migration"/>
+  <ITEM href = "../cfyugfdt_C2/cfyugfdtrf0100.htm" reference = "yes" title = "Annotations and Cache System"/>
+ </ITEM>
+ <ITEM href = "fdtuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "fdtugix.htm" reference = "yes" title = "Index"/>
+</Root>

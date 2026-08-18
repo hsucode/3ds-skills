@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "anrugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "anrugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "anrugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "anruggs00.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "anruggs01.htm" reference = "yes" title = "Entering DMU Engineering Analysis Review Workbench"/>
+  <ITEM href = "anruggs02.htm" reference = "yes" title = "Generating an Image"/>
+  <ITEM href = "anruggs03.htm" reference = "yes" title = "Visualizing Extrema"/>
+  <ITEM href = "anruggs05.htm" reference = "yes" title = "Generating a Report"/>
+ </ITEM>
+ <ITEM href = "anrugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "anrugbt0500.htm" reference = "yes" title = "Results and Images Generation">
+   <ITEM href = "anrugbt0513.htm" reference = "yes" title = "Generating Images"/>
+   <ITEM href = "anrugbt0750.htm" reference = "yes" title = "Activating / Deactivating Images"/>
+   <ITEM href = "anrugbt0751.htm" reference = "yes" title = "Editing Images"/>
+   <ITEM href = "anrugbt0506.htm" reference = "yes" title = "Generating Reports"/>
+  </ITEM>
+  <ITEM href = "anrugbt0700.htm" reference = "yes" title = "Results Management">
+   <ITEM href = "anrugbt0507.htm" reference = "yes" title = "Animating Images"/>
+   <ITEM href = "anrugbt0508.htm" reference = "yes" title = "Cut Plane Analysis"/>
+   <ITEM href = "anrugbt0509.htm" reference = "yes" title = "Amplification Magnitude"/>
+   <ITEM href = "anrugbt0510.htm" reference = "yes" title = "Creating Extrema"/>
+   <ITEM href = "anrugbt0511.htm" reference = "yes" title = "Manipulating the Color Map"/>
+   <ITEM href = "anrugbt0701.htm" reference = "yes" title = "Information"/>
+   <ITEM href = "anrugbt0514.htm" reference = "yes" title = "Images Layout"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "anrugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "anrugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "anrugwd0208.htm" reference = "yes" title = "Toolbars"/>
+ </ITEM>
+ <ITEM href = "anrugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuest_C2/bascuest0106.htm" reference = "yes" title = "Post Processing"/>
+ </ITEM>
+ <ITEM href = "anrugix.htm" reference = "yes" title = "Index"/>
+</Root>

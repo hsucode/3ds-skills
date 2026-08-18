@@ -1,0 +1,171 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "pktugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "pktugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "pktugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "pktuggs01.htm" reference = "yes" title = "Getting Started"/>
+ <ITEM href = "pktugat0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "pktugat0051.htm" reference = "yes" title = "Power Copies">
+   <ITEM href = "pktugat0061.htm" reference = "yes" title = "About Power Copies"/>
+   <ITEM href = "pktugat0053.htm" reference = "yes" title = "Creating a Power Copy"/>
+   <ITEM href = "pktugat0054.htm" reference = "yes" title = "Saving a Power Copy in a Catalog"/>
+   <ITEM href = "pktugat0052.htm" reference = "yes" title = "Instantiating Power Copies">
+    <ITEM href = "pktugat0055.htm" reference = "yes" title = "Instantiating a Power Copy From a Catalog\, From a Document\, From a Selection"/>
+    <ITEM href = "../cfyug_C2/cfyugPC01.htm" reference = "yes" title = "Instantiating Power Copies Using Step By Step Instantiation"/>
+    <ITEM href = "../cfyug_C2/cfyugPC02.htm" reference = "yes" title = "Instantiating Power Copies Using Part Comparison Instantiation"/>
+    <ITEM href = "../cfyugpkt_C2/cfyugpktpwc0001.htm" reference = "yes" title = "Instantiating a Power Copy From a VB Macro"/>
+   </ITEM>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrdesigntable0013.htm" reference = "yes" title = "Storing a Design Table in a Power Copy"/>
+   <ITEM href = "pktugat0059.htm" reference = "yes" title = "Power Copies: Useful Tips"/>
+  </ITEM>
+  <ITEM href = "pktugat0063.htm" reference = "yes" title = "User Features">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0009.htm" reference = "yes" title = "About User Features"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudfat0006.htm" reference = "yes" title = "About the User Feature Definition Window"/>
+   <ITEM href = "pktugat0006.htm" reference = "yes" title = "Creating a User Feature">
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudfat0001.htm" reference = "yes" title = "Creating a User Feature"/>
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudf0015.htm" reference = "yes" title = "About NLS User Features"/>
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudf0001.htm" reference = "yes" title = "Creating a NLS User Feature"/>
+   </ITEM>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudfat0002.htm" reference = "yes" title = "Saving a User Feature in a Catalog"/>
+   <ITEM href = "pktugat0015.htm" reference = "yes" title = "Instantiating a User Feature">
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudfat0004.htm" reference = "yes" title = "Instantiating a User Feature From a Catalog\, From a Document\, From a Selection"/>
+    <ITEM href = "../cfyugpkt_C2/cfyugpktudf0002.htm" reference = "yes" title = "Instantiating a User Feature From a VB Macro"/>
+   </ITEM>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0014.htm" reference = "yes" title = "Modifying a User Feature"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0005.htm" reference = "yes" title = "Assigning a Type to a User Feature"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0013.htm" reference = "yes" title = "Debugging a User Feature"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0016.htm" reference = "yes" title = "Using the Parent/Children Debug Command"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0006.htm" reference = "yes" title = "Referencing User Features in Search Operations"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0007.htm" reference = "yes" title = "User Features: Useful Tips"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0008.htm" reference = "yes" title = "User Features: Limitations"/>
+  </ITEM>
+  <ITEM href = "pktugat0065.htm" reference = "yes" title = "Part and Assembly Templates">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0006.htm" reference = "yes" title = "About Part and Assembly Templates"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0046.htm" reference = "yes" title = "About the Document Template Definition Window"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0042.htm" reference = "yes" title = "Creating a Part Template"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0047.htm" reference = "yes" title = "Instantiating a Part Template"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0043.htm" reference = "yes" title = "Creating a Document Template Containing Meta Inputs"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktattemplate0044.htm" reference = "yes" title = "Instantiating a Document Template Containing Meta Inputs"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0004.htm" reference = "yes" title = "Adding an External Document to a Document Template"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktdoctemplate0007.htm" reference = "yes" title = "Document Templates: Limitations"/>
+  </ITEM>
+  <ITEM href = "pktugat0016.htm" reference = "yes" title = "Knowledge Pattern Features">
+   <ITEM href = "pktugat0019.htm" reference = "yes" title = "About the Knowledge Pattern Feature"/>
+   <ITEM href = "pktugat0017.htm" reference = "yes" title = "About the Knowledge Pattern Editor"/>
+   <ITEM href = "pktugat0072.htm" reference = "yes" title = "Generating Datum Features Using the Knowledge Pattern"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktudf0012.htm" reference = "yes" title = "Instantiating a User Feature Using the Knowledge Pattern"/>
+   <ITEM href = "pktugat0008.htm" reference = "yes" title = "Useful Tips and Limitations"/>
+  </ITEM>
+  <ITEM href = "pktugat0007.htm" reference = "yes" title = "Meta Inputs"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktudf0011.htm" reference = "yes" title = "Interactive Templates Quick Reference"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktudf0010.htm" reference = "yes" title = "About The Insert Object Dialog Box"/>
+ </ITEM>
+ <ITEM href = "pktugat0062.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "pktugat0036.htm" reference = "yes" title = "Working with the Scripting Language">
+   <ITEM href = "pktugat0023.htm" reference = "yes" title = "Creating a Script"/>
+   <ITEM href = "pktugat0025.htm" reference = "yes" title = "Starting from a Script Skeleton"/>
+   <ITEM href = "pktugat0026.htm" reference = "yes" title = "Generating a Document from a Script"/>
+   <ITEM href = "pktugat0009.htm" reference = "yes" title = "Using the Generative Script Language: Overview">
+    <ITEM href = "pktugat0010.htm" reference = "yes" title = "Script Structure"/>
+    <ITEM href = "pktugat0011.htm" reference = "yes" title = "Object Properties"/>
+    <ITEM href = "pktugat0012.htm" reference = "yes" title = "Comments"/>
+    <ITEM href = "pktugat0045.htm" reference = "yes" title = "Operators"/>
+    <ITEM href = "pktugat0014.htm" reference = "yes" title = "Keywords">
+     <ITEM href = "pktScpimport.htm" reference = "yes" title = "import Keyword"/>
+     <ITEM href = "pktScplet.htm" reference = "yes" title = "let Keyword"/>
+     <ITEM href = "pktScpin.htm" reference = "yes" title = "In Keyword"/>
+     <ITEM href = "pktScppublish.htm" reference = "yes" title = "publish Keyword"/>
+     <ITEM href = "pktScpinput.htm" reference = "yes" title = "Input Keyword"/>
+     <ITEM href = "pktScpfrom.htm" reference = "yes" title = "from Keyword"/>
+     <ITEM href = "pktScpcontext.htm" reference = "yes" title = "context Keyword"/>
+     <ITEM href = "pktugisa.htm" reference = "yes" title = "isa Keyword"/>
+    </ITEM>
+    <ITEM href = "pktugat0013.htm" reference = "yes" title = "Variables"/>
+    <ITEM href = "pktugat0033.htm" reference = "yes" title = "Limitations"/>
+    <ITEM href = "pktugat0050.htm" reference = "yes" title = "Generative Script Objects"/>
+    <ITEM href = "pktugat0060.htm" reference = "yes" title = "Using the Generative Knowledge Commands"/>
+   </ITEM>
+   <ITEM href = "pktugat0030.htm" reference = "yes" title = "Specifying a Context"/>
+   <ITEM href = "pktugat0028.htm" reference = "yes" title = "Declaring Input Data"/>
+   <ITEM href = "pktugat0031.htm" reference = "yes" title = "Reusing Input Data: the let Keyword"/>
+   <ITEM href = "pktugTips.htm" reference = "yes" title = "Tips and Tricks">
+    <ITEM href = "pktugTipsGenNaming.htm" reference = "yes" title = "About Generic Naming"/>
+    <ITEM href = "pktugTipsMessage1.htm" reference = "yes" title = "Message: property does not exist"/>
+    <ITEM href = "pktugTipsMessage2.htm" reference = "yes" title = "Message: feature could not be updated"/>
+    <ITEM href = "pktugTipsPath.htm" reference = "yes" title = "How to Specify a File Path (three methods)"/>
+    <ITEM href = "pktugTipsRectPatt.htm" reference = "yes" title = "The Rectangular Pattern is not Generated"/>
+    <ITEM href = "pktugTipsSketch.htm" reference = "yes" title = "Importing Sketches: Recommendation"/>
+    <ITEM href = "pktugTipsStrings.htm" reference = "yes" title = "Specifying Strings: Recommendation"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "pktugat0039.htm" reference = "yes" title = "Use Cases">
+   <ITEM href = "pktugat0070.htm" reference = "yes" title = "The Tow Hook"/>
+   <ITEM href = "pktugat0037.htm" reference = "yes" title = "The Ladder"/>
+   <ITEM href = "pktugat0057.htm" reference = "yes" title = "The Morphing Template"/>
+   <ITEM href = "pktugat0038.htm" reference = "yes" title = "The Pocket Calculator"/>
+   <ITEM href = "pktugat0020.htm" reference = "yes" title = "Creating a Knowledge Pattern"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "pktugxm0000.htm" reference = "yes" title = "Product Knowledge Template Interoperability">
+  <ITEM href = "pktugxm0100.htm" reference = "yes" title = "ENOVIA LCA Interoperability">
+   <ITEM href = "../xomugpkt_C2/xomugpktxm0103.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Product Knowledge Template"/>
+   <ITEM href = "../xomugpkt_C2/xomugpktxm0101.htm" reference = "yes" title = "Working with Assembly Templates in ENOVIA LCA"/>
+   <ITEM href = "../xomugpkt_C2/xomugpktxm0102.htm" reference = "yes" title = "Saving and Using Assembly Templates in ENOVIA LCA"/>
+   <ITEM href = "../xomugpkt_C2/xomugpktxm0300.htm" reference = "yes" title = "Working with Assembly Templates in ENOVIA LCA Using VPM Navigator"/>
+   <ITEM href = "../xomugpkt_C2/xomugpktxm0301.htm" reference = "yes" title = "Instantiating a Part Template From ENOVIA LCA Using the Document Chooser"/>
+  </ITEM>
+  <ITEM href = "pktugxm0200.htm" reference = "yes" title = "ENOVIA VPM Interoperability">
+   <ITEM href = "../xomugpkt_C2/xomugpktxm0201.htm" reference = "yes" title = "Working with Assembly Templates in ENOVIAVPM"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "pktugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "pktugwd0100.htm" reference = "yes" title = "Product Knowledge Template Menu Bar"/>
+  <ITEM href = "pktugwd0200.htm" reference = "yes" title = "Toolbars"/>
+ </ITEM>
+ <ITEM href = "pktugcu0000.htm" reference = "yes" title = "Customizing for Product Knowledge Template">
+  <ITEM href = "../bascukwr_C2/bascuparameasure0100.htm" reference = "yes" title = "Knowledge"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0400.htm" reference = "yes" title = "Units"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0600.htm" reference = "yes" title = "Knowledge Environment"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0700.htm" reference = "yes" title = "Report Generation"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0200.htm" reference = "yes" title = "Parameter Tolerance"/>
+ </ITEM>
+ <ITEM href = "pktugat0071.htm" reference = "yes" title = "References">
+  <ITEM href = "pktugat0027.htm" reference = "yes" title = "Using the Object Browser"/>
+  <ITEM href = "pktScriptBasicWireframePackage.htm" reference = "yes" title = "Basic Wireframe Package">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktgsmcircletypes.htm" reference = "yes" title = "GSMCircle Object"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktgsmlinetypes.htm" reference = "yes" title = "GSMLine Object"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktgsmplanetypes.htm" reference = "yes" title = "GSMPlane Object"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktgsmpointtypes.htm" reference = "yes" title = "GSMPoint Object"/>
+  </ITEM>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptMechanicalModeler.htm" reference = "yes" title = "Mechanical Modeler Package"/>
+  <ITEM href = "pktScriptpartsharedpackage.htm" reference = "yes" title = "Part Shared Package">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktScpConstantEdgeFillet.htm" reference = "yes" title = "Fillet Object"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktScpFillet.htm" reference = "yes" title = "Constant Edge Fillet Object"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktScpPattern.htm" reference = "yes" title = "Pattern Object"/>
+  </ITEM>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptStandardpackage.htm" reference = "yes" title = "Standard Package"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptGSDSharedPackage.htm" reference = "yes" title = "GSD Shared Package"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptGSDPackage.htm" reference = "yes" title = "GSD Package"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktScriptKnowledgeware.htm" reference = "yes" title = "Knowledge Expert Package"/>
+ </ITEM>
+ <ITEM href = "pktugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "pktugmt0030.htm" reference = "yes" title = "Working with PowerCopies">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktmt0005.htm" reference = "yes" title = "Instantiating a PowerCopy From a Macro"/>
+  </ITEM>
+  <ITEM href = "pktugmt0010.htm" reference = "yes" title = "Working with User Features (UDFs): Getting Started">
+   <ITEM href = "../cfyugpkt_C2/cfyugpktmt0003.htm" reference = "yes" title = "Controlling the Orientation of User Feature Inputs"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktmt0002.htm" reference = "yes" title = "Defining an Object Type Based on a User-Defined Feature"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktmt0004.htm" reference = "yes" title = "Creating a NLS User Feature"/>
+   <ITEM href = "../cfyugpkt_C2/cfyugpktmt0001.htm" reference = "yes" title = "Instantiating a User Feature From a Macro"/>
+  </ITEM>
+  <ITEM href = "pktugmt0020.htm" reference = "yes" title = "Working with Document Templates"/>
+ </ITEM>
+ <ITEM href = "pktugfq0000.htm" reference = "yes" title = "Frequently Asked Questions">
+  <ITEM href = "../cfyugpkt_C2/cfyugpktfq0001.htm" reference = "yes" title = "Frequently Asked Questions: User Features"/>
+  <ITEM href = "../cfyugpkt_C2/cfyugpktfq0002.htm" reference = "yes" title = "Frequently Asked Questions: PowerCopies"/>
+ </ITEM>
+ <ITEM href = "pktuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "pktugix.htm" reference = "yes" title = "Index"/>
+</Root>

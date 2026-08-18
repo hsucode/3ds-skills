@@ -1,0 +1,236 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cpdugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cpdugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "cpdugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "cpdugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cpdugut1600.htm" reference = "yes" title = "General Information">
+   <ITEM href = "cpdugut1606.htm" reference = "yes" title = "About Composites Geometry"/>
+   <ITEM href = "cpdugut0522.htm" reference = "yes" title = "About Draping Direction Consistency"/>
+   <ITEM href = "cpdugut1604.htm" reference = "yes" title = "About Materials and Laminates"/>
+   <ITEM href = "cpdugut0222.htm" reference = "yes" title = "About Rosette Transfer"/>
+   <ITEM href = "cpdugut1601.htm" reference = "yes" title = "Defining the Composites Parameters">
+    <ITEM href = "cpdugut1611.htm" reference = "yes" title = "Adding Material"/>
+    <ITEM href = "cpdugut1612.htm" reference = "yes" title = "Adding Directions"/>
+    <ITEM href = "cpdugut1613.htm" reference = "yes" title = "Adding Laminates"/>
+    <ITEM href = "cpdugut1614.htm" reference = "yes" title = "Adding Rosettes"/>
+    <ITEM href = "cpdugut1616.htm" reference = "yes" title = "Adding a Main Stacking Sequence"/>
+    <ITEM href = "cpdugut1618.htm" reference = "yes" title = "Adding Ramp Definitions"/>
+    <ITEM href = "cpdugut2200.htm" reference = "yes" title = "Defining Design Composites Parameters with Power Copies"/>
+   </ITEM>
+   <ITEM href = "cpdugut1605.htm" reference = "yes" title = "Defining Ranges of Values for a Material"/>
+   <ITEM href = "cpdugut1603.htm" reference = "yes" title = "Using Non Crimp Fabrics"/>
+  </ITEM>
+  <ITEM href = "cpdugut0900.htm" reference = "yes" title = "Upgrading Composites Models">
+   <ITEM href = "cpdugut0903.htm" reference = "yes" title = "Retrieving Models from V4 Covering"/>
+   <ITEM href = "cpdugut0901.htm" reference = "yes" title = "Upgrading pre-R15 Composites Models"/>
+   <ITEM href = "cpdugut0902.htm" reference = "yes" title = "Upgrading pre-R18 Composites Models"/>
+   <ITEM href = "cpdugut0904.htm" reference = "yes" title = "Upgrading pre-V5-6R2013 Composites Models"/>
+   <ITEM href = "cpdugut0905.htm" reference = "yes" title = "Upgrading pre-V5-6R2019 Composites Models"/>
+  </ITEM>
+  <ITEM href = "cpdugut0100.htm" reference = "yes" title = "Creating Preliminary Design">
+   <ITEM href = "cpdugut0121.htm" reference = "yes" title = "Defining a Contour"/>
+   <ITEM href = "cpdugut0110.htm" reference = "yes" title = "Defining a Zones Group"/>
+   <ITEM href = "cpdugut0120.htm" reference = "yes" title = "Defining a Zone"/>
+   <ITEM href = "cpdugut0130.htm" reference = "yes" title = "Defining a Transition Zone"/>
+   <ITEM href = "cpdugut0150.htm" reference = "yes" title = "Refining a Transition Zone"/>
+   <ITEM href = "cpdugut0410.htm" reference = "yes" title = "Importing a Laminate"/>
+   <ITEM href = "cpdugut0160.htm" reference = "yes" title = "About ITP and ITP Height"/>
+   <ITEM href = "cpdugut0161.htm" reference = "yes" title = "Creating an ITP Height"/>
+   <ITEM href = "cpdugut0162.htm" reference = "yes" title = "Creating an ITP"/>
+   <ITEM href = "cpdugut0140.htm" reference = "yes" title = "Running the Connection Generator"/>
+   <ITEM href = "cpdugut2003.htm" reference = "yes" title = "Analyzing Zones Bridges"/>
+   <ITEM href = "cpdugut0201.htm" reference = "yes" title = "Creating a Stack-up File From Zones"/>
+   <ITEM href = "cpdugut0217.htm" reference = "yes" title = "Creating a Stack-up File from Core Samples"/>
+   <ITEM href = "cpdugut0170.htm" reference = "yes" title = "Creating a Solid From Zones"/>
+   <ITEM href = "cpdugut0171.htm" reference = "yes" title = "Creating an Associative Solid From Zones"/>
+   <ITEM href = "cpdugut0172.htm" reference = "yes" title = "Updating the Solid"/>
+   <ITEM href = "cpdugut0180.htm" reference = "yes" title = "Creating a Drop-off"/>
+   <ITEM href = "cpdugut0218.htm" reference = "yes" title = "Slicing a Solid"/>
+  </ITEM>
+  <ITEM href = "cpdugut1900.htm" reference = "yes" title = "Creating Plies with a Grid Approach">
+   <ITEM href = "cpdugut0181.htm" reference = "yes" title = "About Drop-Off"/>
+   <ITEM href = "cpdugut1901.htm" reference = "yes" title = "Defining the Panel"/>
+   <ITEM href = "cpdugut1910.htm" reference = "yes" title = "Defining the Grid"/>
+   <ITEM href = "cpdugut1903.htm" reference = "yes" title = "Managing the Virtual Stacking">
+    <ITEM href = "cpdugut1930.htm" reference = "yes" title = "About the Virtual Stacking Management"/>
+    <ITEM href = "cpdugut1931.htm" reference = "yes" title = "About Lock Symmetry"/>
+    <ITEM href = "cpdugut1932.htm" reference = "yes" title = "Using the Virtual Stacking 2D Viewer and Options"/>
+    <ITEM href = "cpdugut1933.htm" reference = "yes" title = "Using the Virtual Stacking Contextual Menus"/>
+    <ITEM href = "cpdugut1934.htm" reference = "yes" title = "Highlighting Data in the Virtual Stacking"/>
+    <ITEM href = "cpdugut1935.htm" reference = "yes" title = "Using Miscellaneous Virtual Stacking Tools"/>
+    <ITEM href = "cpdugut1936.htm" reference = "yes" title = "Recomputing the Virtual Stacking from the Grid"/>
+    <ITEM href = "cpdugut1942.htm" reference = "yes" title = "Maximizing the Symmetry"/>
+    <ITEM href = "cpdugut1937.htm" reference = "yes" title = "Merging Domains in the Virtual Stacking"/>
+    <ITEM href = "cpdugut1938.htm" reference = "yes" title = "Creating a New Stacking Area in the Virtual Stacking"/>
+    <ITEM href = "cpdugut1939.htm" reference = "yes" title = "Checking Ply Rules in the Virtual Stacking"/>
+    <ITEM href = "cpdugut1940.htm" reference = "yes" title = "Editing Rows in the Virtual Stacking"/>
+    <ITEM href = "cpdugut1941.htm" reference = "yes" title = "Valuating Cells"/>
+    <ITEM href = "cpdugut1944.htm" reference = "yes" title = "Applying a Laminate from a Main Stacking Sequence"/>
+   </ITEM>
+   <ITEM href = "cpdugut1906.htm" reference = "yes" title = "Managing Modified Stress Data"/>
+   <ITEM href = "cpdugut1911.htm" reference = "yes" title = "Generating the Plies from the Virtual Stacking"/>
+   <ITEM href = "cpdugut1929.htm" reference = "yes" title = "Generating a Top Surface from Virtual Stackings"/>
+   <ITEM href = "cpdugut1945.htm" reference = "yes" title = "Checking Plies Groups for Coincident Edges"/>
+   <ITEM href = "cpdugut1918.htm" reference = "yes" title = "Specifying a Ramp Definition"/>
+   <ITEM href = "cpdugut1923.htm" reference = "yes" title = "Creating a Ramp Support"/>
+   <ITEM href = "cpdugut1902.htm" reference = "yes" title = "About Staggering Edition"/>
+   <ITEM href = "cpdugut1927.htm" reference = "yes" title = "Creating Multi-Parallel Curves"/>
+   <ITEM href = "cpdugut1904.htm" reference = "yes" title = "Swapping Edges"/>
+   <ITEM href = "cpdugut1908.htm" reference = "yes" title = "Creating a Local Drop-Off"/>
+   <ITEM href = "cpdugut1919.htm" reference = "yes" title = "Managing Drop-Off"/>
+   <ITEM href = "cpdugut1912.htm" reference = "yes" title = "Re-routing Plies"/>
+   <ITEM href = "cpdugut1905.htm" reference = "yes" title = "Creating Angle Cuts"/>
+   <ITEM href = "cpdugut1907.htm" reference = "yes" title = "Using the Grid Angle Cut Wizard"/>
+   <ITEM href = "cpdugut1913.htm" reference = "yes" title = "Synchronizing from the Virtual Stacking"/>
+   <ITEM href = "cpdugut1914.htm" reference = "yes" title = "Relimiting Plies"/>
+   <ITEM href = "cpdugut1943.htm" reference = "yes" title = "Importing/Exporting the Composites Design"/>
+   <ITEM href = "cpdugut1946.htm" reference = "yes" title = "Merging Grid Definitions"/>
+   <ITEM href = "cpdugut1947.htm" reference = "yes" title = "Assembling Plies Groups by Merging Plies"/>
+  </ITEM>
+  <ITEM href = "cpdugut0200.htm" reference = "yes" title = "Creating Plies">
+   <ITEM href = "cpdugut0203.htm" reference = "yes" title = "Defining a Plies Group"/>
+   <ITEM href = "cpdugut0202.htm" reference = "yes" title = "Creating Plies From Zones"/>
+   <ITEM href = "cpdugut0219.htm" reference = "yes" title = "Creating Plies from Slicing"/>
+   <ITEM href = "cpdugut0204.htm" reference = "yes" title = "Creating Plies Manually"/>
+   <ITEM href = "cpdugut0221.htm" reference = "yes" title = "Creating a Variable Core"/>
+   <ITEM href = "cpdugut0205.htm" reference = "yes" title = "Creating a Core"/>
+   <ITEM href = "cpdugut0206.htm" reference = "yes" title = "Creating a Stack-Up File From Plies"/>
+   <ITEM href = "cpdugut0207.htm" reference = "yes" title = "Reading a Stack-Up File From Plies"/>
+   <ITEM href = "cpdugut0225.htm" reference = "yes" title = "About Limit Contours"/>
+   <ITEM href = "cpdugut0208.htm" reference = "yes" title = "Creating a Limit Contour"/>
+   <ITEM href = "cpdugut0209.htm" reference = "yes" title = "Creating Limit Contours for Plies from Input File"/>
+   <ITEM href = "cpdugut0212.htm" reference = "yes" title = "Creating Darts"/>
+   <ITEM href = "cpdugut0213.htm" reference = "yes" title = "Creating a Symmetric Plies Stacking"/>
+   <ITEM href = "cpdugut2002.htm" reference = "yes" title = "Creating/Deleting Symmetric Plies"/>
+   <ITEM href = "cpdugut2001.htm" reference = "yes" title = "Merging Plies"/>
+   <ITEM href = "cpdugut1924.htm" reference = "yes" title = "Creating a No Drop-Off Area"/>
+   <ITEM href = "cpdugut2006.htm" reference = "yes" title = "Adding Material to Plies Manually"/>
+   <ITEM href = "cpdugut2008.htm" reference = "yes" title = "Using the Material Addition Wizard"/>
+   <ITEM href = "cpdugut0800.htm" reference = "yes" title = "Removing Ply Shells"/>
+   <ITEM href = "cpdugut0220.htm" reference = "yes" title = "Merging Stackings"/>
+   <ITEM href = "cpdugut0223.htm" reference = "yes" title = "Creating Rounded Corners on Contours"/>
+  </ITEM>
+  <ITEM href = "cpdugut1917.htm" reference = "yes" title = "Creating Top Surfaces and Solids">
+   <ITEM href = "cpdugut1928.htm" reference = "yes" title = "About Iso-Thickness Areas"/>
+   <ITEM href = "cpdugut1909.htm" reference = "yes" title = "Creating Iso-Thickness Areas"/>
+   <ITEM href = "cpdugut1925.htm" reference = "yes" title = "Using the Junction Lines Wizard"/>
+   <ITEM href = "cpdugut1916.htm" reference = "yes" title = "Creating Junction Lines"/>
+   <ITEM href = "cpdugut1915.htm" reference = "yes" title = "Creating the Solid"/>
+   <ITEM href = "cpdugut0214.htm" reference = "yes" title = "Creating a Solid From Plies"/>
+   <ITEM href = "cpdugut1926.htm" reference = "yes" title = "Taking Variable Cores into Account in Solids or Top Sufaces"/>
+  </ITEM>
+  <ITEM href = "cpdugut0300.htm" reference = "yes" title = "Analyzing">
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdonthefly.htm" reference = "yes" title = "Displaying Information on the Fly"/>
+   <ITEM href = "../cfyugcpd_C2/cfyStackMgt00.htm" reference = "yes" title = "Using the Stacking Management">
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt01.htm" reference = "yes" title = "Using the Stacking Management 2D Viewer and Options"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt08.htm" reference = "yes" title = "Selecting Plies in Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt09.htm" reference = "yes" title = "Selecting Core Samples in Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt10.htm" reference = "yes" title = "Reviewing Area and Length and Center of Gravity"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt02.htm" reference = "yes" title = "Displaying Information in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt03.htm" reference = "yes" title = "Filtering Rows in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt04.htm" reference = "yes" title = "Editing Rows in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt05.htm" reference = "yes" title = "Performing Cut/Copy/Paste in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt11.htm" reference = "yes" title = "Moving Rows in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt06.htm" reference = "yes" title = "Previewing Entities in the Stacking Management"/>
+    <ITEM href = "../cfyugcpd_C2/cfyStackMgt07.htm" reference = "yes" title = "Using the Stacking Management in Selection Mode"/>
+   </ITEM>
+   <ITEM href = "cpdugut0216.htm" reference = "yes" title = "Checking Contours"/>
+   <ITEM href = "cpdugut0330.htm" reference = "yes" title = "Creating Ply Sections"/>
+   <ITEM href = "cpdugut0350.htm" reference = "yes" title = "Retrieving the Properties of a Beam Section"/>
+   <ITEM href = "cpdugut0211.htm" reference = "yes" title = "Exploding Plies"/>
+   <ITEM href = "cpdugut0340.htm" reference = "yes" title = "Creating Multiple Core Samplings"/>
+   <ITEM href = "cpdugut1615.htm" reference = "yes" title = "Previewing the Rosette"/>
+   <ITEM href = "cpdugut1617.htm" reference = "yes" title = "Creating a Rosette Transfer Curve"/>
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdnumanalysis.htm" reference = "yes" title = "Performing a Numerical Analysis"/>
+  </ITEM>
+  <ITEM href = "cpdugut0600.htm" reference = "yes" title = "Exporting Data">
+   <ITEM href = "cpdugut0601.htm" reference = "yes" title = "Exporting Ply Data"/>
+   <ITEM href = "cpdugut0603.htm" reference = "yes" title = "Exporting To XML"/>
+   <ITEM href = "cpdugut0610.htm" reference = "yes" title = "Managing Laser Projections">
+    <ITEM href = "cpdugut0608.htm" reference = "yes" title = "About Laser Projections"/>
+    <ITEM href = "cpdugut0607.htm" reference = "yes" title = "Creating a Laser Projector"/>
+    <ITEM href = "cpdugut0605.htm" reference = "yes" title = "Exporting a Laser Projection"/>
+    <ITEM href = "cpdugut0606.htm" reference = "yes" title = "Reading a Laser Projection File"/>
+   </ITEM>
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdplybook.htm" reference = "yes" title = "Creating a Ply Book"/>
+  </ITEM>
+  <ITEM href = "cpdugut1400.htm" reference = "yes" title = "Splice Zone">
+   <ITEM href = "cpdugut1401.htm" reference = "yes" title = "Creating a Butt Splice Zone"/>
+   <ITEM href = "cpdugut1402.htm" reference = "yes" title = "Creating a No Splice Zone"/>
+   <ITEM href = "cpdugut1403.htm" reference = "yes" title = "Creating a Gap Offset on a Splice Zone"/>
+   <ITEM href = "cpdugut0210.htm" reference = "yes" title = "Creating Splice Plies"/>
+   <ITEM href = "cpdugut0224.htm" reference = "yes" title = "Creating Splice Plies from Producibility"/>
+  </ITEM>
+  <ITEM href = "cpdugut0500.htm" reference = "yes" title = "Creating Manufacturing Process">
+   <ITEM href = "cpdugut0511.htm" reference = "yes" title = "Preparing for Synchronization"/>
+   <ITEM href = "cpdugut0510.htm" reference = "yes" title = "Creating a Manufacturing Document"/>
+   <ITEM href = "cpdugut0570.htm" reference = "yes" title = "Synchronizing a Manufacturing Document"/>
+   <ITEM href = "cpdugut0520.htm" reference = "yes" title = "Swapping the Skin"/>
+   <ITEM href = "cpdugut0521.htm" reference = "yes" title = "Swapping the Skin with Wrap Curve"/>
+   <ITEM href = "cpdugut0531.htm" reference = "yes" title = "Defining the EEOP"/>
+   <ITEM href = "cpdugut0532.htm" reference = "yes" title = "Defining the MEOP"/>
+   <ITEM href = "cpdugut0541.htm" reference = "yes" title = "About the Material Excess"/>
+   <ITEM href = "cpdugut0540.htm" reference = "yes" title = "Defining the Material Excess"/>
+   <ITEM href = "cpdugut0550.htm" reference = "yes" title = "Creating Additional Geometries"/>
+   <ITEM href = "cpdugut0560.htm" reference = "yes" title = "Creating Stacking Texts"/>
+   <ITEM href = "cpdugut0580.htm" reference = "yes" title = "Creating Stacking Texts on Plies"/>
+   <ITEM href = "cpdugut2007.htm" reference = "yes" title = "Adding a Stagger Origin Point"/>
+  </ITEM>
+  <ITEM href = "cpdugut1700.htm" reference = "yes" title = "Producibility and Flattening">
+   <ITEM href = "cpdugut2300.htm" reference = "yes" title = "Managing Producibilities">
+    <ITEM href = "cpdugut2301.htm" reference = "yes" title = "About Composites Fiber Modeling"/>
+    <ITEM href = "cpdugut2302.htm" reference = "yes" title = "Creating a Producibility for Fiber Placement"/>
+    <ITEM href = "cpdugut2303.htm" reference = "yes" title = "Creating a Producibility for Hand Layup"/>
+    <ITEM href = "cpdugut2304.htm" reference = "yes" title = "Editing the Producibility Table"/>
+    <ITEM href = "../cfyugcpd_C2/cfyugproducibilityinspection.htm" reference = "yes" title = "Inspecting the Producibility"/>
+   </ITEM>
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdfiberdirection.htm" reference = "yes" title = "Displaying the Fiber Direction"/>
+   <ITEM href = "cpdugut1703.htm" reference = "yes" title = "Flattening Plies"/>
+   <ITEM href = "cpdugut1705.htm" reference = "yes" title = "Categorizing Flatten Body Elements"/>
+   <ITEM href = "cpdugut1704.htm" reference = "yes" title = "Transferring a Geometry 2D to 3D"/>
+   <ITEM href = "cpdugut1706.htm" reference = "yes" title = "Unfolding Plies"/>
+  </ITEM>
+  <ITEM href = "cpdugut1300.htm" reference = "yes" title = "Mirror Part">
+   <ITEM href = "cpdugut1301.htm" reference = "yes" title = "Creating a Mirror Part"/>
+   <ITEM href = "cpdugut1302.htm" reference = "yes" title = "Synchronizing a Mirror Part"/>
+  </ITEM>
+  <ITEM href = "cpdugut1000.htm" reference = "yes" title = "Interoperability with Knowledge Expert">
+   <ITEM href = "../xomugcpd_C2/xomugcpdxm0000.htm" reference = "yes" title = "Composites Interoperability">
+    <ITEM href = "../xomugcpd_C2/xomugcpdxm0100.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Composites Design"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "cpdugut2100.htm" reference = "yes" title = "Working with Surfaces">
+   <ITEM href = "../cfyug_C2/cfyugbt0325.htm" reference = "yes" title = "Smoothing Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugjoin.htm" reference = "yes" title = "Joining Surfaces or Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugbt0321.htm" reference = "yes" title = "Healing Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugbt0328.htm" reference = "yes" title = "Simplifying Surfaces"/>
+  </ITEM>
+  <ITEM href = "cpdugut1100.htm" reference = "yes" title = "Integration With Generative Shape Design">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugcircle3D.htm" reference = "yes" title = "Creating Circles"/>
+   <ITEM href = "../cfyug_C2/cfyugunfold.htm" reference = "yes" title = "Unfolding a Surface"/>
+   <ITEM href = "../cfyug_C2/cfyugtransfer.htm" reference = "yes" title = "Transferring Elements"/>
+  </ITEM>
+  <ITEM href = "cpdugut1200.htm" reference = "yes" title = "Integration With Drafting">
+   <ITEM href = "cpdugut1201.htm" reference = "yes" title = "Creating a Drawing"/>
+   <ITEM href = "cpdugut1202.htm" reference = "yes" title = "Producing Drawings with Generative View Styles"/>
+   <ITEM href = "cpdugut1203.htm" reference = "yes" title = "Composites Design Parameters in Generative View Styles"/>
+  </ITEM>
+  <ITEM href = "cpdugut1800.htm" reference = "yes" title = "Integration With FTA">
+   <ITEM href = "../cfyugcpd_C2/cfyugcpdfta.htm" reference = "yes" title = "Linking an Annotation to Composites"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cpdugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "cpdugwd0101.htm" reference = "yes" title = "Composites Menu Bar"/>
+  <ITEM href = "cpdugwd0102.htm" reference = "yes" title = "Grid Composites Menu Bar"/>
+  <ITEM href = "cpdugwd0201.htm" reference = "yes" title = "Composites Toolbars"/>
+  <ITEM href = "cpdugwd0202.htm" reference = "yes" title = "Grid Composites Toolbars"/>
+  <ITEM href = "cpdugwd1200.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "cpdugcu0000.htm" reference = "yes" title = "Customizing"/>
+ <ITEM href = "cpduggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "cpdugix.htm" reference = "yes" title = "Index"/>
+</Root>

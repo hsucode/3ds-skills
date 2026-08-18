@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugigriptrnstg.htm" reference = "yes" title = "Transforming Tags"/>
+ <ITEM href = "cfyugigriptlpltt.htm" reference = "yes" title = "About the Tools Palette"/>
+ <ITEM href = "cfyugigripsnptgprt.htm" reference = "yes" title = "Snapping a Tag to a Part"/>
+ <ITEM href = "cfyugigripsimrpt03.htm" reference = "yes" title = "Updating Cycle Time Reporting"/>
+ <ITEM href = "cfyugigripsimrpt02.htm" reference = "yes" title = "Generating Simulation Reports"/>
+ <ITEM href = "cfyugigripsimrpt01.htm" reference = "yes" title = "Selecting the Parameters for Simulation Reporting"/>
+ <ITEM href = "cfyugigripsimrpt.htm" reference = "yes" title = "Using Simulation Reporting"/>
+ <ITEM href = "cfyugigripreprnttag.htm" reference = "yes" title = "Changing Tag or Tag Group Parents"/>
+ <ITEM href = "cfyugigripprjtg.htm" reference = "yes" title = "Projecting a Tag"/>
+ <ITEM href = "cfyugigripmrrtgrp.htm" reference = "yes" title = "Mirroring a Tag Group or Robot Task"/>
+ <ITEM href = "cfyugigripmnttl.htm" reference = "yes" title = "Mounting a Device"/>
+ <ITEM href = "cfyugigripintrplttg.htm" reference = "yes" title = "Interpolating Tags"/>
+ <ITEM href = "cfyugigripedmftloc.htm" reference = "yes" title = "Modifying the Manufacturing Location"/>
+ <ITEM href = "cfyugigripcrttggrp.htm" reference = "yes" title = "Creating a Tag Group"/>
+ <ITEM href = "cfyugigripcrttg.htm" reference = "yes" title = "Creating Tags"/>
+ <ITEM href = "cfyugigrip0210.htm" reference = "yes" title = "Computing Rail/Gantry Values"/>
+ <ITEM href = "cfyugigrip0208.htm" reference = "yes" title = "Modify Tags Orientation"/>
+ <ITEM href = "cfyugigrip0205.htm" reference = "yes" title = "About VB Exposition of Attachments"/>
+ <ITEM href = "cfyugigrip0200.htm" reference = "yes" title = "Multiple Resource Simulation"/>
+ <ITEM href = "cfyugigrip0180.htm" reference = "yes" title = "MT Jog Device"/>
+ <ITEM href = "cfyugigrip0120.htm" reference = "yes" title = "Creating and Editing Profiles">
+  <ITEM href = "cfyugigrip0165.htm" reference = "yes" title = "Creating Applicative Profiles">
+   <ITEM href = "cfyugigrip0155.htm" reference = "yes" title = "Creating a Feature Dictionary"/>
+   <ITEM href = "cfyugigrip0160.htm" reference = "yes" title = "Using Applicative Parameter Profiles"/>
+  </ITEM>
+  <ITEM href = "cfyugigrip0170.htm" reference = "yes" title = "Creating Device Profiles">
+   <ITEM href = "cfyugigrip0125.htm" reference = "yes" title = "Creating and Editing a Tool Profile"/>
+   <ITEM href = "cfyugigrip0130.htm" reference = "yes" title = "Creating and Editing a Motion Profile"/>
+   <ITEM href = "cfyugigrip0135.htm" reference = "yes" title = "Creating and Editing an Accuracy Profile"/>
+   <ITEM href = "cfyugigrip0140.htm" reference = "yes" title = "Creating and Editing an Object Profile"/>
+   <ITEM href = "cfyugigrip0145.htm" reference = "yes" title = "Defining Auxiliary Devices"/>
+   <ITEM href = "cfyugigrip0150.htm" reference = "yes" title = "About Robot Controller Profiles"/>
+  </ITEM>
+  <ITEM href = "cfyugigripcntrlprop.htm" reference = "yes" title = "Defining a Robot's Singularity Tolerance"/>
+ </ITEM>
+ <ITEM href = "cfyugigrip0115.htm" reference = "yes" title = "Importing a Robot into a Workcell"/>
+ <ITEM href = "cfyugigrip0110.htm" reference = "yes" title = "Using Filters to Locate Robots"/>
+ <ITEM href = "cfyugigrip0105.htm" reference = "yes" title = "Using the Catalog Browser Window"/>
+ <ITEM href = "cfyugigrip0100.htm" reference = "yes" title = "Setting Up the Catalog Browser"/>
+</Root>

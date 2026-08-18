@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "stlugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "stlugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "stlugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "stluggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "stluggs02.htm" reference = "yes" title = "Tessellating a Surface"/>
+  <ITEM href = "stluggs03.htm" reference = "yes" title = "Repairing the Mesh"/>
+  <ITEM href = "stluggs04.htm" reference = "yes" title = "Checking the Mesh Quality"/>
+ </ITEM>
+ <ITEM href = "stlugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "stlugbt0101.htm" reference = "yes" title = "Using the Keyboard"/>
+  <ITEM href = "stlugbt0100.htm" reference = "yes" title = "STL files">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscloudimport.htm" reference = "yes" title = "Importing One Digit File"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscloudimportmultiple.htm" reference = "yes" title = "Importing Several Digit Files"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsexport.htm" reference = "yes" title = "Exporting Clouds of Points or Meshes"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvssaveAMF.htm" reference = "yes" title = "Saving as AMF File"/>
+  </ITEM>
+  <ITEM href = "stlugbt0200.htm" reference = "yes" title = "STL Edition">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscldactivate.htm" reference = "yes" title = "Activating a Portion of a Cloud"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsremovefromcloud.htm" reference = "yes" title = "Removing Elements from a Cloud of Points"/>
+  </ITEM>
+  <ITEM href = "stlugbt0300.htm" reference = "yes" title = "STL Mesh">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvstessellation.htm" reference = "yes" title = "Creating a Mesh"/>
+   <ITEM href = "stlugbt0303.htm" reference = "yes" title = "Tessellating an Object"/>
+   <ITEM href = "stlugbt0302.htm" reference = "yes" title = "Offsetting a Mesh"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsflipedges.htm" reference = "yes" title = "Flipping Edges"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvssmoothpolygon.htm" reference = "yes" title = "Smoothing Meshes"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshcleaner.htm" reference = "yes" title = "Cleaning a Mesh"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsfillholes.htm" reference = "yes" title = "Filling Holes on Meshes"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscreatetriangles.htm" reference = "yes" title = "Creating Triangles Interactively"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsdecimate.htm" reference = "yes" title = "Decimating Meshes"/>
+  </ITEM>
+  <ITEM href = "stlugbt0500.htm" reference = "yes" title = "STL Operations">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshmerge.htm" reference = "yes" title = "Merging Meshes"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvssplitpolygon.htm" reference = "yes" title = "Splitting Meshes"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshstrimsplit.htm" reference = "yes" title = "Trimming or Splitting a Mesh"/>
+  </ITEM>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsclouddisplayoptions.htm" reference = "yes" title = "Applying Display Modes"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsmodifycellproperties.htm" reference = "yes" title = "Modifying Cell Properties"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscloudinfo.htm" reference = "yes" title = "Displaying Information"/>
+ </ITEM>
+ <ITEM href = "stlugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "stlugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "stlugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "stlugwd0400.htm" reference = "yes" title = "Specification Tree"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsproperties.htm" reference = "yes" title = "Properties"/>
+ </ITEM>
+ <ITEM href = "stlugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascudse_C2/bascudse0000.htm" reference = "yes" title = "Digitized Shape Editor"/>
+ </ITEM>
+ <ITEM href = "stlugad0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsMeshDraftinggvs.htm" reference = "yes" title = "Setting GVS Parameters for Mesh Drawings"/>
+ </ITEM>
+ <ITEM href = "stlugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscldselectionparam.htm" reference = "yes" title = "Parameters for the Activate\, Remove and Split dialog boxes"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscloudimportparameters.htm" reference = "yes" title = "Parameters for the Import of Digit Files"/>
+ </ITEM>
+ <ITEM href = "stlugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "stlugmt0100.htm" reference = "yes" title = "Using Points in Generative Shape Design"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshdrawing.htm" reference = "yes" title = "Creating a Drawing from Meshes"/>
+ </ITEM>
+ <ITEM href = "stluggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "stlugix.htm" reference = "yes" title = "Index"/>
+</Root>

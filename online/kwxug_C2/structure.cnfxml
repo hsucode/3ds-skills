@@ -1,0 +1,132 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "kwxugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "kwxugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "kwxugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "kwxuggs01.htm" reference = "yes" title = "Getting Started"/>
+ <ITEM href = "kwxugbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "kwxugbt0001.htm" reference = "yes" title = "About RuleBases">
+   <ITEM href = "kwxugat0012.htm" reference = "yes" title = "Storing a Rule Base in a Catalog"/>
+   <ITEM href = "kwxugat0034.htm" reference = "yes" title = "Using a Rule Base Stored in a Catalog"/>
+   <ITEM href = "kwxugat0010.htm" reference = "yes" title = "Importing a Rule Base"/>
+   <ITEM href = "kwxugat0021.htm" reference = "yes" title = "Activating and Deactivating a Rule Base"/>
+   <ITEM href = "kwxugat0016.htm" reference = "yes" title = "Solving a Rule Base"/>
+  </ITEM>
+  <ITEM href = "kwxugbt0002.htm" reference = "yes" title = "About Rule Sets">
+   <ITEM href = "kwxugat0032.htm" reference = "yes" title = "Creating Rule Sets interactively"/>
+   <ITEM href = "kwxugat0023.htm" reference = "yes" title = "Activating and Deactivating a Rule Set"/>
+   <ITEM href = "kwxugat0038.htm" reference = "yes" title = "Displaying the Summary of Errors at the Rule Set Level"/>
+  </ITEM>
+  <ITEM href = "kwxugbt0003.htm" reference = "yes" title = "About Expert Checks">
+   <ITEM href = "kwxugat0029.htm" reference = "yes" title = "Creating an Expert Check"/>
+   <ITEM href = "kwxughlp005.htm" reference = "yes" title = "About the Check Editor"/>
+   <ITEM href = "kwxugat0011.htm" reference = "yes" title = "Performing an Expert Check Using the KWE Advanced Language"/>
+   <ITEM href = "kwxugat0024.htm" reference = "yes" title = "Editing an Expert Check"/>
+   <ITEM href = "kwxugat0051.htm" reference = "yes" title = "Editing the Check Name"/>
+   <ITEM href = "kwxugat0025.htm" reference = "yes" title = "Activating and Deactivating an Expert Check"/>
+   <ITEM href = "kwxugat0031.htm" reference = "yes" title = "Accessing the Expert Check in the Check Body"/>
+   <ITEM href = "kwxugat0026.htm" reference = "yes" title = "Highlighting Invalid Features"/>
+   <ITEM href = "kwxugat0014.htm" reference = "yes" title = "Generating a Check Report"/>
+   <ITEM href = "kwxugat0045.htm" reference = "yes" title = "Using the Check Analysis Tool"/>
+   <ITEM href = "kwxugat0043.htm" reference = "yes" title = "Performing a Global Analysis of Checks">
+    <ITEM href = "kwxugat0047.htm" reference = "yes" title = "Introducing the Default Check Report"/>
+   </ITEM>
+   <ITEM href = "kwxugat0046.htm" reference = "yes" title = "Customizing Check Reports"/>
+  </ITEM>
+  <ITEM href = "kwxugbt0004.htm" reference = "yes" title = "About Expert Rules">
+   <ITEM href = "kwxugat0028.htm" reference = "yes" title = "Creating an Expert Rule"/>
+   <ITEM href = "kwxugat0030.htm" reference = "yes" title = "About the Rule Editor"/>
+   <ITEM href = "kwxugat0027.htm" reference = "yes" title = "Editing an Expert Rule"/>
+  </ITEM>
+  <ITEM href = "kwxugat0018.htm" reference = "yes" title = "Using the Knowledge Expert Language (KWE)"/>
+ </ITEM>
+ <ITEM href = "kwxugat0000.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "kwxugat0015.htm" reference = "yes" title = "Launching a Check Correction Method">
+   <ITEM href = "kwxugat00151.htm" reference = "yes" title = "Checking with Knowledge Language and Correcting Function with VB Script"/>
+   <ITEM href = "kwxugat00152.htm" reference = "yes" title = "Checking with Knowledge Language and Correcting Function with User Function"/>
+   <ITEM href = "kwxugat00153.htm" reference = "yes" title = "Checking with Knowledge Advanced Language and Correcting Function with VB Script"/>
+   <ITEM href = "kwxugat00154.htm" reference = "yes" title = "Checking with Knowledge Advanced Language and Correcting Function with User Function"/>
+  </ITEM>
+  <ITEM href = "kwxugat0033.htm" reference = "yes" title = "Defining Rules Working on UDFs"/>
+  <ITEM href = "kwxugat0017.htm" reference = "yes" title = "Creating Rules and Checks in VB Script"/>
+ </ITEM>
+ <ITEM href = "kwxugat0049.htm" reference = "yes" title = "Reference">
+  <ITEM href = "kwxughlpfsfillet.htm" reference = "yes" title = "Automotive BiW Fastening Package"/>
+  <ITEM href = "../cfyugelecK_C2/cfyugelecKPackage.htm" reference = "yes" title = "Electrical Package in Knowledge Expert"/>
+  <ITEM href = "kwxughlpEquipmentSupportStructurePackagetm.htm" reference = "yes" title = "Equipment Support Structure Package"/>
+  <ITEM href = "kwxughlpfsanalysis.htm" reference = "yes" title = "FSAnalysis Package"/>
+  <ITEM href = "kwxughlpfsconstraint.htm" reference = "yes" title = "FSConstraint Package"/>
+  <ITEM href = "kwxughlpfsgeometry.htm" reference = "yes" title = "FSGeometry Package"/>
+  <ITEM href = "kwxughlpfssharedanalysis.htm" reference = "yes" title = "FSSharedAnalysis Package"/>
+  <ITEM href = "kwxughlpfssharedgeometry.htm" reference = "yes" title = "FSSharedGeometry Package"/>
+  <ITEM href = "kwxughlpfunctions.htm" reference = "yes" title = "Functions Package">
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpAnalysisoperators.htm" reference = "yes" title = "Analysis Operators"/>
+   <ITEM href = "kwxughlpgeneratescript.htm" reference = "yes" title = "Generative Knowledge"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpMath.htm" reference = "yes" title = "Mathematical Functions"/>
+   <ITEM href = "../cfyugelecK_C2/cfyugelecKUserFunctions.htm" reference = "yes" title = "Electrical User Functions"/>
+   <ITEM href = "kwxughlpoperators.htm" reference = "yes" title = "Operators"/>
+   <ITEM href = "kwxughlppartmeasures.htm" reference = "yes" title = "Part Measures"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpString.htm" reference = "yes" title = "String Methods and Functions"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0011.htm" reference = "yes" title = "Space Analysis"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0012.htm" reference = "yes" title = "Messages"/>
+   <ITEM href = "../cfyug_C2/cfyugkwrmeasures.htm" reference = "yes" title = "Measures"/>
+  </ITEM>
+  <ITEM href = "kwxughlpknowledgeadvisor.htm" reference = "yes" title = "Knowledge Advisor package"/>
+  <ITEM href = "kwxughlpknowledgeexpert.htm" reference = "yes" title = "Knowledge Expert Package"/>
+  <ITEM href = "kwxughlpmechanicalmodeler.htm" reference = "yes" title = "Mechanical Modeler Package"/>
+  <ITEM href = "kwxughlpoptimization.htm" reference = "yes" title = "Optimization package"/>
+  <ITEM href = "kwxughlppartdesign.htm" reference = "yes" title = "Part Design Package"/>
+  <ITEM href = "kwxughlppartsharedpackage.htm" reference = "yes" title = "PartShared Package"/>
+  <ITEM href = "kwxughlpStructureDetailDesignPackagetm.htm" reference = "yes" title = "Structure Detail Design Package"/>
+  <ITEM href = "kwxughlpStructurePreliminaryLayout.htm" reference = "yes" title = "Structure Preliminary Layout Package"/>
+  <ITEM href = "kwxughlpStructurePackagetm.htm" reference = "yes" title = "Structure Functional Design Package"/>
+  <ITEM href = "../cfyugpst_C2/cfyugpstkwxproductpackage.htm" reference = "yes" title = "Product Structure Package"/>
+  <ITEM href = "../cfyugcpd_C2/cfyugcpdkwxcomposites.htm" reference = "yes" title = "Composites"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalkwxaeropackage.htm" reference = "yes" title = "Aerospace Sheet Metal Design Package"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalkwxsharedpackage.htm" reference = "yes" title = "Sheet Metal Shared Package"/>
+  <ITEM href = "kwxughlpstandard.htm" reference = "yes" title = "Standard Package">
+   <ITEM href = "kwxughlpVisualizable.htm" reference = "yes" title = "Visualizable Type"/>
+   <ITEM href = "kwxughlpList.htm" reference = "yes" title = "List"/>
+   <ITEM href = "kwxughlpFeature.htm" reference = "yes" title = "Feature">
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrhlpabsoluteid.htm" reference = "yes" title = "Object Type"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrghlpbrowserattributes.htm" reference = "yes" title = "Attributes"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "kwxughlp008.htm" reference = "yes" title = "Topology package"/>
+  <ITEM href = "kwxughlptpspackage.htm" reference = "yes" title = "TPS Package"/>
+  <ITEM href = "../ucfug_C2/ucfugat1410.htm" reference = "yes" title = "Hangers"/>
+  <ITEM href = "../ucfug_C2/ucfugat1401.htm" reference = "yes" title = "Electrical"/>
+  <ITEM href = "../ucfug_C2/ucfugat1402.htm" reference = "yes" title = "Equipment"/>
+  <ITEM href = "../ucfug_C2/ucfugat1405.htm" reference = "yes" title = "HVAC"/>
+  <ITEM href = "../ucfug_C2/ucfugat1406.htm" reference = "yes" title = "Instrumentation"/>
+  <ITEM href = "../ucfug_C2/ucfugat1403.htm" reference = "yes" title = "Piping"/>
+  <ITEM href = "../ucfug_C2/ucfugat1408.htm" reference = "yes" title = "Waveguide"/>
+  <ITEM href = "../ucfug_C2/ucfugat1407.htm" reference = "yes" title = "Tubing"/>
+  <ITEM href = "../ucfug_C2/ucfugat1404.htm" reference = "yes" title = "Plant Ship"/>
+  <ITEM href = "../ucfug_C2/ucfugat1409.htm" reference = "yes" title = "Compartment Access"/>
+ </ITEM>
+ <ITEM href = "kwxugxm0000.htm" reference = "yes" title = "Knowledge Expert Interoperability">
+  <ITEM href = "../xomugkwx_C2/xomugkwxxm0200.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Knowledge Expert"/>
+  <ITEM href = "../xomugkwx_C2/xomugkwxxm0100.htm" reference = "yes" title = "Importing a Rule Base With Links From a Catalog Saved in ENOVIA VPM V5"/>
+  <ITEM href = "../xomugkwx_C2/xomugkwxxm0300.htm" reference = "yes" title = "Saving a Rule Base In ENOVIA LCA"/>
+ </ITEM>
+ <ITEM href = "kwxugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "kwxugwd0100.htm" reference = "yes" title = "Knowledge Expert Menu Bar"/>
+  <ITEM href = "kwxugwd0200.htm" reference = "yes" title = "Toolbar"/>
+ </ITEM>
+ <ITEM href = "kwxugcu0000.htm" reference = "yes" title = "Customizing for Knowledge Expert">
+  <ITEM href = "../bascukwr_C2/bascuparameasure0100.htm" reference = "yes" title = "Knowledge"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0400.htm" reference = "yes" title = "Units"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0600.htm" reference = "yes" title = "Knowledge Environment"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0700.htm" reference = "yes" title = "Report Generation"/>
+  <ITEM href = "../bascukwr_C2/bascuparameasure0200.htm" reference = "yes" title = "Parameter Tolerance"/>
+  <ITEM href = "../bascukwr_C2/bascukwr0007.htm" reference = "yes" title = "Part Infrastructure for Knowledgeware Applications"/>
+ </ITEM>
+ <ITEM href = "kwxugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "kwxugmt0001.htm" reference = "yes" title = "Optimizing the Evaluation of a Knowledge Expert Rule Base"/>
+ </ITEM>
+ <ITEM href = "kwxuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "kwxugix.htm" reference = "yes" title = "Index"/>
+</Root>

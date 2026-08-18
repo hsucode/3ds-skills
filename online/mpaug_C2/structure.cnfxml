@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "mpaugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "mpaugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "mpaugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "mpauggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "mpauggs02.htm" reference = "yes" title = "Open the Design Part and Start the Workbench"/>
+  <ITEM href = "mpauggs03.htm" reference = "yes" title = "Automatically Create All Machinable Features"/>
+  <ITEM href = "mpauggs04.htm" reference = "yes" title = "Open the Manufacturing View"/>
+  <ITEM href = "mpauggs05.htm" reference = "yes" title = "Browse Axial Machinable Features and Machining Patterns"/>
+  <ITEM href = "mpauggs06.htm" reference = "yes" title = "Browse Prismatic Machining Areas"/>
+ </ITEM>
+ <ITEM href = "mpaugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "mpaugbt0100.htm" reference = "yes" title = "Globally Create All Machinable Features"/>
+  <ITEM href = "mpaugbt0200.htm" reference = "yes" title = "Locally Create Machinable Features"/>
+  <ITEM href = "mpaugbt0400.htm" reference = "yes" title = "Create an Axial Operation on a Machinable Feature"/>
+  <ITEM href = "mpaugbt0805.htm" reference = "yes" title = "Create an Axial Filter"/>
+  <ITEM href = "mpaugbt0500.htm" reference = "yes" title = "Create a Milling Operation on a Machinable Feature"/>
+  <ITEM href = "mpaugbt0700.htm" reference = "yes" title = "Select Machinable Features Using the Search Command"/>
+  <ITEM href = "mpaugbt1000.htm" reference = "yes" title = "Automatically Create Machining Patterns"/>
+  <ITEM href = "mpaugbt0800.htm" reference = "yes" title = "Create a Machining Pattern on Machinable Features"/>
+  <ITEM href = "mpaugbt0910.htm" reference = "yes" title = "Create a Machining Process for Machinable Features"/>
+  <ITEM href = "mpaugbt0900.htm" reference = "yes" title = "Apply a Machining Process on Machinable Features"/>
+  <ITEM href = "mpaugbt1200.htm" reference = "yes" title = "Merge Co-axial Holes with Same Diameter"/>
+  <ITEM href = "mpaugbt1100.htm" reference = "yes" title = "Associativity of Prismatic Machining Area"/>
+ </ITEM>
+ <ITEM href = "mpaugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "mpaugwd0200.htm" reference = "yes" title = "Toolbars"/>
+ </ITEM>
+ <ITEM href = "mpaugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "mpaugrf0100.htm" reference = "yes" title = "Prismatic Machining Area Features"/>
+  <ITEM href = "mpaugrf0200.htm" reference = "yes" title = "Machinable Axial Features"/>
+  <ITEM href = "mpaugrf0300.htm" reference = "yes" title = "Associativity"/>
+ </ITEM>
+ <ITEM href = "mpauggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "mpaugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,9 @@
+
+KnowledgeAdvisor isa Package
+{
+	Udf2 isa SkinFeature
+	{
+		Point.1 = 0 , Type : Feature ;
+		Point.2 = 0 , Type : Feature ;
+	}
+}

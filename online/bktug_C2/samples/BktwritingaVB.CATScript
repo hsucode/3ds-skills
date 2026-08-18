@@ -1,0 +1,33 @@
+Language="VBSCRIPT"
+
+Sub CATMain()
+
+Dim Document1 As Document
+Set Document1 = CATIA.ActiveDocument
+
+
+'******** Behavior == VBScriptImplementation
+
+Dim CurSelection As Selection
+set CurSelection = Document1.Selection
+
+Dim VBScriptBeh As Behavior
+set VBScriptBeh = CurSelection.FindObject("CATIABehaviorVBScript")
+
+'******** Start 
+
+if VBScriptBeh Is Nothing then
+       MsgBox "Not Started From A Behavior"
+else
+	'vbscript is started 
+	VBScriptBeh.Start 
+
+	
+
+
+
+
+	VBScriptBeh.Done 
+end if 
+
+End Sub

@@ -1,0 +1,18 @@
+Sub CATMain()
+
+' 1 - Load the document
+sProductPath = CATIA.SystemService.Environ("E:\tmp\ImportXMLTest")
+Dim documents1 As Documents
+Set documents1 = CATIA.Documents
+Set productDocument1 = documents1.Open("E:\tmp\ImportXMLTest.CATProduct")
+CATIA.ActiveWindow.ActiveViewer.Viewpoint3D.ProjectionMode = 0
+
+' 2 - Retrieve the Clashes collection
+Dim rClashes As ClashResults
+Set rClashes = CATIA.ActiveDocument.Product.GetTechnologicalObject("ClashResults")
+
+' 3 - Read a clash stored on the disk, and import it in the active document
+Dim rClash As ClashResult
+Set rClash = rClashes.AddFromXML("E:\tmp\XML_file_to_Import.xml", CatClashImportTypeClashOnly)
+
+End Sub

@@ -1,0 +1,81 @@
+Language="VBSCRIPT"
+'*********************************************************
+' Purpose:  This macro can be used interactively to create an approval.
+'*********************************************************
+Sub CATMain()
+
+  'Acquire the name of the Responsible for approval
+  Dim Name As String
+  Name = "John SMITH" 'Default value
+  ComponentName = InputBox("What is your name ?", "Responsible name", Name )
+  If Name <> "" Then
+
+    ' Find the Navigator workbench
+    Dim TheNavigatorWorkbench As Workbench
+    Set TheNavigatorWorkbench = CATIA.ActiveDocument.GetWorkbench ( "NavigatorWorkbench" )
+
+    ' Retrieve the AnnotatedViews collection
+    Dim TheAnnotatedViews As AnnotatedViews
+    Set TheAnnotatedViews = TheNavigatorWorkbench.AnnotatedViews
+
+    ' Create positions of the frame
+    Dim CharHeight
+    CharHeight = 0.06
+    Dim CharWidth
+    CharWidth = 0.05
+    Dim HalfWidth
+    HalfWidth = 0.30
+    Dim HalfHeight
+    HalfHeight = 2*CharHeight
+    Dim Center(1)
+    Center(0) = 1.1
+    Center(1) = -0.8
+    Dim Position1(1)
+    Position1(0) = Center(0)-HalfWidth+CharWidth
+    Position1(1) = Center(1)+CharHeight
+    Dim Position2(1)
+    Position2(0) = Position1(0)
+    Position2(1) = Center(1)-CharHeight
+    Dim Position3(1)
+    Position3(0) = Position1(0)
+    Position3(1) = Center(1)-2*CharHeight
+    Dim Position4(3)
+    Position4(0) = Center(0)-HalfWidth
+    Position4(1) = Center(1)-HalfHeight-CharHeight
+    Position4(2) = Center(0)+HalfWidth
+    Position4(3) = Center(1)+HalfHeight
+    Dim Position5(3)
+    Position5(0) = Center(0)-HalfWidth
+    Position5(1) = Center(1)
+    Position5(2) = Center(0)+HalfWidth
+    Position5(3) = Center(1)
+
+    ' Create the AnnotatedView
+    Dim AnnotatedView1 As AnnotatedView
+    Set AnnotatedView1 = TheAnnotatedViews.Add
+
+    ' Create the Marker2Ds collection
+    Dim Marker2Ds As Marker2Ds
+    Set Marker2Ds = AnnotatedView1.Marker2Ds
+  
+    ' Create the texts
+    Dim Marker2DText As Marker2D
+    Set Marker2DText = Marker2Ds.Add2DText (Position1, "ACME Approval")
+    Set Marker2DText = Marker2Ds.Add2DText (Position2, Name)
+    Set Marker2DText = Marker2Ds.Add2DText (Position3, Cstr(Now))
+
+    ' Create the frame
+    Dim Marker2DRectangle As Marker2D
+    Set Marker2DRectangle = Marker2Ds.Add2DRectangle(Position4, 0)
+    Dim Marker2DLine As Marker2D
+    Set Marker2DLine = Marker2Ds.Add2DLine(Position5)
+
+    ' Update the view
+    AnnotatedView1.Update
+
+    ' Apply the view
+    TheNavigatorWorkbench.View AnnotatedView1
+
+  End If
+
+End Sub

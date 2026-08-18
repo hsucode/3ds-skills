@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomugdrxm0000.htm" reference = "yes" title = "Drafting Interoperability">
+  <ITEM href = "xomugdrxm0100.htm" reference = "yes" title = "Working with ENOVIA LCA">
+   <ITEM href = "xomugdrxm0101.htm" reference = "yes" title = "Managing CATDrawing Documents in ENOVIA LCA"/>
+   <ITEM href = "xomugdrxm0102.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Drafting"/>
+  </ITEM>
+  <ITEM href = "xomugdrxm0200.htm" reference = "yes" title = "Working with ENOVIA VPM">
+   <ITEM href = "xomugdrxm0201.htm" reference = "yes" title = "Managing CATDrawing Documents in ENOVIA VPM"/>
+   <ITEM href = "xomugdrxm0202.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Drafting"/>
+  </ITEM>
+ </ITEM>
+</Root>

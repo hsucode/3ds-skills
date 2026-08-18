@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugdys_grid.htm" reference = "yes" title = "Using the Sketcher Grid"/>
+ <ITEM href = "cfyugdys0104.htm" reference = "yes" title = "Modifying Element Coordinates"/>
+ <ITEM href = "cfyugdys0313.htm" reference = "yes" title = "Creating Corners"/>
+ <ITEM href = "cfyugdys0314.htm" reference = "yes" title = "Creating Chamfers"/>
+ <ITEM href = "cfyugdys0501.htm" reference = "yes" title = "Trimming Elements"/>
+ <ITEM href = "cfyugdys0502.htm" reference = "yes" title = "Breaking &amp; Trimming"/>
+ <ITEM href = "cfyugdys0515.htm" reference = "yes" title = "Closing Elements"/>
+ <ITEM href = "cfyugdys0522.htm" reference = "yes" title = "Complementing an Arc"/>
+ <ITEM href = "cfyugdys0503.htm" reference = "yes" title = "Breaking Elements"/>
+ <ITEM href = "cfyugdys0509.htm" reference = "yes" title = "Creating Mirrored Elements"/>
+ <ITEM href = "cfyugdys0904.htm" reference = "yes" title = "Moving Elements by Symmetry"/>
+ <ITEM href = "cfyugdys0516.htm" reference = "yes" title = "Translating Elements"/>
+ <ITEM href = "cfyugdys0517.htm" reference = "yes" title = "Rotating Elements"/>
+ <ITEM href = "cfyugdys0707.htm" reference = "yes" title = "Scaling Elements"/>
+ <ITEM href = "cfyugdys0514.htm" reference = "yes" title = "Offsetting Elements"/>
+ <ITEM href = "cfyugdys0326.htm" reference = "yes" title = "Creating Oriented Rectangles"/>
+ <ITEM href = "cfyugdys0308.htm" reference = "yes" title = "Creating Parallelograms"/>
+ <ITEM href = "cfyugdys0201.htm" reference = "yes" title = "Creating Elongated Holes"/>
+ <ITEM href = "cfyugdys0202.htm" reference = "yes" title = "Creating Cylindrical Elongated Holes"/>
+ <ITEM href = "cfyugdys0203.htm" reference = "yes" title = "Creating Keyhole profiles"/>
+ <ITEM href = "cfyugdys0207.htm" reference = "yes" title = "Creating Polygons"/>
+ <ITEM href = "cfyugdys0906.htm" reference = "yes" title = "Creating Centered Rectangles"/>
+ <ITEM href = "cfyugdys0907.htm" reference = "yes" title = "Creating Centered Parallelograms"/>
+ <ITEM href = "cfyugdys0315.htm" reference = "yes" title = "Creating Profiles"/>
+ <ITEM href = "cfyugdys0325.htm" reference = "yes" title = "Creating Rectangles"/>
+ <ITEM href = "cfyugdys0305.htm" reference = "yes" title = "Creating Circles"/>
+ <ITEM href = "cfyugdys0350.htm" reference = "yes" title = "Creating Three Points Circles"/>
+ <ITEM href = "cfyugdys0323.htm" reference = "yes" title = "Creating Circles Using Coordinates"/>
+ <ITEM href = "cfyugdys0320.htm" reference = "yes" title = "Creating Tri-Tangent Circles"/>
+ <ITEM href = "cfyugdys0307.htm" reference = "yes" title = "Creating Arcs"/>
+ <ITEM href = "cfyugdys0324.htm" reference = "yes" title = "Creating Three Points Arcs"/>
+ <ITEM href = "cfyugdys0327.htm" reference = "yes" title = "Creating Three Points Arcs Using Limits"/>
+ <ITEM href = "cfyugdys0309.htm" reference = "yes" title = "Creating Splines"/>
+ <ITEM href = "cfyugdys0341.htm" reference = "yes" title = "Connecting Curves with a Spline"/>
+ <ITEM href = "cfyugdys0340.htm" reference = "yes" title = "Connecting Curves with an Arc"/>
+ <ITEM href = "cfyugdys0306.htm" reference = "yes" title = "Creating Ellipses"/>
+ <ITEM href = "cfyugdys0316.htm" reference = "yes" title = "Creating Parabola by Focus"/>
+ <ITEM href = "cfyugdys0317.htm" reference = "yes" title = "Creating Hyperbola by Focus"/>
+ <ITEM href = "cfyugdys0328.htm" reference = "yes" title = "Creating Conic Curves"/>
+ <ITEM href = "cfyugdys0302.htm" reference = "yes" title = "Creating Standard or Construction Elements"/>
+ <ITEM href = "cfyugdys0310.htm" reference = "yes" title = "Creating Lines"/>
+ <ITEM href = "cfyugdys0329.htm" reference = "yes" title = "Creating an Infinite Line"/>
+ <ITEM href = "cfyugdys0319.htm" reference = "yes" title = "Creating a Bi-Tangent Line"/>
+ <ITEM href = "cfyugdys0330.htm" reference = "yes" title = "Creating a Bisecting Line"/>
+ <ITEM href = "cfyugdys0321.htm" reference = "yes" title = "Creating a Line Normal to a Curve"/>
+ <ITEM href = "cfyugdys0312.htm" reference = "yes" title = "Creating Points"/>
+ <ITEM href = "cfyugdys0322.htm" reference = "yes" title = "Creating Points Using Coordinates"/>
+ <ITEM href = "cfyugdys0351.htm" reference = "yes" title = "Creating Equidistant Points"/>
+ <ITEM href = "cfyugdys0331.htm" reference = "yes" title = "Creating Points Using Intersection"/>
+ <ITEM href = "cfyugdys0333.htm" reference = "yes" title = "Creating Points Using Projection"/>
+ <ITEM href = "cfyugdys0620.htm" reference = "yes" title = "Creating Contact Constraints"/>
+ <ITEM href = "cfyugdys0523.htm" reference = "yes" title = "Creating a Tangent Arc"/>
+ <ITEM href = "cfyugdys0619.htm" reference = "yes" title = "Fixing Elements Together"/>
+ <ITEM href = "cfyugdys0800.htm" reference = "yes" title = "SmartPick">
+  <ITEM href = "cfyugdys0802.htm" reference = "yes" title = "Before You Begin"/>
+  <ITEM href = "cfyugdys0801.htm" reference = "yes" title = "SmartPicking ..."/>
+  <ITEM href = "cfyugdys0803.htm" reference = "yes" title = "Creating Geometry Using SmartPick"/>
+  <ITEM href = "cfyugdys0804.htm" reference = "yes" title = "About Smartpicking Background Elements"/>
+  <ITEM href = "cfyugdys0805.htm" reference = "yes" title = "About Dragging Using Smartpick"/>
+ </ITEM>
+ <ITEM href = "cfyugdys0524.htm" reference = "yes" title = "Creating a 3D Axis"/>
+ <ITEM href = "cfyugdys0525.htm" reference = "yes" title = "Creating a 3D Plane"/>
+ <ITEM href = "cfyugdys0621.htm" reference = "yes" title = "Creating Curvilinear Distance Constraints"/>
+ <ITEM href = "cfyugdys0622.htm" reference = "yes" title = "Applying Same Constraints to a Set of Elements"/>
+ <ITEM href = "cfyugdys0623.htm" reference = "yes" title = "Instantiating Fix Together Items"/>
+</Root>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dilugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dilugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "dilugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "dilugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dilugbt0100.htm" reference = "yes" title = "Requirements"/>
+  <ITEM href = "dilugbt0200.htm" reference = "yes" title = "Methodologies and Advice"/>
+  <ITEM href = "dilugbt0300.htm" reference = "yes" title = "Initializing the Environment"/>
+  <ITEM href = "dilugbt0400.htm" reference = "yes" title = "Importing IDEAS Data">
+   <ITEM href = "dilugbt0401.htm" reference = "yes" title = "Importing Files Interactively"/>
+   <ITEM href = "dilugbt0403.htm" reference = "yes" title = "Importing IDEAS Data Interactively in 3d com"/>
+   <ITEM href = "dilugbt0402.htm" reference = "yes" title = "Loading I-DEAS Data  in DMU from 3d com"/>
+  </ITEM>
+  <ITEM href = "dilugbt0500.htm" reference = "yes" title = "Translating Files from the Command Line"/>
+  <ITEM href = "dilugbt0600.htm" reference = "yes" title = "Improved Associativity Support on MultiCAD Data"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxcheckupdate.htm" reference = "yes" title = "Checking and Updating the Status of Assemblies"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxreplacelink.htm" reference = "yes" title = "Replacing MultiCAD Links"/>
+ </ITEM>
+ <ITEM href = "dilugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascugen_C2/bascucompatibility0700.htm" reference = "yes" title = "External Formats"/>
+ </ITEM>
+ <ITEM href = "diluggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "dilugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "sh1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "sh1ugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "sh1ugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "sh1uggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "sh1uggs02.htm" reference = "yes" title = "Entering The Workbench"/>
+  <ITEM href = "sh1uggs03.htm" reference = "yes" title = "Recognizing Walls"/>
+  <ITEM href = "sh1uggs04.htm" reference = "yes" title = "Using the Bending Wizard"/>
+  <ITEM href = "sh1uggs05.htm" reference = "yes" title = "Unfolding the Part"/>
+  <ITEM href = "sh1uggs06.htm" reference = "yes" title = "Checking Overlapping"/>
+  <ITEM href = "sh1uggs07.htm" reference = "yes" title = "Saving As DXF"/>
+ </ITEM>
+ <ITEM href = "sh1ugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "sh1ugbt0100.htm" reference = "yes" title = "Recognizing Walls"/>
+  <ITEM href = "sh1ugbt0200.htm" reference = "yes" title = "Using the Bending Wizard"/>
+  <ITEM href = "sh1ugbt0300.htm" reference = "yes" title = "Checking Features">
+   <ITEM href = "sh1ugbt0303.htm" reference = "yes" title = "Checking Overlapping"/>
+   <ITEM href = "sh1ugbt0301.htm" reference = "yes" title = "Checking Bend Radius"/>
+   <ITEM href = "sh1ugbt0302.htm" reference = "yes" title = "Checking Feature Fold/Unfold Visibility"/>
+  </ITEM>
+  <ITEM href = "sh1ugbt0400.htm" reference = "yes" title = "Unfolding"/>
+  <ITEM href = "sh1ugbt0500.htm" reference = "yes" title = "Saving As DXF"/>
+ </ITEM>
+ <ITEM href = "sh1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "sh1ugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "sh1ugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "sh1ugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "sh1uggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "sh1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "i1ougssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "i1ougpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "i1ougwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "i1ougbt0000.htm" reference = "yes" title = "ENOVIA / CATIA Interoperability">
+  <ITEM href = "i1ougbt0500.htm" reference = "yes" title = "Interoperability between ENOVIA V5 VPM and CATIA V4 or V5">
+   <ITEM href = "i1ougbt0501.htm" reference = "yes" title = "ENOVIA V5 VPM / CATIA V4 - In Connected mode">
+    <ITEM href = "i1ougCV4starting_lca.htm" reference = "yes" title = "Starting CATIA V4 from ENOVIA V5 VPM"/>
+    <ITEM href = "i1ougLCAstarting_CV4.htm" reference = "yes" title = "Starting ENOVIA V5 VPM from CATIA V4"/>
+    <ITEM href = "i1ougCV4checkin_lca.htm" reference = "yes" title = "Checking-in an ENOVIA V5 VPM Document"/>
+    <ITEM href = "i1ougLCAgraphaction_CV45.htm" reference = "yes" title = "Graphical Actions on CATIA V4 and CATIA V5 Documents"/>
+    <ITEM href = "i1ougLCAdocsend_CV4.htm" reference = "yes" title = "Sending an ENOVIA V5 VPM Document to CATIA V4"/>
+    <ITEM href = "i1ougLCAdocsave_CV4.htm" reference = "yes" title = "Saving an ENOVIA V5 VPM Document from CATIA V4"/>
+    <ITEM href = "i1ougLCAmoveinstance_CV4.htm" reference = "yes" title = "Moving Instances in CATIA V4"/>
+    <ITEM href = "i1ougLCAaction_CV4.htm" reference = "yes" title = "Performing Actions from CATIA V4"/>
+    <ITEM href = "i1ougLCAzonemanag_CV4.htm" reference = "yes" title = "Managing Zone Definition in CATIA V4"/>
+    <ITEM href = "i1ougLCAglobalcommands_CV4.htm" reference = "yes" title = "Accessing ENOVIA V5 VPM Global Commands">
+     <ITEM href = "i1ougLCAglobalcommands_CV4_1.htm" reference = "yes" title = "Updating from CATIA V4"/>
+     <ITEM href = "i1ougLCAglobalcommands_CV4_2.htm" reference = "yes" title = "Updating CATIA V4"/>
+     <ITEM href = "i1ougLCAglobalcommands_CV4_3.htm" reference = "yes" title = "Generating Session"/>
+    </ITEM>
+    <ITEM href = "i1ougMigratingMML.htm" reference = "yes" title = "Migrating V4 Multi-Model Links (MML) in ENOVIA V5 VPM"/>
+    <ITEM href = "i1ougInstancesSynchronizationSettings.htm" reference = "yes" title = "Settings for Instances Synchronization at Save"/>
+    <ITEM href = "../cfyugews_C2/cfyugews0004.htm" reference = "yes" title = "Refreshing Documents in Session"/>
+    <ITEM href = "../cfyugews_C2/cfyugews0005.htm" reference = "yes" title = "Sorting and Filtering Error Messages"/>
+   </ITEM>
+   <ITEM href = "i1ougbt0502.htm" reference = "yes" title = "ENOVIA V5 VPM / CATIA V5">
+    <ITEM href = "i1ougbt0503.htm" reference = "yes" title = "ENOVIA V5 VPM / CATIA V5 - In Connected Mode">
+     <ITEM href = "i1ougbt0510.htm" reference = "yes" title = "Opening Data from ENOVIA V5 VPM">
+      <ITEM href = "i1ougViewPSonly.htm" reference = "yes" title = "Viewing the Product Structure only"/>
+      <ITEM href = "i1ougOpeninVisualizationmode.htm" reference = "yes" title = "Open Assembly in Visualization Mode"/>
+      <ITEM href = "i1ougOpenVersions.htm" reference = "yes" title = "How to open two Versions of the same Part in the same Product Structure"/>
+     </ITEM>
+     <ITEM href = "i1ougCV5_save_lca500.htm" reference = "yes" title = "Saving in ENOVIA V5 VPM">
+      <ITEM href = "i1ougCV5_save_lca.htm" reference = "yes" title = "Saving an ENOVIA V5 VPM document from CATIA V5"/>
+      <ITEM href = "i1ougElementaryPart.htm" reference = "yes" title = "Managing Assemblies in CATIA V5 and ENOVIA V5 VPM"/>
+      <ITEM href = "i1ougManagingSaveErrors.htm" reference = "yes" title = "Managing Errors during Data Saving"/>
+      <ITEM href = "i1ougManagingSaveWarnings.htm" reference = "yes" title = "Warning about Object Mapping when saving configured Move / Replace Operations"/>
+      <ITEM href = "i1ougCV5_SetPDM_lca.htm" reference = "yes" title = "Setting Up Saving Options (Set PDM Properties)"/>
+      <ITEM href = "i1ougCV5_partialsave_lca.htm" reference = "yes" title = "Performing a Partial Save"/>
+      <ITEM href = "i1ougCV5_Contextuality_lca.htm" reference = "yes" title = "Managing Contextuality below a PRC"/>
+     </ITEM>
+     <ITEM href = "i1ougPSTDocuments_multiplelevels.htm" reference = "yes" title = "How to Open Product Structure Documents Attached at Multiple Levels"/>
+     <ITEM href = "i1ougCV5_lca_Naming.htm" reference = "yes" title = "Managing document Names in ENOVIA V5 VPM and CATIA V5">
+      <ITEM href = "i1ougCV5_lca_FreeNaming.htm" reference = "yes" title = "Free Naming in ENOVIA V5 VPM mode">
+       <ITEM href = "i1ougCV5_lca_FreeNamingAdmin.htm" reference = "yes" title = "Free Naming in ENOVIA V5 VPM mode - Administration"/>
+      </ITEM>
+      <ITEM href = "i1ougCV5_lca_DocNames.htm" reference = "yes" title = "Document Name Display"/>
+      <ITEM href = "i1ougCV5_lca_AutomaticRenaming.htm" reference = "yes" title = "About Automatic Renaming"/>
+     </ITEM>
+     <ITEM href = "i1ougCV5_maptoPRC_lca.htm" reference = "yes" title = "Mapping a CATProduct to PRC in ENOVIA V5 VPM"/>
+     <ITEM href = "i1ougCrossHighlight.htm" reference = "yes" title = "Managing Cross-Highlight between ENOVIA V5 VPM and CATIA V5 when selecting Parts under a workpackage Product"/>
+     <ITEM href = "i1ougProdSpec.htm" reference = "yes" title = "About Product Specification Integration in CATIA"/>
+     <ITEM href = "i1ougSafeSave.htm" reference = "yes" title = "How to do an Optimal CATIA PLM usability for Safe Save in ENOVIA V5 VPM from CATIA V5"/>
+     <ITEM href = "i1ougTracesinCustomerEnvironment.htm" reference = "yes" title = "Traces in Customer Environment"/>
+     <ITEM href = "i1ougVersioning.htm" reference = "yes" title = "Versioning a Work Package and All its Children"/>
+    </ITEM>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "i1ougbt0400.htm" reference = "yes" title = "Interoperability between ENOVIA V5 VPM and CATIA V4 or V5"/>
+  <ITEM href = "i1ougbt0600.htm" reference = "yes" title = "Interoperability with MULTICAD"/>
+ </ITEM>
+ <ITEM href = "i1ougix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugfssut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cfyugfssut0200.htm" reference = "yes" title = "Managing Curves">
+   <ITEM href = "cfyugfssut0202.htm" reference = "yes" title = "Creating Associative 3D Curves"/>
+   <ITEM href = "cfyugfssut0203.htm" reference = "yes" title = "Creating Associative 3D Curves on a Scan"/>
+   <ITEM href = "cfyugfssut0204.htm" reference = "yes" title = "Creating Associative 3D Curves on a Cloud of Points"/>
+   <ITEM href = "cfyugfssut0205.htm" reference = "yes" title = "Creating Associative Isoparametric Curves"/>
+   <ITEM href = "cfyugfssut0206.htm" reference = "yes" title = "Approximating/Segmenting Procedural Curves"/>
+   <ITEM href = "cfyugfssut0207.htm" reference = "yes" title = "Creating Styling Corners"/>
+   <ITEM href = "cfyugfssut0209.htm" reference = "yes" title = "Extrapolating Curves"/>
+   <ITEM href = "cfyugfssut0210.htm" reference = "yes" title = "Concatenating Curves"/>
+   <ITEM href = "cfyugfssut0211.htm" reference = "yes" title = "Fragmenting Curves"/>
+   <ITEM href = "cfyugfssut0212.htm" reference = "yes" title = "Breaking Curves"/>
+  </ITEM>
+  <ITEM href = "cfyugfssut0400.htm" reference = "yes" title = "Managing Surfaces">
+   <ITEM href = "cfyugfssut0401.htm" reference = "yes" title = "Restoring a Surface"/>
+   <ITEM href = "cfyugfssut0402.htm" reference = "yes" title = "Disassembling Elements"/>
+   <ITEM href = "cfyugfssut0403.htm" reference = "yes" title = "Creating Planar Surfaces"/>
+   <ITEM href = "cfyugfssut0404.htm" reference = "yes" title = "Creating 3-Point Surfaces"/>
+   <ITEM href = "cfyugfssut0405.htm" reference = "yes" title = "Creating a Surface on an Existing Surface"/>
+   <ITEM href = "cfyugfssut0406.htm" reference = "yes" title = "Extrapolating Surfaces"/>
+   <ITEM href = "cfyugfssut0408.htm" reference = "yes" title = "Editing a Surface Boundary"/>
+   <ITEM href = "cfyugfssut0409.htm" reference = "yes" title = "Using Manipulators"/>
+   <ITEM href = "cfyugfssut0411.htm" reference = "yes" title = "Multi-Side Matching"/>
+   <ITEM href = "cfyugfssut0412.htm" reference = "yes" title = "Fragmenting Surfaces"/>
+   <ITEM href = "cfyugfssut0413.htm" reference = "yes" title = "Breaking Surfaces"/>
+   <ITEM href = "cfyugfssut0414.htm" reference = "yes" title = "Copying Geometric Parameters"/>
+  </ITEM>
+  <ITEM href = "cfyugfssut0300.htm" reference = "yes" title = "Analyzing Curves and Surfaces">
+   <ITEM href = "cfyugfssut0301.htm" reference = "yes" title = "Performing a Surfacic Curvature Analysis"/>
+   <ITEM href = "cfyugfssut0304.htm" reference = "yes" title = "Performing a Curvature Analysis"/>
+   <ITEM href = "cfyugfssut0305.htm" reference = "yes" title = "Analyzing Distances Between Two Sets of Elements"/>
+   <ITEM href = "cfyugfssut0315.htm" reference = "yes" title = "Analyzing Light Distances Between Two Sets of Elements"/>
+   <ITEM href = "cfyugfssut0314.htm" reference = "yes" title = "Using Dynamic Cutting Planes"/>
+   <ITEM href = "cfyugfssut0306.htm" reference = "yes" title = "Performing a Draft Analysis"/>
+   <ITEM href = "cfyugfssut0307.htm" reference = "yes" title = "Analyzing Using Highlights"/>
+   <ITEM href = "cfyugfssut0308.htm" reference = "yes" title = "Mapping an Environment on a Surface"/>
+   <ITEM href = "cfyugfssut0309.htm" reference = "yes" title = "Analyzing Using Isophotes"/>
+   <ITEM href = "cfyugfssut0310.htm" reference = "yes" title = "Manipulating Light Sources"/>
+   <ITEM href = "cfyugfssut_implicitmode_0311.htm" reference = "yes" title = "Connect Checker">
+    <ITEM href = "cfyugfssut0302.htm" reference = "yes" title = "Checking Connections Between Surfaces"/>
+    <ITEM href = "cfyugfssut0303.htm" reference = "yes" title = "Checking Connections Between Curves"/>
+    <ITEM href = "cfyugfssut_curve_surface_Projection.htm" reference = "yes" title = "Checking Connections Between Curves and Surfaces"/>
+    <ITEM href = "cfyugfssut0313.htm" reference = "yes" title = "Tolerances"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "cfyugfssut0100.htm" reference = "yes" title = "Generic Tools">
+   <ITEM href = "cfyugfssut0110.htm" reference = "yes" title = "Filtering Trimmed and Untrimmed Curves and Surfaces"/>
+   <ITEM href = "cfyugfssut0101.htm" reference = "yes" title = "Managing the Compass"/>
+   <ITEM href = "cfyugfssut0111.htm" reference = "yes" title = "Displaying and Modifying Dress-Up Options"/>
+   <ITEM href = "cfyugfssut0102.htm" reference = "yes" title = "Setting FreeStyle Visualization Options"/>
+   <ITEM href = "cfyugfssut0103.htm" reference = "yes" title = "Displaying Geometric Information on Elements"/>
+   <ITEM href = "cfyugfssut0104.htm" reference = "yes" title = "Displaying a Part Symmetrically"/>
+   <ITEM href = "cfyugfssut0112.htm" reference = "yes" title = "Performing a Mirror Analysis"/>
+   <ITEM href = "cfyugfssut0106.htm" reference = "yes" title = "Using the Stretch View Analysis Tool"/>
+   <ITEM href = "cfyugfssut0107.htm" reference = "yes" title = "Manipulating Views"/>
+   <ITEM href = "cfyugfssut0108.htm" reference = "yes" title = "Defining Views"/>
+  </ITEM>
+  <ITEM href = "cfyugfssut0500.htm" reference = "yes" title = "FreeStyle Optimizer">
+   <ITEM href = "cfyugfssut0501.htm" reference = "yes" title = "Fitting a Curve to a Cloud of Points"/>
+   <ITEM href = "cfyugfssut0502.htm" reference = "yes" title = "Fitting a Surface to a Cloud of Points"/>
+   <ITEM href = "cfyugfssut0503.htm" reference = "yes" title = "Globally Deforming Surfaces"/>
+  </ITEM>
+  <ITEM href = "cfyugfssut0600.htm" reference = "yes" title = "Using Control Points">
+   <ITEM href = "cfyugfssut0601.htm" reference = "yes" title = "Selecting Control Points"/>
+   <ITEM href = "cfyugfssut0610.htm" reference = "yes" title = "Editing Control Points"/>
+   <ITEM href = "cfyugfssut0611.htm" reference = "yes" title = "Editing Geometry Orders"/>
+   <ITEM href = "cfyugfssut0602.htm" reference = "yes" title = "Using Control Points Support"/>
+   <ITEM href = "cfyugfssut0603.htm" reference = "yes" title = "Using Control Points Diffusion Laws"/>
+   <ITEM href = "cfyugfssut0604.htm" reference = "yes" title = "Using Control Points Cross Diffusion Laws"/>
+   <ITEM href = "cfyugfssut0605.htm" reference = "yes" title = "Harmonizing the Control Points"/>
+   <ITEM href = "cfyugfssut0606.htm" reference = "yes" title = "Smoothing Surfaces"/>
+   <ITEM href = "cfyugfssut0609.htm" reference = "yes" title = "Smoothing Curves"/>
+   <ITEM href = "cfyugfssut0607.htm" reference = "yes" title = "Symmetrizing the Control Points"/>
+   <ITEM href = "cfyugfssut0608.htm" reference = "yes" title = "Projecting the Control Points"/>
+   <ITEM href = "cfyugfssut0612.htm" reference = "yes" title = "Creating Delta Analysis"/>
+  </ITEM>
+  <ITEM href = "cfyugfssut0700.htm" reference = "yes" title = "Dashboard Tools">
+   <ITEM href = "../cfyug_C2/cfyugdatum.htm" reference = "yes" title = "Creating Datums"/>
+   <ITEM href = "cfyugfssut0701.htm" reference = "yes" title = "Keeping the Initial Element"/>
+   <ITEM href = "cfyugfssut0702.htm" reference = "yes" title = "Inserting in a New Geometrical Set"/>
+   <ITEM href = "cfyugfssut0703.htm" reference = "yes" title = "Creating a Temporary Analysis"/>
+   <ITEM href = "cfyugfssut0704.htm" reference = "yes" title = "Auto-detection"/>
+   <ITEM href = "cfyugfssut0705.htm" reference = "yes" title = "Setting the Manipulators Attenuation Factor"/>
+   <ITEM href = "cfyugfssut0706.htm" reference = "yes" title = "Displaying Continuities On Elements"/>
+   <ITEM href = "cfyugfssut0707.htm" reference = "yes" title = "Displaying Contact Points On Elements"/>
+   <ITEM href = "cfyugfssut0708.htm" reference = "yes" title = "Displaying Tensions On Elements"/>
+   <ITEM href = "cfyugfssut0709.htm" reference = "yes" title = "Displaying U and V Orders On Elements"/>
+   <ITEM href = "cfyugfssut0710.htm" reference = "yes" title = "Displaying Control Points Temporarily"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cfyugfsswd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "cfyugfsswd0100.htm" reference = "yes" title = "Tools Dashboard"/>
+ </ITEM>
+ <ITEM href = "cfyugfsscu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "cfyugfsscu0100.htm" reference = "yes" title = "Performance"/>
+  <ITEM href = "cfyugfsscu0200.htm" reference = "yes" title = "Freestyle Commands in Other Workbenches"/>
+ </ITEM>
+</Root>

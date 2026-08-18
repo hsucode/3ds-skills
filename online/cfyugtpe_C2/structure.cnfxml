@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugtpeprobingwithmulitpoints.htm" reference = "yes" title = "Probing with Multi-Points"/>
+ <ITEM href = "cfyugtpeprobingribs.htm" reference = "yes" title = "Probing Ribs"/>
+ <ITEM href = "cfyugtpeprobingoperparameters.htm" reference = "yes" title = "Probing Operations Parameters"/>
+ <ITEM href = "cfyugtpeprobingholes.htm" reference = "yes" title = "Probing Holes"/>
+ <ITEM href = "cfyugtpeprobingcorners.htm" reference = "yes" title = "Probing Corners"/>
+ <ITEM href = "cfyugtpeadduserparameters.htm" reference = "yes" title = "Adding Users Parameters"/>
+ <ITEM href = "cfyugtpedefareatomachine.htm" reference = "yes" title = "Defining an Area to Machine"/>
+ <ITEM href = "cfyugtpecreatingoffsetgroups.htm" reference = "yes" title = "Creating Offset Groups"/>
+ <ITEM href = "cfyugtpepowermachcent.htm" reference = "yes" title = "Power Machining - Center"/>
+ <ITEM href = "cfyugtpemultipocketsflankconnt.htm" reference = "yes" title = "Multi-Pockets Flank Contouring"/>
+ <ITEM href = "cfyugtpepowermachside.htm" reference = "yes" title = "Power Machining - Side"/>
+ <ITEM href = "cfyugtpegrecommend.htm" reference = "yes" title = "Recommendations"/>
+ <ITEM href = "cfyugtpegpocket.htm" reference = "yes" title = "Pocket and Outer Part"/>
+ <ITEM href = "cfyugtpegselectgeom.htm" reference = "yes" title = "Selecting Geometry"/>
+ <ITEM href = "cfyugtpeggeomzones.htm" reference = "yes" title = "Using Geometrical Zones"/>
+ <ITEM href = "cfyugtpegautoroughstock.htm" reference = "yes" title = "Automatic Rough Stock"/>
+ <ITEM href = "cfyugtpegorderzones.htm" reference = "yes" title = "Ordering Zones"/>
+ <ITEM href = "cfyugtpeplunge.htm" reference = "yes" title = "Plunge Milling with Points"/>
+ <ITEM href = "cfyugtpeplungeoffset.htm" reference = "yes" title = "Plunge Milling by Offset"/>
+ <ITEM href = "cfyugtpeplungeparameters.htm" reference = "yes" title = "Plunge Milling Parameters"/>
+ <ITEM href = "cfyugtpedefiningmacro.htm" reference = "yes" title = "Defining Macros"/>
+ <ITEM href = "cfyugtpemacroparameters.htm" reference = "yes" title = "Macros Parameters"/>
+ <ITEM href = "cfyugtpe3to5converter.htm" reference = "yes" title = "3 to 5 Axis Converter"/>
+ <ITEM href = "cfyugtpetop.htm" reference = "yes" title = "Managing Tool Paths">
+  <ITEM href = "cfyugtpepacktoolpath.htm" reference = "yes" title = "Packing a Tool Path"/>
+  <ITEM href = "cfyugtpeV4NCmill.htm" reference = "yes" title = "Editing V4 NCMill Operations"/>
+  <ITEM href = "cfyugtpeeditor.htm" reference = "yes" title = "Editing Tool Paths">
+   <ITEM href = "cfyugtpeeditpoint.htm" reference = "yes" title = "Editing a Point"/>
+   <ITEM href = "cfyugtpeeditarea.htm" reference = "yes" title = "Editing an Area"/>
+   <ITEM href = "cfyugtpeeditfeedrate.htm" reference = "yes" title = "Editing the Feedrate"/>
+   <ITEM href = "cfyugtpeInsertPPWord.htm" reference = "yes" title = "Inserting PP Words"/>
+   <ITEM href = "cfyugtpeeditPPWord.htm" reference = "yes" title = "Editing PP Words"/>
+   <ITEM href = "cfyugtpetransfo.htm" reference = "yes" title = "Performing Transformations"/>
+   <ITEM href = "cfyugtpereversetoolpath.htm" reference = "yes" title = "Reversing a Tool Path"/>
+   <ITEM href = "cfyugtpeconnecttoolpath.htm" reference = "yes" title = "Connecting Tool Paths"/>
+   <ITEM href = "cfyugtpeapproachretract.htm" reference = "yes" title = "Modifying Approaches and Retracts in Tool Paths"/>
+  </ITEM>
+  <ITEM href = "cfyugtpesplitcollision.htm" reference = "yes" title = "Splitting on Collision Points"/>
+  <ITEM href = "cfyugtpecheckholder.htm" reference = "yes" title = "Checking Tool Holder Collision"/>
+  <ITEM href = "cfyugtpecreategeom.htm" reference = "yes" title = "Creating Geometries"/>
+ </ITEM>
+ <ITEM href = "cfyugtpeparameters.htm" reference = "yes" title = "Tool Path Editor Parameters"/>
+</Root>

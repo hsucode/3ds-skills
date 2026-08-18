@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomugdmnxm0000.htm" reference = "yes" title = "DMU Navigator Interoperability">
+  <ITEM href = "xomugdmnxm0100.htm" reference = "yes" title = "Interoperability between DMU Navigator and CATIA V4">
+   <ITEM href = "xomugdmnxm0101.htm" reference = "yes" title = "Importing N4D Scenes into a DMU Navigator Session"/>
+   <ITEM href = "xomugdmnxm0102.htm" reference = "yes" title = "Sending Models from DMU to CATIA V4"/>
+   <ITEM href = "xomugdmnxm0103.htm" reference = "yes" title = "Opening a CATIA V4 Session in DMU Navigator"/>
+   <ITEM href = "xomugdmnxm0104.htm" reference = "yes" title = "Saving Version 5 CATProduct Documents As CATIA Version 4 Sessions (UNIX only)"/>
+  </ITEM>
+  <ITEM href = "xomugdmnxm0200.htm" reference = "yes" title = "Interoperability between DMU Navigator and ENOVIAVPM">
+   <ITEM href = "xomugdmnxm0201.htm" reference = "yes" title = "Saving DMU Applicative Data in ENOVIA VPM"/>
+   <ITEM href = "xomugdmnxm0202.htm" reference = "yes" title = "Creating a New Container Using Applicative Data from an Existing Container"/>
+   <ITEM href = "xomugdmnxm0203.htm" reference = "yes" title = "Recuperating a Context"/>
+   <ITEM href = "xomugdmnxm0204.htm" reference = "yes" title = "Working with ENOVIAVPM: Optimal PLM Usability with DMU Navigator"/>
+  </ITEM>
+  <ITEM href = "xomugdmnxm0300.htm" reference = "yes" title = "Interoperability between DMU Navigator and ENOVIA 3d com">
+   <ITEM href = "xomugdmnxm0301.htm" reference = "yes" title = "Loading Products from ENOVIA 3d com into DMU Navigator"/>
+   <ITEM href = "xomugdmnxm0302.htm" reference = "yes" title = "Viewing and Manipulating Products"/>
+   <ITEM href = "xomugdmnxm0303.htm" reference = "yes" title = "Saving Products"/>
+  </ITEM>
+  <ITEM href = "xomugdmnxm0400.htm" reference = "yes" title = "Interoperability between DMU Navigator and ENOVIA V5 VPM">
+   <ITEM href = "xomugdmnxm0402.htm" reference = "yes" title = "Creating a Technological Package"/>
+   <ITEM href = "xomugdmnxm0403.htm" reference = "yes" title = "Changing the Current Technological Package"/>
+   <ITEM href = "xomugdmnxm0404.htm" reference = "yes" title = "Creating a DMU Review in Tech Pack Context"/>
+   <ITEM href = "xomugdmnxm0405.htm" reference = "yes" title = "Saving a DMU Review in Tech Pack Context"/>
+   <ITEM href = "xomugdmnxm0401.htm" reference = "yes" title = "Working with ENOVIA V5 VPM: Optimal PLM Usability with DMU Navigator"/>
+  </ITEM>
+ </ITEM>
+</Root>

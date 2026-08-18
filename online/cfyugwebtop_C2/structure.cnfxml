@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugwebtop0001.htm" reference = "yes" title = "Loading a Product from the WebTop in to the VPM Navigator"/>
+ <ITEM href = "cfyugwebtop0002.htm" reference = "yes" title = "Managing the User Home Page"/>
+ <ITEM href = "cfyugwebtop0005.htm" reference = "yes" title = "Saving Graph Session"/>
+ <ITEM href = "cfyugwebtop0006.htm" reference = "yes" title = "Loading an ENOVIA V5 Assembly in the Web Viewer"/>
+</Root>

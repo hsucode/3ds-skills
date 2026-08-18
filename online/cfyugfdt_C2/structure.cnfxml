@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugfdtut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cfyugfdtut0100.htm" reference = "yes" title = "View/Annotation Planes">
+   <ITEM href = "cfyugfdtut0101.htm" reference = "yes" title = "Using a View/Annotation Plane"/>
+   <ITEM href = "cfyugfdtut0112.htm" reference = "yes" title = "Creating Principal Views"/>
+   <ITEM href = "cfyugfdtut0102.htm" reference = "yes" title = "Creating a Front View"/>
+   <ITEM href = "cfyugfdtut0103.htm" reference = "yes" title = "Creating a Section View/Annotation Plane"/>
+   <ITEM href = "cfyugfdtut0104.htm" reference = "yes" title = "Creating a Section Cut View/Annotation Plane"/>
+   <ITEM href = "cfyugfdtut0120.htm" reference = "yes" title = "View Creation Dialog Box"/>
+   <ITEM href = "cfyugfdtut0111.htm" reference = "yes" title = "Creating an Axomometric View"/>
+   <ITEM href = "cfyugfdtut0108.htm" reference = "yes" title = "Creating an Aligned Section View/Section Cut"/>
+   <ITEM href = "cfyugfdtut0109.htm" reference = "yes" title = "Creating an Offset Section View/Section Cut"/>
+   <ITEM href = "cfyugfdtut0105.htm" reference = "yes" title = "Activating and Displaying a View/Annotation Plane"/>
+   <ITEM href = "cfyugfdtut0106.htm" reference = "yes" title = "Editing View/Annotation Plane Properties"/>
+   <ITEM href = "cfyugfdtut0107.htm" reference = "yes" title = "Managing View/Annotation Plane Associativity"/>
+   <ITEM href = "cfyugfdtut0130.htm" reference = "yes" title = "More about Change View Support Dialog Box"/>
+   <ITEM href = "cfyugfdtut0110.htm" reference = "yes" title = "Clipping Annotation Plane"/>
+  </ITEM>
+  <ITEM href = "cfyugfdtut0200.htm" reference = "yes" title = "Creating Annotations">
+   <ITEM href = "cfyugfdtut0206.htm" reference = "yes" title = "Symbols for Welding"/>
+   <ITEM href = "cfyugfdtut0203.htm" reference = "yes" title = "Creating Weld Features"/>
+   <ITEM href = "cfyugfdtut0204.htm" reference = "yes" title = "Creating Texts"/>
+   <ITEM href = "cfyugfdtut0205.htm" reference = "yes" title = "Creating Flag Notes"/>
+  </ITEM>
+  <ITEM href = "cfyugfdtut0300.htm" reference = "yes" title = "Disabling/Enabling 3D Annotations"/>
+  <ITEM href = "cfyugfdtut0400.htm" reference = "yes" title = "Filtering Annotations"/>
+  <ITEM href = "cfyugfdtut0500.htm" reference = "yes" title = "Mirroring Annotations"/>
+  <ITEM href = "cfyugfdtut0600.htm" reference = "yes" title = "Annotation Associativity">
+   <ITEM href = "cfyugfdtut0609.htm" reference = "yes" title = "Activating and Deactivating Annotation Set Update"/>
+   <ITEM href = "cfyugfdtut0601.htm" reference = "yes" title = "Applying Annotation to Several Geometrical Elements"/>
+   <ITEM href = "cfyugfdtut0602.htm" reference = "yes" title = "Querying 3D Annotations"/>
+   <ITEM href = "cfyugfdtut0603.htm" reference = "yes" title = "Updating Annotations After Replacing Geometry"/>
+  </ITEM>
+  <ITEM href = "cfyugfdtut0700.htm" reference = "yes" title = "Creating Annotations on Part Instances"/>
+  <ITEM href = "cfyugfdtut0800.htm" reference = "yes" title = "Managing 3D Annotations in 3D XML Files"/>
+  <ITEM href = "cfyugfdtut0207.htm" reference = "yes" title = "Filtering Product Annotations"/>
+ </ITEM>
+ <ITEM href = "cfyugfdtcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "cfyugfdtcu0100.htm" reference = "yes" title = "Cgr Management for 3D Annotation"/>
+  <ITEM href = "cfyugfdtcu0400.htm" reference = "yes" title = "Checking the Operation When Renaming"/>
+  <ITEM href = "cfyugfdtcu0200.htm" reference = "yes" title = "Highlighting of the Related Geometry for 3D Annotation"/>
+  <ITEM href = "cfyugfdtcu0300.htm" reference = "yes" title = "Exporting the 3D Annotation"/>
+ </ITEM>
+ <ITEM href = "cfyugfdtrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "cfyugfdtrf0100.htm" reference = "yes" title = "Annotations and Cache System"/>
+  <ITEM href = "cfyugfdtrf0200.htm" reference = "yes" title = "3D Functional Tolerancing &amp; Annotation Feature Properties">
+   <ITEM href = "cfyugfdtrf0201.htm" reference = "yes" title = "Tolerancing &amp; Annotations Properties"/>
+   <ITEM href = "cfyugfdtrf0202.htm" reference = "yes" title = "View Properties"/>
+   <ITEM href = "cfyugfdtrf0213.htm" reference = "yes" title = "3D Annotation Properties"/>
+   <ITEM href = "cfyugfdtrf0212.htm" reference = "yes" title = "Dimension Texts Properties"/>
+   <ITEM href = "cfyugfdtrf0209.htm" reference = "yes" title = "Value Properties"/>
+   <ITEM href = "cfyugfdtrf0208.htm" reference = "yes" title = "Tolerance Properties"/>
+   <ITEM href = "cfyugfdtrf0211.htm" reference = "yes" title = "Dimension Line Properties"/>
+   <ITEM href = "cfyugfdtrf0206.htm" reference = "yes" title = "Font Properties"/>
+   <ITEM href = "cfyugfdtrf0204.htm" reference = "yes" title = "Extension Line Properties"/>
+   <ITEM href = "cfyugfdtrf0203.htm" reference = "yes" title = "Numerical Display Properties"/>
+   <ITEM href = "cfyugfdtrf0210.htm" reference = "yes" title = "Text Properties"/>
+   <ITEM href = "cfyugfdtrf0207.htm" reference = "yes" title = "Display Properties"/>
+   <ITEM href = "cfyugfdtrf0205.htm" reference = "yes" title = "Visualization Properties"/>
+   <ITEM href = "cfyugfdtrf0214.htm" reference = "yes" title = "Standard Properties"/>
+   <ITEM href = "cfyugfdtrf0215.htm" reference = "yes" title = "Manufacturing Properties"/>
+   <ITEM href = "cfyugfdtrf0216.htm" reference = "yes" title = "Numerical Properties"/>
+  </ITEM>
+ </ITEM>
+</Root>

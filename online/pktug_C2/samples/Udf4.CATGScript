@@ -1,0 +1,10 @@
+
+KnowledgeAdvisor isa Package
+{
+	Udf4 isa SkinFeature
+	{
+		Line.3 = 0 , Type : Feature ;
+		Line.1 = 0 , Type : Feature ;
+		Line.2 = 0 , Type : Feature ;
+	}
+}

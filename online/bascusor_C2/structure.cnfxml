@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascusor0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "bascusor0100.htm" reference = "yes" title = "Order Create Settings"/>
+  <ITEM href = "bascusor0200.htm" reference = "yes" title = "Image Capture Settings"/>
+ </ITEM>
+</Root>

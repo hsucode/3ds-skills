@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascudmr0000.htm" reference = "yes" title = "Customizing for DELMIA Infrastructure">
+  <ITEM href = "bascudmr0100.htm" reference = "yes" title = "Simulation"/>
+  <ITEM href = "bascudmr0200.htm" reference = "yes" title = "Analysis"/>
+  <ITEM href = "bascudmr0300.htm" reference = "yes" title = "Device Analysis"/>
+  <ITEM href = "bascudmr0400.htm" reference = "yes" title = "Robot Analysis"/>
+  <ITEM href = "bascudmr0500.htm" reference = "yes" title = "IO Analysis"/>
+  <ITEM href = "bascudmr0600.htm" reference = "yes" title = "Simulation Trace"/>
+ </ITEM>
+</Root>

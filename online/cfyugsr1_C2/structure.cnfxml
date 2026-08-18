@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugsr1bt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cfyugsr1bt0100.htm" reference = "yes" title = "Creating Plates and Shapes">
+   <ITEM href = "cfyugsr1bt0101.htm" reference = "yes" title = "Creating Plates"/>
+   <ITEM href = "cfyugsr1bt0102.htm" reference = "yes" title = "Creating Shapes"/>
+   <ITEM href = "cfyugsr1bt0103.htm" reference = "yes" title = "Creating Small Assemblies"/>
+  </ITEM>
+  <ITEM href = "cfyugsr1bt0200.htm" reference = "yes" title = "Placing Features">
+   <ITEM href = "cfyugsr1bt0201.htm" reference = "yes" title = "Placing and Modifying Standard End Cuts"/>
+   <ITEM href = "cfyugsr1bt0202.htm" reference = "yes" title = "Placing Contextual End Cuts"/>
+   <ITEM href = "cfyugsr1bt0203.htm" reference = "yes" title = "Placing and Modifying Standard Slots"/>
+   <ITEM href = "cfyugsr1bt0206.htm" reference = "yes" title = "Placing Contextual Slots"/>
+   <ITEM href = "cfyugsr1bt0204.htm" reference = "yes" title = "Placing Cutouts"/>
+   <ITEM href = "cfyugsr1bt0205.htm" reference = "yes" title = "Removing &amp; Modifying Cutouts"/>
+   <ITEM href = "cfyugsr1bt0207.htm" reference = "yes" title = "Coping Plates &amp; Shapes"/>
+  </ITEM>
+  <ITEM href = "cfyugsr1bt0300.htm" reference = "yes" title = "Modifying Plates and Shapes">
+   <ITEM href = "cfyugsr1bt0301.htm" reference = "yes" title = "Defining Cutback"/>
+  </ITEM>
+  <ITEM href = "cfyugsr1at0100.htm" reference = "yes" title = "Defining Slots\, Endcuts and Small Assemblies">
+   <ITEM href = "cfyugsr1at0103.htm" reference = "yes" title = "Defining Small Assemblies"/>
+   <ITEM href = "cfyugsr1at0105.htm" reference = "yes" title = "Rules and Recommendations"/>
+  </ITEM>
+ </ITEM>
+</Root>

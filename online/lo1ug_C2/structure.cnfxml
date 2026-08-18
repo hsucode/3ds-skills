@@ -1,0 +1,370 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "lo1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "lo1ugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "lo1ugwn.htm" reference = "yes" title = "What's New"/>
+ <ITEM href = "lo1uggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "lo1uggs06.htm" reference = "yes" title = "Authoring Vs. Browsing 2D Layout for 3D Design Data"/>
+  <ITEM href = "lo1uggs07.htm" reference = "yes" title = "Commands Available in 2D Layout Browsing Configuration"/>
+  <ITEM href = "lo1uggs02.htm" reference = "yes" title = "Entering the 2D Layout for 3D Design Workbench"/>
+  <ITEM href = "lo1uggs03.htm" reference = "yes" title = "Starting the Preliminary Design of a Part"/>
+  <ITEM href = "lo1uggs04.htm" reference = "yes" title = "Completing the Preliminary Design in Another View"/>
+  <ITEM href = "lo1uggs05.htm" reference = "yes" title = "Creating the 3D Part"/>
+ </ITEM>
+ <ITEM href = "lo1ugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "lo1ugut0001.htm" reference = "yes" title = "Layout Tools"/>
+  <ITEM href = "lo1ugut0008.htm" reference = "yes" title = "About Visualization in 2D Layout for 3D Design"/>
+  <ITEM href = "lo1ugut0002.htm" reference = "yes" title = "Copying\, Cutting\, Pasting and Deleting"/>
+  <ITEM href = "lo1ugut0100.htm" reference = "yes" title = "Layout Creation and Edition">
+   <ITEM href = "lo1ugut0101.htm" reference = "yes" title = "Creating a Layout"/>
+   <ITEM href = "lo1ugut0102.htm" reference = "yes" title = "Opening a Layout"/>
+   <ITEM href = "lo1ugut0103.htm" reference = "yes" title = "Navigating Between Windows"/>
+  </ITEM>
+  <ITEM href = "lo1ugut0200.htm" reference = "yes" title = "Layout Sheets">
+   <ITEM href = "lo1ugut0201.htm" reference = "yes" title = "Editing a Sheet and/or its Background"/>
+   <ITEM href = "lo1ugut0202.htm" reference = "yes" title = "Modifying a Sheet"/>
+   <ITEM href = "lo1ugut0203.htm" reference = "yes" title = "Adding a New Sheet to a Layout"/>
+   <ITEM href = "lo1ugut0204.htm" reference = "yes" title = "Setting a Sheet as Current"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1701.htm" reference = "yes" title = "Reordering Sheets or Views"/>
+  </ITEM>
+  <ITEM href = "lo1ugut0300.htm" reference = "yes" title = "View Creation">
+   <ITEM href = "lo1ugut0301.htm" reference = "yes" title = "Before You Begin Creating Views"/>
+   <ITEM href = "lo1ugut0306.htm" reference = "yes" title = "2D Layout For 3D Design Views"/>
+   <ITEM href = "lo1ugut0317.htm" reference = "yes" title = "About View Callouts"/>
+   <ITEM href = "lo1ugut0320.htm" reference = "yes" title = "About Principal Views"/>
+   <ITEM href = "lo1ugut0319.htm" reference = "yes" title = "Creating Principal Views"/>
+   <ITEM href = "lo1ugut0302.htm" reference = "yes" title = "Creating a Projection View"/>
+   <ITEM href = "lo1ugut0316.htm" reference = "yes" title = "Offset or Aligned Multi-Plane Section Views">
+    <ITEM href = "lo1ugut0310.htm" reference = "yes" title = "Creating Callouts for Section/Auxiliary Views"/>
+    <ITEM href = "lo1ugut0318.htm" reference = "yes" title = "More about Sections / Auxiliary Views"/>
+    <ITEM href = "lo1ugut0313.htm" reference = "yes" title = "Working with a Profile View"/>
+    <ITEM href = "lo1ugut0314.htm" reference = "yes" title = "Creating Multi-Plane Section Views from an FTA View or Capture"/>
+    <ITEM href = "lo1ugut0315.htm" reference = "yes" title = "About Views from Profile"/>
+   </ITEM>
+   <ITEM href = "lo1ugut0305.htm" reference = "yes" title = "Creating a Section From Two Planes"/>
+   <ITEM href = "lo1ugut0304.htm" reference = "yes" title = "Creating a View From Another Element"/>
+   <ITEM href = "lo1ugut0309.htm" reference = "yes" title = "Creating an Axonometric View from a 3D Viewpoint"/>
+   <ITEM href = "lo1ugut0307.htm" reference = "yes" title = "Creating an Associative View From FTA"/>
+   <ITEM href = "lo1ugut0308.htm" reference = "yes" title = "Creating a Filtered View From FTA Capture"/>
+   <ITEM href = "lo1ugut0324.htm" reference = "yes" title = "Positioning Link Management after View Creation"/>
+   <ITEM href = "lo1ugut0311.htm" reference = "yes" title = "More about View Creation Dialog Box"/>
+   <ITEM href = "lo1ugut0312.htm" reference = "yes" title = "More about Change View Support Dialog Box"/>
+   <ITEM href = "lo1ugut0321.htm" reference = "yes" title = "Displaying 3D Grid in a View"/>
+   <ITEM href = "lo1ugut0323.htm" reference = "yes" title = "Creating a Layout from Functional Tolerancing and Annotation"/>
+  </ITEM>
+  <ITEM href = "lo1ugut0400.htm" reference = "yes" title = "View Management">
+   <ITEM href = "../cfyug2dl_C2/cfyug2dl0401.htm" reference = "yes" title = "Using the Cutting Plane"/>
+   <ITEM href = "lo1ugut0403.htm" reference = "yes" title = "Using the Clipping Frame"/>
+   <ITEM href = "lo1ugut0406.htm" reference = "yes" title = "Using the Clipping View"/>
+   <ITEM href = "lo1ugut0401.htm" reference = "yes" title = "Creating 3D Clippings">
+    <ITEM href = "lo1ugut0404.htm" reference = "yes" title = "Using the Back-Clipping Plane"/>
+    <ITEM href = "lo1ugut0411.htm" reference = "yes" title = "Using the Slice Clipping"/>
+    <ITEM href = "lo1ugut0412.htm" reference = "yes" title = "Using the Box Clipping"/>
+   </ITEM>
+   <ITEM href = "../cfyug2dl_C2/cfyug2dl0402.htm" reference = "yes" title = "Managing the Layout View Background"/>
+   <ITEM href = "lo1ugut0410.htm" reference = "yes" title = "Displaying Views"/>
+   <ITEM href = "lo1ugut0405.htm" reference = "yes" title = "Visualizing the 2D Elements"/>
+   <ITEM href = "lo1ugut0407.htm" reference = "yes" title = "Locking a Layout View"/>
+   <ITEM href = "lo1ugut0408.htm" reference = "yes" title = "Locating Reference/Resulting Views"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtdefine.htm" reference = "yes" title = "Defining Current Objects"/>
+   <ITEM href = "lo1ugut0409.htm" reference = "yes" title = "Aligning Views Using Elements"/>
+   <ITEM href = "lo1ugut0322.htm" reference = "yes" title = "Changing Rendering Style of Views"/>
+  </ITEM>
+  <ITEM href = "../cfyugdr_C2/cfyugdr1704.htm" reference = "yes" title = "Large and Small Scale in Drafting and 2D Layout"/>
+  <ITEM href = "lo1ugut1600.htm" reference = "yes" title = "View Filters">
+   <ITEM href = "lo1ugut0003.htm" reference = "yes" title = "Creating and Cleaning View Filters"/>
+   <ITEM href = "lo1ugut0005.htm" reference = "yes" title = "About View Filters"/>
+  </ITEM>
+  <ITEM href = "lo1ugut0600.htm" reference = "yes" title = "2D Geometry">
+   <ITEM href = "lo1ugut0601.htm" reference = "yes" title = "Before You Begin Creating Geometry"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0315.htm" reference = "yes" title = "Creating Profiles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0325.htm" reference = "yes" title = "Creating Rectangles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0326.htm" reference = "yes" title = "Creating Oriented Rectangles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0308.htm" reference = "yes" title = "Creating Parallelograms"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0201.htm" reference = "yes" title = "Creating Elongated Holes"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0202.htm" reference = "yes" title = "Creating Cylindrical Elongated Holes"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0203.htm" reference = "yes" title = "Creating Keyhole profiles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0906.htm" reference = "yes" title = "Creating Centered Rectangles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0907.htm" reference = "yes" title = "Creating Centered Parallelograms"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0305.htm" reference = "yes" title = "Creating Circles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0350.htm" reference = "yes" title = "Creating Three Points Circles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0323.htm" reference = "yes" title = "Creating Circles Using Coordinates"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0320.htm" reference = "yes" title = "Creating Tri-Tangent Circles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0324.htm" reference = "yes" title = "Creating Three Points Arcs"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0327.htm" reference = "yes" title = "Creating Three Points Arcs Using Limits"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0207.htm" reference = "yes" title = "Creating Polygons"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0307.htm" reference = "yes" title = "Creating Arcs"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0309.htm" reference = "yes" title = "Creating Splines"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0341.htm" reference = "yes" title = "Connecting Curves with a Spline"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0306.htm" reference = "yes" title = "Creating Ellipses"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0316.htm" reference = "yes" title = "Creating Parabola by Focus"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0317.htm" reference = "yes" title = "Creating Hyperbola by Focus"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0328.htm" reference = "yes" title = "Creating Conic Curves"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0310.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0329.htm" reference = "yes" title = "Creating an Infinite Line"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0319.htm" reference = "yes" title = "Creating a Bi-Tangent Line"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0330.htm" reference = "yes" title = "Creating a Bisecting Line"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0321.htm" reference = "yes" title = "Creating a Line Normal to a Curve"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0312.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0322.htm" reference = "yes" title = "Creating Points Using Coordinates"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0351.htm" reference = "yes" title = "Creating Equidistant Points"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0331.htm" reference = "yes" title = "Creating Points Using Intersection"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0333.htm" reference = "yes" title = "Creating Points Using Projection"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0526.htm" reference = "yes" title = "Aligning Points"/>
+  </ITEM>
+  <ITEM href = "lo1ugut0700.htm" reference = "yes" title = "2D Geometry Modification">
+   <ITEM href = "../cfyugdys_C2/cfyugdys0104.htm" reference = "yes" title = "Modifying Element Coordinates"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0313.htm" reference = "yes" title = "Creating Corners"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0314.htm" reference = "yes" title = "Creating Chamfers"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0501.htm" reference = "yes" title = "Trimming Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0503.htm" reference = "yes" title = "Breaking Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0502.htm" reference = "yes" title = "Breaking &amp; Trimming"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0515.htm" reference = "yes" title = "Closing Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0522.htm" reference = "yes" title = "Complementing an Arc"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0523.htm" reference = "yes" title = "Creating a Tangent Arc"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0509.htm" reference = "yes" title = "Creating Mirrored Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0904.htm" reference = "yes" title = "Moving Elements by Symmetry"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0516.htm" reference = "yes" title = "Translating Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0517.htm" reference = "yes" title = "Rotating Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0707.htm" reference = "yes" title = "Scaling Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0514.htm" reference = "yes" title = "Offsetting Elements"/>
+   <ITEM href = "../cfyug2dl_C2/cfyug2dl0701.htm" reference = "yes" title = "Analyzing View Geometries"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdysPorcupine.htm" reference = "yes" title = "Analyzing a Curve by Porcupine Analysis"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1707.htm" reference = "yes" title = "Upgrading Geometry in Views"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0909.htm" reference = "yes" title = "Performing Auto-Search on Profiles"/>
+  </ITEM>
+  <ITEM href = "lo1ugut0500.htm" reference = "yes" title = "2D Components">
+   <ITEM href = "lo1ugut0501.htm" reference = "yes" title = "Before You Begin With 2D Components"/>
+   <ITEM href = "lo1ugut0502.htm" reference = "yes" title = "Creating a 2D Component Reference"/>
+   <ITEM href = "lo1ugut0503.htm" reference = "yes" title = "Instantiating a 2D Component"/>
+   <ITEM href = "lo1ugut0508.htm" reference = "yes" title = "Multiple Instantiation From a List of Points"/>
+   <ITEM href = "lo1ugut0504.htm" reference = "yes" title = "Editing a 2D Component Instance"/>
+   <ITEM href = "lo1ugut0506.htm" reference = "yes" title = "Exploding a 2D Component Instance"/>
+   <ITEM href = "lo1ugut0505.htm" reference = "yes" title = "Instantiating a 2D Component from a Catalog"/>
+   <ITEM href = "lo1ugut0507.htm" reference = "yes" title = "Exposing a 2D Component from a Catalog"/>
+  </ITEM>
+  <ITEM href = "lo1ugut1200.htm" reference = "yes" title = "Dimensioning">
+   <ITEM href = "lo1ugut1201.htm" reference = "yes" title = "Dimensioning in a 2D Layout for 3D Design Context"/>
+   <ITEM href = "lo1ugut1202.htm" reference = "yes" title = "Dimensions and Tolerances">
+    <ITEM href = "../cfyugdr_C2/cfyugdr0699.htm" reference = "yes" title = "Before You Begin"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0602.htm" reference = "yes" title = "Creating Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0605.htm" reference = "yes" title = "Creating Half-Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0620.htm" reference = "yes" title = "Creating Explicit Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0618.htm" reference = "yes" title = "Creating/Modifying Angle Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0633.htm" reference = "yes" title = "Creating Fillet Radius Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0617.htm" reference = "yes" title = "Creating Chamfer Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0623.htm" reference = "yes" title = "Creating Thread Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0606.htm" reference = "yes" title = "Creating/Modifying Coordinate Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0625.htm" reference = "yes" title = "Creating/Modifying Curvature Radius Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0627.htm" reference = "yes" title = "Creating Overall Curve Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0628.htm" reference = "yes" title = "Creating Curvilinear Length Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0631.htm" reference = "yes" title = "Creating Partial Curvilinear Length Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0629.htm" reference = "yes" title = "Creating Dimensions along a Reference Direction"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0630.htm" reference = "yes" title = "Creating Dimensions between Intersection Points"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0612.htm" reference = "yes" title = "Creating Dimensions between an Element and a View Axis"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr1102.htm" reference = "yes" title = "Creating Driving Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0634.htm" reference = "yes" title = "Creating Minimum Distance Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0604.htm" reference = "yes" title = "Modifying the Dimension Type"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0626.htm" reference = "yes" title = "Re-routing Dimensions"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0621.htm" reference = "yes" title = "Interrupting Extension Lines"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0603.htm" reference = "yes" title = "Modifying the Dimension Line Location"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0609.htm" reference = "yes" title = "Modifying the Dimension Value Text Position"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0610.htm" reference = "yes" title = "Specifying the Dimension Value Position"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0611.htm" reference = "yes" title = "Adding Text Before/After the Dimension Value"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0613.htm" reference = "yes" title = "Modifying the Dimensions Overrun/Blanking"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0635.htm" reference = "yes" title = "Scaling a Dimension"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0608.htm" reference = "yes" title = "Lining up Dimensions (Free Space)"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0615.htm" reference = "yes" title = "Lining up Dimensions (Reference)"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0706.htm" reference = "yes" title = "Creating a Datum Feature"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0724.htm" reference = "yes" title = "Modifying a Datum Feature"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0704.htm" reference = "yes" title = "Creating a Geometrical Tolerance"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0721.htm" reference = "yes" title = "Modifying Geometrical Tolerances"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0720.htm" reference = "yes" title = "Copying Geometrical Tolerances"/>
+   </ITEM>
+   <ITEM href = "lo1ugut1203.htm" reference = "yes" title = "Dimension Systems">
+    <ITEM href = "../cfyugdr_C2/cfyugdr1601.htm" reference = "yes" title = "Before You Begin"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0632.htm" reference = "yes" title = "Creating Chained Dimension Systems"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0616.htm" reference = "yes" title = "Creating Cumulated Dimension Systems"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr0619.htm" reference = "yes" title = "Creating Stacked Dimension Systems"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr1602.htm" reference = "yes" title = "Modifying a Dimension System"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr1603.htm" reference = "yes" title = "Lining Up Dimension Systems"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdr1604.htm" reference = "yes" title = "Working with Dimension Systems"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "lo1ugut1300.htm" reference = "yes" title = "Constraints">
+   <ITEM href = "../cfyugdr_C2/cfyugdr1105.htm" reference = "yes" title = "Creating Quick Constraints"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0619.htm" reference = "yes" title = "Fixing Elements Together"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1101.htm" reference = "yes" title = "Creating Constraints via a Dialog Box"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0620.htm" reference = "yes" title = "Creating Contact Constraints"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1103.htm" reference = "yes" title = "Creating Constraints via SmartPick"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0622.htm" reference = "yes" title = "Applying Same Constraints to a Set of Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0801.htm" reference = "yes" title = "Smartpicking"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0805.htm" reference = "yes" title = "About Dragging Using SmartPick"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0623.htm" reference = "yes" title = "Instantiating Fix Together Items"/>
+  </ITEM>
+  <ITEM href = "lo1ugut1400.htm" reference = "yes" title = "Annotations">
+   <ITEM href = "lo1ugut1401.htm" reference = "yes" title = "Creating Annotations in a 2D Layout for 3D Design Context"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0601.htm" reference = "yes" title = "Before You Begin"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0709.htm" reference = "yes" title = "Creating a Free Text"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0715.htm" reference = "yes" title = "Creating an Associated Text"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0717.htm" reference = "yes" title = "Making an Existing Annotation Associative"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0703.htm" reference = "yes" title = "Creating a Text With a Leader"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0707.htm" reference = "yes" title = "Adding a Leader to an Existing Annotation"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0711.htm" reference = "yes" title = "Handling Annotation Leaders"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0607.htm" reference = "yes" title = "Adding Frames or Sub-Frames"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0608.htm" reference = "yes" title = "Changing Frame Sizes for Fixed Frames"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0725.htm" reference = "yes" title = "Copying Graphic Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0708.htm" reference = "yes" title = "Creating a Datum Target"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0723.htm" reference = "yes" title = "Modifying a Datum Target"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0710.htm" reference = "yes" title = "Creating a Balloon"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0722.htm" reference = "yes" title = "Modifying a Balloon"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0712.htm" reference = "yes" title = "Creating a Surface Texture"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotationsTransspec0738.htm" reference = "yes" title = "Creating a Transition Specification"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0731.htm" reference = "yes" title = "Annotating the Edges of Undefined Shapes"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0726.htm" reference = "yes" title = "Creating a Welding Symbol"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0729.htm" reference = "yes" title = "Modifying Annotation Positioning"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0736.htm" reference = "yes" title = "Creating/Modifying a Table"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0714.htm" reference = "yes" title = "Finding and Replacing Text"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0614.htm" reference = "yes" title = "Performing an Advanced Search"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0734.htm" reference = "yes" title = "Querying Annotation Links"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrannotations0103.htm" reference = "yes" title = "Adding Attribute Links to Text"/>
+  </ITEM>
+  <ITEM href = "lo1ugut1500.htm" reference = "yes" title = "Dress-up">
+   <ITEM href = "lo1ugut1501.htm" reference = "yes" title = "Creating Dress-up in a 2D Layout for 3D Design Context"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrdressup0801.htm" reference = "yes" title = "Creating Center Lines (No Reference)"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrdressup0805.htm" reference = "yes" title = "Creating Center Lines (Reference)"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrdressup0802.htm" reference = "yes" title = "Modifying Center Lines or Axis Lines"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrdressup0803.htm" reference = "yes" title = "Creating Threads (No Reference)"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrdressup0807.htm" reference = "yes" title = "Creating Threads (Reference)"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrdressup0804.htm" reference = "yes" title = "Creating Axis Lines"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrdressup0809.htm" reference = "yes" title = "Creating Axis Lines and Center Lines"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrdressup0806.htm" reference = "yes" title = "Creating an Area Fill"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrdressup0808.htm" reference = "yes" title = "Creating Arrows"/>
+  </ITEM>
+  <ITEM href = "lo1ugut0800.htm" reference = "yes" title = "3D Outputs">
+   <ITEM href = "lo1ugut0801.htm" reference = "yes" title = "Creating a 3D Profile"/>
+   <ITEM href = "lo1ugut0802.htm" reference = "yes" title = "Creating a 3D Plane"/>
+   <ITEM href = "lo1ugut0804.htm" reference = "yes" title = "Creating a 3D Axis"/>
+   <ITEM href = "lo1ugut0803.htm" reference = "yes" title = "About 3D Outputs"/>
+  </ITEM>
+  <ITEM href = "lo1ugut0900.htm" reference = "yes" title = "Use-Edges">
+   <ITEM href = "lo1ugut0901.htm" reference = "yes" title = "Before You Begin With Use-Edges"/>
+   <ITEM href = "lo1ugut0902.htm" reference = "yes" title = "Projecting 3D Elements onto the View Plane"/>
+   <ITEM href = "lo1ugut0903.htm" reference = "yes" title = "Intersecting 3D Elements with the View Plane"/>
+   <ITEM href = "lo1ugut0907.htm" reference = "yes" title = "Projecting 3D Silhouette Edges"/>
+   <ITEM href = "lo1ugut0904.htm" reference = "yes" title = "Projecting 3D Canonical Silhouette Edges"/>
+   <ITEM href = "lo1ugut0905.htm" reference = "yes" title = "Creating Associative Use-Edges"/>
+   <ITEM href = "lo1ugut0906.htm" reference = "yes" title = "Offsetting 3D Elements Associatively"/>
+  </ITEM>
+  <ITEM href = "lo1ugut1000.htm" reference = "yes" title = "Integration with the Drafting Workbench">
+   <ITEM href = "lo1ugut1001.htm" reference = "yes" title = "Exporting a Drawing View to a Layout"/>
+   <ITEM href = "lo1ugut1002.htm" reference = "yes" title = "Creating Drawings and Drawing Views from a Layout"/>
+   <ITEM href = "../cfyugitf_C2/cfyugitfdxftolo1.htm" reference = "yes" title = "Importing DXF/DWG to 2D Layout for 3D Design"/>
+   <ITEM href = "../cfyug2dl_C2/cfyug2dl0501.htm" reference = "yes" title = "Migrating Draw Data from .Model Files to a Layout"/>
+  </ITEM>
+  <ITEM href = "lo1ugut0004.htm" reference = "yes" title = "Printing a Layout"/>
+  <ITEM href = "../cfyugdr_C2/cfyugdr1400.htm" reference = "yes" title = "Images">
+   <ITEM href = "../cfyugdr_C2/cfyugdr1401.htm" reference = "yes" title = "Inserting Images (Raster or Vector)"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1402.htm" reference = "yes" title = "Editing Raster Images"/>
+  </ITEM>
+  <ITEM href = "lo1ugut1100.htm" reference = "yes" title = "Properties">
+   <ITEM href = "lo1ugut1101.htm" reference = "yes" title = "Editing Sheet Properties"/>
+   <ITEM href = "lo1ugut1102.htm" reference = "yes" title = "Editing View Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1001.htm" reference = "yes" title = "Editing 2D Geometry Feature Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1002.htm" reference = "yes" title = "Editing 2D Element Graphic Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1006.htm" reference = "yes" title = "Editing Pattern Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1003.htm" reference = "yes" title = "Editing Annotation Font Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1005.htm" reference = "yes" title = "Editing Text Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1015.htm" reference = "yes" title = "Editing Picture Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1017.htm" reference = "yes" title = "Editing Arrow Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1007.htm" reference = "yes" title = "Editing Dimension Text Properties"/>
+   <ITEM href = "lo1ugut1104.htm" reference = "yes" title = "Editing Callout Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1014.htm" reference = "yes" title = "Editing Dimension Font Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1004.htm" reference = "yes" title = "Editing Dimension Value Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1009.htm" reference = "yes" title = "Editing Dimension Tolerance Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1008.htm" reference = "yes" title = "Editing Dimension Extension Line Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1010.htm" reference = "yes" title = "Editing Dimension Line Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1016.htm" reference = "yes" title = "Editing Dimension System Properties"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdr1011.htm" reference = "yes" title = "Editing 2D Component Instance Properties"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "lo1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "lo1ugwd0100.htm" reference = "yes" title = "2D Layout for 3D Design Menu Bar"/>
+  <ITEM href = "lo1ugwd0200.htm" reference = "yes" title = "2D Layout for 3D Design Toolbars">
+   <ITEM href = "lo1ugwd0201.htm" reference = "yes" title = "Layout"/>
+   <ITEM href = "lo1ugwd0202.htm" reference = "yes" title = "Constraint"/>
+   <ITEM href = "lo1ugwd0203.htm" reference = "yes" title = "3D Geometry"/>
+   <ITEM href = "lo1ugwd0204.htm" reference = "yes" title = "Tools"/>
+   <ITEM href = "lo1ugwd0205.htm" reference = "yes" title = "Visualization"/>
+   <ITEM href = "lo1ugwd0206.htm" reference = "yes" title = "Tools Palette"/>
+   <ITEM href = "lo1ugwd0207.htm" reference = "yes" title = "Geometry Creation"/>
+   <ITEM href = "lo1ugwd0208.htm" reference = "yes" title = "Geometry Modification"/>
+   <ITEM href = "lo1ugwd0209.htm" reference = "yes" title = "Annotations"/>
+   <ITEM href = "lo1ugwd0210.htm" reference = "yes" title = "Dress-Up"/>
+   <ITEM href = "lo1ugwd0211.htm" reference = "yes" title = "Dimensioning"/>
+   <ITEM href = "lo1ugwd0212.htm" reference = "yes" title = "Dimension Properties"/>
+   <ITEM href = "lo1ugwd0216.htm" reference = "yes" title = "Numerical Properties"/>
+   <ITEM href = "lo1ugwd0213.htm" reference = "yes" title = "Text Properties"/>
+   <ITEM href = "lo1ugwd0214.htm" reference = "yes" title = "Graphic Properties"/>
+   <ITEM href = "lo1ugwd0215.htm" reference = "yes" title = "Style"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "lo1ugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "lo1ugcu0001.htm" reference = "yes" title = "Customizing Settings">
+   <ITEM href = "../basculo1_C2/basculo10000.htm" reference = "yes" title = "View Creation"/>
+   <ITEM href = "../basculo1_C2/basculo10001.htm" reference = "yes" title = "Visualization"/>
+   <ITEM href = "../basculo1_C2/basculo10002.htm" reference = "yes" title = "Geometry"/>
+   <ITEM href = "../bascudr_C2/bascudr0002.htm" reference = "yes" title = "General"/>
+   <ITEM href = "../bascudr_C2/bascudr0005.htm" reference = "yes" title = "Layout"/>
+   <ITEM href = "../bascudr_C2/bascudr0009.htm" reference = "yes" title = "View"/>
+   <ITEM href = "../bascudr_C2/bascudr0004.htm" reference = "yes" title = "Geometry"/>
+   <ITEM href = "../bascudr_C2/bascudr0001.htm" reference = "yes" title = "Dimension"/>
+   <ITEM href = "../bascudr_C2/bascudr0006.htm" reference = "yes" title = "Manipulators"/>
+   <ITEM href = "../bascudr_C2/bascudr0007.htm" reference = "yes" title = "Annotation and Dress-Up"/>
+   <ITEM href = "../bascudr_C2/bascudr0008.htm" reference = "yes" title = "Administration for drafting"/>
+   <ITEM href = "../basculo1_C2/basculo10003.htm" reference = "yes" title = "Administration for 2D Layout for 3D Design"/>
+  </ITEM>
+  <ITEM href = "../bascudr_C2/bascudr0010.htm" reference = "yes" title = "Customizing Toolbars"/>
+ </ITEM>
+ <ITEM href = "lo1ugsa0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "../cfyugdr_C2/cfyugdrsa0100.htm" reference = "yes" title = "Before You Begin"/>
+  <ITEM href = "../cfyugdr_C2/cfyugdrsa0200.htm" reference = "yes" title = "Administering Standards and Generative View Styles"/>
+  <ITEM href = "../cfyugdr_C2/cfyugdrsa0300.htm" reference = "yes" title = "Upgrading Standard Files from Previous Releases"/>
+  <ITEM href = "../cfyugdr_C2/cfyugdrsa0400.htm" reference = "yes" title = "Setting Standard Parameters and Styles">
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0401.htm" reference = "yes" title = "Before You Begin"/>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0600.htm" reference = "yes" title = "Setting Standard Parameters">
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0601.htm" reference = "yes" title = "About Standard Parameters"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0402.htm" reference = "yes" title = "General Parameters"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0403.htm" reference = "yes" title = "Dress-Up parameters"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0404.htm" reference = "yes" title = "Dimension Parameters"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0405.htm" reference = "yes" title = "Dimension Tolerance Formats"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0406.htm" reference = "yes" title = "Dimension Value Formats"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0407.htm" reference = "yes" title = "Pre-defined Formats for Tolerance and Dimension Values"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0408.htm" reference = "yes" title = "Annotation Parameters"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0409.htm" reference = "yes" title = "Frame Definition"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0410.htm" reference = "yes" title = "View Generation Definition"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0411.htm" reference = "yes" title = "Line Thicknesses Definition"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0412.htm" reference = "yes" title = "Pre-defined Styles Definition"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0413.htm" reference = "yes" title = "Pattern Definition"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0414.htm" reference = "yes" title = "Line Type Definition"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0415.htm" reference = "yes" title = "Sheet Format Definition"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0416.htm" reference = "yes" title = "Layout Views Customization"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0417.htm" reference = "yes" title = "Engineering Symbols"/>
+   </ITEM>
+   <ITEM href = "../cfyugdr_C2/cfyugdrsa0500.htm" reference = "yes" title = "Setting Standard Styles">
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0501.htm" reference = "yes" title = "About Styles"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0502.htm" reference = "yes" title = "Geometry Styles"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0503.htm" reference = "yes" title = "Annotation Styles"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0504.htm" reference = "yes" title = "Dimension Styles"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0505.htm" reference = "yes" title = "Dress-up and Dress-up Symbols Styles"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0506.htm" reference = "yes" title = "View Callout Styles"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0507.htm" reference = "yes" title = "Sheet Styles"/>
+    <ITEM href = "../cfyugdr_C2/cfyugdrsa0508.htm" reference = "yes" title = "Dimension System Styles"/>
+   </ITEM>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "lo1uggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "lo1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

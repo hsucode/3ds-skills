@@ -1,0 +1,342 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "afcugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "afcugpr01.htm" reference = "yes" title = "An Introduction to Abaqus for CATIA V5">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+  <ITEM href = "afcugintusingoverview.htm" reference = "yes" title = "An Overview of Abaqus for CATIA V5"/>
+  <ITEM href = "afcugintusingacp.htm" reference = "yes" title = "Accessing CATIA V5 Functionality from Abaqus for CATIA V5"/>
+  <ITEM href = "afcugintusingprerequisites.htm" reference = "yes" title = "Understanding CATIA V5"/>
+  <ITEM href = "afcugintusingmost.htm" reference = "yes" title = "Getting the Most Out of the Documentation"/>
+ </ITEM>
+ <ITEM href = "afcugappwhatsnew.htm" reference = "yes" title = "What's New">
+  <ITEM href = "afcugappwhatsnewabq2017support.htm" reference = "yes" title = "Support for Abaqus 2024 Analyses"/>
+ </ITEM>
+ <ITEM href = "afcugintfile.htm" reference = "yes" title = "Working with CATIA V5 Files">
+  <ITEM href = "afcugintfilecatia.htm" reference = "yes" title = "Working with CATIA V5 Files"/>
+  <ITEM href = "afcugintfileenovia.htm" reference = "yes" title = "Working with Files in an ENOVIA V5 Database"/>
+ </ITEM>
+ <ITEM href = "afcuggst.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "afcuggststructural.htm" reference = "yes" title = "Getting Started with the Nonlinear Structural Analysis Workbench">
+   <ITEM href = "afcuggstapplymaterial.htm" reference = "yes" title = "Assigning a Material to a Part"/>
+   <ITEM href = "afcuggstcreateanalysiscase.htm" reference = "yes" title = "Creating an Abaqus Analysis Case"/>
+   <ITEM href = "afcuggstcreatebc.htm" reference = "yes" title = "Defining Boundary Conditions"/>
+   <ITEM href = "afcuggstmeshjob.htm" reference = "yes" title = "Generating a Mesh and Submitting an Analysis Job"/>
+   <ITEM href = "afcuggstviewresults.htm" reference = "yes" title = "Viewing Stress Results"/>
+  </ITEM>
+  <ITEM href = "afcuggstheattransfer.htm" reference = "yes" title = "Getting Started with the Thermal Analysis Workbench">
+   <ITEM href = "afcuggstapplytempdepmaterial.htm" reference = "yes" title = "Assigning Temperature-Dependent Material Properties to a Part"/>
+   <ITEM href = "afcuggstfilminitconditions.htm" reference = "yes" title = "Defining Film Conditions and Initial Conditions in a Heat Transfer Step"/>
+   <ITEM href = "afcuggstcomputeandview.htm" reference = "yes" title = "Computing and Viewing Nodal Temperatures"/>
+   <ITEM href = "afcuggstaddanalysiscase.htm" reference = "yes" title = "Adding an Analysis Case"/>
+   <ITEM href = "afcuggstcutplane.htm" reference = "yes" title = "Postprocessing and Cut Plane Analysis"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "afcugfemanalysis.htm" reference = "yes" title = "Creating a Finite Element Model">
+  <ITEM href = "afcugfemanalysiscase.htm" reference = "yes" title = "Analysis Cases"/>
+  <ITEM href = "afcugfemanalysissteps.htm" reference = "yes" title = "Analysis Steps">
+   <ITEM href = "afcugfemanalysisstepswhatis.htm" reference = "yes" title = "What is a Step"/>
+   <ITEM href = "afcugfemanalysisstepschoosing.htm" reference = "yes" title = "Choosing Between General Static and Explicit Dynamics Steps"/>
+   <ITEM href = "afcugfemanalysisstepslinpert.htm" reference = "yes" title = "Linear Perturbation Steps"/>
+   <ITEM href = "afcugfemanalysisstepsnlgeom.htm" reference = "yes" title = "Accounting for Nonlinear Geometric Effects"/>
+   <ITEM href = "afcugfemanalysisstepsrestrictions.htm" reference = "yes" title = "Step Sequence Restrictions"/>
+  </ITEM>
+  <ITEM href = "afcugfemoutputreq.htm" reference = "yes" title = "Requesting Results">
+   <ITEM href = "afcugfemfieldoutputreq.htm" reference = "yes" title = "Creating and Modifying Field Output Requests"/>
+   <ITEM href = "afcugfemhistoryoutputreq.htm" reference = "yes" title = "Creating and Modifying History Output Requests"/>
+   <ITEM href = "afcugfemdatoutputreq.htm" reference = "yes" title = "Creating and Modifying Data File Output Requests"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "afcugfemproperties.htm" reference = "yes" title = "Model Properties">
+  <ITEM href = "afcugfempropmaterial.htm" reference = "yes" title = "Material Properties">
+   <ITEM href = "afcugfempropmaterialassign.htm" reference = "yes" title = "Assigning Material Properties"/>
+   <ITEM href = "afcugfempropmaterialspecify.htm" reference = "yes" title = "Specifying Abaqus Material Properties"/>
+   <ITEM href = "afcugfempropusermaterial.htm" reference = "yes" title = "Creating a Two-Dimensional Orthotropic User Material"/>
+  </ITEM>
+  <ITEM href = "afcugfemproplayup.htm" reference = "yes" title = "Creating a Layup"/>
+  <ITEM href = "afcugfempropshellpropenhance.htm" reference = "yes" title = "Creating a 2D Property Enhancement"/>
+  <ITEM href = "afcugfempropelembehav.htm" reference = "yes" title = "Assigning Elements">
+   <ITEM href = "afcugfempropelembehavdefaults.htm" reference = "yes" title = "Default Element Assignments"/>
+   <ITEM href = "afcugfempropelembehavadditional.htm" reference = "yes" title = "Additional Element Formulations"/>
+   <ITEM href = "afcugfempropelembehavsectioncontrols.htm" reference = "yes" title = "Section Controls"/>
+   <ITEM href = "afcugfempropelembehavglobal.htm" reference = "yes" title = "Modifying Global Element Assignments"/>
+   <ITEM href = "afcugfempropelembehavlocal.htm" reference = "yes" title = "Modifying Local Element Assignments"/>
+  </ITEM>
+  <ITEM href = "afcugfempropconnectbehav.htm" reference = "yes" title = "Creating a Connection Behavior">
+   <ITEM href = "afcugfempropmechconnectbehav.htm" reference = "yes" title = "Creating a Mechanical Connection Behavior"/>
+   <ITEM href = "afcugfempropthermalconnectbehav.htm" reference = "yes" title = "Creating a Thermal Connection Behavior"/>
+  </ITEM>
+  <ITEM href = "afcugfempropsubmodel.htm" reference = "yes" title = "Creating Submodel Properties"/>
+  <ITEM href = "afcugfempropcyclic.htm" reference = "yes" title = "Creating a Cyclic Symmetry Property"/>
+  <ITEM href = "afcugfemproppretension.htm" reference = "yes" title = "Creating a Bolt Pretension Property"/>
+  <ITEM href = "afcugfempropimportcomp.htm" reference = "yes" title = "Importing Composite Properties">
+   <ITEM href = "afcugfempropimportcpd.htm" reference = "yes" title = "Importing Composite Properties from the Composite Design Workbench"/>
+   <ITEM href = "afcugfempropxmlmap.htm" reference = "yes" title = "Reading Composite Properties from an XML Mapping File"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "afcugasm.htm" reference = "yes" title = "Assembly Properties">
+  <ITEM href = "afcugasmintwizard.htm" reference = "yes" title = "Using the Interaction Wizard">
+   <ITEM href = "afcugasmintwizardstep1.htm" reference = "yes" title = "Defining Search Parameters for the Interaction Wizard"/>
+   <ITEM href = "afcugasmintwizardstep2.htm" reference = "yes" title = "Defining Default Interaction Parameters for the Interaction Wizard"/>
+   <ITEM href = "afcugasmintwizardstep3.htm" reference = "yes" title = "Reviewing and Creating Interactions Using the Interaction Wizard"/>
+   <ITEM href = "afcugasmintwizardedit.htm" reference = "yes" title = "Editing Detected or Existing Interactions Using the Interaction Wizard"/>
+  </ITEM>
+  <ITEM href = "afcugasmanalysis.htm" reference = "yes" title = "Analysis Connections">
+   <ITEM href = "afcugasmanalysisgeneral.htm" reference = "yes" title = "Creating General Analysis Connections"/>
+   <ITEM href = "afcugasmanalysispointanalysisconn.htm" reference = "yes" title = "Creating Point Analysis Connections"/>
+   <ITEM href = "afcugasmanalysispointanalysisconnonepart.htm" reference = "yes" title = "Creating Point Analysis Connections Within One Part"/>
+   <ITEM href = "afcugasmanalysislineanalysisconn.htm" reference = "yes" title = "Creating Line Analysis Connections"/>
+   <ITEM href = "afcugasmanalysislineanalysisconnonepart.htm" reference = "yes" title = "Creating Line Analysis Connections Within One Part"/>
+   <ITEM href = "afcugasmanalysissurfaceanalysisconn.htm" reference = "yes" title = "Creating Surface Analysis Connections"/>
+   <ITEM href = "afcugasmanalysissurfaceanalysisconnonepart.htm" reference = "yes" title = "Creating Surface Analysis Connections Within One Part"/>
+   <ITEM href = "afcugasmanalysispointstopoints.htm" reference = "yes" title = "Creating Points to Points Analysis Connections"/>
+   <ITEM href = "afcugasmanalysispointanalysis.htm" reference = "yes" title = "Creating Point Analysis Interfaces"/>
+  </ITEM>
+  <ITEM href = "afcugasmcontact.htm" reference = "yes" title = "Contact Properties">
+   <ITEM href = "afcugasmintcontactpair.htm" reference = "yes" title = "Contact Pairs"/>
+   <ITEM href = "afcugasmintgeneralcontact.htm" reference = "yes" title = "General Contact"/>
+  </ITEM>
+  <ITEM href = "afcugasminteractions.htm" reference = "yes" title = "Connection Properties">
+   <ITEM href = "afcugasmintfastenedconnection.htm" reference = "yes" title = "Creating Fastened Pairs"/>
+   <ITEM href = "afcugasmintbolttightconnection.htm" reference = "yes" title = "Creating Bolt Tightening Connection Properties"/>
+   <ITEM href = "afcugasmintpressfitconnection.htm" reference = "yes" title = "Creating Pressure Fitting Connection Properties"/>
+  </ITEM>
+  <ITEM href = "afcugasmdistant.htm" reference = "yes" title = "Distant Connection Properties">
+   <ITEM href = "afcugasmintrigidconnection.htm" reference = "yes" title = "Creating Rigid Connection Properties"/>
+   <ITEM href = "afcugasmintsmoothconnection.htm" reference = "yes" title = "Creating Smooth Connection Properties"/>
+   <ITEM href = "afcugasmintspringconnection.htm" reference = "yes" title = "Creating Spring Connection Properties"/>
+   <ITEM href = "afcugasmintvirtrigidbolttightconnection.htm" reference = "yes" title = "Creating Virtual Rigid Bolt Tightening Connection Properties"/>
+   <ITEM href = "afcugasmintvirtspringbolttightconnection.htm" reference = "yes" title = "Creating Virtual Spring Bolt Tightening Connection Properties"/>
+   <ITEM href = "afcugasmintdashpotconnection.htm" reference = "yes" title = "Creating Dashpot Properties"/>
+  </ITEM>
+  <ITEM href = "afcugasmwelding.htm" reference = "yes" title = "Welding Connection Properties">
+   <ITEM href = "afcugasminteractionsspotwelds.htm" reference = "yes" title = "Creating Spot Welding Connection Properties"/>
+   <ITEM href = "afcugasminteractionsseamwelds.htm" reference = "yes" title = "Creating Seam Welding Connection Properties"/>
+   <ITEM href = "afcugasminteractionssurfacewelds.htm" reference = "yes" title = "Creating Surface Welding Connection Properties"/>
+  </ITEM>
+  <ITEM href = "afcugasmpointbased.htm" reference = "yes" title = "Point-based Connection Properties">
+   <ITEM href = "afcugasminteractionsnodestonodes.htm" reference = "yes" title = "Creating Nodes to Nodes Connection Properties"/>
+   <ITEM href = "afcugasminteractionsnodeinterfaceproperty.htm" reference = "yes" title = "Creating Node Interface Properties"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "afcugprt.htm" reference = "yes" title = "Part Properties">
+  <ITEM href = "afcugprtconstraints.htm" reference = "yes" title = "Constraints">
+   <ITEM href = "afcugprtrigidbodyconstraint.htm" reference = "yes" title = "Creating Rigid Body Constraints"/>
+   <ITEM href = "afcugprtrigidcoupling.htm" reference = "yes" title = "Creating Rigid Couplings"/>
+   <ITEM href = "afcugprtsmoothcoupling.htm" reference = "yes" title = "Creating Smooth Couplings"/>
+   <ITEM href = "afcugprtrigidanalytical.htm" reference = "yes" title = "Creating Analytical Rigid Surfaces"/>
+  </ITEM>
+  <ITEM href = "afcugprtvirtualparts.htm" reference = "yes" title = "Virtual Parts">
+   <ITEM href = "afcugprtvirtsmooth.htm" reference = "yes" title = "Creating Smooth Virtual Parts"/>
+   <ITEM href = "afcugprtvirtrigid.htm" reference = "yes" title = " Creating Rigid Virtual Parts"/>
+   <ITEM href = "afcugprtvirtsmoothspring.htm" reference = "yes" title = "Creating Smooth Spring Virtual Parts"/>
+   <ITEM href = "afcugprtvirtrigidspring.htm" reference = "yes" title = "Creating Rigid Spring Virtual Parts"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "afcugfemtechniques.htm" reference = "yes" title = "Modeling Techniques">
+  <ITEM href = "afcugfemtechcopypaste.htm" reference = "yes" title = "Copying and pasting"/>
+  <ITEM href = "afcugfemtechcreategroups.htm" reference = "yes" title = "Creating Groups"/>
+  <ITEM href = "afcugfemtechpublications.htm" reference = "yes" title = "Using Publications"/>
+  <ITEM href = "afcugfemtechknowledge.htm" reference = "yes" title = "Applying Knowledgeware"/>
+  <ITEM href = "afcugfemtechcreatemeshparts.htm" reference = "yes" title = "Creating Mesh Parts"/>
+  <ITEM href = "afcugfemtechcreatemeshprops.htm" reference = "yes" title = "Creating Mesh Properties"/>
+  <ITEM href = "afcugfemtechelemchecks.htm" reference = "yes" title = "Using Abaqus Element Quality Checks "/>
+  <ITEM href = "afcugfemtechsurfaceskinning.htm" reference = "yes" title = "Surface Skinning"/>
+  <ITEM href = "afcugfemtechcontact.htm" reference = "yes" title = "Specifying Contact Surfaces"/>
+  <ITEM href = "afcugfemtechcompositelayup.htm" reference = "yes" title = "Analyzing Composite Materials"/>
+  <ITEM href = "afcugfemtechcontinuum.htm" reference = "yes" title = "Assigning Continuum Shell Properties to Solids"/>
+  <ITEM href = "afcugfemtechgasket.htm" reference = "yes" title = "Assigning Gasket Properties to Solids"/>
+  <ITEM href = "afcugfemtechmembrane.htm" reference = "yes" title = "Assigning Membrane Properties to Surfaces"/>
+  <ITEM href = "afcugfemtechsubmodeling.htm" reference = "yes" title = "Using Submodeling">
+   <ITEM href = "afcugfemtechsubmodelinganalyze.htm" reference = "yes" title = "Analyzing the Global Model and the Submodel"/>
+   <ITEM href = "afcugfemtechsubmodelingmodify.htm" reference = "yes" title = "Modifying the Submodel"/>
+   <ITEM href = "afcugfemtechsubmodelingcheck.htm" reference = "yes" title = "Checking the Submodel"/>
+  </ITEM>
+  <ITEM href = "afcugfemtechcyclic.htm" reference = "yes" title = "Using Cyclic Symmetry in a Model"/>
+  <ITEM href = "afcugfemtechpretension.htm" reference = "yes" title = "Defining Pretensioned Bolts in a Model">
+   <ITEM href = "afcugfemtechprettetmesh.htm" reference = "yes" title = "Creating a Tetrahedral Mesh for 3D Bolt Models"/>
+   <ITEM href = "afcugfemtechprethexmesh.htm" reference = "yes" title = "Creating a Hexahedral Mesh for 3D Bolt Models"/>
+  </ITEM>
+  <ITEM href = "afcugfemtechboltoptions.htm" reference = "yes" title = "Selecting the Proper Tool for Bolt Modeling"/>
+  <ITEM href = "afcugfemtechcoords.htm" reference = "yes" title = "Using Local Coordinate Systems"/>
+  <ITEM href = "afcugfemsupportoptions.htm" reference = "yes" title = "Advanced Selection Options for Supports"/>
+ </ITEM>
+ <ITEM href = "afcugenvmch.htm" reference = "yes" title = "Structural Simulation History and Environment Definition">
+  <ITEM href = "afcugenvgenstepsmch.htm" reference = "yes" title = "Structural Analysis Steps">
+   <ITEM href = "afcugenvgenanlinsertstaticstepmch.htm" reference = "yes" title = "Inserting a New General Static Step"/>
+   <ITEM href = "afcugenvgenanlinsertpertstepmch.htm" reference = "yes" title = "Inserting a New Static Linear Perturbation Step"/>
+   <ITEM href = "afcugenvgenanlinsertfreqstepmch.htm" reference = "yes" title = "Inserting a New Frequency Step"/>
+   <ITEM href = "afcugenvgenanlinsertlindynmodestepmch.htm" reference = "yes" title = "Inserting a New Mode-based Steady-State Dynamics Step"/>
+   <ITEM href = "afcugenvgenanlinsertlindynsubspacestepmch.htm" reference = "yes" title = "Inserting a New Subspace-based Steady-State Dynamics Step"/>
+   <ITEM href = "afcugenvgenanlinsertriksstepmch.htm" reference = "yes" title = "Inserting a New Riks Step"/>
+   <ITEM href = "afcugenvgenanlinsertexplicitdynamicsstepmch.htm" reference = "yes" title = "Inserting a New Explicit Dynamics Step"/>
+  </ITEM>
+  <ITEM href = "afcugenvgenboundaryconditionsmch.htm" reference = "yes" title = "Boundary Conditions">
+   <ITEM href = "afcugenvgenbccreatedispbcmch.htm" reference = "yes" title = "Creating Displacement Boundary Conditions"/>
+   <ITEM href = "afcugenvgenbccreateclampbcmch.htm" reference = "yes" title = "Creating Clamp Boundary Conditions"/>
+   <ITEM href = "afcugenvgenbcimportedrestraintmch.htm" reference = "yes" title = "Importing Restraints"/>
+   <ITEM href = "afcugenvgenbccreatevelocitybcmch.htm" reference = "yes" title = "Creating Velocity Boundary Conditions"/>
+   <ITEM href = "afcugenvgenbccreateaccelbcmch.htm" reference = "yes" title = "Creating Acceleration Boundary Conditions"/>
+   <ITEM href = "afcugenvgenbccreatesubmodelbcmch.htm" reference = "yes" title = "Creating Submodel Boundary Conditions"/>
+   <ITEM href = "afcugenvgenbccreatebasemotionbcmch.htm" reference = "yes" title = "Creating Base Motion Boundary Conditions"/>
+  </ITEM>
+  <ITEM href = "afcugenvgenloadsmch.htm" reference = "yes" title = "Loads">
+   <ITEM href = "afcugenvgenloadcreatepressuremch.htm" reference = "yes" title = "Creating Pressure Loads"/>
+   <ITEM href = "afcugenvgenloadcreateconcforcemch.htm" reference = "yes" title = "Creating Point Loads"/>
+   <ITEM href = "afcugenvgenloadcreatedistforcemch.htm" reference = "yes" title = "Creating Distributed Loads"/>
+   <ITEM href = "afcugenvgenloadcreateloaddensitymch.htm" reference = "yes" title = "Creating Load Densities"/>
+   <ITEM href = "afcugenvgenloadcreategravityloadmch.htm" reference = "yes" title = "Creating Gravity Loads"/>
+   <ITEM href = "afcugenvgenloadcreaterotbodyforcemch.htm" reference = "yes" title = "Creating Rotational Body Force Loads"/>
+   <ITEM href = "afcugenvgenloadimportedloadmch.htm" reference = "yes" title = "Importing Loads"/>
+   <ITEM href = "afcugenvgenloadfreqmch.htm" reference = "yes" title = "Creating Frequency Loading"/>
+  </ITEM>
+  <ITEM href = "afcugenvgenfieldsmch.htm" reference = "yes" title = "Fields">
+   <ITEM href = "afcugenvgenfieldcreateinittempmch.htm" reference = "yes" title = "Creating Initial Temperatures"/>
+   <ITEM href = "afcugenvgenfieldcreatetemphistmch.htm" reference = "yes" title = "Creating Temperature Histories"/>
+   <ITEM href = "afcugenvgenfieldcreateinitvelocitymch.htm" reference = "yes" title = "Creating Initial Velocities"/>
+   <ITEM href = "afcugenvgenfieldcreatemassscalingmch.htm" reference = "yes" title = "Creating Mass Scaling"/>
+  </ITEM>
+  <ITEM href = "afcugenvgenmassesmch.htm" reference = "yes" title = "Masses">
+   <ITEM href = "afcugenvgenmasscreatemasssetmch.htm" reference = "yes" title = "Creating Mass Sets"/>
+   <ITEM href = "afcugenvgenmasscreatedistmassmch.htm" reference = "yes" title = "Creating Distributed Masses"/>
+   <ITEM href = "afcugenvgenmasscreatelinmassmch.htm" reference = "yes" title = "Creating Line Mass Densities"/>
+   <ITEM href = "afcugenvgenmasscreatesurfmassmch.htm" reference = "yes" title = "Creating Surface Mass Densities"/>
+   <ITEM href = "afcugenvgenmasscreateinertiamassmch.htm" reference = "yes" title = "Creating Distributed Masses and Inertias"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "afcugenvthm.htm" reference = "yes" title = "Thermal Simulation History and Environment Definition">
+  <ITEM href = "afcugenvgenstepsthm.htm" reference = "yes" title = "Thermal Analysis Steps">
+   <ITEM href = "afcugenvgenanlinsertthermalstepthm.htm" reference = "yes" title = "Inserting a New Heat Transfer Step"/>
+  </ITEM>
+  <ITEM href = "afcugenvgenboundaryconditionsthm.htm" reference = "yes" title = "Boundary Conditions">
+   <ITEM href = "afcugenvgenbccreatetempbcthm.htm" reference = "yes" title = "Creating Temperature Boundary Conditions"/>
+  </ITEM>
+  <ITEM href = "afcugenvgenloadsthm.htm" reference = "yes" title = "Loads">
+   <ITEM href = "afcugenvgenloadcreatesurfheatfluxthm.htm" reference = "yes" title = "Creating Surface Heat Fluxes"/>
+   <ITEM href = "afcugenvgenloadcreatebodyheatfluxthm.htm" reference = "yes" title = "Creating Body Heat Fluxes"/>
+   <ITEM href = "afcugenvgenloadcreateconcheatfluxthm.htm" reference = "yes" title = "Creating Point Heat Fluxes"/>
+   <ITEM href = "afcugenvgenloadcreatefilmconditionthm.htm" reference = "yes" title = "Creating Film Conditions"/>
+  </ITEM>
+  <ITEM href = "afcugenvgenfieldsthm.htm" reference = "yes" title = "Fields">
+   <ITEM href = "afcugenvgenfieldcreateinittempthm.htm" reference = "yes" title = "Creating Initial Temperatures"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "afcugenvamplitudes.htm" reference = "yes" title = "Amplitudes">
+  <ITEM href = "afcugenvampcreatetabular.htm" reference = "yes" title = "Creating Tabular Amplitudes"/>
+  <ITEM href = "afcugenvampcreatesmooth.htm" reference = "yes" title = " Creating Smooth Step Amplitudes"/>
+ </ITEM>
+ <ITEM href = "afcugenvpropagation.htm" reference = "yes" title = "Propagation">
+  <ITEM href = "afcugenvpropterms.htm" reference = "yes" title = "Status Terms"/>
+  <ITEM href = "afcugenvpropedit.htm" reference = "yes" title = "Editing Step-Dependent Objects"/>
+ </ITEM>
+ <ITEM href = "afcugenvassembly.htm" reference = "yes" title = "Analysis Assembly">
+  <ITEM href = "afcugenvasmpart.htm" reference = "yes" title = "Part Analysis Documents"/>
+  <ITEM href = "afcugenvasmprepare.htm" reference = "yes" title = "Preparing an Assembly for Analysis"/>
+ </ITEM>
+ <ITEM href = "afcugresanalysiscontrol.htm" reference = "yes" title = "Analysis Control">
+  <ITEM href = "afcugresanlcntrlcheckmodel.htm" reference = "yes" title = "Checking Your Model">
+   <ITEM href = "afcugresanlcntrlconsistchecker.htm" reference = "yes" title = "Checking the Consistency of an Analysis Case"/>
+   <ITEM href = "afcugresanlcntrlmodelchecker.htm" reference = "yes" title = "Checking the Consistency of a CATIA V5 Model"/>
+  </ITEM>
+  <ITEM href = "afcugresanlcntrlusingjobeditor.htm" reference = "yes" title = "Creating and Customizing Jobs">
+   <ITEM href = "afcugresanlcntrlcreatejob.htm" reference = "yes" title = "Creating a New Job"/>
+   <ITEM href = "afcugresanlcntrljobeditor.htm" reference = "yes" title = "Navigating the Job Customization Options"/>
+   <ITEM href = "afcugresanlcntrljobtype.htm" reference = "yes" title = "Choosing the Job Source and Type"/>
+   <ITEM href = "afcugresanlcntrlfilestorage.htm" reference = "yes" title = "Specifying File Storage Directories"/>
+   <ITEM href = "afcugresanlcntrlnodalequivalence.htm" reference = "yes" title = "Specifying the Input File Format"/>
+   <ITEM href = "afcugresanlcntrljobmemory.htm" reference = "yes" title = "Controlling Memory Settings"/>
+   <ITEM href = "afcugresanlcntrljobparallelization.htm" reference = "yes" title = "Controlling Parallel Execution"/>
+   <ITEM href = "afcugresanlcntrljobgeneral.htm" reference = "yes" title = "Restarting an Analysis"/>
+  </ITEM>
+  <ITEM href = "afcugresanlcntrlusingjobmanager.htm" reference = "yes" title = "Submitting and Managing Jobs">
+   <ITEM href = "afcugresanlcntrljobmanager.htm" reference = "yes" title = "The Job Manager"/>
+   <ITEM href = "afcugresanlcntrlwriteinputfile.htm" reference = "yes" title = "Writing Input Files Only"/>
+   <ITEM href = "afcugresanlcntrlsubmitjob.htm" reference = "yes" title = "Submitting Jobs"/>
+   <ITEM href = "afcugresanlcntrlmonitorjob.htm" reference = "yes" title = "Monitoring the Progress of a Job"/>
+   <ITEM href = "afcugresanlcntrlviewresults.htm" reference = "yes" title = "Viewing the Results of Your Job"/>
+   <ITEM href = "afcugresanlcntrlterminatejob.htm" reference = "yes" title = "Terminating a Job"/>
+  </ITEM>
+  <ITEM href = "afcugresanlcntrlmanagejobfiles.htm" reference = "yes" title = "Managing Job Files">
+   <ITEM href = "afcugresanlcntrlfilesgenerated.htm" reference = "yes" title = "Understanding the Files Generated by Analyzing a Model in Abaqus"/>
+   <ITEM href = "afcugresanlcntrlviewdeletejobfiles.htm" reference = "yes" title = "Viewing or Deleting Job Files"/>
+  </ITEM>
+  <ITEM href = "afcugresanlcntrlremote.htm" reference = "yes" title = "Submitting Batch Jobs Locally and Remotely"/>
+  <ITEM href = "afcugresanlcntrlsubroutines.htm" reference = "yes" title = "Using User Subroutines">
+   <ITEM href = "afcugresanlcntrlsubroutinecreate.htm" reference = "yes" title = "Creating User Subroutines"/>
+   <ITEM href = "afcugresanlcntrlsubroutinecompile.htm" reference = "yes" title = "Compiling and Attaching User Subroutine Files"/>
+  </ITEM>
+  <ITEM href = "afcugresanlcntrloptimize.htm" reference = "yes" title = "Using Analysis Sensors in an Optimization Problem">
+   <ITEM href = "afcugresanlcntrloptimizebasicsteps.htm" reference = "yes" title = "Basic Optimization Steps"/>
+   <ITEM href = "afcugresanlcntrloptimizeparameters.htm" reference = "yes" title = "Creating Optimization Parameter"/>
+   <ITEM href = "afcugresanlcntrloptimizeresults.htm" reference = "yes" title = "Running an Optimization"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "afcugrespostprocessing.htm" reference = "yes" title = "Postprocessing">
+  <ITEM href = "afcugrespostaccess.htm" reference = "yes" title = "Accessing Results">
+   <ITEM href = "afcugrespostimportodb.htm" reference = "yes" title = "Importing an ODB"/>
+   <ITEM href = "afcugrespostcloseodb.htm" reference = "yes" title = "Closing an ODB"/>
+  </ITEM>
+  <ITEM href = "afcugrespostvis.htm" reference = "yes" title = "Visualizing Results">
+   <ITEM href = "afcugrespostgenerateimage.htm" reference = "yes" title = "Generating a Results Image"/>
+   <ITEM href = "afcugrespostprobe.htm" reference = "yes" title = "Querying Values for a Results Image"/>
+   <ITEM href = "afcugrespostdisplaygroup.htm" reference = "yes" title = "Creating a Display Group"/>
+   <ITEM href = "afcugrespostanimations.htm" reference = "yes" title = "Animating Images"/>
+   <ITEM href = "afcugrespostcutplane.htm" reference = "yes" title = "Cut Plane Analysis"/>
+   <ITEM href = "afcugrespostscalefactor.htm" reference = "yes" title = "Deformation Scale Factor"/>
+   <ITEM href = "afcugrespostexportxy.htm" reference = "yes" title = "Exporting and Plotting History Data"/>
+   <ITEM href = "afcugrespostsensor.htm" reference = "yes" title = "Creating a Solution Sensor"/>
+   <ITEM href = "afcugrespostdiagnostics.htm" reference = "yes" title = "Displaying Job Diagnostics"/>
+  </ITEM>
+  <ITEM href = "afcugrespostdamageout.htm" reference = "yes" title = "Postprocessing for Damage Initiation Output"/>
+ </ITEM>
+ <ITEM href = "afcugwkbgenmch.htm" reference = "yes" title = "Nonlinear Structural Analysis Workbench Description">
+  <ITEM href = "afcugwkbgenanalysisconnectionsmch.htm" reference = "yes" title = "Analysis Connections Toolbar"/>
+  <ITEM href = "afcugwkbgenanalysiscontrolmch.htm" reference = "yes" title = "Analysis Control Toolbar"/>
+  <ITEM href = "afcugwkbgenanalysisstepsmch.htm" reference = "yes" title = "Analysis Steps Toolbar"/>
+  <ITEM href = "afcugwkbgenconnectionsmch.htm" reference = "yes" title = "Assembly Properties Toolbar"/>
+  <ITEM href = "afcugwkbgencompositesmch.htm" reference = "yes" title = "Composites Toolbar"/>
+  <ITEM href = "afcugwkbgenconstraintsmch.htm" reference = "yes" title = "Constraints Toolbar"/>
+  <ITEM href = "afcugwkbgenimagesmch.htm" reference = "yes" title = "Image Toolbar"/>
+  <ITEM href = "afcugwkbgenmassesmch.htm" reference = "yes" title = "Masses Toolbar"/>
+  <ITEM href = "afcugwkbgenmodelmanagermch.htm" reference = "yes" title = "Model Manager Toolbar"/>
+  <ITEM href = "afcugwkbgenpropertiesmch.htm" reference = "yes" title = "Nonlinear and Thermal Properties Toolbar"/>
+  <ITEM href = "afcugwkbgenpostprocessingmch.htm" reference = "yes" title = "Postprocessing Toolbar"/>
+  <ITEM href = "afcugwkbgenprescribedconditionsmch.htm" reference = "yes" title = "Prescribed Conditions Toolbar"/>
+  <ITEM href = "afcugwkbgenvirtpartsmch.htm" reference = "yes" title = "Virtual Parts Toolbar"/>
+  <ITEM href = "afcugwkbgenspectreemch.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "afcugwkbgenthm.htm" reference = "yes" title = "Thermal Analysis Workbench Description">
+  <ITEM href = "afcugwkbgenanalysiscontrolthm.htm" reference = "yes" title = "Analysis Control Toolbar"/>
+  <ITEM href = "afcugwkbgenanalysisstepsthm.htm" reference = "yes" title = "Analysis Steps Toolbar"/>
+  <ITEM href = "afcugwkbgenconnectionsthm.htm" reference = "yes" title = "Assembly Properties Toolbar"/>
+  <ITEM href = "afcugwkbgenmodelmanagerthm.htm" reference = "yes" title = "Model Manager Toolbar"/>
+  <ITEM href = "afcugwkbgenpropertiesthm.htm" reference = "yes" title = "Nonlinear and Thermal Properties Toolbar"/>
+  <ITEM href = "afcugwkbgenpostprocessingthm.htm" reference = "yes" title = "Postprocessing Toolbar"/>
+  <ITEM href = "afcugwkbgenprescribedconditionsthm.htm" reference = "yes" title = "Prescribed Conditions Toolbar"/>
+  <ITEM href = "afcugwkbgenspectreethm.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "afcugappinstallation.htm" reference = "yes" title = "Installing Abaqus for CATIA V5">
+  <ITEM href = "afcugappinstallationoverview.htm" reference = "yes" title = "Installation Overview"/>
+  <ITEM href = "afcugappinstallationacp.htm" reference = "yes" title = "Installing Abaqus for CATIA V5 (AFC)"/>
+  <ITEM href = "afcugappinstallationchecklist.htm" reference = "yes" title = "Installation Requirements"/>
+  <ITEM href = "afcugappinstallationlicensing.htm" reference = "yes" title = " Abaqus Licensing">
+   <ITEM href = "afcugappinstallationlicensingserver.htm" reference = "yes" title = "License Server"/>
+   <ITEM href = "afcugappinstallationlicensingfile.htm" reference = "yes" title = "License File"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "afcugappconfigure.htm" reference = "yes" title = "Configuring Abaqus for CATIA V5">
+  <ITEM href = "afcugappconfigurelicensingacp.htm" reference = "yes" title = "Configuring Licensing for Abaqus for CATIA V5 Prerequisite (ACP) and Abaqus for CATIA V5"/>
+  <ITEM href = "afcugcusabqanalysis.htm" reference = "yes" title = "Configuring an Abaqus Analysis"/>
+  <ITEM href = "afcugcusaccesshtml.htm" reference = "yes" title = "Accessing the Abaqus for CATIA V5 Documentation"/>
+ </ITEM>
+ <ITEM href = "afcugappconventions.htm" reference = "yes" title = "Conventions and Default Settings">
+  <ITEM href = "afcugappconventionsnaming.htm" reference = "yes" title = "Naming conventions"/>
+  <ITEM href = "afcugappconventionsdefaults.htm" reference = "yes" title = "Customizable and Persistent Default Values in Abaqus for CATIA V5 Dialog Boxes"/>
+ </ITEM>
+ <ITEM href = "afcugappgroups.htm" reference = "yes" title = "Groups in Abaqus for CATIA V5"/>
+ <ITEM href = "afcugappautomation.htm" reference = "yes" title = "Abaqus for CATIA V5 Automation Interface">
+  <ITEM href = "afcugappautomationref.htm" reference = "yes" title = "Automation Interface Description"/>
+  <ITEM href = "afcugappautomationexample.htm" reference = "yes" title = "An Example of Using the Abaqus for CATIA V5 Automation Interface"/>
+ </ITEM>
+ <ITEM href = "afcugapplegal.htm" reference = "yes" title = "Legal Notices"/>
+ <ITEM href = "afcugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "abfugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "abfugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "abfugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "abfuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "abfuggs05.htm" reference = "yes" title = "Customizing the BiW Fastening Application Standard File"/>
+  <ITEM href = "abfuggs06.htm" reference = "yes" title = "Adding a New Process Type"/>
+  <ITEM href = "abfuggs04.htm" reference = "yes" title = "Defining Symbols"/>
+  <ITEM href = "abfuggs02.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "abfuggs03.htm" reference = "yes" title = "Setting up a CATIA Reference Product with BiW Fastening Parameters"/>
+ </ITEM>
+ <ITEM href = "abfugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "abfugbt0100.htm" reference = "yes" title = "Creating Joints"/>
+  <ITEM href = "abfugbt0200.htm" reference = "yes" title = "Creating Joint Bodies"/>
+  <ITEM href = "abfugbt0300.htm" reference = "yes" title = "Creating Spot Fasteners">
+   <ITEM href = "abfugbt0320.htm" reference = "yes" title = "Creating Welding SpotPoints"/>
+   <ITEM href = "abfugbt0330.htm" reference = "yes" title = "Creating Adhesive SpotPoints"/>
+   <ITEM href = "abfugbt0340.htm" reference = "yes" title = "Creating Sealant SpotPoints"/>
+   <ITEM href = "abfugbt0350.htm" reference = "yes" title = "Creating BiW Mechanical SpotPoints"/>
+   <ITEM href = "abfugbt0310.htm" reference = "yes" title = "Creating Unspecified SpotPoints"/>
+   <ITEM href = "abfugbt0370.htm" reference = "yes" title = "Creating SpotProjection Welds"/>
+   <ITEM href = "abfugbt0390.htm" reference = "yes" title = "Creating Multi-Selected Spot Fasteners"/>
+   <ITEM href = "abfugbt0380.htm" reference = "yes" title = "Repeating SpotPoints"/>
+  </ITEM>
+  <ITEM href = "abfugbt0800.htm" reference = "yes" title = "Displaying Process Category Parameters"/>
+  <ITEM href = "abfugbt0900.htm" reference = "yes" title = "Creating Curvebeads">
+   <ITEM href = "abfugbt0910.htm" reference = "yes" title = "Creating Welding Curve Beads"/>
+   <ITEM href = "abfugbt0920.htm" reference = "yes" title = "Creating Adhesive Curve Beads"/>
+   <ITEM href = "abfugbt0930.htm" reference = "yes" title = "Creating Sealant Curve Beads"/>
+   <ITEM href = "abfugbt0940.htm" reference = "yes" title = "Creating Unspecified Curve Beads"/>
+   <ITEM href = "abfugbt0950.htm" reference = "yes" title = "Repeating Curve Beads"/>
+  </ITEM>
+  <ITEM href = "abfugbt0400.htm" reference = "yes" title = "Exporting"/>
+  <ITEM href = "abfugbt0600.htm" reference = "yes" title = "Importing"/>
+  <ITEM href = "abfugbt0500.htm" reference = "yes" title = "Reporting">
+   <ITEM href = "abfugbt0510.htm" reference = "yes" title = "Creating Structural Reports"/>
+   <ITEM href = "abfugbt0520.htm" reference = "yes" title = "Creating Flat Reports"/>
+  </ITEM>
+  <ITEM href = "abfugbt0530.htm" reference = "yes" title = "Exporting/Reporting Using CATUtil"/>
+  <ITEM href = "abfugbt0540.htm" reference = "yes" title = "Exporting/Reporting Using a Batch"/>
+  <ITEM href = "abfugbt0700.htm" reference = "yes" title = "Renaming Features"/>
+  <ITEM href = "abfugbt1200.htm" reference = "yes" title = "Transforming">
+   <ITEM href = "abfugbt1210.htm" reference = "yes" title = "Creating Mirror/Copy Elements"/>
+   <ITEM href = "abfugbt1220.htm" reference = "yes" title = "Creating Translate/Copy Elements"/>
+  </ITEM>
+  <ITEM href = "abfugbt1000.htm" reference = "yes" title = "Using Tools">
+   <ITEM href = "abfugbt1010.htm" reference = "yes" title = "Creating Features using the Datum Mode"/>
+   <ITEM href = "abfugbt1020.htm" reference = "yes" title = "Displaying Joined Parts Information in a Balloon"/>
+   <ITEM href = "abfugbt1030.htm" reference = "yes" title = "Displaying Coordinates Information in a Balloon"/>
+  </ITEM>
+  <ITEM href = "abfugbt1600.htm" reference = "yes" title = "Creating Functional Annotations">
+   <ITEM href = "abfugbt1610.htm" reference = "yes" title = "Creating Series Annotations"/>
+   <ITEM href = "abfugbt1620.htm" reference = "yes" title = "Creating Fastener Annotations"/>
+   <ITEM href = "abfugbt1630.htm" reference = "yes" title = "Creating Annotations Automatically"/>
+  </ITEM>
+  <ITEM href = "abfugat0200.htm" reference = "yes" title = "Running the Fastening Rules Analysis"/>
+  <ITEM href = "abfugbt1100.htm" reference = "yes" title = "Isolating Features"/>
+  <ITEM href = "abfugbt1300.htm" reference = "yes" title = "Copying/Pasting elements"/>
+  <ITEM href = "abfugbt1500.htm" reference = "yes" title = "Managing the Multi-Edition of Fasteners' Diameter"/>
+  <ITEM href = "abfugbt1400.htm" reference = "yes" title = "Editing Fasteners' Properties"/>
+  <ITEM href = "abfugat0100.htm" reference = "yes" title = "Performing an Advanced Search"/>
+  <ITEM href = "abfugat0400.htm" reference = "yes" title = "Measure Tools"/>
+  <ITEM href = "abfugat0600.htm" reference = "yes" title = "Measuring Distance Between Spot Fasteners"/>
+  <ITEM href = "abfugat0700.htm" reference = "yes" title = "Editing Diameter using Formula"/>
+ </ITEM>
+ <ITEM href = "abfugxm0000.htm" reference = "yes" title = "Automotive BiW Fastening Interoperability">
+  <ITEM href = "../xomugabf_C2/xomugabfxm0000.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Automotive BiW Fastening"/>
+ </ITEM>
+ <ITEM href = "abfugat0500.htm" reference = "yes" title = "Automotive BiW Fastening and Knowledge">
+  <ITEM href = "abfugat0501.htm" reference = "yes" title = "Automotive BiW Fastening Package"/>
+ </ITEM>
+ <ITEM href = "abfugat0300.htm" reference = "yes" title = "Automotive BiW Fastening and Drafting">
+  <ITEM href = "../cfyugdradmingvs_C2/cfyugdradmingvsabf0000.htm" reference = "yes" title = "Generate Parameters"/>
+  <ITEM href = "abfugat0301.htm" reference = "yes" title = "Extracting 3D Spot Fasteners in a Drafting View"/>
+ </ITEM>
+ <ITEM href = "abfugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "abfugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "abfugwd0200.htm" reference = "yes" title = "Automotive BiW Fasteners Toolbar"/>
+  <ITEM href = "abfugwd1000.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "abfugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuabf_C2/bascuabf0300.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascuabf_C2/bascuabf0400.htm" reference = "yes" title = "Display"/>
+ </ITEM>
+ <ITEM href = "abfugix.htm" reference = "yes" title = "Index"/>
+</Root>

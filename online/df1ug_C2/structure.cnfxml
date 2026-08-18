@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "df1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "df1ugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "df1ugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "df1uggs01.htm" reference = "yes" title = "Getting Started"/>
+ <ITEM href = "df1ugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "df1ugbt0200.htm" reference = "yes" title = "Part to Part"/>
+  <ITEM href = "df1ugbt0400.htm" reference = "yes" title = "Product to Product"/>
+  <ITEM href = "../cfyugdf1_C2/cfyPrdToPart.htm" reference = "yes" title = "Product to Part"/>
+  <ITEM href = "df1ugbt0500.htm" reference = "yes" title = "Product Simplification and Merging"/>
+  <ITEM href = "df1ugbt0300.htm" reference = "yes" title = "Batch Operation"/>
+ </ITEM>
+ <ITEM href = "df1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "df1ugwd0100.htm" reference = "yes" title = "Toolbar"/>
+ </ITEM>
+ <ITEM href = "df1ugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "df1ugrf0100.htm" reference = "yes" title = "Part to Part Options"/>
+  <ITEM href = "../cfyugdf1_C2/cfyPrdToPartParam.htm" reference = "yes" title = "Product to Part Options"/>
+ </ITEM>
+ <ITEM href = "df1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

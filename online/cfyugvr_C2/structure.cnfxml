@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugvrut0100.htm" reference = "yes" title = "Virtual Reality Configurations">
+  <ITEM href = "cfyugvrut0101.htm" reference = "yes" title = "About Virtual Reality Support in Version 5"/>
+  <ITEM href = "cfyugvrut0102.htm" reference = "yes" title = "Stereoscopic Viewing"/>
+  <ITEM href = "cfyugvrut0103.htm" reference = "yes" title = "Running a Multipiped Version 5 Session"/>
+  <ITEM href = "cfyugvrut0104.htm" reference = "yes" title = "Working with the Immersive System Assistant"/>
+  <ITEM href = "cfyugvrut0105.htm" reference = "yes" title = "Using Head and Hand Tracking Devices in Version 5"/>
+  <ITEM href = "cfyugvrut0106.htm" reference = "yes" title = "Using the Joystick Control Panel"/>
+  <ITEM href = "cfyugvrut0107.htm" reference = "yes" title = "Navigating in Examine Mode"/>
+  <ITEM href = "cfyugvrut0108.htm" reference = "yes" title = "Navigating in Fly Mode"/>
+  <ITEM href = "cfyugvrut0109.htm" reference = "yes" title = "Working with Clusters"/>
+ </ITEM>
+</Root>

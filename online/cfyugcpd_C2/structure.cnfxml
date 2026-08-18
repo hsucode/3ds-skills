@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugcpdonthefly.htm" reference = "yes" title = "Dsiplaying Information on the Fly"/>
+ <ITEM href = "cfyugcpdnumanalysis.htm" reference = "yes" title = "Performing a Numerical Analysis"/>
+ <ITEM href = "cfyugcpdcoresampling.htm" reference = "yes" title = "Creating a Core Sampling"/>
+ <ITEM href = "cfyugcpdkwxcomposites.htm" reference = "yes" title = "Composites"/>
+ <ITEM href = "cfyugproducibilityinspection.htm" reference = "yes" title = "Inspecting the Producibility"/>
+ <ITEM href = "cfyugcpdplybook.htm" reference = "yes" title = "Creating a Ply Book"/>
+</Root>

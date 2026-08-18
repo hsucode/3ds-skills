@@ -1,0 +1,186 @@
+import  "Enter the path of PktInitialSketch.CATPart";
+
+calc isa CATPart
+     {
+         calc isa Part
+                {
+                PartBody isa BodyFeature
+                     {
+                          S1 isa Sketch.1 {}
+                          S2 isa Sketch.2 {}
+
+	 pad0 isa Pad("S1")
+                             { 
+                                FirstLength = 5.0mm;
+                                SecondLength=0mm;
+                              }
+
+		fillet2 isa ConstantEdgeFillet ("Face:(Brp:(pad0;1);None:();Cf9:())" )
+                             {
+                                Radius =2.0 mm;
+                              }
+
+                          pad1 isa Pad("S2")
+                            { 
+                               FirstLength = 0.5mm;
+                               SecondLength=2.0mm;
+                             }         
+
+                          fillet1 isa ConstantEdgeFillet("Face:(Brp:(pad1;1);None:();Cf9:())")
+                             {
+                                Radius =1.0 mm;
+                             }
+
+                          pattern1 isa Pattern[4,4] of fillet1
+                             {
+                                Step1 =7.0 mm;
+                                Step2 = 7.0 mm;
+                             }
+
+	}
+                     
+
+               OBody isa OpenBodyFeature
+                      {
+                          Plane1 isa GSMPlane
+                              {
+                                 PlaneType = 7;
+                                 TypeObject isa GSMPlaneOffset
+                                     {
+                                         RefPlane = object: ..\..\..\`xy-plane`;
+                                         Distance = 1mm;
+                                     }
+                               }
+ 
+                         CircleCenter1 isa GSMPoint
+                             {
+                                PointType = 0;
+                                TypeObject isa GSMPointCoord
+                                     {
+                                         X =12mm;
+                                         Y =11.0mm;
+                                         Z = 1mm;
+                                     }
+                              }
+
+                         C1 isa GSMCircle
+                              {
+                                 CircleType = 0; 
+                                 TypeObject isa GSMCircleCtrRad
+                                       {
+                                            Center = object : ..\..\CircleCenter1;
+                                            Support = object : ..\..\Plane1;
+                                            Radius = 20mm;
+                                       }
+                                 StartAngle = -180deg;
+                                 EndAngle = 180deg;
+                               }
+ 
+                        Plane2 isa GSMPlane
+                              {
+                                 PlaneType = 7;
+                                 TypeObject isa GSMPlaneOffset
+                                    {
+                                        RefPlane = object: ..\..\..\`xy-plane`;
+                                        Distance = -2.5mm;
+                                    }
+                               }
+ 
+                        CircleCenter2 isa GSMPoint
+                              {
+                                 PointType = 0;
+                                 TypeObject isa GSMPointCoord
+                                    {
+                                        X =12mm;
+                                        Y =11.0mm;
+                                        Z =  0mm;
+                                    }
+                               }
+
+                        C2 isa GSMCircle
+                              {
+                                 CircleType = 0; 
+                                 TypeObject isa GSMCircleCtrRad
+                                      {
+                                          Center = object : ..\..\CircleCenter2;
+                                          Support = object: ..\..\..\`xy-plane`;
+                                          Radius =24mm;
+                                       }
+                                  StartAngle = -180deg;
+                                  EndAngle = 180deg;
+                              }                   
+ 
+                       Loft1 isa GSMLoft
+                             {       
+                                 Sections = object: ..\C1;
+                                 Sections = object : ..\C2;
+                             
+                             }
+
+                      Fill1 isa GSMFill
+                            {
+                                 Boundary = object : ..\C1;
+                             }
+
+                      WindowP1 isa GSMPoint
+                            {
+                                PointType = 0;
+                                TypeObject isa GSMPointCoord
+                                    {
+                                       X =12mm;
+                                      Y =39.0mm;
+                                      Z = 0mm;
+                                    }
+                              }
+
+                      WindowP2 isa GSMPoint
+                             {
+                                 PointType = 0;
+                                 TypeObject isa GSMPointCoord
+                                     {
+                                         X =-14mm;
+                                         Y =54.0mm;
+                                         Z = 0mm;
+                                     }
+                              }
+ 
+                      WindowP3 isa GSMPoint
+                              {
+                                  PointType = 0;
+                                  TypeObject isa GSMPointCoord
+                                     {
+                                         X =12mm;
+                                         Y =75.0mm;
+                                         Z = 0mm;
+                                      }
+                              }
+
+                      WindowP4 isa GSMPoint
+                            {
+                                PointType = 0;
+                                TypeObject isa GSMPointCoord
+                                     {
+                                         X =38mm;
+                                         Y =54.0mm;
+                                         Z =0mm;
+                                     }
+                              }
+
+                       WindowCurve isa GSMCurve
+                             {
+                                 Elements[1] = object : ..\WindowP1;
+                                 Elements[2] = object : ..\WindowP2;
+                                 Elements[3] = object : ..\WindowP3;
+                                 Elements[4] = object : ..\WindowP4;
+                                 Elements[5] = object : ..\WindowP1;
+                             }
+ 
+                       Fill2 isa GSMFill
+                            {
+                                 Boundary = object : ..\WindowCurve;
+                            }    
+                  }
+
+        }
+}
+

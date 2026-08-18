@@ -1,0 +1,180 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dysugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dysugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "dysugwn.htm" reference = "yes" title = "What's New"/>
+ <ITEM href = "dysuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "dysuggs02.htm" reference = "yes" title = "Entering the Sketcher Workbench"/>
+  <ITEM href = "dysuggs11.htm" reference = "yes" title = "Becoming Familiar with the Interface"/>
+  <ITEM href = "dysuggs10.htm" reference = "yes" title = "Sketching from a New Part">
+   <ITEM href = "dysuggs12.htm" reference = "yes" title = "Creating Simple Geometry"/>
+   <ITEM href = "dysuggs08.htm" reference = "yes" title = "Applying Constraints"/>
+   <ITEM href = "dysuggs03.htm" reference = "yes" title = "Analyzing Sketches"/>
+   <ITEM href = "dysuggs04.htm" reference = "yes" title = "Modifying sketches"/>
+   <ITEM href = "dysuggs05.htm" reference = "yes" title = "Creating a Pad"/>
+  </ITEM>
+  <ITEM href = "dysuggs20.htm" reference = "yes" title = "Sketching from an Existing Part">
+   <ITEM href = "dysuggs21.htm" reference = "yes" title = "Creating a Positioned Sketch"/>
+   <ITEM href = "dysuggs22.htm" reference = "yes" title = "Using the Normal View"/>
+   <ITEM href = "dysuggs23.htm" reference = "yes" title = "Cutting the Part by the Sketch Plane"/>
+   <ITEM href = "dysuggs24.htm" reference = "yes" title = "Setting the Datum Mode"/>
+   <ITEM href = "dysuggs25.htm" reference = "yes" title = "Modifying an Output Feature"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "dysugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dysugbt0700.htm" reference = "yes" title = "Before You Begin">
+   <ITEM href = "../cfyugdys_C2/cfyugdys_grid.htm" reference = "yes" title = "Using the Sketcher Grid"/>
+   <ITEM href = "dysugbt0303.htm" reference = "yes" title = "Using Tools for Sketching"/>
+   <ITEM href = "dysugbt0621.htm" reference = "yes" title = "Using Colors"/>
+   <ITEM href = "dysugbt0304.htm" reference = "yes" title = "Cutting the Part by the Sketch Plane"/>
+   <ITEM href = "dysugbt0332.htm" reference = "yes" title = "Defining a Visualization Mode for Sketcher Elements"/>
+   <ITEM href = "dysugbt0333.htm" reference = "yes" title = "Defining a Visualization Mode for Wireframe Elements"/>
+   <ITEM href = "dysugbt0352.htm" reference = "yes" title = "Converting Standard/Construction Elements"/>
+   <ITEM href = "dysugbt0353.htm" reference = "yes" title = "Hiding or Showing the Sketch Absolute Axis"/>
+   <ITEM href = "dysugbt0360.htm" reference = "yes" title = "Understanding Use-Edges"/>
+  </ITEM>
+  <ITEM href = "dysugbt0703.htm" reference = "yes" title = "Entering the Sketcher Workbench"/>
+  <ITEM href = "dysugbt0900.htm" reference = "yes" title = "Creating a Positioned Sketch"/>
+  <ITEM href = "../cfyugprt_C2/cfyugprtchangesketchsupport.htm" reference = "yes" title = "Changing a Sketch Support"/>
+  <ITEM href = "dysugbt0300.htm" reference = "yes" title = "Sketching Simple Profiles">
+   <ITEM href = "../cfyugdys_C2/cfyugdys0315.htm" reference = "yes" title = "Creating Profiles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0325.htm" reference = "yes" title = "Creating Rectangles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0305.htm" reference = "yes" title = "Creating Circles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0350.htm" reference = "yes" title = "Creating Three Points Circles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0307.htm" reference = "yes" title = "Creating Arcs"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0324.htm" reference = "yes" title = "Creating Three Points Arcs"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0327.htm" reference = "yes" title = "Creating Three Points Arcs Using Limits"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0309.htm" reference = "yes" title = "Creating Splines"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0341.htm" reference = "yes" title = "Connecting Curves with a Spline"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0340.htm" reference = "yes" title = "Connecting Curves with an Arc"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0306.htm" reference = "yes" title = "Creating Ellipses"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0316.htm" reference = "yes" title = "Creating Parabola by Focus"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0317.htm" reference = "yes" title = "Creating Hyperbola by Focus"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0328.htm" reference = "yes" title = "Creating Conic Curves"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0302.htm" reference = "yes" title = "Creating Standard or Construction Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0310.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0329.htm" reference = "yes" title = "Creating an Infinite Line"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0319.htm" reference = "yes" title = "Creating a Bi-Tangent Line"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0330.htm" reference = "yes" title = "Creating a Bisecting Line"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0321.htm" reference = "yes" title = "Creating a Line Normal to a Curve"/>
+   <ITEM href = "dysugbt0318.htm" reference = "yes" title = "Creating Symmetrical Extensions"/>
+   <ITEM href = "dysugbt0311.htm" reference = "yes" title = "Creating an Axis"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0312.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0322.htm" reference = "yes" title = "Creating Points Using Coordinates"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0351.htm" reference = "yes" title = "Creating Equidistant Points"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0331.htm" reference = "yes" title = "Creating Points Using Intersection"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0333.htm" reference = "yes" title = "Creating Points Using Projection"/>
+  </ITEM>
+  <ITEM href = "dysugbt0200.htm" reference = "yes" title = "Sketching Pre-Defined Profiles">
+   <ITEM href = "../cfyugdys_C2/cfyugdys0326.htm" reference = "yes" title = "Creating Oriented Rectangles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0308.htm" reference = "yes" title = "Creating Parallelograms"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0201.htm" reference = "yes" title = "Creating Elongated Holes"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0202.htm" reference = "yes" title = "Creating Cylindrical Elongated Holes"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0203.htm" reference = "yes" title = "Creating Keyhole profiles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0207.htm" reference = "yes" title = "Creating Polygon"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0906.htm" reference = "yes" title = "Creating Centered Rectangles"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0907.htm" reference = "yes" title = "Creating Centered Parallelograms"/>
+  </ITEM>
+  <ITEM href = "dysugbt0500.htm" reference = "yes" title = "Performing Operations on Profiles">
+   <ITEM href = "../cfyugdys_C2/cfyugdys0313.htm" reference = "yes" title = "Creating Corners"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0314.htm" reference = "yes" title = "Creating Chamfers"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0501.htm" reference = "yes" title = "Trimming Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0504.htm" reference = "yes" title = "Trimming Splines and Connecting Curves"/>
+   <ITEM href = "dysugbt0915.htm" reference = "yes" title = "Trimming Elements Using Boolean Trim Operations"/>
+   <ITEM href = "dysugbt0519.htm" reference = "yes" title = "Trimming Multiple Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0502.htm" reference = "yes" title = "Breaking &amp; Trimming"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0515.htm" reference = "yes" title = "Closing Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0522.htm" reference = "yes" title = "Complementing an Arc"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0503.htm" reference = "yes" title = "Breaking Elements"/>
+   <ITEM href = "dysugbt0909.htm" reference = "yes" title = "Breaking/Trimming Use-Edges"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0509.htm" reference = "yes" title = "Creating Mirrored Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0904.htm" reference = "yes" title = "Moving Elements by Symmetry"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0516.htm" reference = "yes" title = "Translating Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0517.htm" reference = "yes" title = "Rotating Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0707.htm" reference = "yes" title = "Scaling Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0514.htm" reference = "yes" title = "Offsetting Elements"/>
+   <ITEM href = "dysugbt0903.htm" reference = "yes" title = "Creating Spline Offsets"/>
+   <ITEM href = "dysugbt1020.htm" reference = "yes" title = "Creating Profile Offsets"/>
+   <ITEM href = "dysugbt0510.htm" reference = "yes" title = "Projecting 3D Elements onto the Sketch Plane"/>
+   <ITEM href = "dysugbt0523.htm" reference = "yes" title = "Projecting 3D Silhouette Edges"/>
+   <ITEM href = "dysugbt0521.htm" reference = "yes" title = "Projecting 3D Canonical Silhouette Edges"/>
+   <ITEM href = "dysugbt0511.htm" reference = "yes" title = "Intersecting 3D Elements with the Sketch Plane"/>
+   <ITEM href = "dysugbt0522.htm" reference = "yes" title = "Using a Semantic Edge"/>
+   <ITEM href = "dysugbt0513.htm" reference = "yes" title = "Copying/Pasting Elements"/>
+   <ITEM href = "dysugbt0512.htm" reference = "yes" title = "Isolating Projections and Intersections"/>
+   <ITEM href = "dysugbt0902.htm" reference = "yes" title = "Creating Output Features"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0524.htm" reference = "yes" title = "Creating a 3D Axis"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0525.htm" reference = "yes" title = "Creating a 3D Plane"/>
+   <ITEM href = "dysugbt0906.htm" reference = "yes" title = "Creating Multiple Output Features"/>
+   <ITEM href = "dysugbt0907.htm" reference = "yes" title = "Reordering Output Features"/>
+   <ITEM href = "dysugbt0910.htm" reference = "yes" title = "Creating Profile Features"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0523.htm" reference = "yes" title = "Creating a Tangent arc"/>
+   <ITEM href = "dysugbt0908.htm" reference = "yes" title = "Creating Tangency Constraints on Profiles"/>
+   <ITEM href = "dysugbt0623.htm" reference = "yes" title = "Editing Constraint Tolerances"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0526.htm" reference = "yes" title = "Aligning Points"/>
+  </ITEM>
+  <ITEM href = "dysugbt0100.htm" reference = "yes" title = "Editing Sketches">
+   <ITEM href = "../cfyugdys_C2/cfyugdys0104.htm" reference = "yes" title = "Modifying Element Coordinates"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0909.htm" reference = "yes" title = "Performing Auto-Search on Profiles"/>
+   <ITEM href = "dysugbt0102.htm" reference = "yes" title = "Transforming Profiles"/>
+   <ITEM href = "dysugbt0901.htm" reference = "yes" title = "Editing Conic Curves"/>
+   <ITEM href = "dysugbt0111.htm" reference = "yes" title = "Editing Connecting Curves"/>
+   <ITEM href = "dysugbt0108.htm" reference = "yes" title = "Editing a Spline"/>
+   <ITEM href = "dysugbt0905.htm" reference = "yes" title = "Editing Spline Offsets"/>
+   <ITEM href = "dysugbt0109.htm" reference = "yes" title = "Editing Parents/Children and Constraints"/>
+   <ITEM href = "dysugbt0110.htm" reference = "yes" title = "Editing Projection/Intersection marks"/>
+   <ITEM href = "dysugbt0107.htm" reference = "yes" title = "Replacing Sketch Elements"/>
+   <ITEM href = "dysugbt0103.htm" reference = "yes" title = "Deleting Sketcher Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugupgrade.htm" reference = "yes" title = "Upgrading Features"/>
+  </ITEM>
+  <ITEM href = "dysugbt1000.htm" reference = "yes" title = "Analyzing the Sketch">
+   <ITEM href = "dysugbt0518.htm" reference = "yes" title = "Performing a Quick Geometry Diagnosis"/>
+   <ITEM href = "dysugbt0520.htm" reference = "yes" title = "Analyzing Sketched Geometry"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdysPorcupine.htm" reference = "yes" title = "Analyzing a Curve by Porcupine Analysis"/>
+   <ITEM href = "dysugbt0610.htm" reference = "yes" title = "Analyzing Projections and Intersections"/>
+  </ITEM>
+  <ITEM href = "dysugbt0600.htm" reference = "yes" title = "Setting Constraints">
+   <ITEM href = "dysugbt0616.htm" reference = "yes" title = "Before you Begin"/>
+   <ITEM href = "dysugbt0603.htm" reference = "yes" title = "Quickly Creating Dimensional/Geometrical Constraints"/>
+   <ITEM href = "dysugbt0617.htm" reference = "yes" title = "Defining Constraint Measure Direction"/>
+   <ITEM href = "dysugbt0609.htm" reference = "yes" title = "Modifying Constraints"/>
+   <ITEM href = "dysugbt0611.htm" reference = "yes" title = "Creating Constraints via a Dialog Box"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0621.htm" reference = "yes" title = "Creating Curvilinear Distance Constraints"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0622.htm" reference = "yes" title = "Applying Same Constraints to a Set of Elements"/>
+   <ITEM href = "dysugbt0615.htm" reference = "yes" title = "Modifying Constraints On/Between Elements"/>
+   <ITEM href = "dysugbt0354.htm" reference = "yes" title = "Creating Constraints with the Background Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0619.htm" reference = "yes" title = "Fixing Elements Together"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0623.htm" reference = "yes" title = "Instantiating Fix Together Items"/>
+   <ITEM href = "dysugbt0608.htm" reference = "yes" title = "Auto-Constraining a Group of Elements"/>
+   <ITEM href = "dysugbt0607.htm" reference = "yes" title = "Animating Constraints"/>
+   <ITEM href = "dysugbt1010.htm" reference = "yes" title = "Edit Multi-Constraint"/>
+   <ITEM href = "dysugbt0618.htm" reference = "yes" title = "Analyzing and Resolving Over-Constrained or Inconsistent Sketches"/>
+  </ITEM>
+  <ITEM href = "../cfyugdys_C2/cfyugdys0800.htm" reference = "yes" title = "SmartPick">
+   <ITEM href = "../cfyugdys_C2/cfyugdys0802.htm" reference = "yes" title = "Before You Begin"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0801.htm" reference = "yes" title = "SmartPicking ..."/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0803.htm" reference = "yes" title = "Creating Geometry Using SmartPick"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0804.htm" reference = "yes" title = "About Smartpicking Background Elements"/>
+   <ITEM href = "../cfyugdys_C2/cfyugdys0805.htm" reference = "yes" title = "About Dragging Using Smartpick"/>
+  </ITEM>
+  <ITEM href = "dysugbt0704.htm" reference = "yes" title = "Deactivating a Sketch"/>
+ </ITEM>
+ <ITEM href = "dysugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "dysugwd0301.htm" reference = "yes" title = "Sketcher Menu Bar"/>
+  <ITEM href = "dysugwd0303.htm" reference = "yes" title = "Sketch Tools Toolbar"/>
+  <ITEM href = "dysugwd0402.htm" reference = "yes" title = "Workbench Toolbar"/>
+  <ITEM href = "dysugwd0403.htm" reference = "yes" title = "Constraints Toolbar"/>
+  <ITEM href = "dysugwd0404.htm" reference = "yes" title = "Profile Toolbar"/>
+  <ITEM href = "dysugwd0405.htm" reference = "yes" title = "Tools Toolbar"/>
+  <ITEM href = "dysugwd0406.htm" reference = "yes" title = "Operation Toolbar"/>
+  <ITEM href = "dysugwd0407.htm" reference = "yes" title = "Visualization Toolbar"/>
+  <ITEM href = "../basst_C2/basstsketcher.htm" reference = "yes" title = "Sketcher Specification Tree Icons"/>
+ </ITEM>
+ <ITEM href = "dysugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascudys_C2/bascudys0100.htm" reference = "yes" title = "Sketcher"/>
+ </ITEM>
+ <ITEM href = "dysuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "dysugix.htm" reference = "yes" title = "Index"/>
+</Root>

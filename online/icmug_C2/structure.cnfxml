@@ -1,0 +1,217 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "icmugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "icmugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "icmugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "icmuggs001.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "icmuggs002.htm" reference = "yes" title = "Entering the ICEM Shape Design Workbench"/>
+  <ITEM href = "icmuggs004.htm" reference = "yes" title = "Creating a Flange Surface"/>
+  <ITEM href = "icmuggs005.htm" reference = "yes" title = "Modifying created surfaces"/>
+  <ITEM href = "icmuggs006.htm" reference = "yes" title = "Creating a Blend Surface"/>
+ </ITEM>
+ <ITEM href = "icmugbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "icmugbt1100.htm" reference = "yes" title = "Tools">
+   <ITEM href = "../cfyugprt_C2/cfyugprtupdate.htm" reference = "yes" title = "Updating Parts"/>
+   <ITEM href = "../cfyug_C2/cfyugmanualupdate.htm" reference = "yes" title = "Manually Updating a Part"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0103.htm" reference = "yes" title = "Displaying Geometric Information on Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugbodies.htm" reference = "yes" title = "Selecting Bodies"/>
+   <ITEM href = "../cfyug_C2/cfyuggraph.htm" reference = "yes" title = "Using the Historical Graph"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0111.htm" reference = "yes" title = "Displaying and Modifying Dress-Up Features"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0104.htm" reference = "yes" title = "Displaying a Part Symmetrically"/>
+   <ITEM href = "../cfyug_C2/cfyugaxissystem.htm" reference = "yes" title = "Defining An Axis System"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfsswd0100.htm" reference = "yes" title = "Tools Dashboard"/>
+   <ITEM href = "../cfyug_C2/cfyugspecializedtesselation.htm" reference = "yes" title = "Specialized Tesselation"/>
+   <ITEM href = "../cfyug_C2/cfyugbt1102.htm" reference = "yes" title = "Parallel Command Session"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0101.htm" reference = "yes" title = "Managing the Compass"/>
+   <ITEM href = "../cfyug_C2/cfugywysiwyg.htm" reference = "yes" title = "Working With the WYSIWYG Mode"/>
+  </ITEM>
+  <ITEM href = "icmugbt0500.htm" reference = "yes" title = "Replication">
+   <ITEM href = "../cfyug_C2/cfyugrepeat.htm" reference = "yes" title = "Repeating Objects"/>
+   <ITEM href = "../cfyug_C2/cfyugmultiple.htm" reference = "yes" title = "Creating Multiple Points and Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugcircularpattern.htm" reference = "yes" title = "Creating Circular Patterns"/>
+   <ITEM href = "../cfyug_C2/cfyugrecpattern.htm" reference = "yes" title = "Creating Rectangular Patterns"/>
+   <ITEM href = "../cfyug_C2/cfyuguserpattern.htm" reference = "yes" title = "Creating User Patterns"/>
+   <ITEM href = "../cfyug_C2/cfyugpowercopy.htm" reference = "yes" title = "Creating Power Copies"/>
+   <ITEM href = "../cfyug_C2/cfyugPCsave.htm" reference = "yes" title = "Saving Power Copies into a Catalog"/>
+   <ITEM href = "../cfyug_C2/cfyugPC04.htm" reference = "yes" title = "Instantiating Power Copies"/>
+  </ITEM>
+  <ITEM href = "icmugbt0400.htm" reference = "yes" title = "Analyzing Surfaces">
+   <ITEM href = "icmugbt0504.htm" reference = "yes" title = "About Multiple Mapping Analyses"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0302.htm" reference = "yes" title = "Checking Connections Between Surfaces"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0303.htm" reference = "yes" title = "Checking Connections Between Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0304.htm" reference = "yes" title = "Performing a Curvature Analysis"/>
+   <ITEM href = "icmugbt0408.htm" reference = "yes" title = "Creating Iso Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0314.htm" reference = "yes" title = "Using Dynamic Cutting Planes"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0305.htm" reference = "yes" title = "Analyzing Distances Between Two Sets of Elements"/>
+   <ITEM href = "icmugbt0401.htm" reference = "yes" title = "Performing a SSI Analysis"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0301.htm" reference = "yes" title = "Performing a Surface Curvature Analysis"/>
+   <ITEM href = "icmugbt0406.htm" reference = "yes" title = "Performing a Split Analysis"/>
+   <ITEM href = "icmugbt0416.htm" reference = "yes" title = "Performing a Mirror Analysis"/>
+   <ITEM href = "icmugbt0415.htm" reference = "yes" title = "Analyzing Using Single Light Band Mapping"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0308.htm" reference = "yes" title = "Mapping an Environment on a Surface"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0309.htm" reference = "yes" title = "Analyzing Using Isophotes"/>
+   <ITEM href = "icmugbt0402.htm" reference = "yes" title = "Creating Inflection Lines"/>
+   <ITEM href = "icmugbt0403.htm" reference = "yes" title = "Analyzing Reflect Curves"/>
+   <ITEM href = "icmugbt0407.htm" reference = "yes" title = "Manipulating Light Sources"/>
+   <ITEM href = "icmugbt0409.htm" reference = "yes" title = "Analyzing Using Highlight Lines"/>
+   <ITEM href = "icmugbt0410.htm" reference = "yes" title = "Analyzing Using Highlights"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0113.htm" reference = "yes" title = "Performing Quick Mirror Analysis"/>
+  </ITEM>
+  <ITEM href = "icmugbt0300.htm" reference = "yes" title = "Shape Management">
+   <ITEM href = "../cfyug_C2/cfyugjoin.htm" reference = "yes" title = "Joining Surfaces or Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0212.htm" reference = "yes" title = "Breaking Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0413.htm" reference = "yes" title = "Breaking Surfaces"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0401.htm" reference = "yes" title = "Restoring a surface"/>
+   <ITEM href = "../cfyug_C2/cfyugtranslateGSD.htm" reference = "yes" title = "Translating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugrotateGSD.htm" reference = "yes" title = "Rotating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugsymmetryGSD.htm" reference = "yes" title = "Performing a Symmetry on Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugscaling.htm" reference = "yes" title = "Transforming Geometry by Scaling"/>
+   <ITEM href = "../cfyug_C2/cfyugaffinity.htm" reference = "yes" title = "Transforming Geometry by Affinity"/>
+   <ITEM href = "../cfyug_C2/cfyugaxistoaxis.htm" reference = "yes" title = "Transforming Elements From an Axis to Another"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0210.htm" reference = "yes" title = "Concatenating Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0211.htm" reference = "yes" title = "Fragmenting Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0412.htm" reference = "yes" title = "Fragmenting Surfaces"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0402.htm" reference = "yes" title = "Disassembling Elements"/>
+   <ITEM href = "icmugbt0304.htm" reference = "yes" title = "Converting Curves"/>
+   <ITEM href = "icmugbt0308.htm" reference = "yes" title = "Converting Surfaces"/>
+   <ITEM href = "icmugbt0301.htm" reference = "yes" title = "Move"/>
+   <ITEM href = "../cfyug_C2/cfyugsplitGSD.htm" reference = "yes" title = "Splitting Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugtrimGSD.htm" reference = "yes" title = "Trimming Geometry"/>
+  </ITEM>
+  <ITEM href = "../cfyugfss_C2/cfyugfssut0600.htm" reference = "yes" title = "Using Control Points">
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0601.htm" reference = "yes" title = "Selecting Control Points"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0610.htm" reference = "yes" title = "Editing Control Points"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0611.htm" reference = "yes" title = "Editing Geometry Orders"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0602.htm" reference = "yes" title = "Using Control Points Support"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0603.htm" reference = "yes" title = "Using Control Points Diffusion Laws"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0604.htm" reference = "yes" title = "Using Control Points Cross Diffusion Laws"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0605.htm" reference = "yes" title = "Harmonizing the Control Points"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0606.htm" reference = "yes" title = "Smoothing Surfaces"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0609.htm" reference = "yes" title = "Smoothing Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0607.htm" reference = "yes" title = "Symmetrizing the Control Points"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0608.htm" reference = "yes" title = "Projecting the Control Points"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0612.htm" reference = "yes" title = "Creating Delta Analysis"/>
+  </ITEM>
+  <ITEM href = "icmugbt1000.htm" reference = "yes" title = "Shape Modification">
+   <ITEM href = "icmugbt1005.htm" reference = "yes" title = "Feature Modeling"/>
+   <ITEM href = "icmugbt1001.htm" reference = "yes" title = "Changing Order"/>
+   <ITEM href = "../cfyug_C2/cfyugmatching.htm" reference = "yes" title = "Creating a Matching Constraint"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0411.htm" reference = "yes" title = "Multi-Side Matching"/>
+   <ITEM href = "icmugbt1003.htm" reference = "yes" title = "Refit Surfaces and Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0501.htm" reference = "yes" title = "Fitting a Curve to a Cloud of Points"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0502.htm" reference = "yes" title = "Fitting a Surface to a Cloud of Points"/>
+   <ITEM href = "icmugbt1007.htm" reference = "yes" title = "Inverting Surfaces and Curves"/>
+   <ITEM href = "icmugbt1008.htm" reference = "yes" title = "Smoothing Curves or Surfaces"/>
+   <ITEM href = "icmugbt1010.htm" reference = "yes" title = "Extrapolating Curves and Surfaces"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0209.htm" reference = "yes" title = "Extrapolating Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0406.htm" reference = "yes" title = "Extrapolating Surfaces"/>
+  </ITEM>
+  <ITEM href = "icmugbt0100.htm" reference = "yes" title = "Creating Curves">
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0202.htm" reference = "yes" title = "Creating Associative 3D Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0203.htm" reference = "yes" title = "Creating Associative 3D Curves on a Scan"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0204.htm" reference = "yes" title = "Creating Associative 3D Curves on a Cloud of Points"/>
+   <ITEM href = "icmugbt0107.htm" reference = "yes" title = "Creating Free Form Curves on Surfaces"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0205.htm" reference = "yes" title = "Creating Associative Isoparametric Curves"/>
+   <ITEM href = "icmugbt0104.htm" reference = "yes" title = "Creating Project Curves"/>
+   <ITEM href = "icmugbt0105.htm" reference = "yes" title = "Creating Styling Corners"/>
+   <ITEM href = "icmugbt0106.htm" reference = "yes" title = "Creating Blend Curves"/>
+   <ITEM href = "icmugbt0108.htm" reference = "yes" title = "Creating Offset Curves"/>
+   <ITEM href = "icmugbt0111.htm" reference = "yes" title = "Creating Split Curves"/>
+   <ITEM href = "icmugbt0110.htm" reference = "yes" title = "Creating Intersection Curves"/>
+  </ITEM>
+  <ITEM href = "icmugbt0200.htm" reference = "yes" title = "Creating Surfaces">
+   <ITEM href = "../cfyugfss_C2/cfyugfssbt0624.htm" reference = "yes" title = "Creating a Patch from Points"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0405.htm" reference = "yes" title = "Creating a Surface on an Existing Surface"/>
+   <ITEM href = "icmugbt0207.htm" reference = "yes" title = "Creating Revolution Surfaces"/>
+   <ITEM href = "icmugbt0209.htm" reference = "yes" title = "Creating a Patch from Curves"/>
+   <ITEM href = "icmugbt0212.htm" reference = "yes" title = "Creating a Patch from Patches"/>
+   <ITEM href = "icmugbt0203.htm" reference = "yes" title = "Creating a Flange"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0711.htm" reference = "yes" title = "Creating a Styling Fillet"/>
+   <ITEM href = "icmugbt0210.htm" reference = "yes" title = "Creating Advanced Fillets"/>
+   <ITEM href = "icmugbt0211.htm" reference = "yes" title = "Creating Tri-Tangent Fillets"/>
+   <ITEM href = "icmugbt0213.htm" reference = "yes" title = "Creating Corner Fillets"/>
+   <ITEM href = "icmugbt0208.htm" reference = "yes" title = "Filling Surfaces"/>
+   <ITEM href = "icmugbt0214.htm" reference = "yes" title = "Creating Offset Surfaces"/>
+   <ITEM href = "icmugbt0204.htm" reference = "yes" title = "Creating a Fillet Flange"/>
+   <ITEM href = "icmugbt0206.htm" reference = "yes" title = "Creating Blend Surfaces"/>
+   <ITEM href = "icmugbt0205.htm" reference = "yes" title = "Creating Swept Surfaces"/>
+  </ITEM>
+  <ITEM href = "icmugbt1200.htm" reference = "yes" title = "Creating Construction Geometry">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugextremumpolarelem.htm" reference = "yes" title = "Creating Polar Extremum Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugextremumelem.htm" reference = "yes" title = "Creating Extremum Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugplanesbetween.htm" reference = "yes" title = "Creating Planes Between Other Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugcircle3D.htm" reference = "yes" title = "Creating Circles"/>
+   <ITEM href = "../cfyug_C2/cfyugcreateconiccurves.htm" reference = "yes" title = "Creating Conic Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugcombinedcurves.htm" reference = "yes" title = "Creating Combined Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugintersections.htm" reference = "yes" title = "Creating Intersections"/>
+   <ITEM href = "../cfyug_C2/cfyugparallelcurves.htm" reference = "yes" title = "Creating Parallel Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugcreatespine.htm" reference = "yes" title = "Creating a Spine"/>
+   <ITEM href = "../cfyug_C2/cfyugboundary.htm" reference = "yes" title = "Creating Boundary Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugextract.htm" reference = "yes" title = "Extracting Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugextractsubelem.htm" reference = "yes" title = "Extracting Multiple Elements"/>
+   <ITEM href = "../cfyug_C2/cfyugsupport.htm" reference = "yes" title = "Working with a Support"/>
+   <ITEM href = "../cfyug_C2/cfyugplanesystem.htm" reference = "yes" title = "Creating Plane Systems"/>
+   <ITEM href = "../cfyug_C2/cfyugsupport3D.htm" reference = "yes" title = "Working with a 3D Support"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "icmugat0000.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "icmugat0100.htm" reference = "yes" title = "Expert">
+   <ITEM href = "icmugat0104.htm" reference = "yes" title = "Adjusting Surfaces"/>
+   <ITEM href = "icmugat0105.htm" reference = "yes" title = "Creating Helical Surfaces"/>
+   <ITEM href = "icmugat0103.htm" reference = "yes" title = "Overcrowning Surfaces"/>
+   <ITEM href = "icmugat0102.htm" reference = "yes" title = "Mapping Shapes"/>
+   <ITEM href = "icmugat0101.htm" reference = "yes" title = "Modeling Shapes"/>
+   <ITEM href = "icmugat0106.htm" reference = "yes" title = "Creating a Tube Surface"/>
+   <ITEM href = "icmugat0109.htm" reference = "yes" title = "Creating Global Offset Surfaces"/>
+   <ITEM href = "icmugat0112.htm" reference = "yes" title = "Creating Accelerated Surfaces"/>
+   <ITEM href = "icmugat0113.htm" reference = "yes" title = "Create Gap"/>
+   <ITEM href = "icmugat0111.htm" reference = "yes" title = "Creating Loft Surfaces"/>
+  </ITEM>
+  <ITEM href = "icmugat0200.htm" reference = "yes" title = "Advanced Analysis">
+   <ITEM href = "icmugat0201.htm" reference = "yes" title = "Performing a Flat Region Analysis"/>
+   <ITEM href = "icmugat0204.htm" reference = "yes" title = "Performing a Head Impact Analysis"/>
+   <ITEM href = "icmugat0202.htm" reference = "yes" title = "Performing a Leveling Analysis"/>
+   <ITEM href = "icmugat0203.htm" reference = "yes" title = "Performing a Gap Analysis"/>
+   <ITEM href = "icmugat0205.htm" reference = "yes" title = "Performing a  Surface Check"/>
+   <ITEM href = "icmugat0206.htm" reference = "yes" title = "Performing a Curve Check"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "icmugxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "../xomugicm_C2/xomugicmxm0100.htm" reference = "yes" title = "Optimal CATIA PLM Usability for ICEM Shape Design"/>
+ </ITEM>
+ <ITEM href = "icmugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "icmugwd1700.htm" reference = "yes" title = "ICEM Shape Design Menu Bar"/>
+  <ITEM href = "icmugwd0900.htm" reference = "yes" title = "Tools Toolbar"/>
+  <ITEM href = "../cfyug_C2/cfyugwd0100.htm" reference = "yes" title = "Display Lists Toolbar"/>
+  <ITEM href = "icmugwd0600.htm" reference = "yes" title = "Shape Analysis Toolbar"/>
+  <ITEM href = "icmugwd1100.htm" reference = "yes" title = "Shape Management Toolbar"/>
+  <ITEM href = "icmugwd0500.htm" reference = "yes" title = "Shape Modification Toolbar"/>
+  <ITEM href = "icmugwd1300.htm" reference = "yes" title = "Select Toolbar"/>
+  <ITEM href = "icmugwd0400.htm" reference = "yes" title = "Creation Toolbars"/>
+  <ITEM href = "icmugwd1000.htm" reference = "yes" title = "View Toolbar"/>
+  <ITEM href = "icmugwd1200.htm" reference = "yes" title = "Expert Toolbar"/>
+  <ITEM href = "icmugwd0200.htm" reference = "yes" title = "Advanced Analysis Toolbar"/>
+  <ITEM href = "icmugbt0601.htm" reference = "yes" title = "Moving Frame tab"/>
+  <ITEM href = "icmugbt0305.htm" reference = "yes" title = "Approximation tab"/>
+  <ITEM href = "icmugbt0306.htm" reference = "yes" title = "Output tab"/>
+  <ITEM href = "icmugbt0307.htm" reference = "yes" title = "Output Result"/>
+  <ITEM href = "icmugbt0309.htm" reference = "yes" title = "Apply Modes"/>
+  <ITEM href = "icmugwd0300.htm" reference = "yes" title = "Chain Selection"/>
+  <ITEM href = "icmugwd0700.htm" reference = "yes" title = "Defining a direction"/>
+ </ITEM>
+ <ITEM href = "icmugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuicm_C2/bascuicm0000.htm" reference = "yes" title = "ICEM Shape Design">
+   <ITEM href = "../bascuicm_C2/bascuicm0100.htm" reference = "yes" title = "General"/>
+   <ITEM href = "../bascuicm_C2/bascuicm0600.htm" reference = "yes" title = "Approximation"/>
+   <ITEM href = "../bascuicm_C2/bascuicm0400.htm" reference = "yes" title = "Associativity"/>
+   <ITEM href = "../bascuicm_C2/bascuicm0200.htm" reference = "yes" title = "Manipulators"/>
+   <ITEM href = "../bascuicm_C2/bascuicm0300.htm" reference = "yes" title = "Tolerance"/>
+   <ITEM href = "../bascuicm_C2/bascuicm0500.htm" reference = "yes" title = "Topology"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "icmuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "icmugix.htm" reference = "yes" title = "Index"/>
+</Root>

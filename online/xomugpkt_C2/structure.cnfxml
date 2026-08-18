@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomugpktxm0000.htm" reference = "yes" title = "Product Knowledge Template Interoperability">
+  <ITEM href = "xomugpktxm0100.htm" reference = "yes" title = "ENOVIA LCA Interoperability">
+   <ITEM href = "xomugpktxm0103.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Product Knowledge Template"/>
+   <ITEM href = "xomugpktxm0101.htm" reference = "yes" title = "Working with Assembly Templates in ENOVIA LCA"/>
+   <ITEM href = "xomugpktxm0102.htm" reference = "yes" title = "Saving and Using Assembly Templates in ENOVIA LCA"/>
+   <ITEM href = "xomugpktxm0300.htm" reference = "yes" title = "Working with Assembly Templates in ENOVIA LCA Using VPM Navigator"/>
+   <ITEM href = "xomugpktxm0301.htm" reference = "yes" title = "Instantiating a Part Template From ENOVIA LCA Using VPM Navigator"/>
+  </ITEM>
+  <ITEM href = "xomugpktxm0200.htm" reference = "yes" title = "ENOVIAVPM Interoperability">
+   <ITEM href = "xomugpktxm0201.htm" reference = "yes" title = "Working with Assembly Templates in ENOVIAVPM"/>
+  </ITEM>
+ </ITEM>
+</Root>

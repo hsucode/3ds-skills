@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyuginspectgs02.htm" reference = "yes" title = "About Inspect Processes Created Before Release 16"/>
+ <ITEM href = "cfyuginspectgs03.htm" reference = "yes" title = "Loading Parts"/>
+ <ITEM href = "cfyuginspectgs04.htm" reference = "yes" title = "Loading and Positioning Resources"/>
+ <ITEM href = "cfyuginspectgs07.htm" reference = "yes" title = "Defining a Machine Coordinate System"/>
+ <ITEM href = "cfyuginspectgs12.htm" reference = "yes" title = "Saving a Process File with Save Management"/>
+ <ITEM href = "cfyuginspectgs16.htm" reference = "yes" title = "Defining a Circle Feature"/>
+ <ITEM href = "cfyuginspectgs18.htm" reference = "yes" title = "Measuring a Circle Feature"/>
+ <ITEM href = "cfyuginspectgs20.htm" reference = "yes" title = "Verifying the Process with a Simulation"/>
+ <ITEM href = "cfyuginspectgs22.htm" reference = "yes" title = "Exporting the Process to DMIS"/>
+ <ITEM href = "cfyuginspectcrtopact.htm" reference = "yes" title = "Creating Inspection Station Operation Activities"/>
+ <ITEM href = "cfyuginspect0100.htm" reference = "yes" title = "Defining Features">
+  <ITEM href = "cfyuginspect0102.htm" reference = "yes" title = "Defining a Point Feature"/>
+  <ITEM href = "cfyuginspect0105.htm" reference = "yes" title = "Defining a Line Feature"/>
+  <ITEM href = "cfyuginspect0110.htm" reference = "yes" title = "Defining a Plane Feature"/>
+  <ITEM href = "cfyuginspect0115.htm" reference = "yes" title = "Defining a Circle Feature"/>
+  <ITEM href = "cfyuginspect0120.htm" reference = "yes" title = "Defining a Slot Feature"/>
+  <ITEM href = "cfyuginspect0125.htm" reference = "yes" title = "Defining a Cylinder Feature"/>
+  <ITEM href = "cfyuginspect0130.htm" reference = "yes" title = "Defining a Sphere Feature"/>
+  <ITEM href = "cfyuginspect0140.htm" reference = "yes" title = "Defining a Cone Feature"/>
+  <ITEM href = "cfyuginspect0135.htm" reference = "yes" title = "Defining a Group of Points"/>
+  <ITEM href = "cfyuginspect0145.htm" reference = "yes" title = "Defining Multiple Features"/>
+  <ITEM href = "cfyuginspect0147.htm" reference = "yes" title = "Using Pattern Tolerances"/>
+  <ITEM href = "cfyuginspect0160.htm" reference = "yes" title = "Flipping Direction (Normal) on Multiple Features"/>
+  <ITEM href = "cfyuginspect0155.htm" reference = "yes" title = "About Tolerancing and Associativity"/>
+  <ITEM href = "cfyuginspect0150.htm" reference = "yes" title = "About the Toolboxes"/>
+ </ITEM>
+ <ITEM href = "cfyuginspect0200.htm" reference = "yes" title = "Measuring Features">
+  <ITEM href = "cfyuginspect0202.htm" reference = "yes" title = "Measuring a Point Feature"/>
+  <ITEM href = "cfyuginspect0205.htm" reference = "yes" title = "Measuring a Line Feature"/>
+  <ITEM href = "cfyuginspect0215.htm" reference = "yes" title = "Measuring a Circle Feature"/>
+  <ITEM href = "cfyuginspect0210.htm" reference = "yes" title = "Measuring a Plane Feature"/>
+  <ITEM href = "cfyuginspect0220.htm" reference = "yes" title = "Measuring a Slot Feature"/>
+  <ITEM href = "cfyuginspect0225.htm" reference = "yes" title = "Measuring a Cylinder Feature"/>
+  <ITEM href = "cfyuginspect0230.htm" reference = "yes" title = "Measuring a Sphere Feature"/>
+  <ITEM href = "cfyuginspect0240.htm" reference = "yes" title = "Measuring a Cone Feature"/>
+  <ITEM href = "cfyuginspect0235.htm" reference = "yes" title = "Measuring a Group of Points Feature"/>
+  <ITEM href = "cfyuginspect0245.htm" reference = "yes" title = "Measuring Multiple Features"/>
+  <ITEM href = "cfyuginspect0250.htm" reference = "yes" title = "Using Operator Assistance"/>
+  <ITEM href = "cfyuginspect0255.htm" reference = "yes" title = "Flipping Direction on Multiple Measurements"/>
+  <ITEM href = "cfyuginspectshrmsurstrat.htm" reference = "yes" title = "Sharing a Measurement Strategy Among Multiple Features"/>
+ </ITEM>
+ <ITEM href = "cfyuginspect0300.htm" reference = "yes" title = "Constructing Features">
+  <ITEM href = "cfyuginspect0302.htm" reference = "yes" title = "Constructing a Point Feature"/>
+  <ITEM href = "cfyuginspect0305.htm" reference = "yes" title = "Constructing a Line Feature"/>
+  <ITEM href = "cfyuginspect0310.htm" reference = "yes" title = "Constructing a Plane Feature"/>
+  <ITEM href = "cfyuginspect0315.htm" reference = "yes" title = "Constructing a Circle Feature"/>
+  <ITEM href = "cfyuginspect0320.htm" reference = "yes" title = "Constructing a Cylinder Feature"/>
+  <ITEM href = "cfyuginspect0325.htm" reference = "yes" title = "Constructing a Sphere Feature"/>
+  <ITEM href = "cfyuginspect0330.htm" reference = "yes" title = "Adding Tolerancing to a Constructed Feature"/>
+  <ITEM href = "cfyuginspect0335.htm" reference = "yes" title = "Defining a Constructed Feature Prior to Measurement"/>
+ </ITEM>
+ <ITEM href = "cfyuginspectusebound.htm" reference = "yes" title = "Using Bounds"/>
+ <ITEM href = "cfyuginspect0500.htm" reference = "yes" title = "Defining and Activating Alignments">
+  <ITEM href = "cfyuginspect0505.htm" reference = "yes" title = "Defining a 321 Alignment"/>
+  <ITEM href = "cfyuginspect0510.htm" reference = "yes" title = "Defining a Constructed Alignment"/>
+  <ITEM href = "cfyuginspect0515.htm" reference = "yes" title = "Defining an Alignment by Rotation"/>
+  <ITEM href = "cfyuginspect0520.htm" reference = "yes" title = "Defining an Alignment by Translation"/>
+  <ITEM href = "cfyuginspect0525.htm" reference = "yes" title = "Activating an Alignment"/>
+  <ITEM href = "cfyuginspect0530.htm" reference = "yes" title = "Defining an Iterative Alignment"/>
+  <ITEM href = "cfyuginspect0535.htm" reference = "yes" title = "About Iterative Alignment"/>
+ </ITEM>
+ <ITEM href = "cfyuginspect0605.htm" reference = "yes" title = "Defining a Secure Box"/>
+ <ITEM href = "cfyuginspect0400.htm" reference = "yes" title = "Using Dual Arm CMMs">
+  <ITEM href = "cfyuginspect0402.htm" reference = "yes" title = "Creating an Arm Activity"/>
+  <ITEM href = "cfyuginspect0405.htm" reference = "yes" title = "Creating a Common Activity"/>
+  <ITEM href = "cfyuginspect0410.htm" reference = "yes" title = "Creating Simultaneous or Synchronous Activities"/>
+ </ITEM>
+ <ITEM href = "cfyuginspectmisc.htm" reference = "yes" title = "Miscellaneous Tasks and Information">
+  <ITEM href = "cfyuginspectabtcat.htm" reference = "yes" title = "About the Catalog Browser"/>
+  <ITEM href = "cfyuginspectqckvw.htm" reference = "yes" title = "Using Quick View"/>
+  <ITEM href = "cfyuginspectviapoint.htm" reference = "yes" title = "Adding a Via Point"/>
+  <ITEM href = "cfyuginspect0800.htm" reference = "yes" title = "Grouping and Positioning Activities within the Process">
+   <ITEM href = "cfyuginspect0805.htm" reference = "yes" title = "Creating a Group"/>
+   <ITEM href = "cfyuginspect0815.htm" reference = "yes" title = "Breaking or Deleting Groups"/>
+   <ITEM href = "cfyuginspect0820.htm" reference = "yes" title = "Renaming a Group"/>
+   <ITEM href = "cfyuginspect0825.htm" reference = "yes" title = "Positioning a Group or Activity within the Process"/>
+  </ITEM>
+  <ITEM href = "cfyuginspectselmod.htm" reference = "yes" title = "Activating a Mode"/>
+  <ITEM href = "cfyuginspect1000.htm" reference = "yes" title = "Assigning the Output Alignment"/>
+  <ITEM href = "cfyuginspect0610.htm" reference = "yes" title = "Exporting a Log File"/>
+  <ITEM href = "cfyuginspectchkres.htm" reference = "yes" title = "Checking Resources"/>
+ </ITEM>
+ <ITEM href = "cfyuginspect0615.htm" reference = "yes" title = "Reordering the Sequence on the Geometry"/>
+ <ITEM href = "cfyuginspect0900.htm" reference = "yes" title = "Using Knowledgeware Rules">
+  <ITEM href = "cfyuginspect0905.htm" reference = "yes" title = "Creating a Default Knowledgeware Rule"/>
+  <ITEM href = "cfyuginspect0910.htm" reference = "yes" title = "Editing a Default Knowledgeware Rule"/>
+ </ITEM>
+ <ITEM href = "cfyuginspectfdt.htm" reference = "yes" title = "About Creating Tolerances on Inspection Data"/>
+ <ITEM href = "cfyuginspectasncmm.htm" reference = "yes" title = "Assigning an Inspect Resource"/>
+ <ITEM href = "cfyuginspectoutput.htm" reference = "yes" title = "Generating an OUTPUT Statement"/>
+ <ITEM href = "cfyuginspectmrr.htm" reference = "yes" title = "Mirroring Activities"/>
+ <ITEM href = "cfyuginspect0700.htm" reference = "yes" title = "Defining a MGD"/>
+ <ITEM href = "cfyuginspect0705.htm" reference = "yes" title = "Altering Thickness on Multiple Features"/>
+</Root>

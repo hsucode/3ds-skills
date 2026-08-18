@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "qsrugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "qsrugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "qsrugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "qsruggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "qsruggs02.htm" reference = "yes" title = "Starting the Quick Surface Reconstruction Workbench"/>
+  <ITEM href = "qsruggs03.htm" reference = "yes" title = "Preparing the Part"/>
+  <ITEM href = "qsruggs04.htm" reference = "yes" title = "Reconstruction of Surfaces"/>
+ </ITEM>
+ <ITEM href = "qsrugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "qsrugbt0400.htm" reference = "yes" title = "Using the Keyboard"/>
+  <ITEM href = "qsrugbt0200.htm" reference = "yes" title = "Cloud Edition">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscldactivate.htm" reference = "yes" title = "Activating a Portion of Cloud"/>
+  </ITEM>
+  <ITEM href = "qsrugbt0300.htm" reference = "yes" title = "Scan and Curve Creation">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscurvesoncloud.htm" reference = "yes" title = "Projecting Curves"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsplanarsections.htm" reference = "yes" title = "Creating Planar Sections"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsplanarsectionsXYZ.htm" reference = "yes" title = "Creating Automatic Planar Sections"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsfreeedges.htm" reference = "yes" title = "Creating Free Edges"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0202.htm" reference = "yes" title = "Creating Associative 3D Curves"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0203.htm" reference = "yes" title = "Creating Associative 3D Curves on a Scan"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscurveonmesh.htm" reference = "yes" title = "Creating a Curve on Mesh"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscurvesfromscan.htm" reference = "yes" title = "Creating Curves from Scans"/>
+   <ITEM href = "qsrugbt0301.htm" reference = "yes" title = "Creating a Sketch from Scan"/>
+   <ITEM href = "qsrugbt0302.htm" reference = "yes" title = "Creating a Sketch from Scan from a Mesh"/>
+   <ITEM href = "../cfyug_C2/cfyugintersections.htm" reference = "yes" title = "Creating Intersections"/>
+   <ITEM href = "../cfyug_C2/cfyugprojections.htm" reference = "yes" title = "Creating Projections"/>
+   <ITEM href = "../cfyug_C2/cfyugmultioutput.htm" reference = "yes" title = "Selecting Using Multi-Output"/>
+  </ITEM>
+  <ITEM href = "qsrugbt0500.htm" reference = "yes" title = "Clean Contour Creation">
+   <ITEM href = "qsrugbt0501.htm" reference = "yes" title = "Creating a Clean Contour"/>
+   <ITEM href = "qsrugbt0503.htm" reference = "yes" title = "Creating a Network of Curves"/>
+  </ITEM>
+  <ITEM href = "qsrugbt0600.htm" reference = "yes" title = "Surface Creation">
+   <ITEM href = "qsrugbt0601.htm" reference = "yes" title = "Recovering Basic Surfaces"/>
+   <ITEM href = "qsrugbt0602.htm" reference = "yes" title = "Creating Surfaces with PowerFit"/>
+   <ITEM href = "../cfyug_C2/cfyugloft.htm" reference = "yes" title = "Creating Multi-sections Surfaces"/>
+   <ITEM href = "qsrugbt0603.htm" reference = "yes" title = "Creating a Network of Surfaces"/>
+   <ITEM href = "qsrugbt0604.htm" reference = "yes" title = "Creating a Surface Automatically from a Mesh"/>
+  </ITEM>
+  <ITEM href = "qsrugat0300.htm" reference = "yes" title = "Operations">
+   <ITEM href = "../cfyug_C2/cfyugjoin.htm" reference = "yes" title = "Joining Surfaces or Curves"/>
+   <ITEM href = "../cfyug_C2/cfyugsplitGSD.htm" reference = "yes" title = "Splitting Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugtrimGSD.htm" reference = "yes" title = "Trimming Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugextrapolsurfaces.htm" reference = "yes" title = "Extrapolating Surfaces"/>
+   <ITEM href = "qsrugat0303.htm" reference = "yes" title = "Slicing Curves"/>
+   <ITEM href = "qsrugat0304.htm" reference = "yes" title = "Adjusting Nodes"/>
+   <ITEM href = "qsrugat0404.htm" reference = "yes" title = "Splitting a CleanContour"/>
+   <ITEM href = "qsrugat0301.htm" reference = "yes" title = "Creating Edge Fillets"/>
+   <ITEM href = "qsrugat0305.htm" reference = "yes" title = "Keeping Edges"/>
+   <ITEM href = "qsrugat0306.htm" reference = "yes" title = "Limiting Fillets"/>
+   <ITEM href = "qsrugat0307.htm" reference = "yes" title = "Trimming Overlapping Fillets"/>
+   <ITEM href = "qsrugat0308.htm" reference = "yes" title = "Reshaping Corners"/>
+  </ITEM>
+  <ITEM href = "qsrugbt0800.htm" reference = "yes" title = "Transformations">
+   <ITEM href = "../cfyug_C2/cfyugsymmetryGSD.htm" reference = "yes" title = "Performing a Symmetry on Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugtranslateGSD.htm" reference = "yes" title = "Translating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugrotateGSD.htm" reference = "yes" title = "Rotating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugscaling.htm" reference = "yes" title = "Transforming Geometry by Scaling"/>
+   <ITEM href = "../cfyug_C2/cfyugaffinity.htm" reference = "yes" title = "Transforming Geometry by Affinity"/>
+   <ITEM href = "../cfyug_C2/cfyugaxistoaxis.htm" reference = "yes" title = "Transforming Elements From an Axis to Another"/>
+  </ITEM>
+  <ITEM href = "qsrugbt1200.htm" reference = "yes" title = "Segmentation">
+   <ITEM href = "qsrugbt1201.htm" reference = "yes" title = "Defining Areas by Curvature Segmentation"/>
+   <ITEM href = "qsrugbt1202.htm" reference = "yes" title = "Defining Areas by Slope Segmentation"/>
+  </ITEM>
+  <ITEM href = "qsrugbt1000.htm" reference = "yes" title = "Analysis">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscloudinfo.htm" reference = "yes" title = "Displaying Information"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsdeviationanalysis.htm" reference = "yes" title = "Performing a Deviation Analysis"/>
+   <ITEM href = "qsrugbt1001.htm" reference = "yes" title = "Creating a Curvature Mapping"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0304.htm" reference = "yes" title = "Performing a Curvature Analysis"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0302.htm" reference = "yes" title = "Checking Connections Between Surfaces"/>
+  </ITEM>
+  <ITEM href = "qsrugbt1300.htm" reference = "yes" title = "Deviation Check">
+   <ITEM href = "qsrugbt1301.htm" reference = "yes" title = "Creating Annotation Sets and Annotations"/>
+   <ITEM href = "qsrugbt1303.htm" reference = "yes" title = "Checking Geometric Tolerances"/>
+   <ITEM href = "qsrugbt1302.htm" reference = "yes" title = "Creating Deviation Reports"/>
+  </ITEM>
+  <ITEM href = "qsrugbt1400.htm" reference = "yes" title = "WireFrame">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+   <ITEM href = "../cfyug_C2/cfyugcircle3D.htm" reference = "yes" title = "Creating Circles"/>
+  </ITEM>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsclouddisplayoptions.htm" reference = "yes" title = "Applying Display Modes"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsmodifycellproperties.htm" reference = "yes" title = "Modifying Cell Properties"/>
+ </ITEM>
+ <ITEM href = "qsrugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "qsrugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "qsrugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "qsrugwd0400.htm" reference = "yes" title = "Specification Tree"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsproperties.htm" reference = "yes" title = "Properties"/>
+ </ITEM>
+ <ITEM href = "qsrugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascudse_C2/bascudse0000.htm" reference = "yes" title = "Digitized Shape Editor"/>
+ </ITEM>
+ <ITEM href = "qsrugad0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsMeshDraftinggvs.htm" reference = "yes" title = "Setting GVS Parameters for Mesh Drawings"/>
+ </ITEM>
+ <ITEM href = "qsrugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscurvesfromscanparam.htm" reference = "yes" title = "Parameters for Curve from Scan"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscldselectionparam.htm" reference = "yes" title = "Parameters for the Activate\, Remove and Split dialog boxes"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscurvesonmeshparam.htm" reference = "yes" title = "Parameters for Curve On Mesh"/>
+  <ITEM href = "qsrugrf0100.htm" reference = "yes" title = "Information about PowerFit"/>
+ </ITEM>
+ <ITEM href = "qsrugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "qsrugmt0100.htm" reference = "yes" title = "Using Points in Generative Shape Design"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshdrawing.htm" reference = "yes" title = "Creating a Drawing from Meshes"/>
+ </ITEM>
+ <ITEM href = "qsruggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "qsrugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cceugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cceugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "cceugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "cceuggs00.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "cceuggs01.htm" reference = "yes" title = "Entering the Component Catalog Editor Workbench"/>
+  <ITEM href = "cceuggs02.htm" reference = "yes" title = "Getting Familiar with Catalogs"/>
+ </ITEM>
+ <ITEM href = "cceugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cceugbt0100.htm" reference = "yes" title = "Creating and Modifying a Catalog">
+   <ITEM href = "cceugbt0101.htm" reference = "yes" title = "Creating a Catalog"/>
+   <ITEM href = "cceugbt0102.htm" reference = "yes" title = "Creating a Catalog in Batch Mode"/>
+   <ITEM href = "cceugbt0104.htm" reference = "yes" title = "Applying a Filter to an Existing Catalog"/>
+   <ITEM href = "cceugbt0103.htm" reference = "yes" title = "Modifying Catalog Entities"/>
+   <ITEM href = "cceugbt0105.htm" reference = "yes" title = "Reordering Catalog Entities"/>
+   <ITEM href = "cceugbt0106.htm" reference = "yes" title = "Copying Chapters and Keywords"/>
+   <ITEM href = "cceugbt0503.htm" reference = "yes" title = "Associating a Supporting Document to a Family or Component"/>
+   <ITEM href = "cceugbt0505.htm" reference = "yes" title = "Editing Component  Family in a Chapter"/>
+  </ITEM>
+  <ITEM href = "cceugbt0200.htm" reference = "yes" title = "Browsing a Catalog">
+   <ITEM href = "cceugbt0201.htm" reference = "yes" title = "Browsing a Catalog Using the Catalog Editor"/>
+   <ITEM href = "cceugbt0202.htm" reference = "yes" title = "Browsing a Catalog Using the Browser Display"/>
+   <ITEM href = "cceugbt0203.htm" reference = "yes" title = "Browsing a Catalog Using the Catalog Browser"/>
+  </ITEM>
+  <ITEM href = "cceugbt0400.htm" reference = "yes" title = "Filtering a Catalog">
+   <ITEM href = "cceugbt0401.htm" reference = "yes" title = "Creating a Simple Filter"/>
+   <ITEM href = "cceugbt0402.htm" reference = "yes" title = "Creating an Advanced Filter"/>
+  </ITEM>
+  <ITEM href = "cceugbt0300.htm" reference = "yes" title = "Resolving and Synchronizing Catalog Entities">
+   <ITEM href = "cceugbt0304.htm" reference = "yes" title = "Resolving a Part Family"/>
+   <ITEM href = "cceugbt0305.htm" reference = "yes" title = "Resolving a Part Family Component"/>
+   <ITEM href = "cceugbt0301.htm" reference = "yes" title = "Synchronizing Chapters"/>
+   <ITEM href = "cceugbt0302.htm" reference = "yes" title = "Synchronizing Part Families"/>
+   <ITEM href = "cceugbt0306.htm" reference = "yes" title = "Synchronizing Chapters using Edit Links"/>
+  </ITEM>
+  <ITEM href = "cceugbt0501.htm" reference = "yes" title = "Instantiating Catalog Components"/>
+  <ITEM href = "cceugbt0504.htm" reference = "yes" title = "Creating a Customized Toolbar Containing a Catalog"/>
+ </ITEM>
+ <ITEM href = "cceugxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "../xomugcce_C2/xomugccexm0100.htm" reference = "yes" title = "ENOVIA LCA Interoperability">
+   <ITEM href = "../xomugcce_C2/xomugccexm0101.htm" reference = "yes" title = "Saving a CATIA V5 Catalog in ENOVIA LCA"/>
+  </ITEM>
+  <ITEM href = "../xomugcce_C2/xomugccexm0300.htm" reference = "yes" title = "ENOVIA VPM Interoperability">
+   <ITEM href = "../xomugcce_C2/xomugccexom0301.htm" reference = "yes" title = "Managing Catalog Documents in ENOVIAVPM"/>
+  </ITEM>
+  <ITEM href = "../xomugcce_C2/xomugccexm0200.htm" reference = "yes" title = "VPM Navigator Interoperability">
+   <ITEM href = "../xomugcce_C2/xomugccexm0201.htm" reference = "yes" title = "Saving a CATIA V5 Catalog in ENOVIA LCA Using VPM Navigator"/>
+   <ITEM href = "../xomugcce_C2/xomugccexm0202.htm" reference = "yes" title = "Loading a CATIA V5 Catalog with VPM Navigator"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "cceugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "cceugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "cceugwd0201.htm" reference = "yes" title = "Chapter Toolbar"/>
+  <ITEM href = "cceugwd0202.htm" reference = "yes" title = "Data Toolbar"/>
+  <ITEM href = "cceugwd0203.htm" reference = "yes" title = "Browser Toolbar"/>
+  <ITEM href = "cceugwd0204.htm" reference = "yes" title = "Contextual Menus"/>
+ </ITEM>
+ <ITEM href = "cceugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuctg_C2/bascuctg0000.htm" reference = "yes" title = "Catalogs"/>
+ </ITEM>
+ <ITEM href = "cceuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "cceugix.htm" reference = "yes" title = "Index"/>
+</Root>

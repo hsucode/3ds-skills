@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dglugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dglugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "dglugwn.htm" reference = "yes" title = "What's New"/>
+ <ITEM href = "dglugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dglugbt0100.htm" reference = "yes" title = "Requirements"/>
+  <ITEM href = "dglugbt0200.htm" reference = "yes" title = "Methodologies and Advice"/>
+  <ITEM href = "dglugbt0300.htm" reference = "yes" title = "Initializing the Environment"/>
+  <ITEM href = "dglugbt0400.htm" reference = "yes" title = "Importing IGES Data">
+   <ITEM href = "dglugbt0401.htm" reference = "yes" title = "Importing Part Files Interactively"/>
+  </ITEM>
+  <ITEM href = "dglugbt0500.htm" reference = "yes" title = "Translating Files from the Command Line"/>
+  <ITEM href = "dglugbt0600.htm" reference = "yes" title = "Improved Associativity Support on Multi-CAD Data"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxsnap.htm" reference = "yes" title = "Snapping Imported Components"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxcheckupdate.htm" reference = "yes" title = "Checking and Updating the Status of Assemblies"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxremovelink.htm" reference = "yes" title = "Removing MultiCAD Links"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxreplacelink.htm" reference = "yes" title = "Replacing MultiCAD Links"/>
+ </ITEM>
+ <ITEM href = "dglugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascugen_C2/bascucompatibility0700.htm" reference = "yes" title = "External Formats"/>
+  <ITEM href = "../bascuitf_C2/bascuitf0400.htm" reference = "yes" title = "IGES"/>
+ </ITEM>
+ <ITEM href = "dglugix.htm" reference = "yes" title = "Index"/>
+</Root>

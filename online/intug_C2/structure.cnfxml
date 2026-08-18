@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "intugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "intugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "intugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "intuggs00.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "intuggs01.htm" reference = "yes" title = "Opening a CATIA Version 4 Model in CATIA Version 5"/>
+  <ITEM href = "intuggs02.htm" reference = "yes" title = "Copying CATIA Version 4 Model Data to CATIA Version 5"/>
+  <ITEM href = "intuggs03.htm" reference = "yes" title = "Saving CATIA Version 5 CATPart Documents as CATIA Version 4 Models"/>
+ </ITEM>
+ <ITEM href = "intugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "intugbt0200.htm" reference = "yes" title = "Warning Prerequisites">
+   <ITEM href = "intugbt0205.htm" reference = "yes" title = "V418 Model Mandatory"/>
+   <ITEM href = "intugbt0207.htm" reference = "yes" title = "Cleaner Version 4"/>
+   <ITEM href = "intugbt0220.htm" reference = "yes" title = "About Copying V4 Models to V5"/>
+   <ITEM href = "intugbt0202.htm" reference = "yes" title = "Checking V4 Model Data Before Copying It to V5 : Interactive Checker"/>
+  </ITEM>
+  <ITEM href = "intugbt0100.htm" reference = "yes" title = "Manipulating V4 Models in V5">
+   <ITEM href = "intugbt0101.htm" reference = "yes" title = "Opening V4 Models in V5"/>
+   <ITEM href = "intugbt0102.htm" reference = "yes" title = "Selecting Geometric Elements on V4 Models"/>
+   <ITEM href = "intugbt0109.htm" reference = "yes" title = "Selecting Federators and Sub-Federators in CATIA Version 4 Models"/>
+   <ITEM href = "intugbt0211.htm" reference = "yes" title = "Improved Design in Context: Access to Solid Edges"/>
+   <ITEM href = "intugbt0108.htm" reference = "yes" title = "Multi-Selecting V4 Components within the Specification Tree"/>
+   <ITEM href = "intugbt0105.htm" reference = "yes" title = "Managing V4 Models\, PRJ Files\, Library Objects in V5"/>
+   <ITEM href = "intugbt0104.htm" reference = "yes" title = "Having Access to V4 Model Comment"/>
+   <ITEM href = "intugbt0106.htm" reference = "yes" title = "Alphanumerical Reorder of DETAILS"/>
+   <ITEM href = "intugbt0107.htm" reference = "yes" title = "Using the Workspaces Navigator for Model Editor"/>
+   <ITEM href = "intugbt0208.htm" reference = "yes" title = "Extract V4 Model From Sequential File"/>
+   <ITEM href = "intugbt0221.htm" reference = "yes" title = "Renaming Version 4 Documents regarding Windows File System Compatibility in Batch Mode"/>
+   <ITEM href = "intugbt0225.htm" reference = "yes" title = "Capability to identify a Model coming from CATIA V5"/>
+  </ITEM>
+  <ITEM href = "intugbt0204.htm" reference = "yes" title = "Copying 3D from CATIA V4 to CATIA V5"/>
+  <ITEM href = "intugbt0212.htm" reference = "yes" title = "Partial Paste: Diagnosis Feature"/>
+  <ITEM href = "intugbt0215.htm" reference = "yes" title = "Main PartBody is no longer used in conversion AS SPEC"/>
+  <ITEM href = "intugbt0223.htm" reference = "yes" title = "Conversion of SolidM entities as Result (migrated as a PartBody)"/>
+  <ITEM href = "intugbt0217bis.htm" reference = "yes" title = "Copying / Pasting a Model with Dittos in CATIA V5"/>
+  <ITEM href = "intugbt0214.htm" reference = "yes" title = "Information about V4 Attributes accessible in the Properties dialog box"/>
+  <ITEM href = "intugbt0213.htm" reference = "yes" title = "Comparison of Result Option in Batch: V4/V5 BREP Info Checker"/>
+  <ITEM href = "intugbt0500.htm" reference = "yes" title = "Migrating from V4 To V5 in Batch Mode">
+   <ITEM href = "intugbt0224.htm" reference = "yes" title = "How to launch the V4 To V5 Migration Batch"/>
+   <ITEM href = "intugbt0227.htm" reference = "yes" title = "Converting CATIA Version 4 Models into CATIA Version 5 with the PLMV4ToV5Migration Batch"/>
+   <ITEM href = "intugbt0201.htm" reference = "yes" title = "Automatic Transfer of a Version 4 Model Comment into a Version 5 CATProduct or CATPart"/>
+   <ITEM href = "intugbt0503.htm" reference = "yes" title = "Automatic Transfer of a Version 4 Detail Comment into a Version 5 CATProduct or CATPart"/>
+   <ITEM href = "intugbt0504.htm" reference = "yes" title = "Converting a V4 Session to CATIA V5 with the V4 To V5 Migration Batch"/>
+   <ITEM href = "intugbt0222.htm" reference = "yes" title = "V4/V5 Associative Migration of Solid MML Structures and Mapping"/>
+   <ITEM href = "intugbt0229.htm" reference = "yes" title = "New Document Naming Convention in V4ToV5 Migration"/>
+   <ITEM href = "intugUserDefinedV4toV5Migration.htm" reference = "yes" title = "User Defined V4 To V5 Migration"/>
+  </ITEM>
+  <ITEM href = "intugbt0305.htm" reference = "yes" title = "Opening a V4 Session in CATIA V5"/>
+  <ITEM href = "intugbt0307.htm" reference = "yes" title = "Opening a CATIA V4 Session referencing CDM Models"/>
+  <ITEM href = "intugbt0306.htm" reference = "yes" title = "Having Access to PRJ Files on Windows"/>
+  <ITEM href = "intugbt0600.htm" reference = "yes" title = "Optimizing V4 Migration">
+   <ITEM href = "intugbt0308.htm" reference = "yes" title = "Optimizing V4 Family Migration: Deactivation of the No Show Filter"/>
+   <ITEM href = "intugbt0309.htm" reference = "yes" title = "Optimizing V4 Family Migration: Deactivation of the Solids' Parents Filter"/>
+   <ITEM href = "intugbt0321.htm" reference = "yes" title = "Copy/Paste Details and Dittos: Force Detail to Explode"/>
+   <ITEM href = "intugbt0322.htm" reference = "yes" title = "Copy/Paste Solids: Use of the Multi-Copy/Paste As Result With Link within CATIA V5"/>
+   <ITEM href = "intugbt0323.htm" reference = "yes" title = "Evaluation of the V4 Sketch before applying Constraints"/>
+   <ITEM href = "intugbt0312.htm" reference = "yes" title = "Sweep Migration Optimization"/>
+   <ITEM href = "intugbt0313.htm" reference = "yes" title = "Sewing Migration on a New Sewing Feature"/>
+   <ITEM href = "intugbt0315.htm" reference = "yes" title = "Cleaning and Simplification of V4 Data"/>
+  </ITEM>
+  <ITEM href = "intugcfy0000.htm" reference = "yes" title = "V4/V5 Application Data Migration">
+   <ITEM href = "intugcfy0100.htm" reference = "yes" title = "V4/V5 Part Design Data Migration">
+    <ITEM href = "../cfyugprt_C2/cfyugint0010.htm" reference = "yes" title = "Canonics"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0011.htm" reference = "yes" title = "Close and Offset Primitives"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0012.htm" reference = "yes" title = "Rolling Edge Fillet"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0013.htm" reference = "yes" title = "Face-Face Fillet"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0014.htm" reference = "yes" title = "Variable Radius Fillet"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0015.htm" reference = "yes" title = "Tritangent Fillet"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0016.htm" reference = "yes" title = "Fillet"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0017.htm" reference = "yes" title = "Sweep"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0018.htm" reference = "yes" title = "Pyramids\, Volumes and Project Primitives"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0019.htm" reference = "yes" title = "Multi-Edge Fillets with Propagation"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0020.htm" reference = "yes" title = "Draft from Reflect Line"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0021.htm" reference = "yes" title = "Basic Draft"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0022.htm" reference = "yes" title = "Pipe"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0023.htm" reference = "yes" title = "Draft Both Sides"/>
+    <ITEM href = "../cfyugprt_C2/cfyugint0024.htm" reference = "yes" title = "Multi-Neutral Draft"/>
+   </ITEM>
+   <ITEM href = "intugbt0801.htm" reference = "yes" title = "V4/V5 Manufacturing Data Migration"/>
+   <ITEM href = "intugbt0804.htm" reference = "yes" title = "V4/V5 AEC and Tubing Data Migration"/>
+   <ITEM href = "intugbt0803.htm" reference = "yes" title = "V4/V5 SheetMetal Design Data Migration"/>
+   <ITEM href = "../cfyugelec_C2/cfyugelecint0001.htm" reference = "yes" title = "V4/V5 Electrical Data Migration">
+    <ITEM href = "../cfyugelec_C2/cfyugelecint0002.htm" reference = "yes" title = "Methodology"/>
+    <ITEM href = "../cfyugelec_C2/cfyugelecint0003.htm" reference = "yes" title = "Migrating Step by Step..."/>
+    <ITEM href = "../cfyugelec_C2/cfyugelecint0004.htm" reference = "yes" title = "V4 - V5 Mapping"/>
+    <ITEM href = "../cfyugelec_C2/cfyugelecint0006.htm" reference = "yes" title = "Reference Information"/>
+    <ITEM href = "../cfyugelec_C2/cfyugelecint0005.htm" reference = "yes" title = "Frequently Asked Questions"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "intugbt0700.htm" reference = "yes" title = "Migration of 2D Draw Elements and Views">
+   <ITEM href = "intugbt0210.htm" reference = "yes" title = "Accessing V4 Drawings within a model in CATIA V5"/>
+   <ITEM href = "intugbt0206.htm" reference = "yes" title = "Copying 2D from CATIA Version 4 to CATIA V5"/>
+   <ITEM href = "intugbt0216.htm" reference = "yes" title = "Migration of AUXVIEW2 Layout: Associativity with 3D Migration"/>
+   <ITEM href = "intugbt0505.htm" reference = "yes" title = "Converting V4 AUXVIEW2 Views to V5 Generative Drafting Views in Batch Mode"/>
+   <ITEM href = "../cfyug2dl_C2/cfyug2dl0501.htm" reference = "yes" title = "Migrating Draw Data from .Model Files to a Layout"/>
+   <ITEM href = "intugbt0710.htm" reference = "yes" title = "Managing Standards for Migration">
+    <ITEM href = "intugbt0711.htm" reference = "yes" title = "Before You Begin"/>
+    <ITEM href = "intugbt0712.htm" reference = "yes" title = "Dimension Numerical Display"/>
+    <ITEM href = "intugbt0713.htm" reference = "yes" title = "Dimension Tolerances"/>
+    <ITEM href = "intugbt0714.htm" reference = "yes" title = "Dimension and Text Properties"/>
+    <ITEM href = "intugbt0715.htm" reference = "yes" title = "Arrows"/>
+    <ITEM href = "intugbt0716.htm" reference = "yes" title = "Frames &amp; Balloons"/>
+    <ITEM href = "intugbt0717.htm" reference = "yes" title = "Fonts"/>
+    <ITEM href = "intugbt0718.htm" reference = "yes" title = "Line Thickness"/>
+    <ITEM href = "intugbt0719.htm" reference = "yes" title = "Filters"/>
+    <ITEM href = "intugbt0720.htm" reference = "yes" title = "Line Types"/>
+    <ITEM href = "intugbt0721.htm" reference = "yes" title = "Pattern Cells"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "intugbt0750.htm" reference = "yes" title = "Managing AUXVIEW2 Defaults for Migration"/>
+  <ITEM href = "intugbt0301.htm" reference = "yes" title = "Reading Version 5 Data in Version 4 Format"/>
+  <ITEM href = "intugbt0302.htm" reference = "yes" title = "Saving CATIA Version 5 CATPart Documents As CATIA Version 4 Models"/>
+  <ITEM href = "intugbt0226.htm" reference = "yes" title = "Supporting non-synchronized Elements in Save As Model (Associative Mode)"/>
+  <ITEM href = "intugbt0320.htm" reference = "yes" title = "Saving CATIA V5 Text Annotation as CATIA V4 3D Text"/>
+  <ITEM href = "intugbt0311.htm" reference = "yes" title = "Saving As Model: Saving CATPart &quot;Product Description Property&quot; As V4 Model Comment"/>
+  <ITEM href = "intugbt0324.htm" reference = "yes" title = "Migrating V5 Canonic Elements">
+   <ITEM href = "intugbt0316.htm" reference = "yes" title = "Saving a V5 Parabola as a V4 Parabola"/>
+   <ITEM href = "intugbt0317.htm" reference = "yes" title = "Saving a V5 Hyperbola as a V4 Hyperbola"/>
+   <ITEM href = "intugbt0318.htm" reference = "yes" title = "Saving a V5 Torus as a V4 Torus"/>
+   <ITEM href = "intugbt0319.htm" reference = "yes" title = "Saving a V5 Revolution Surface as a V4 Revolution Surface"/>
+   <ITEM href = "intugbt0325.htm" reference = "yes" title = "Migrating V5 Fillet Surfaces"/>
+   <ITEM href = "intugbt0303.htm" reference = "yes" title = "Writing Axis Systems From a V5 track to a V4 Model"/>
+  </ITEM>
+  <ITEM href = "intugbt0304.htm" reference = "yes" title = "Saving CATIA Version 5 CATProduct Documents As CATIA Version 4 Sessions"/>
+  <ITEM href = "intugbt0310.htm" reference = "yes" title = "V5/V4 File-based Migration Batch"/>
+  <ITEM href = "intugbt0314.htm" reference = "yes" title = "Optimizing V5/V4 Migration"/>
+ </ITEM>
+ <ITEM href = "intugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "intugwd0100.htm" reference = "yes" title = "V4 Integration Menu Bar"/>
+  <ITEM href = "intugwd0200.htm" reference = "yes" title = "Geometry and Specification Toolbar"/>
+ </ITEM>
+ <ITEM href = "intugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuint_C2/bascuint0100.htm" reference = "yes" title = "V4 Data Reading"/>
+  <ITEM href = "../bascuint_C2/bascuint0200.htm" reference = "yes" title = "Saving as V4 Data"/>
+  <ITEM href = "../bascuint_C2/bascuint0300.htm" reference = "yes" title = "V4/V5 DRAW"/>
+  <ITEM href = "../bascuint_C2/bascuint0400.htm" reference = "yes" title = "V4/V5 SPACE"/>
+  <ITEM href = "../bascuint_C2/bascuint0500.htm" reference = "yes" title = "V4/V5 SPEC"/>
+  <ITEM href = "../bascuint_C2/bascuint0700.htm" reference = "yes" title = "V4/V5 TUBING"/>
+  <ITEM href = "../bascuint_C2/bascuint0600.htm" reference = "yes" title = "Migration Batch"/>
+  <ITEM href = "intugcu0401.htm" reference = "yes" title = "Scenario (V4/V5 SPACE): How to use Gap Healing"/>
+  <ITEM href = "intugcu0402.htm" reference = "yes" title = "Scenario (V4/V5 SPACE): How to use Curvature Improvement (Maximum Deformation)"/>
+  <ITEM href = "intugcu0403.htm" reference = "yes" title = "Scenario (V4/V5 SPACE): How to manage Surface and Curve Sub-elements (Segmentation)"/>
+  <ITEM href = "intugcu0404.htm" reference = "yes" title = "Scenario (V4/V5 SPACE): How to manage V4 3D Text Migration"/>
+ </ITEM>
+ <ITEM href = "intugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "intugrf0100.htm" reference = "yes" title = "V5 Introduction versus Industrial Processes"/>
+  <ITEM href = "intugrf0200.htm" reference = "yes" title = "V4 / V5 Equivalences">
+   <ITEM href = "intugbt0400.htm" reference = "yes" title = "Using V4 Libraries">
+    <ITEM href = "intugbt0401.htm" reference = "yes" title = "Opening V4 Library Objects in V5 on Windows"/>
+    <ITEM href = "intugbt0402.htm" reference = "yes" title = "Opening V4 Library Objects in V5 on UNIX"/>
+    <ITEM href = "intugbt0403.htm" reference = "yes" title = "Displaying V4 Library Keywords in V5"/>
+    <ITEM href = "intugbt0404.htm" reference = "yes" title = "Applying Filters to V4 Library Families"/>
+    <ITEM href = "intugbt0405.htm" reference = "yes" title = "Converting V4 Library Objects into V5 CATParts"/>
+    <ITEM href = "intugbt0407.htm" reference = "yes" title = "Converting V4 Libraries into V5 Catalogs"/>
+   </ITEM>
+   <ITEM href = "intugbt0103.htm" reference = "yes" title = "Managing Layer Filters on V4 Models"/>
+   <ITEM href = "intugrf0210.htm" reference = "yes" title = "V4 / V5 Entities">
+    <ITEM href = "intugrf0211.htm" reference = "yes" title = "Wireframe and Surface Elements"/>
+    <ITEM href = "intugrf0213.htm" reference = "yes" title = "Axis"/>
+    <ITEM href = "intugrf0212.htm" reference = "yes" title = "Migrating V4 Polyhedral Surfaces into CATIA V5"/>
+    <ITEM href = "intugrf0214.htm" reference = "yes" title = "Transfer of SPACE Entities: Visualization of V4 Support Edge for Broken Contextual Features"/>
+    <ITEM href = "intugrf0215.htm" reference = "yes" title = "Split"/>
+    <ITEM href = "intugrf0216.htm" reference = "yes" title = "Converting Version 4 Kinematics Data into Kinematics Version 5 Data"/>
+    <ITEM href = "intugrf0217.htm" reference = "yes" title = "Reading a V4 Route in a V5 Session"/>
+    <ITEM href = "intugrf0218.htm" reference = "yes" title = "Copying V4 Model Data to CATIA V5"/>
+    <ITEM href = "intugrf0219.htm" reference = "yes" title = "Opening a V4 Session in CATIA V5"/>
+    <ITEM href = "intugrf0220.htm" reference = "yes" title = "Show / No Show"/>
+    <ITEM href = "intugrf0221.htm" reference = "yes" title = "Layer Filters"/>
+    <ITEM href = "intugrf0222.htm" reference = "yes" title = "Geometric Set"/>
+    <ITEM href = "intugrf0223.htm" reference = "yes" title = "Detail / Ditto"/>
+    <ITEM href = "intugrf0224.htm" reference = "yes" title = "Macro-Primitive"/>
+    <ITEM href = "intugrf0225.htm" reference = "yes" title = "Color Tables"/>
+    <ITEM href = "intugrf0226.htm" reference = "yes" title = "Model Naming"/>
+    <ITEM href = "intugrf0227.htm" reference = "yes" title = "Transfering of a V4 Model Comment into a V5 CATProduct or CATPart"/>
+    <ITEM href = "intugrf0240.htm" reference = "yes" title = "Draw Elements"/>
+    <ITEM href = "intugrf0241.htm" reference = "yes" title = "Text Detail"/>
+    <ITEM href = "intugrf0242.htm" reference = "yes" title = "Raster Insertion"/>
+    <ITEM href = "intugrf0243.htm" reference = "yes" title = "Transparent View"/>
+    <ITEM href = "intugrf0244.htm" reference = "yes" title = "View Framing"/>
+   </ITEM>
+   <ITEM href = "intugtb_V4DataBrowsing.htm" reference = "yes" title = "V4 Data Browsing: About V4/V5 Equivalences on Geometric Types and V5 Features"/>
+   <ITEM href = "intugtb_V4DataConversion.htm" reference = "yes" title = "V4 Data Conversion: About V4/V5 Equivalences on Geometric Types and V5 Features"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "intuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "intugix.htm" reference = "yes" title = "Index"/>
+</Root>

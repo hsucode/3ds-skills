@@ -1,0 +1,137 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "smdugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "smdugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "smdugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "smduggs00.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "smduggs01.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "smduggs02.htm" reference = "yes" title = "Defining the Sheet Metal Parameters"/>
+  <ITEM href = "smduggs03.htm" reference = "yes" title = "Creating the First Wall"/>
+  <ITEM href = "smduggs04.htm" reference = "yes" title = "Creating the Side Walls"/>
+  <ITEM href = "smduggs05.htm" reference = "yes" title = "Creating a Cutout"/>
+  <ITEM href = "smduggs06.htm" reference = "yes" title = "Creating Bends"/>
+  <ITEM href = "smduggs07.htm" reference = "yes" title = "Extracting Drawings from the Sheet Metal Part"/>
+ </ITEM>
+ <ITEM href = "smdugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "smdugbt0800.htm" reference = "yes" title = "Managing the Default Parameters">
+   <ITEM href = "../cfyugparameters_C2/cfyugparameterssheetmetal05.htm" reference = "yes" title = "Editing the Sheet and Tool Parameters"/>
+   <ITEM href = "../cfyugparameters_C2/cfyugparameterssheetmetal02.htm" reference = "yes" title = "Modifying the Bend Extremities"/>
+   <ITEM href = "../cfyugparameters_C2/cfyugparameterssheetmetal04.htm" reference = "yes" title = "Computing the Bend Allowance"/>
+  </ITEM>
+  <ITEM href = "smdugbt1104.htm" reference = "yes" title = "Recognizing Walls From an Existing Part"/>
+  <ITEM href = "smdugbt0100.htm" reference = "yes" title = "Creating Walls">
+   <ITEM href = "smdugbt0101.htm" reference = "yes" title = "Creating Walls from a Sketch"/>
+   <ITEM href = "smdugbt0102.htm" reference = "yes" title = "Creating Tangent Walls"/>
+   <ITEM href = "smdugbt0103.htm" reference = "yes" title = "Creating Walls From An Edge"/>
+  </ITEM>
+  <ITEM href = "smdugbt0200.htm" reference = "yes" title = "Creating Bends on Walls">
+   <ITEM href = "smdugbt0201.htm" reference = "yes" title = "Creating Bends from Walls"/>
+   <ITEM href = "smdugbt0202.htm" reference = "yes" title = "Creating Conical Bends"/>
+   <ITEM href = "smdugbt0203.htm" reference = "yes" title = "Creating Bends From a Line"/>
+   <ITEM href = "smdugbt0204.htm" reference = "yes" title = "Folding and Unfolding Bends"/>
+  </ITEM>
+  <ITEM href = "smdugbt0400.htm" reference = "yes" title = "Creating Extrusions">
+   <ITEM href = "smdugbt0401.htm" reference = "yes" title = "Extruding"/>
+   <ITEM href = "smdugbt0402.htm" reference = "yes" title = "Creating Rolled Walls"/>
+  </ITEM>
+  <ITEM href = "smdugbt0300.htm" reference = "yes" title = "Creating Swept Walls">
+   <ITEM href = "../cfyugwalls_C2/cfyugwallsflangeNEW.htm" reference = "yes" title = "Creating a Flange"/>
+   <ITEM href = "../cfyugwalls_C2/cfyugwallshemNEW.htm" reference = "yes" title = "Creating a Hem"/>
+   <ITEM href = "../cfyugwalls_C2/cfyugwallsteardropNEW.htm" reference = "yes" title = "Creating a Tear Drop"/>
+   <ITEM href = "../cfyugwalls_C2/cfyugwallssweptflangeNEW.htm" reference = "yes" title = "Creating a User Flange"/>
+  </ITEM>
+  <ITEM href = "smdugbt1101.htm" reference = "yes" title = "Aggregating Bodies"/>
+  <ITEM href = "smdugbt1105.htm" reference = "yes" title = "Creating a Hopper"/>
+  <ITEM href = "smdugbt1600.htm" reference = "yes" title = "Creating a Convert Surface"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding00.htm" reference = "yes" title = "Unfolding">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding01.htm" reference = "yes" title = "Folded/Unfolded View Access"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding02.htm" reference = "yes" title = "Concurrent Access"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalunfolding03.htm" reference = "yes" title = "Deactivating Views"/>
+  </ITEM>
+  <ITEM href = "smdugbt1001.htm" reference = "yes" title = "Checking Overlapping"/>
+  <ITEM href = "smdugbt1106.htm" reference = "yes" title = "Creating a Hole"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalmultihole.htm" reference = "yes" title = "Creating Multiple Holes"/>
+  <ITEM href = "smdugbt1103.htm" reference = "yes" title = "Creating a Circular Cutout"/>
+  <ITEM href = "smdugbt1102.htm" reference = "yes" title = "Creating a Cutout"/>
+  <ITEM href = "../prtug_C2/prtugbt0616.htm" reference = "yes" title = "Creating Threads and Taps"/>
+  <ITEM href = "../prtug_C2/prtugbt1405.htm" reference = "yes" title = "Analyzing Taps and Threads"/>
+  <ITEM href = "smdugbt0500.htm" reference = "yes" title = "Stamping">
+   <ITEM href = "smdugbt0501.htm" reference = "yes" title = "Creating Standard Stamping Features">
+    <ITEM href = "../cfyugstamp_C2/cfyugstampflangedhole.htm" reference = "yes" title = "Creating a Flanged Hole"/>
+    <ITEM href = "../cfyugstamp_C2/cfyugstampbead.htm" reference = "yes" title = "Creating a Bead"/>
+    <ITEM href = "../cfyugstamp_C2/cfyugstamppoint.htm" reference = "yes" title = "Creating a Circular Stamp"/>
+    <ITEM href = "../cfyugstamp_C2/cfyugstampsurface.htm" reference = "yes" title = "Creating a Surface Stamp"/>
+    <ITEM href = "../cfyugstamp_C2/cfyugstampbridge.htm" reference = "yes" title = "Creating a Bridge"/>
+    <ITEM href = "../cfyugstamp_C2/cfyugstampflangedcutout.htm" reference = "yes" title = "Creating a Flanged Cutout"/>
+    <ITEM href = "../cfyugstamp_C2/cfyugstampstiffeningrib.htm" reference = "yes" title = "Creating a Stiffening Rib"/>
+    <ITEM href = "../cfyugstamp_C2/cfyugstampcurve.htm" reference = "yes" title = "Creating a Curve Stamp"/>
+    <ITEM href = "../cfyugstamp_C2/cfyugstamplouver.htm" reference = "yes" title = "Creating a Louver"/>
+    <ITEM href = "../cfyugstamp_C2/cfyugstamphalfpierce.htm" reference = "yes" title = "Creating a Half Pierce Stamp"/>
+    <ITEM href = "../cfyugstamp_C2/cfyugstampdowel.htm" reference = "yes" title = "Creating a Dowel"/>
+   </ITEM>
+   <ITEM href = "smdugbt0502.htm" reference = "yes" title = "Recognizing Stamping Features"/>
+   <ITEM href = "smdugbt0520.htm" reference = "yes" title = "Creating User-Defined Stamping Features">
+    <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaluserstamps01.htm" reference = "yes" title = "Creating a Punch with a Die"/>
+    <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaluserstamps02.htm" reference = "yes" title = "Creating a Punch with Opening Faces"/>
+    <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaluserstamps03.htm" reference = "yes" title = "Editing User-Defined Stamps"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpatterning00.htm" reference = "yes" title = "Patterning">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpatterning01.htm" reference = "yes" title = "Creating Rectangular Patterns"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpatterning02.htm" reference = "yes" title = "Creating Circular Patterns"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpatterning03.htm" reference = "yes" title = "Creating User-Defined Patterns"/>
+  </ITEM>
+  <ITEM href = "smdugbt1500.htm" reference = "yes" title = "Creating Isometries">
+   <ITEM href = "../prtug_C2/prtugbt0713.htm" reference = "yes" title = "Creating Translations"/>
+   <ITEM href = "../prtug_C2/prtugbt0712.htm" reference = "yes" title = "Creating Rotations"/>
+   <ITEM href = "../prtug_C2/prtugbt0714.htm" reference = "yes" title = "Creating Symmetries"/>
+   <ITEM href = "../cfyug_C2/cfyugaxistoaxis.htm" reference = "yes" title = "Transforming Elements"/>
+  </ITEM>
+  <ITEM href = "smdugbt0900.htm" reference = "yes" title = "Mirroring"/>
+  <ITEM href = "smdugbt1300.htm" reference = "yes" title = "Creating a Local Corner Relief"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalcorner.htm" reference = "yes" title = "Creating Corners"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalchamfer.htm" reference = "yes" title = "Creating Chamfers"/>
+  <ITEM href = "smdugbt1200.htm" reference = "yes" title = "Mapping Elements"/>
+  <ITEM href = "smdugbt0600.htm" reference = "yes" title = "Interoperability with Wireframe">
+   <ITEM href = "../cfyug_C2/cfyugpoint3D.htm" reference = "yes" title = "Creating Points"/>
+   <ITEM href = "../cfyug_C2/cfyugline3D.htm" reference = "yes" title = "Creating Lines"/>
+   <ITEM href = "../cfyug_C2/cfyugplane3D.htm" reference = "yes" title = "Creating Planes"/>
+  </ITEM>
+  <ITEM href = "smdugbt1400.htm" reference = "yes" title = "Interoperability with Knowledge Expert">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalkwxsharedpackage.htm" reference = "yes" title = "Sheet Metal Shared Package"/>
+  </ITEM>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpartdesignintegration.htm" reference = "yes" title = "Integration With Part Design"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalwelddesignintegration.htm" reference = "yes" title = "Integration With Weld Design"/>
+  <ITEM href = "smdugbt0700.htm" reference = "yes" title = "Integration with Generative Drafting">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaldrawing.htm" reference = "yes" title = "Producing Drawings"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaldrawingwithgvs.htm" reference = "yes" title = "Producing Drawings with Generative View Styles"/>
+   <ITEM href = "../cfyugdradmingvs_C2/cfyugdradmingvssmd0000.htm" reference = "yes" title = "SheetMetal Parameters"/>
+  </ITEM>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaldesignincontext00.htm" reference = "yes" title = "Designing in Context">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaldesignincontext01.htm" reference = "yes" title = "Designing in Context"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetaldesignincontext02.htm" reference = "yes" title = "Modifying the Design"/>
+  </ITEM>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpowercopies00.htm" reference = "yes" title = "Managing PowerCopies">
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpowercopies01.htm" reference = "yes" title = "Creating PowerCopies Features"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpowercopies02.htm" reference = "yes" title = "Instantiating PowerCopies Features"/>
+   <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpowercopies03.htm" reference = "yes" title = "Saving PowerCopies Features"/>
+  </ITEM>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalpastespecial.htm" reference = "yes" title = "Using the Paste Special... Command"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalbrowsingthecatalog.htm" reference = "yes" title = "Browsing the Sheet Metal Catalog"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetallookingforfeatures.htm" reference = "yes" title = "Looking For Sheet Metal Features"/>
+  <ITEM href = "../cfyugsheetmetal_C2/cfyugsheetmetalsavingasdxf.htm" reference = "yes" title = "Saving As DXF"/>
+ </ITEM>
+ <ITEM href = "smdugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "smdugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "smdugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "smdugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "smdugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascusmd_C2/bascusmd0000.htm" reference = "yes" title = "Generative Sheetmetal Design"/>
+ </ITEM>
+ <ITEM href = "smdugad0100.htm" reference = "yes" title = "Administration Task: Setting Standard Parameters"/>
+ <ITEM href = "smduggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "smdugix.htm" reference = "yes" title = "Index"/>
+</Root>

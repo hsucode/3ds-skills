@@ -1,0 +1,14 @@
+' Sample DRL December 1999
+Sub CATMain()
+
+ Dim ActiveDoc As Document
+ Set ActiveDoc = CATIA.ActiveDocument
+ 
+ Dim RootProduct As Product
+ Set Rootproduct = ActiveDoc.Product
+ Rootproduct.Update
+ 
+
+End Sub
+
+

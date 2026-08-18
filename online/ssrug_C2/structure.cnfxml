@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "ssrugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "ssrugpr01.htm" reference = "yes" title = "Preface">
+  <ITEM href = "ssrugpr02.htm" reference = "yes" title = "Using This Guide"/>
+ </ITEM>
+ <ITEM href = "ssrugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "ssruggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "ssruggs05.htm" reference = "yes" title = "Enter the Workbench"/>
+  <ITEM href = "ssruggs03.htm" reference = "yes" title = "Create an Equipment Reservation"/>
+  <ITEM href = "../ucfug_C2/ucfuggs03.htm" reference = "yes" title = "Set Correct Working Units and Grid"/>
+  <ITEM href = "../ucfug_C2/ucfuggs10.htm" reference = "yes" title = "Changing the Current Axis"/>
+  <ITEM href = "../ucfug_C2/ucfuggs12.htm" reference = "yes" title = "Saving Documents"/>
+  <ITEM href = "../ucfug_C2/ucfuggs14.htm" reference = "yes" title = "Updating Documents"/>
+ </ITEM>
+ <ITEM href = "ssrugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "ssrugbt0100.htm" reference = "yes" title = "Using Basic Layout Tools">
+   <ITEM href = "../ucfug_C2/ucfugbt5102.htm" reference = "yes" title = "Making an Element Active"/>
+   <ITEM href = "ssrugbt0103.htm" reference = "yes" title = "Using the step input box and construction elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt5108.htm" reference = "yes" title = "Flipping Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1701.htm" reference = "yes" title = "Aligning Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt5107.htm" reference = "yes" title = "Creating a Temporary Axis"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1714.htm" reference = "yes" title = "Activating the Product or Parent"/>
+  </ITEM>
+  <ITEM href = "ssrugbt0200.htm" reference = "yes" title = "Using Item Reservations">
+   <ITEM href = "ssrugbt0201.htm" reference = "yes" title = "Creating an Item Reservation"/>
+   <ITEM href = "ssrugbt0202.htm" reference = "yes" title = "Moving an Item Reservation"/>
+   <ITEM href = "ssrugbt0203.htm" reference = "yes" title = "Resizing an Item Reservation"/>
+   <ITEM href = "ssrugbt0204.htm" reference = "yes" title = "Rotate item reservation with definition panel"/>
+   <ITEM href = "ssrugbt0205.htm" reference = "yes" title = "Create item reservation at compass base plane"/>
+   <ITEM href = "ssrugbt0206.htm" reference = "yes" title = "Save an Item Reservation in Separate Document"/>
+   <ITEM href = "ssrugbt0207.htm" reference = "yes" title = "Creating an item reservation over a resource"/>
+   <ITEM href = "ssrugbt0208.htm" reference = "yes" title = "Creating an Item Reservation on a Defined Plane"/>
+   <ITEM href = "ssrugbt0209.htm" reference = "yes" title = "Copying an Item Reservation"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1708.htm" reference = "yes" title = "Generating Object Information"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1709.htm" reference = "yes" title = "Disable/Enable Manipulation Handles"/>
+  </ITEM>
+  <ITEM href = "ssrugbt0300.htm" reference = "yes" title = "Using Resources">
+   <ITEM href = "ssrugbt0303.htm" reference = "yes" title = "Place Resource Exact Distance from Another"/>
+   <ITEM href = "ssrugbt0304.htm" reference = "yes" title = "Rotate Resource Using Definition Panel"/>
+   <ITEM href = "../ucfug_C2/ucfugbt5505.htm" reference = "yes" title = "Placing Parts in a CATProduct Drawing"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2002.htm" reference = "yes" title = "Detecting Clash in Parts Placement"/>
+   <ITEM href = "ssrugbt0306.htm" reference = "yes" title = "Placing Resources on Different Planes"/>
+   <ITEM href = "../ucfug_C2/ucfugbt5508.htm" reference = "yes" title = "Creating a Parent-Child Relationship"/>
+   <ITEM href = "ssrugbt0309.htm" reference = "yes" title = "Snap and Rotate a Resource"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1703.htm" reference = "yes" title = "Snap Resources Together"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1707.htm" reference = "yes" title = "Quick Snap Resources"/>
+   <ITEM href = "ssrugbt0311.htm" reference = "yes" title = "Placing Multiple Parts in a Run"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1710.htm" reference = "yes" title = "Using Quick Translate to Move Objects"/>
+  </ITEM>
+  <ITEM href = "ssrugbt0400.htm" reference = "yes" title = "Using Path Reservations">
+   <ITEM href = "ssrugbt0401.htm" reference = "yes" title = "Creating a Path Reservation"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1412.htm" reference = "yes" title = "Routing with Defined Nodes"/>
+   <ITEM href = "ssrugbt0403.htm" reference = "yes" title = "Routing From the End of a Path Reservation\, Boundary\, or Run"/>
+   <ITEM href = "ssrugbt0402.htm" reference = "yes" title = "Branching a Path Reservation"/>
+   <ITEM href = "ssrugbt0405.htm" reference = "yes" title = "Routing Using the Compass Base Plane"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1406.htm" reference = "yes" title = "Route a Run Within a Pathway"/>
+   <ITEM href = "ssrugbt0407.htm" reference = "yes" title = "Routing From an Item Reservation"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1414.htm" reference = "yes" title = "Routing a Run at an Offset"/>
+  </ITEM>
+  <ITEM href = "ssrugbt0500.htm" reference = "yes" title = "Modifying Path Reservations">
+   <ITEM href = "ssrugbt0501.htm" reference = "yes" title = "Changing a Section"/>
+   <ITEM href = "ssrugbt0502.htm" reference = "yes" title = "Changing the Angle of a Segment"/>
+   <ITEM href = "ssrugbt0503.htm" reference = "yes" title = "Moving Nodes"/>
+   <ITEM href = "ssrugbt0504.htm" reference = "yes" title = "Create a Closed Loop Run"/>
+   <ITEM href = "ssrugbt0505.htm" reference = "yes" title = "Open a Closed Run"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1618.htm" reference = "yes" title = "Breaking a Run"/>
+  </ITEM>
+  <ITEM href = "ssrugbt0800.htm" reference = "yes" title = "Using Lofted Pathways">
+   <ITEM href = "ssrugbt0801.htm" reference = "yes" title = "Creating a Lofted Pathway"/>
+   <ITEM href = "ssrugbt0802.htm" reference = "yes" title = "Resizing a Lofted Pathway"/>
+   <ITEM href = "ssrugbt0803.htm" reference = "yes" title = "Moving a Lofted Pathway"/>
+  </ITEM>
+  <ITEM href = "ssrugbt0600.htm" reference = "yes" title = "Managing Systems">
+   <ITEM href = "ssrugbt0601.htm" reference = "yes" title = "Creating a Network"/>
+   <ITEM href = "ssrugbt0603.htm" reference = "yes" title = "Creating a Logical Set"/>
+   <ITEM href = "ssrugbt0602.htm" reference = "yes" title = "Saving a Network as a Separate Document"/>
+  </ITEM>
+  <ITEM href = "ssrugbt0700.htm" reference = "yes" title = "Modifying Routables">
+   <ITEM href = "../ucfug_C2/ucfugbt1617.htm" reference = "yes" title = "Using the Definition Dialog Box"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1603.htm" reference = "yes" title = "Moving or Deleting a Node"/>
+   <ITEM href = "ssrugbt0701.htm" reference = "yes" title = "Positioning a Branch"/>
+   <ITEM href = "ssrugbt0703.htm" reference = "yes" title = "Connecting a Run"/>
+   <ITEM href = "ssrugbt0704.htm" reference = "yes" title = "Disconnecting a Run"/>
+   <ITEM href = "ssrugbt0705.htm" reference = "yes" title = "Break run at a branch"/>
+   <ITEM href = "ssrugbt0706.htm" reference = "yes" title = "Convert Star Connection to Leader-Follower Type"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1612.htm" reference = "yes" title = "Create an Offset Connection Between Segments"/>
+   <ITEM href = "ssrugbt0709.htm" reference = "yes" title = "Position Segment Relative to Plane or Another Segment"/>
+   <ITEM href = "ssrugbt0708.htm" reference = "yes" title = "Display Information About Routables"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1616.htm" reference = "yes" title = "Transfer Run to Another Document"/>
+  </ITEM>
+  <ITEM href = "ssrugat0100.htm" reference = "yes" title = "More Layout Tools">
+   <ITEM href = "ssrugat0102.htm" reference = "yes" title = "Mirroring Elements"/>
+   <ITEM href = "ssrugat0104.htm" reference = "yes" title = "Moving Multiple Elements"/>
+   <ITEM href = "ssrugat0105.htm" reference = "yes" title = "Changing the Properties of Multiple Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugat5106.htm" reference = "yes" title = "Performing an Inclusion Analysis"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1705.htm" reference = "yes" title = "Distributing Elements"/>
+   <ITEM href = "../ucfug_C2/ucfugbt1706.htm" reference = "yes" title = "Using Offset Planes and Advanced Offset Planes"/>
+   <ITEM href = "../ucfug_C2/ucfugat5105.htm" reference = "yes" title = "Rearranging the Specifications Tree"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2501.htm" reference = "yes" title = "Measure Distance Between Elements"/>
+  </ITEM>
+  <ITEM href = "ssrugat0200.htm" reference = "yes" title = "Tasks for Space Reservations">
+   <ITEM href = "ssrugat0201.htm" reference = "yes" title = "Routing Path Reservations With a Slope"/>
+   <ITEM href = "ssrugat0202.htm" reference = "yes" title = "Routing Path Reservations in Any Direction"/>
+   <ITEM href = "../ucfug_C2/ucfugat0103.htm" reference = "yes" title = "Routing at an Offset of a Routable"/>
+   <ITEM href = "../ucfug_C2/ucfugat0104.htm" reference = "yes" title = "Route a Run Along a Spline"/>
+   <ITEM href = "ssrugat0205.htm" reference = "yes" title = "Fixing Broken Routables"/>
+   <ITEM href = "ssrugat0206.htm" reference = "yes" title = "Edgeline: Routing Parallel to a Run"/>
+  </ITEM>
+  <ITEM href = "ssrugat0300.htm" reference = "yes" title = "Connectors">
+   <ITEM href = "../ucfug_C2/ucfugat1501.htm" reference = "yes" title = "Create Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1502.htm" reference = "yes" title = "Use the Compass to Manipulate Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1503.htm" reference = "yes" title = "Modifying or Deleting Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1504.htm" reference = "yes" title = "Creating Duplicate Connectors"/>
+   <ITEM href = "../ucfug_C2/ucfugat1505.htm" reference = "yes" title = "Using the Plane Manipulator"/>
+   <ITEM href = "ssrugat0307.htm" reference = "yes" title = "Place Connectors on Hole in V4 Document"/>
+  </ITEM>
+  <ITEM href = "ssrugat0600.htm" reference = "yes" title = "Resources">
+   <ITEM href = "ssrugat0601.htm" reference = "yes" title = "Changing the Reference File for a Part"/>
+   <ITEM href = "ssrugat0602.htm" reference = "yes" title = "Change the Parameters of a Part"/>
+  </ITEM>
+  <ITEM href = "../ucfug_C2/ucfugat0900.htm" reference = "yes" title = "Converting Run into Solid Equivalent"/>
+ </ITEM>
+ <ITEM href = "ssrugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "ssrugcu0800.htm" reference = "yes" title = "Customizing Settings"/>
+  <ITEM href = "ssrugcu0100.htm" reference = "yes" title = "Customizing the Dictionary of Types">
+   <ITEM href = "ssrugcu0101.htm" reference = "yes" title = "Customizing: Example"/>
+   <ITEM href = "ssrugcu0102.htm" reference = "yes" title = "Customizing: Procedure"/>
+   <ITEM href = "ssrugcu0103.htm" reference = "yes" title = "Searching User-Created Dictionary Entries"/>
+  </ITEM>
+  <ITEM href = "ssrugcu0500.htm" reference = "yes" title = "Creating Custom Reports">
+   <ITEM href = "../ucfug_C2/ucfugcu0203.htm" reference = "yes" title = "Defining the Report Format"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0204.htm" reference = "yes" title = "Generating a Report"/>
+  </ITEM>
+  <ITEM href = "ssrugcu1700.htm" reference = "yes" title = "Cache Mode">
+   <ITEM href = "../ucfug_C2/ucfugcu1701.htm" reference = "yes" title = "Working in Cache Mode"/>
+  </ITEM>
+  <ITEM href = "ssrugcu0200.htm" reference = "yes" title = "Customizing Specifications Tree">
+   <ITEM href = "ssrugcu0201.htm" reference = "yes" title = "Customizing the Specifications Tree Display"/>
+  </ITEM>
+  <ITEM href = "ssrugcu0300.htm" reference = "yes" title = "Catalogs">
+   <ITEM href = "ssrugcu0301.htm" reference = "yes" title = "Creating Parts"/>
+   <ITEM href = "ssrugcu0302.htm" reference = "yes" title = "Creating a Catalog"/>
+   <ITEM href = "ssrugcu0303.htm" reference = "yes" title = "Making a Catalog Accessible"/>
+   <ITEM href = "ssrugcu0304.htm" reference = "yes" title = "Catalog Keywords"/>
+   <ITEM href = "../ucfug_C2/ucfugat0414.htm" reference = "yes" title = "Generating a Part Catalog Report"/>
+  </ITEM>
+  <ITEM href = "ssrugcu0400.htm" reference = "yes" title = "Resource Properties for Objects"/>
+ </ITEM>
+ <ITEM href = "ssrugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "ssrugwd0101.htm" reference = "yes" title = "System Space Reservation Toolbar"/>
+  <ITEM href = "ssrugwd0102.htm" reference = "yes" title = "General Design Toolbar"/>
+  <ITEM href = "ssrugwd0103.htm" reference = "yes" title = "General Environment Toolbar"/>
+  <ITEM href = "ssrugwd0104.htm" reference = "yes" title = "Product Placement Toolbar"/>
+ </ITEM>
+ <ITEM href = "ssruggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "ssrugix.htm" reference = "yes" title = "Index"/>
+</Root>

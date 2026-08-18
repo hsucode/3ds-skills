@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugprthole1.htm" reference = "yes" title = "Creating Holes"/>
+ <ITEM href = "cfyugprthole4.htm" reference = "yes" title = "Creating Holes on Non-planar Faces"/>
+ <ITEM href = "cfyugprthole2.htm" reference = "yes" title = "Locating Holes"/>
+ <ITEM href = "cfyugprthole3.htm" reference = "yes" title = "Creating Threaded Holes"/>
+ <ITEM href = "cfyugprtdefine.htm" reference = "yes" title = "Defining Current Objects"/>
+ <ITEM href = "cfyugprtchangesketchsupport.htm" reference = "yes" title = "Changing a Sketch Support"/>
+ <ITEM href = "cfyugprtparent.htm" reference = "yes" title = "Displaying Parents and Children"/>
+ <ITEM href = "cfyugprtpublish.htm" reference = "yes" title = "Publishing Elements"/>
+ <ITEM href = "cfyugprtupdate.htm" reference = "yes" title = "Updating Parts"/>
+ <ITEM href = "cfyugprtreorder.htm" reference = "yes" title = "Reordering Features"/>
+ <ITEM href = "cfyugprtreorder1.htm" reference = "yes" title = "Reordering Sketch-based Features"/>
+ <ITEM href = "cfyugprtdelete.htm" reference = "yes" title = "Deleting Features"/>
+ <ITEM href = "cfyugprtdeleteunref.htm" reference = "yes" title = "Deleting Unreferenced Elements"/>
+ <ITEM href = "cfyugprtdeletebool.htm" reference = "yes" title = "Deleting Boolean Operations Performed within OGSs"/>
+ <ITEM href = "cfyugprthybrid_design.htm" reference = "yes" title = "Hybrid Design">
+  <ITEM href = "cfyugprthybrid_design01.htm" reference = "yes" title = "Creating Bodies"/>
+  <ITEM href = "cfyugprthybrid_design08.htm" reference = "yes" title = "Creating Features"/>
+  <ITEM href = "cfyugprthybrid_design09.htm" reference = "yes" title = "Location of Operating Bodies in Boolean Operations"/>
+  <ITEM href = "cfyugprthybrid_design03.htm" reference = "yes" title = "Visualization"/>
+  <ITEM href = "cfyugprthybrid_design07.htm" reference = "yes" title = "How to Integrate the Surface World into Solid Modeling"/>
+  <ITEM href = "cfyugprthybrid_design05.htm" reference = "yes" title = "Graphic Properties (Hybrid Design)"/>
+  <ITEM href = "cfyugprthybrid_design02.htm" reference = "yes" title = "Deactivating Your Hybrid Design Environment"/>
+ </ITEM>
+ <ITEM href = "cfyugprtinsert_body.htm" reference = "yes" title = "Inserting a New Body"/>
+ <ITEM href = "cfyugint0010.htm" reference = "yes" title = "Canonics"/>
+ <ITEM href = "cfyugint0011.htm" reference = "yes" title = "Close and Offset Primitives"/>
+ <ITEM href = "cfyugint0012.htm" reference = "yes" title = "Rolling Edge Fillet"/>
+ <ITEM href = "cfyugint0013.htm" reference = "yes" title = "Face-Face Fillet"/>
+ <ITEM href = "cfyugint0014.htm" reference = "yes" title = "Variable Radius Fillet"/>
+ <ITEM href = "cfyugint0015.htm" reference = "yes" title = "Tritangent Fillet"/>
+ <ITEM href = "cfyugint0016.htm" reference = "yes" title = "Fillet"/>
+ <ITEM href = "cfyugint0017.htm" reference = "yes" title = "Sweep"/>
+ <ITEM href = "cfyugint0018.htm" reference = "yes" title = "Pyramids\, Volumes and Project Primitives"/>
+ <ITEM href = "cfyugint0019.htm" reference = "yes" title = "Multi-Edge Fillets with Propagation"/>
+ <ITEM href = "cfyugint0020.htm" reference = "yes" title = "Draft from Reflect Line"/>
+ <ITEM href = "cfyugint0021.htm" reference = "yes" title = "Basic Draft"/>
+ <ITEM href = "cfyugint0022.htm" reference = "yes" title = "Pipe"/>
+ <ITEM href = "cfyugint0023.htm" reference = "yes" title = "Draft Both Sides"/>
+ <ITEM href = "cfyugint0024.htm" reference = "yes" title = "Multi-Neutral Draft"/>
+ <ITEM href = "cfyugprtsymbol1.htm" reference = "yes" title = "Specification Tree Symbols">
+  <ITEM href = "cfyugprtsymbol2.htm" reference = "yes" title = "Miscellaneous Symbols"/>
+  <ITEM href = "cfyugprtsymbol4.htm" reference = "yes" title = "Symbols Reflecting an Incident in the Geometry Building"/>
+  <ITEM href = "cfyugprtsymbol6.htm" reference = "yes" title = "Referenced Geometry"/>
+ </ITEM>
+ <ITEM href = "cfyugprtinterrupt.htm" reference = "yes" title = "Interrupting Computations"/>
+ <ITEM href = "cfyugprt_fq_fillet.htm" reference = "yes" title = "Edge Fillets"/>
+ <ITEM href = "cfyugprtreflect.htm" reference = "yes" title = "Creating Drafts from Reflect Lines"/>
+ <ITEM href = "cfyugprtmean.htm" reference = "yes" title = "Computing Mean Dimensions"/>
+ <ITEM href = "cfyugprtoptimize.htm" reference = "yes" title = "Optimizing Part Design Application"/>
+ <ITEM href = "cfyugprtchordalfillet.htm" reference = "yes" title = "Creating Chordal Fillets"/>
+ <ITEM href = "cfyugprtfacefacefillet.htm" reference = "yes" title = "Creating Face-Face Fillets"/>
+ <ITEM href = "cfyugprtinherit_colors.htm" reference = "yes" title = "About Colors Assigned to Imported Geometry"/>
+ <ITEM href = "cfyugprtdynamicsectioning.htm" reference = "yes" title = "About Dynamic Sectioning Using Section Plane"/>
+ <ITEM href = "cfyugprtreplace.htm" reference = "yes" title = "About Replacing features"/>
+ <ITEM href = "cfyugint0027.htm" reference = "yes" title = "Administration: Creating Thread Standards"/>
+ <ITEM href = "cfyugint0028.htm" reference = "yes" title = "Administration: Creating Hole Standards"/>
+ <ITEM href = "cfyugint0030.htm" reference = "yes" title = "Administration: Migrating Thread Standards Files to XML"/>
+ <ITEM href = "cfyugint0029.htm" reference = "yes" title = "About Thread Standard Management"/>
+</Root>

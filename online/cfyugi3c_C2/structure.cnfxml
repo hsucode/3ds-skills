@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugi3c0000.htm" reference = "yes" title = "Instant Collaboration">
+  <ITEM href = "cfyugi3c1000.htm" reference = "yes" title = "Organizing a Meeting">
+   <ITEM href = "cfyugi3c1001.htm" reference = "yes" title = "Declaring Your Availability Status"/>
+   <ITEM href = "cfyugi3c1002.htm" reference = "yes" title = "Creating Groups of Contacts"/>
+   <ITEM href = "cfyugi3c1003.htm" reference = "yes" title = "Creating a List of Contacts"/>
+   <ITEM href = "cfyugi3c1004.htm" reference = "yes" title = "Checking Availability of other People"/>
+   <ITEM href = "cfyugi3c1005.htm" reference = "yes" title = "Chatting with another Person"/>
+   <ITEM href = "cfyugi3c1006.htm" reference = "yes" title = "Inviting other People to a Chat Meeting"/>
+   <ITEM href = "cfyugi3c1007.htm" reference = "yes" title = "Upgrading a Chat Meeting to a Collaboration Meeting"/>
+   <ITEM href = "cfyugi3c1010.htm" reference = "yes" title = "Creating a Collaboration Meeting"/>
+   <ITEM href = "cfyugi3c1011.htm" reference = "yes" title = "Joining a Collaboration Meeting"/>
+   <ITEM href = "cfyugi3c1012.htm" reference = "yes" title = "Creating a 3d Meeting"/>
+   <ITEM href = "cfyugi3c1013.htm" reference = "yes" title = "Joining a 3d Meeting"/>
+  </ITEM>
+  <ITEM href = "cfyugi3c2000.htm" reference = "yes" title = "Working in a Collaboration Meeting"/>
+  <ITEM href = "cfyugi3c3000.htm" reference = "yes" title = "Working in a 3d Meeting">
+   <ITEM href = "cfyugi3c3001.htm" reference = "yes" title = "Entering a 3d Meeting"/>
+   <ITEM href = "cfyugi3c3002.htm" reference = "yes" title = "Leaving a 3d Meeting"/>
+   <ITEM href = "cfyugi3c3003.htm" reference = "yes" title = "Publishing Viewpoints"/>
+   <ITEM href = "cfyugi3c3004.htm" reference = "yes" title = "Receiving Viewpoints"/>
+   <ITEM href = "cfyugi3c3005.htm" reference = "yes" title = "Sending Annotated Views"/>
+   <ITEM href = "cfyugi3c3006.htm" reference = "yes" title = "Receiving Annotated Views"/>
+  </ITEM>
+ </ITEM>
+</Root>

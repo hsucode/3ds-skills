@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "pmgugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "pmgugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "pmgugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "pmguggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "pmguggs02.htm" reference = "yes" title = "Enter the Workbench"/>
+  <ITEM href = "pmguggs05.htm" reference = "yes" title = "Create a Pocketing Operation"/>
+  <ITEM href = "pmguggs06.htm" reference = "yes" title = "Replay the Toolpath"/>
+  <ITEM href = "pmguggs07.htm" reference = "yes" title = "Create a Profile Contouring Operation"/>
+  <ITEM href = "pmguggs08.htm" reference = "yes" title = "Create a Drilling Operation"/>
+  <ITEM href = "pmguggs04.htm" reference = "yes" title = "Assign a Macro"/>
+  <ITEM href = "pmguggs09.htm" reference = "yes" title = "Assign a Tool"/>
+  <ITEM href = "pmguggs10.htm" reference = "yes" title = "Generate NC Code"/>
+ </ITEM>
+ <ITEM href = "pmgugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "pmgugbt0100.htm" reference = "yes" title = "Milling Operations">
+   <ITEM href = "pmgugbt0101.htm" reference = "yes" title = "Create a Pocketing Operation for Machining Closed Pockets"/>
+   <ITEM href = "pmgugbt0105.htm" reference = "yes" title = "Create a Pocketing Operation for Machining Open Pockets"/>
+   <ITEM href = "pmgugbt0115.htm" reference = "yes" title = "Create a 4-Axis Pocketing Operation"/>
+   <ITEM href = "pmgugbt0104.htm" reference = "yes" title = "Create a Facing Operation"/>
+   <ITEM href = "pmgugbt0102.htm" reference = "yes" title = "Create a Profile Contouring Operation between Two Planes"/>
+   <ITEM href = "pmgugbt0106.htm" reference = "yes" title = "Create a Profile Contouring Operation between Two Curves"/>
+   <ITEM href = "pmgugbt0107.htm" reference = "yes" title = "Create a Profile Contouring Operation between a Curve and Surfaces"/>
+   <ITEM href = "pmgugbt0108.htm" reference = "yes" title = "Create a Profile Contouring Operation for Flank Contouring"/>
+   <ITEM href = "pmgugbt0109.htm" reference = "yes" title = "Create a Curve Following Operation"/>
+   <ITEM href = "pmgugbt0113.htm" reference = "yes" title = "Create a Groove Milling Operation"/>
+   <ITEM href = "pmgugbt0117.htm" reference = "yes" title = "Create a Trochoid Milling Operation"/>
+   <ITEM href = "pmgugbt0103.htm" reference = "yes" title = "Create a Point to Point Operation"/>
+   <ITEM href = "../cfyugtpe_C2/cfyugtpeplunge.htm" reference = "yes" title = "Plunge Milling with Points"/>
+   <ITEM href = "pmgugbt0112.htm" reference = "yes" title = "Create a Prismatic Roughing Operation"/>
+  </ITEM>
+  <ITEM href = "pmgugbt0600.htm" reference = "yes" title = "2.5 to 5-Axis Drilling Operations">
+   <ITEM href = "pmgugbt0605.htm" reference = "yes" title = "Create a Spot Drilling Operation"/>
+   <ITEM href = "pmgugbt0601.htm" reference = "yes" title = "Create a Drilling Operation"/>
+   <ITEM href = "pmgugbt0602.htm" reference = "yes" title = "Create a Drilling Dwell Delay Operation"/>
+   <ITEM href = "pmgugbt0603.htm" reference = "yes" title = "Create a Drilling Deep Hole Operation"/>
+   <ITEM href = "pmgugbt0604.htm" reference = "yes" title = "Create a Drilling Break Chips Operation"/>
+   <ITEM href = "pmgugbt0614.htm" reference = "yes" title = "Create a Reaming Operation"/>
+   <ITEM href = "pmgugbt0615.htm" reference = "yes" title = "Create a Counterboring Operation"/>
+   <ITEM href = "pmgugbt0609.htm" reference = "yes" title = "Create a Boring Operation"/>
+   <ITEM href = "pmgugbt0610.htm" reference = "yes" title = "Create a Boring Spindle Stop Operation"/>
+   <ITEM href = "pmgugbt0612.htm" reference = "yes" title = "Create a Boring and Chamfering Operation"/>
+   <ITEM href = "pmgugbt0611.htm" reference = "yes" title = "Create a Back Boring Operation"/>
+   <ITEM href = "pmgugbt0606.htm" reference = "yes" title = "Create a Tapping Operation"/>
+   <ITEM href = "pmgugbt0607.htm" reference = "yes" title = "Create a Reverse Threading Operation"/>
+   <ITEM href = "pmgugbt0608.htm" reference = "yes" title = "Create a Thread without Tap Head Operation"/>
+   <ITEM href = "pmgugbt0619.htm" reference = "yes" title = "Create a Thread Milling Operation"/>
+   <ITEM href = "pmgugbt0616.htm" reference = "yes" title = "Create a Countersinking Operation"/>
+   <ITEM href = "pmgugbt0613.htm" reference = "yes" title = "Create a Chamfering Two Sides Operation"/>
+   <ITEM href = "pmgugbt0617.htm" reference = "yes" title = "Create a T-Slotting Operation"/>
+   <ITEM href = "pmgugbt0618.htm" reference = "yes" title = "Create a Circular Milling Operation"/>
+   <ITEM href = "pmgugbt0622.htm" reference = "yes" title = "Create a Sequential Axial Machining Operation"/>
+   <ITEM href = "pmgugbt0623.htm" reference = "yes" title = "Create a Sequential Groove Machining Operation"/>
+  </ITEM>
+  <ITEM href = "pmgugbt0300.htm" reference = "yes" title = "Auxiliary Operations"/>
+  <ITEM href = "pmgugbt1000.htm" reference = "yes" title = "Using Intermediate Stock"/>
+  <ITEM href = "pmgugbt0700.htm" reference = "yes" title = "Machining Features">
+   <ITEM href = "pmgugbt0111.htm" reference = "yes" title = "Create and Use a Prismatic Machining Area"/>
+   <ITEM href = "pmgugbt0110.htm" reference = "yes" title = "Create a Prismatic Rework Area for Reworking Corners and Channels"/>
+  </ITEM>
+  <ITEM href = "pmgugbt0500.htm" reference = "yes" title = "Part Operations\, Manufacturing Programs\, and Machining Processes">
+   <ITEM href = "pmgugbt0502.htm" reference = "yes" title = "Create a Machining Process for Prismatic Features"/>
+  </ITEM>
+  <ITEM href = "../cfyugtpe_C2/cfyugtpeeditPPWord.htm" reference = "yes" title = "Inserting PP Word in Machining Patterns and Axial Operations"/>
+  <ITEM href = "pmgugbt0200.htm" reference = "yes" title = "Machining Entities"/>
+  <ITEM href = "pmgugbt0400.htm" reference = "yes" title = "Verification\, Simulation and Program Output"/>
+  <ITEM href = "pmgugbt1010.htm" reference = "yes" title = "3D Viewer of Prismatic Machining\, Machinable Axial Feature and Machining Pattern"/>
+ </ITEM>
+ <ITEM href = "pmgugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "pmgugwd0100.htm" reference = "yes" title = "Menu Bar">
+   <ITEM href = "pmgugwd0101.htm" reference = "yes" title = "Insert - Machining Operations"/>
+   <ITEM href = "pmgugwd0102.htm" reference = "yes" title = "Insert - Multi-Pockets Operations"/>
+   <ITEM href = "pmgugwd0103.htm" reference = "yes" title = "Insert - Machining Features"/>
+   <ITEM href = "pmgugwd0104.htm" reference = "yes" title = "Insert - Probing Operations"/>
+  </ITEM>
+  <ITEM href = "pmgugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "pmgugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "pmgugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascumfg_C2/bascumfg0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0002.htm" reference = "yes" title = "Resources"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0003.htm" reference = "yes" title = "Operation"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0004.htm" reference = "yes" title = "Output"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0005.htm" reference = "yes" title = "Program"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0006.htm" reference = "yes" title = "Photo/Video"/>
+ </ITEM>
+ <ITEM href = "pmgugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "pmgugrf0100.htm" reference = "yes" title = "Pocketing Operations"/>
+  <ITEM href = "pmgugrf0300.htm" reference = "yes" title = "Facing Operations"/>
+  <ITEM href = "pmgugrf0200.htm" reference = "yes" title = "Profile Contouring Operations"/>
+  <ITEM href = "pmgugrf0400.htm" reference = "yes" title = "Curve Following Operations"/>
+  <ITEM href = "pmgugrf0800.htm" reference = "yes" title = "Groove Milling Operations"/>
+  <ITEM href = "pmgugrf0170.htm" reference = "yes" title = "Trochoid Milling Operations"/>
+  <ITEM href = "pmgugrf0500.htm" reference = "yes" title = "Point to Point Operations"/>
+  <ITEM href = "../cfyugtpe_C2/cfyugtpeplungeparameters.htm" reference = "yes" title = "Plunge Milling Operations"/>
+  <ITEM href = "pmgugrf0700.htm" reference = "yes" title = "Prismatic Roughing Operations"/>
+  <ITEM href = "pmgugrf0150.htm" reference = "yes" title = "4-Axis Pocketing Operations"/>
+  <ITEM href = "pmgugrf0600.htm" reference = "yes" title = "2.5 to 5-Axis Drilling Operations"/>
+  <ITEM href = "pmgugrf0550.htm" reference = "yes" title = "Sequential Axial and Sequential Groove Operations"/>
+  <ITEM href = "pmgugrf0900.htm" reference = "yes" title = "Machining Patterns"/>
+  <ITEM href = "pmgugrf1100.htm" reference = "yes" title = "Bottom Plane Definion Using a Point"/>
+  <ITEM href = "pmgugrf1000.htm" reference = "yes" title = "Intermediate Stock"/>
+ </ITEM>
+ <ITEM href = "pmgugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "pmgugmt0100.htm" reference = "yes" title = "How to Generate CUTCOM Syntaxes"/>
+  <ITEM href = "pmgugbt0620.htm" reference = "yes" title = "Find Hole Design Features for Machining"/>
+  <ITEM href = "pmgugbt0621.htm" reference = "yes" title = "Use Tolerances on Hole Design Features for Machining Processes"/>
+ </ITEM>
+ <ITEM href = "pmguggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "pmgugix.htm" reference = "yes" title = "Index"/>
+</Root>

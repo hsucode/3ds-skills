@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascukwr0000.htm" reference = "yes" title = "Customizing for Knowledgeware">
+  <ITEM href = "bascukwr0005.htm" reference = "yes" title = "Knowledge Environment"/>
+  <ITEM href = "bascukwr0006.htm" reference = "yes" title = "Report Generation"/>
+  <ITEM href = "bascukwr0007.htm" reference = "yes" title = "Part Infrastructure for Knowledgeware Applications"/>
+ </ITEM>
+ <ITEM href = "bascukwr0001.htm" reference = "yes" title = "Business Process Knowledge Template"/>
+ <ITEM href = "bascukwr0003.htm" reference = "yes" title = "Product Functional Definition"/>
+ <ITEM href = "bascukwr0008.htm" reference = "yes" title = "Product Function Optimization"/>
+ <ITEM href = "bascuparameasure0100.htm" reference = "yes" title = "Knowledge"/>
+ <ITEM href = "bascuparameasure0400.htm" reference = "yes" title = "Units"/>
+ <ITEM href = "bascuparameasure0600.htm" reference = "yes" title = "Knowledge Environment"/>
+ <ITEM href = "bascuparameasure0700.htm" reference = "yes" title = "Report Generation"/>
+ <ITEM href = "bascuparameasure0200.htm" reference = "yes" title = "Parameter Tolerance"/>
+</Root>

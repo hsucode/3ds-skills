@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "lmgugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "lmgugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "lmgugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "lmguggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "lmguggs02.htm" reference = "yes" title = "Open the Part to Machine"/>
+  <ITEM href = "lmguggs05.htm" reference = "yes" title = "Create a Rough Turning Operation"/>
+  <ITEM href = "lmguggs06.htm" reference = "yes" title = "Replay the Toolpath"/>
+  <ITEM href = "lmguggs07.htm" reference = "yes" title = "Create a Groove Turning Operation"/>
+  <ITEM href = "lmguggs08.htm" reference = "yes" title = "Create Profile Finish Turning Operation"/>
+  <ITEM href = "lmguggs10.htm" reference = "yes" title = "Generate NC Code"/>
+ </ITEM>
+ <ITEM href = "lmgugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "lmgugbt0100.htm" reference = "yes" title = "Turning Operations">
+   <ITEM href = "lmgugbt0101.htm" reference = "yes" title = "Longitudinal Rough Turning"/>
+   <ITEM href = "lmgugbt0102.htm" reference = "yes" title = "Face Rough Turning"/>
+   <ITEM href = "lmgugbt0103.htm" reference = "yes" title = "Parallel Contour Rough Turning"/>
+   <ITEM href = "lmgugbt0104.htm" reference = "yes" title = "Recess Turning"/>
+   <ITEM href = "lmgugbt0106.htm" reference = "yes" title = "Groove Turning"/>
+   <ITEM href = "lmgugbt0107.htm" reference = "yes" title = "Profile Finish Turning"/>
+   <ITEM href = "lmgugbt0108.htm" reference = "yes" title = "Groove Finish Turning"/>
+   <ITEM href = "lmgugbt0113.htm" reference = "yes" title = "Ramp Rough Turning"/>
+   <ITEM href = "lmgugbt0114.htm" reference = "yes" title = "Ramp Recess Turning"/>
+   <ITEM href = "lmgugbt0109.htm" reference = "yes" title = "Thread Turning"/>
+   <ITEM href = "lmgugbt0111.htm" reference = "yes" title = "Sequential Turning"/>
+   <ITEM href = "lmgugbt0117.htm" reference = "yes" title = "Turning on a Milling Center with Facing Head"/>
+   <ITEM href = "lmgugbt0110.htm" reference = "yes" title = "Manage Local Information on Finishing Operations"/>
+   <ITEM href = "lmgugbt0120.htm" reference = "yes" title = "Manage Local Information on a Rough Turning Operation"/>
+   <ITEM href = "lmgugbt0115.htm" reference = "yes" title = "Update Input Stock - Manual Mode"/>
+   <ITEM href = "lmgugbt0116.htm" reference = "yes" title = "Update Input Stock - Automatic Mode"/>
+   <ITEM href = "lmgugbt0118.htm" reference = "yes" title = "Compute Maximum Turning Envelope"/>
+  </ITEM>
+  <ITEM href = "lmgugbt0600.htm" reference = "yes" title = "Axial Machining Operations"/>
+  <ITEM href = "lmgugbt0300.htm" reference = "yes" title = "Auxiliary Operations"/>
+  <ITEM href = "lmgugbt0500.htm" reference = "yes" title = "Part Operations\, Manufacturing Programs and Machining Processes">
+   <ITEM href = "lmgugbt0503.htm" reference = "yes" title = "Machining Process for Lathe Machining"/>
+  </ITEM>
+  <ITEM href = "lmgugbt0200.htm" reference = "yes" title = "Machining Resources and Other Entities">
+   <ITEM href = "lmgugbt0201.htm" reference = "yes" title = "Edit the Insert Holder of a Turning Operation"/>
+   <ITEM href = "lmgugbt0205.htm" reference = "yes" title = "Edit the Tool Assembly of a Turning Operation"/>
+   <ITEM href = "lmgugbt0206.htm" reference = "yes" title = "Edit the Insert of a Turning Operation"/>
+   <ITEM href = "lmgugbt0202.htm" reference = "yes" title = "Edit an Insert Holder in the Resource List"/>
+   <ITEM href = "lmgugbt0203.htm" reference = "yes" title = "Edit a Tool Assembly in the Resource List"/>
+   <ITEM href = "lmgugbt0204.htm" reference = "yes" title = "Edit an Insert in the Resource List"/>
+  </ITEM>
+  <ITEM href = "lmgugbt0400.htm" reference = "yes" title = "Verification\, Simulation and NC Output"/>
+  <ITEM href = "../cfyugtpe_C2/cfyugtpeggeomzones.htm" reference = "yes" title = "Using Geometrical Zones"/>
+  <ITEM href = "../cfyugtpe_C2/cfyugtpecreatingoffsetgroups.htm" reference = "yes" title = "Creating Offset Groups"/>
+  <ITEM href = "../cfyugtpe_C2/cfyugtpedefareatomachine.htm" reference = "yes" title = "Defining an Area to Rework"/>
+ </ITEM>
+ <ITEM href = "lmgugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "lmgugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "lmgugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "lmgugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "lmgugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascumfg_C2/bascumfg0001.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0002.htm" reference = "yes" title = "Resources"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0003.htm" reference = "yes" title = "Operation"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0004.htm" reference = "yes" title = "Output"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0005.htm" reference = "yes" title = "Program"/>
+  <ITEM href = "../bascumfg_C2/bascumfg0006.htm" reference = "yes" title = "Photo/Video"/>
+ </ITEM>
+ <ITEM href = "lmgugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "lmgugrf0100.htm" reference = "yes" title = "Rough Turning Operations"/>
+  <ITEM href = "lmgugrf0600.htm" reference = "yes" title = "Recess Turning Operations"/>
+  <ITEM href = "lmgugrf0700.htm" reference = "yes" title = "Groove Turning Operations"/>
+  <ITEM href = "lmgugrf0800.htm" reference = "yes" title = "Profile Finish Turning Operations"/>
+  <ITEM href = "lmgugrf0900.htm" reference = "yes" title = "Groove Finish Turning Operations"/>
+  <ITEM href = "lmgugrf1300.htm" reference = "yes" title = "Ramp Rough Turning Operations"/>
+  <ITEM href = "lmgugrf1400.htm" reference = "yes" title = "Ramp Recess Turning Operations"/>
+  <ITEM href = "lmgugrf1000.htm" reference = "yes" title = "Thread Turning Operations"/>
+  <ITEM href = "lmgugrf1100.htm" reference = "yes" title = "Sequential Turning Operations"/>
+  <ITEM href = "lmgugrf0400.htm" reference = "yes" title = "Tool Assembly Conventions for Turning"/>
+  <ITEM href = "lmgugrf0450.htm" reference = "yes" title = "Reference Compensation Point for the Gauges on Lathe Tool Assembly"/>
+  <ITEM href = "lmgugrf1500.htm" reference = "yes" title = "Trigon Insert Used on a Groove Insert-holder"/>
+  <ITEM href = "lmgugrf1600.htm" reference = "yes" title = "Groove Insert Positioning on Start and End Limits"/>
+ </ITEM>
+ <ITEM href = "lmgugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "lmgugrf0200.htm" reference = "yes" title = "Cutter Compensation and Finish Operations"/>
+  <ITEM href = "lmgugrf0300.htm" reference = "yes" title = "How to Change the Output Point"/>
+  <ITEM href = "lmgugrf0500.htm" reference = "yes" title = "How to Update Input Stock"/>
+  <ITEM href = "lmgugmt0100.htm" reference = "yes" title = "Turning on a Milling Center with Facing Head"/>
+  <ITEM href = "lmgugmt0200.htm" reference = "yes" title = "Specific Use of Multi-slide Lathe Machine"/>
+ </ITEM>
+ <ITEM href = "lmguggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "lmgugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "xomugkwrxm0000.htm" reference = "yes" title = "Knowledgeware Applications Interoperability">
+  <ITEM href = "xomugkwrxm0100.htm" reference = "yes" title = "ENOVIA V5 VPM Interoperability">
+   <ITEM href = "xomugkwrxm0504.htm" reference = "yes" title = "Recommended Methodology for Working with ENOVIA V5 VPM"/>
+   <ITEM href = "xomugkwrxm0505.htm" reference = "yes" title = "Recommended Methodology for Working with ENOVIA V5 VPM and VPM Navigator"/>
+   <ITEM href = "xomugkwrxm0501.htm" reference = "yes" title = "Working with Technological Packages">
+    <ITEM href = "xomugkwrxm0402.htm" reference = "yes" title = "About Technological Packages"/>
+   </ITEM>
+   <ITEM href = "xomugkwrxm0503.htm" reference = "yes" title = "Working with Relations in ENOVIA V5 VPM: Partial Loading"/>
+   <ITEM href = "xomugkwrxm0502.htm" reference = "yes" title = "Working with Relations in ENOVIA V5 VPM: Replacing a Component"/>
+   <ITEM href = "xomugkwrxm0101.htm" reference = "yes" title = "Working with Design Tables in ENOVIA V5 VPM">
+    <ITEM href = "xomugkwrxm0102.htm" reference = "yes" title = "Saving a Design Table in ENOVIA V5 VPM"/>
+    <ITEM href = "xomugkwrxm0103.htm" reference = "yes" title = "Using a Design Table Saved in ENOVIA V5 VPM in Another Part"/>
+    <ITEM href = "xomugkwrxm0104.htm" reference = "yes" title = "Versioning a Design Table External File"/>
+   </ITEM>
+   <ITEM href = "xomugkwrxm0301.htm" reference = "yes" title = "Working with Design Tables in ENOVIA V5 VPM Using VPM Navigator">
+    <ITEM href = "xomugkwrxm0106.htm" reference = "yes" title = "Saving a Design Table in ENOVIA V5 VPM Using VPM Navigator"/>
+   </ITEM>
+   <ITEM href = "xomugkwrxm0107.htm" reference = "yes" title = "Useful Tips and Limitations"/>
+  </ITEM>
+  <ITEM href = "xomugkwrxm0200.htm" reference = "yes" title = "ENOVIAvpm Interoperability">
+   <ITEM href = "xomugkwrxm0201.htm" reference = "yes" title = "ENOVIAVPM-CATIA V5 Knowledgeware Integration">
+    <ITEM href = "xomugkwrxm0202.htm" reference = "yes" title = "Creating and Storing a Knowledgeware Relation"/>
+    <ITEM href = "xomugkwrxm0203.htm" reference = "yes" title = "Useful Tips"/>
+   </ITEM>
+  </ITEM>
+ </ITEM>
+</Root>

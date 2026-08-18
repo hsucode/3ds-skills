@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "farugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "farugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "farugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "farugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "farugbt0300.htm" reference = "yes" title = "Reporting">
+   <ITEM href = "farugbt0310.htm" reference = "yes" title = "Creating Structural Reports"/>
+   <ITEM href = "farugbt0320.htm" reference = "yes" title = "Creating Flat Reports"/>
+  </ITEM>
+  <ITEM href = "farugbt0100.htm" reference = "yes" title = "Displaying Joined Parts Information in a Balloon"/>
+  <ITEM href = "farugbt0600.htm" reference = "yes" title = "Displaying Coordinates Information In a Balloon"/>
+  <ITEM href = "farugbt0200.htm" reference = "yes" title = "Running the Fastening Rules Analysis"/>
+  <ITEM href = "farugbt0500.htm" reference = "yes" title = "Creating Functional Annotations">
+   <ITEM href = "farugbt0510.htm" reference = "yes" title = "Creating Series Annotations"/>
+   <ITEM href = "farugbt0520.htm" reference = "yes" title = "Creating Fastener Annotations"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "farugxm0000.htm" reference = "yes" title = "DMU Fastening Review Interoperability">
+  <ITEM href = "../xomugfar_C2/xomugfarxm0000.htm" reference = "yes" title = "Optimal CATIA PLM Usability for DMU Fastening Review"/>
+ </ITEM>
+ <ITEM href = "farugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "farugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "farugwd0200.htm" reference = "yes" title = "Toolbars"/>
+ </ITEM>
+ <ITEM href = "farugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascufar_C2/bascufar0100.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascufar_C2/bascufar0200.htm" reference = "yes" title = "Display"/>
+ </ITEM>
+ <ITEM href = "farugix.htm" reference = "yes" title = "Index"/>
+</Root>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "fr1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "fr1ugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "fr1ugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "fr1uggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "fr1uggs02.htm" reference = "yes" title = "Entering the Workbench"/>
+  <ITEM href = "fr1uggs03.htm" reference = "yes" title = "Recognizing a Hole Manually"/>
+  <ITEM href = "fr1uggs04.htm" reference = "yes" title = "Recognizing a Fillet Manually"/>
+  <ITEM href = "fr1uggs05.htm" reference = "yes" title = "Editing the Part"/>
+ </ITEM>
+ <ITEM href = "fr1ugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "fr1ugbt0100.htm" reference = "yes" title = "Recognizing Features Manually">
+   <ITEM href = "fr1ugbt0101.htm" reference = "yes" title = "Recognizing a Fillet"/>
+   <ITEM href = "fr1ugbt0102.htm" reference = "yes" title = "Recognizing a Hole"/>
+   <ITEM href = "fr1ugbt0103.htm" reference = "yes" title = "Recognizing a Chamfer"/>
+   <ITEM href = "fr1ugbt0104.htm" reference = "yes" title = "Recognizing a Groove"/>
+   <ITEM href = "fr1ugbt0105.htm" reference = "yes" title = "Recognizing a Shaft"/>
+   <ITEM href = "fr1ugbt0106.htm" reference = "yes" title = "Recognizing a Pocket or a Pad"/>
+   <ITEM href = "fr1ugbt0107.htm" reference = "yes" title = "Recognizing a Boolean Feature"/>
+   <ITEM href = "fr1ugbt0108.htm" reference = "yes" title = "Recognizing a Draft"/>
+  </ITEM>
+  <ITEM href = "fr1ugbt0200.htm" reference = "yes" title = "Recognizing Features Automatically">
+   <ITEM href = "fr1ugbt0201.htm" reference = "yes" title = "Recognizing Fillets\, Chamfers and Holes Automatically"/>
+   <ITEM href = "fr1ugbt0203.htm" reference = "yes" title = "Recognizing Features Automatically Using the Local Mode"/>
+   <ITEM href = "fr1ugbt0202.htm" reference = "yes" title = "Working on Complex Parts"/>
+  </ITEM>
+  <ITEM href = "fr1ugbt0300.htm" reference = "yes" title = "Identifying the Constant Fillets and Rounds of a Part"/>
+  <ITEM href = "fr1ugbt0301.htm" reference = "yes" title = "Analyzing the Constant Fillets and Rounds of a Part"/>
+  <ITEM href = "fr1ugbt0700.htm" reference = "yes" title = "Defeaturing with Filters"/>
+  <ITEM href = "fr1ugbt0500.htm" reference = "yes" title = "Simplifying a Part"/>
+  <ITEM href = "fr1ugbt0600.htm" reference = "yes" title = "Reworking a Part"/>
+  <ITEM href = "fr1ugbt0400.htm" reference = "yes" title = "Making the Most of the Application"/>
+ </ITEM>
+ <ITEM href = "fr1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "fr1ugwd0100.htm" reference = "yes" title = "Part Design Feature Recognition Toolbar"/>
+ </ITEM>
+ <ITEM href = "fr1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

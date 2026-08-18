@@ -1,0 +1,7 @@
+$PartName$ isa CATPart
+{
+$PartName2$ isa Part
+{
+}
+
+}

@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dmnugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dmnugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "dmnugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "dmnuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "dmnuggs02.htm" reference = "yes" title = "Entering the DMU Navigator Workbench"/>
+  <ITEM href = "dmnuggs03.htm" reference = "yes" title = "Inserting Components"/>
+  <ITEM href = "dmnuggs04.htm" reference = "yes" title = "Examine Mode"/>
+  <ITEM href = "dmnuggs05.htm" reference = "yes" title = "Managing Views"/>
+  <ITEM href = "dmnuggs06.htm" reference = "yes" title = "Beginner's Fly Mode"/>
+  <ITEM href = "dmnuggs07.htm" reference = "yes" title = "Looking At Objects"/>
+  <ITEM href = "dmnuggs08.htm" reference = "yes" title = "Managing URLs"/>
+  <ITEM href = "dmnuggs09.htm" reference = "yes" title = "Creating Enhanced Scenes"/>
+ </ITEM>
+ <ITEM href = "dmnugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dmnugbt0100.htm" reference = "yes" title = "Setting Up Your Session">
+   <ITEM href = "dmnugbt0101.htm" reference = "yes" title = "Entering the DMU Navigator Workbench"/>
+   <ITEM href = "dmnugbt0102.htm" reference = "yes" title = "Inserting Components"/>
+   <ITEM href = "dmnugbt0104.htm" reference = "yes" title = "Viewing the Selection"/>
+   <ITEM href = "dmnugbt0116.htm" reference = "yes" title = "Activating the Cache"/>
+   <ITEM href = "dmnugbt0105.htm" reference = "yes" title = "Viewing the Cache Content"/>
+   <ITEM href = "dmnugbt0107.htm" reference = "yes" title = "Searching for Named Objects"/>
+   <ITEM href = "dmnugbt0114.htm" reference = "yes" title = "Resetting Component Position"/>
+   <ITEM href = "dmnugbt0121.htm" reference = "yes" title = "Setting Current Position as Initial Position"/>
+   <ITEM href = "dmnugbt0106.htm" reference = "yes" title = "Importing a CAD Part"/>
+   <ITEM href = "../cfyugdmu_C2/cfyugdmu0013.htm" reference = "yes" title = "Defining Groups"/>
+   <ITEM href = "dmnugbt0118.htm" reference = "yes" title = "Visualizing CATIA V4 Layer Filters"/>
+   <ITEM href = "dmnugbt0122.htm" reference = "yes" title = "Accessing CATIA V4 Comment Pages"/>
+   <ITEM href = "dmnugbt0112.htm" reference = "yes" title = "Modifying the Sag Value"/>
+   <ITEM href = "dmnugbt0119.htm" reference = "yes" title = "Creating a Point\, Line\, Plane or Axis System"/>
+   <ITEM href = "dmnugbt0115.htm" reference = "yes" title = "Moving Components"/>
+   <ITEM href = "dmnugbt0108.htm" reference = "yes" title = "Translating Components"/>
+   <ITEM href = "dmnugbt0110.htm" reference = "yes" title = "Rotating Components"/>
+   <ITEM href = "dmnugbt0111.htm" reference = "yes" title = "Positioning Components"/>
+   <ITEM href = "dmnugbt0113.htm" reference = "yes" title = "Applying a Transformation"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0404.htm" reference = "yes" title = "Snapping Components"/>
+   <ITEM href = "dmnugbt0117.htm" reference = "yes" title = "Snapping Components using Multiple Constraints"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0101.htm" reference = "yes" title = "Performing a Symmetry"/>
+   <ITEM href = "../cfyugasm_C2/cfyugasmut0103.htm" reference = "yes" title = "Rotating a Component by Using the Symmetry Command"/>
+  </ITEM>
+  <ITEM href = "dmnugbt0200.htm" reference = "yes" title = "Navigating">
+   <ITEM href = "dmnugbt0201.htm" reference = "yes" title = "Navigating in Examine Mode"/>
+   <ITEM href = "dmnugbt0202.htm" reference = "yes" title = "Navigating in Walk Mode"/>
+   <ITEM href = "dmnugbt0203.htm" reference = "yes" title = "Navigating in Fly Mode"/>
+   <ITEM href = "dmnugbt0212.htm" reference = "yes" title = "Selecting Standard Views using the Viewpoint Palette"/>
+   <ITEM href = "dmnugbt0213.htm" reference = "yes" title = "Panning\, Zooming\, Rotating and Turning Head using the Viewpoint Palette"/>
+   <ITEM href = "dmnugbt0205.htm" reference = "yes" title = "Changing Views"/>
+   <ITEM href = "dmnugbt0206.htm" reference = "yes" title = "Viewing against Ground"/>
+   <ITEM href = "dmnugbt0207.htm" reference = "yes" title = "Magnifying"/>
+   <ITEM href = "dmnugbt0208.htm" reference = "yes" title = "Looking At Objects"/>
+   <ITEM href = "dmnugbt0209.htm" reference = "yes" title = "Setting Lighting Effects"/>
+   <ITEM href = "dmnugbt0210.htm" reference = "yes" title = "Setting Depth Effects"/>
+  </ITEM>
+  <ITEM href = "dmnugbt0300.htm" reference = "yes" title = "Annotating">
+   <ITEM href = "dmnugbt0301.htm" reference = "yes" title = "Adding 3D Annotations"/>
+   <ITEM href = "dmnugbt0310.htm" reference = "yes" title = "Managing 3D Annotations"/>
+   <ITEM href = "dmnugbt0302.htm" reference = "yes" title = "Creating Hyperlinks"/>
+   <ITEM href = "dmnugbt0303.htm" reference = "yes" title = "Jumping to Hyperlinks"/>
+   <ITEM href = "dmnugbt0306.htm" reference = "yes" title = "Creating Annotated Views"/>
+   <ITEM href = "dmnugbt0308.htm" reference = "yes" title = "Managing Annotated Views"/>
+   <ITEM href = "dmnugbt0311.htm" reference = "yes" title = "Adding Pictures"/>
+   <ITEM href = "dmnugbt0312.htm" reference = "yes" title = "Adding Audio Markers"/>
+   <ITEM href = "dmnugbt0309.htm" reference = "yes" title = "Editing Annotated Views Properties"/>
+   <ITEM href = "dmnugbt0307.htm" reference = "yes" title = "Using Temporary Markers"/>
+   <ITEM href = "dmnugbt0313.htm" reference = "yes" title = "Displaying Links"/>
+  </ITEM>
+  <ITEM href = "dmnugbt0400.htm" reference = "yes" title = "Using Camera Capabilities">
+   <ITEM href = "dmnugbt0405.htm" reference = "yes" title = "About Cameras"/>
+   <ITEM href = "dmnugbt0401.htm" reference = "yes" title = "Creating and Displaying a Camera"/>
+   <ITEM href = "dmnugbt0403.htm" reference = "yes" title = "Editing Camera Properties"/>
+   <ITEM href = "dmnugbt0402.htm" reference = "yes" title = "Moving a Camera"/>
+   <ITEM href = "dmnugbt0304.htm" reference = "yes" title = "Selecting Standard Views"/>
+   <ITEM href = "dmnugbt0305.htm" reference = "yes" title = "Creating\, Modifying and Deleting User-defined Views"/>
+  </ITEM>
+  <ITEM href = "dmnugbt0700.htm" reference = "yes" title = "Using Generic Animation">
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0103.htm" reference = "yes" title = "About Player"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0101.htm" reference = "yes" title = "About Track Capabilities"/>
+   <ITEM href = "dmnugbt0706.htm" reference = "yes" title = "Recording a Camera Track"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0102.htm" reference = "yes" title = "Using Track Editor and Recorder"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0108.htm" reference = "yes" title = "Copying and Pasting Tracks"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0104.htm" reference = "yes" title = "About Track Operators"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0107.htm" reference = "yes" title = "Editing Time Line in Tracks"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0201.htm" reference = "yes" title = "About Sequence Capabilities"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0202.htm" reference = "yes" title = "Using the Sequence Editor"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0204.htm" reference = "yes" title = "Defining a Sequence"/>
+   <ITEM href = "dmnugbt0705.htm" reference = "yes" title = "Detecting Interferences Automatically"/>
+   <ITEM href = "dmnugbt0704.htm" reference = "yes" title = "Recording Viewpoint Animations"/>
+   <ITEM href = "dmnugbt0707.htm" reference = "yes" title = "Converting a Simulation into a Sequence"/>
+   <ITEM href = "dmnugbt0701.htm" reference = "yes" title = "Recording a Simulation"/>
+   <ITEM href = "dmnugbt0710.htm" reference = "yes" title = "Generating a Replay"/>
+   <ITEM href = "../cfyugsimu_C2/cfyugsimuut0306.htm" reference = "yes" title = "Replaying a Compiled Simulation"/>
+   <ITEM href = "../cfyugdmu_C2/cfyugdmu0014.htm" reference = "yes" title = "Generating a Video Using DMU Dedicated Tool"/>
+  </ITEM>
+  <ITEM href = "dmnugbt1100.htm" reference = "yes" title = "Managing Enhanced Scenes">
+   <ITEM href = "../cfyugscene_C2/cfyugscene0001.htm" reference = "yes" title = "About Enhanced Scenes"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0002.htm" reference = "yes" title = "Creating an Enhanced Scene"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0012.htm" reference = "yes" title = "Generating an Enhanced Scene from an Old Scene"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0015.htm" reference = "yes" title = "Browsing Enhanced Scenes using the Scenes Browser"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0013.htm" reference = "yes" title = "Activating an Enhanced Scene"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0003.htm" reference = "yes" title = "Exploding an Assembly"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0004.htm" reference = "yes" title = "Overloading Attributes in Enhanced Scene Context"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0005.htm" reference = "yes" title = "Adding\, Replacing and Deleting Components in the Assembly"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0006.htm" reference = "yes" title = "Checking Component Position"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0007.htm" reference = "yes" title = "Saving a Viewpoint in Enhanced Scene Context"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0008.htm" reference = "yes" title = "Creating an Enhanced Scene Macro"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0009.htm" reference = "yes" title = "Applying an Enhanced Scene Context to an Assembly"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0010.htm" reference = "yes" title = "Applying an Assembly Context to an Enhanced Scene"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0016.htm" reference = "yes" title = "Automating Enhanced Scene Context Application Using User-defined Attributes"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0011.htm" reference = "yes" title = "Saving an Enhanced Scene in ENOVIAVPM"/>
+   <ITEM href = "../cfyugscene_C2/cfyugscene0014.htm" reference = "yes" title = "Exiting Enhanced Scene Context"/>
+  </ITEM>
+  <ITEM href = "dmnugbt0600.htm" reference = "yes" title = "Spatial Query">
+   <ITEM href = "dmnugbt0601.htm" reference = "yes" title = "About Spatial Query"/>
+   <ITEM href = "dmnugbt0602.htm" reference = "yes" title = "Running a Proximity Query"/>
+   <ITEM href = "dmnugbt0603.htm" reference = "yes" title = "Running a Proximity Query on a Large Assembly"/>
+   <ITEM href = "dmnugbt0604.htm" reference = "yes" title = "Running a Zone Query"/>
+  </ITEM>
+  <ITEM href = "../cfyugdmu_C2/cfyugdmu0016.htm" reference = "yes" title = "Publishing"/>
+  <ITEM href = "dmnugbt0123.htm" reference = "yes" title = "Saving As 3D XML and Opening 3D XML Files"/>
+  <ITEM href = "dmnugbt0124.htm" reference = "yes" title = "3D XML Compatibility with V6"/>
+  <ITEM href = "dmnugbt0900.htm" reference = "yes" title = "DMU 2D Workshop">
+   <ITEM href = "dmnugbt0908.htm" reference = "yes" title = "Entering the 2D Workshop"/>
+   <ITEM href = "dmnugbt0902.htm" reference = "yes" title = "Inserting 2D Documents"/>
+   <ITEM href = "dmnugbt0903.htm" reference = "yes" title = "Manipulating 2D Drawings"/>
+   <ITEM href = "dmnugbt0904.htm" reference = "yes" title = "Creating an Annotated View"/>
+   <ITEM href = "dmnugbt0905.htm" reference = "yes" title = "Managing Annotated Views"/>
+   <ITEM href = "dmnugbt0909.htm" reference = "yes" title = "Exporting and Importing 2D Annotations"/>
+   <ITEM href = "dmnugbt0901.htm" reference = "yes" title = "Comparing Drawings"/>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasure2ddmu.htm" reference = "yes" title = "Measuring Distance\, Angle and Radius on 2D Documents"/>
+   <ITEM href = "dmnugbt0907.htm" reference = "yes" title = "Publishing 2D Documents"/>
+   <ITEM href = "dmnugbt0906.htm" reference = "yes" title = "Saving and Printing Image Captures"/>
+   <ITEM href = "dmnugbt0911.htm" reference = "yes" title = "Saving a 2D Document"/>
+  </ITEM>
+  <ITEM href = "dmnugbt1000.htm" reference = "yes" title = "DMU Review">
+   <ITEM href = "dmnugbt1009.htm" reference = "yes" title = "About DMU Review"/>
+   <ITEM href = "dmnugbt1001.htm" reference = "yes" title = "Creating a Review"/>
+   <ITEM href = "dmnugbt1002.htm" reference = "yes" title = "Creating a Child Review"/>
+   <ITEM href = "dmnugbt1003.htm" reference = "yes" title = "Activating a Review"/>
+   <ITEM href = "dmnugbt1004.htm" reference = "yes" title = "Viewing Review Content"/>
+   <ITEM href = "dmnugbt1005.htm" reference = "yes" title = "Creating Applicative Data in a Review"/>
+   <ITEM href = "dmnugbt1006.htm" reference = "yes" title = "Activating a Parent Review"/>
+   <ITEM href = "dmnugbt1007.htm" reference = "yes" title = "Copying Applicative Data"/>
+   <ITEM href = "dmnugbt1008.htm" reference = "yes" title = "Copying a Review"/>
+  </ITEM>
+  <ITEM href = "dmnugbt1200.htm" reference = "yes" title = "DMU Presentation">
+   <ITEM href = "dmnugbt1201.htm" reference = "yes" title = "About Presentations"/>
+   <ITEM href = "dmnugbt1202.htm" reference = "yes" title = "Creating a Presentation"/>
+   <ITEM href = "dmnugbt1203.htm" reference = "yes" title = "Opening a Presentation"/>
+   <ITEM href = "dmnugbt1207.htm" reference = "yes" title = "Previewing a Presentation"/>
+   <ITEM href = "dmnugbt1204.htm" reference = "yes" title = "Modifying Visualization Settings for a Presentation"/>
+   <ITEM href = "dmnugbt1205.htm" reference = "yes" title = "Reordering Applicative Data Entities for a Presentation"/>
+   <ITEM href = "dmnugbt1206.htm" reference = "yes" title = "Browsing Presentations"/>
+  </ITEM>
+  <ITEM href = "dmnugbt4000.htm" reference = "yes" title = "Measuring"/>
+  <ITEM href = "dmnugbt3000.htm" reference = "yes" title = "Sectioning"/>
+  <ITEM href = "dmnugat0600.htm" reference = "yes" title = "Conferencing">
+   <ITEM href = "../cfyugconf_C2/cfyugconf0001.htm" reference = "yes" title = "Initializing a Conference on UNIX using the Backbone Driver"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0002.htm" reference = "yes" title = "Initializing a Conference on Windows using the Backbone Driver"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0003.htm" reference = "yes" title = "Initializing a Conference on Windows using the NetMeeting Driver"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0015.htm" reference = "yes" title = "Launching a Conference as Host"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0016.htm" reference = "yes" title = "Joining a Conference as Guest"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0004.htm" reference = "yes" title = "Leading a Conference"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0006.htm" reference = "yes" title = "Sharing Documents with other Conference Members"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0007.htm" reference = "yes" title = "Transferring Files"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0010.htm" reference = "yes" title = "Sending Messages to other Conference Members"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0009.htm" reference = "yes" title = "Customizing Conference Options"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0008.htm" reference = "yes" title = "Consulting Conference History"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0011.htm" reference = "yes" title = "Leaving a Conference"/>
+  </ITEM>
+  <ITEM href = "dmnugat0100.htm" reference = "yes" title = "Managing Applicative Data">
+   <ITEM href = "dmnugat0101.htm" reference = "yes" title = "Importing Applicative Data from an Inserted Component"/>
+   <ITEM href = "dmnugat0102.htm" reference = "yes" title = "Importing Applicative Data from a Document in Session"/>
+   <ITEM href = "../cfyugdmu_C2/cfyugdmu0008.htm" reference = "yes" title = "Reordering Applicative Data"/>
+  </ITEM>
+  <ITEM href = "../cfyugcollab_C2/cfyugcollab0000.htm" reference = "yes" title = "Instant Collaboration">
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0013.htm" reference = "yes" title = "About Instant Collaboration"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab0014.htm" reference = "yes" title = "Accessing Instant Collaboration"/>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab1000.htm" reference = "yes" title = "Peer-to-Peer Collaboration">
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0001.htm" reference = "yes" title = "Creating a Business Card"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0002.htm" reference = "yes" title = "Connecting to the Community"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0003.htm" reference = "yes" title = "Searching for People in the Community"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0004.htm" reference = "yes" title = "Creating a Group"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0005.htm" reference = "yes" title = "Joining a Group"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0006.htm" reference = "yes" title = "Inviting other People to Join a Group"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0021.htm" reference = "yes" title = "Declaring your Availability Status"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0022.htm" reference = "yes" title = "Chatting with another Person"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0023.htm" reference = "yes" title = "Creating a 3D Conference"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0024.htm" reference = "yes" title = "Joining a 3D Conference"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0007.htm" reference = "yes" title = "Chatting with other People"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0008.htm" reference = "yes" title = "Publishing Viewpoints"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0009.htm" reference = "yes" title = "Receiving Viewpoints"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0010.htm" reference = "yes" title = "Sharing Documents"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0011.htm" reference = "yes" title = "Receiving Documents"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab0012.htm" reference = "yes" title = "Publishing Snapshots"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab1201.htm" reference = "yes" title = "Sharing the Mouse Pointer"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab1202.htm" reference = "yes" title = "Sharing Your Session"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab1203.htm" reference = "yes" title = "Sharing Annotated Views"/>
+   </ITEM>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollab2000.htm" reference = "yes" title = "Client/Server Collaboration">
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2111.htm" reference = "yes" title = "Connecting to the Community"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2116.htm" reference = "yes" title = "Disconnecting from the Community"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2113.htm" reference = "yes" title = "Adding a Group to your Community"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2114.htm" reference = "yes" title = "Adding Users to a Group"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2101.htm" reference = "yes" title = "Declaring Your Availability Status"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2102.htm" reference = "yes" title = "Checking Availability of other People"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2103.htm" reference = "yes" title = "Chatting with another Person"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2107.htm" reference = "yes" title = "Creating a Collaboration Meeting"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2108.htm" reference = "yes" title = "Joining a Collaboration Meeting"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab3000.htm" reference = "yes" title = "Working in a Collaboration Meeting"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2109.htm" reference = "yes" title = "Creating a 3d Conference"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2110.htm" reference = "yes" title = "Joining a 3d Conference"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2117.htm" reference = "yes" title = "Inviting More People to the Current 3d Conference"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2118.htm" reference = "yes" title = "Leaving the Current 3D Conference"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2204.htm" reference = "yes" title = "Chatting with other People"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2205.htm" reference = "yes" title = "Publishing Viewpoints"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2206.htm" reference = "yes" title = "Receiving Viewpoints"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2201.htm" reference = "yes" title = "Sharing the Mouse Pointer"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2202.htm" reference = "yes" title = "Sharing Your Session"/>
+    <ITEM href = "../cfyugcollab_C2/cfyugcollab2203.htm" reference = "yes" title = "Sharing Annotated Views"/>
+   </ITEM>
+   <ITEM href = "../cfyugcollab_C2/cfyugcollabwd0000.htm" reference = "yes" title = "Toolbars Description"/>
+  </ITEM>
+  <ITEM href = "dmnugat0700.htm" reference = "yes" title = "DMU Data Flow Processes">
+   <ITEM href = "dmnugat0706.htm" reference = "yes" title = "About DMU Data Flow Processes"/>
+   <ITEM href = "dmnugat0701.htm" reference = "yes" title = "Sharing a Mock-up with another Site"/>
+   <ITEM href = "dmnugat0702.htm" reference = "yes" title = "Studying a Variant"/>
+   <ITEM href = "dmnugat0703.htm" reference = "yes" title = "Preparing a Design Review"/>
+   <ITEM href = "dmnugat0704.htm" reference = "yes" title = "Archiving a CATProduct and Related Documents"/>
+   <ITEM href = "dmnugat0705.htm" reference = "yes" title = "Sharing a Stand-alone Light Copy of a Mock-up"/>
+  </ITEM>
+  <ITEM href = "dmnugat0400.htm" reference = "yes" title = "Running Batch Processes">
+   <ITEM href = "dmnugat0401.htm" reference = "yes" title = "Running the CATDMUUtility Batch Process"/>
+   <ITEM href = "dmnugat0409.htm" reference = "yes" title = "Running the CATDMUUtility2D Batch Process"/>
+   <ITEM href = "dmnugat0402.htm" reference = "yes" title = "Running the CATDMUCacheSettings Batch Process"/>
+   <ITEM href = "dmnugat0404.htm" reference = "yes" title = "Running the CATDMUCacheLocator Batch Process"/>
+   <ITEM href = "dmnugat0408.htm" reference = "yes" title = "Running the CATDMUCacheManager Batch Process"/>
+   <ITEM href = "dmnugat0403.htm" reference = "yes" title = "Running the CATDMUBuilder Batch Process"/>
+   <ITEM href = "dmnugat0405.htm" reference = "yes" title = "Running the CATDMUDistributor Batch Process"/>
+   <ITEM href = "dmnugat0406.htm" reference = "yes" title = "Running the CATDMUV4CacheForV5 Batch Process"/>
+   <ITEM href = "dmnugat0407.htm" reference = "yes" title = "Running the CATDMUSaveAsFrozen Batch Process"/>
+  </ITEM>
+  <ITEM href = "dmnugat0501.htm" reference = "yes" title = "Writing and Running a Macro"/>
+  <ITEM href = "dmnugat0801.htm" reference = "yes" title = "Inserting a Document from a Webpage"/>
+  <ITEM href = "dmnugat0800.htm" reference = "yes" title = "Directly Inserting a DMU document from the Windows Explorer"/>
+ </ITEM>
+ <ITEM href = "dmnugxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "../xomugdmn_C2/xomugdmnxm0100.htm" reference = "yes" title = "Interoperability between DMU Navigator and CATIA V4">
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0101.htm" reference = "yes" title = "Importing N4D Scenes into a DMU Navigator Session"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0102.htm" reference = "yes" title = "Sending Models from DMU to CATIA V4"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0103.htm" reference = "yes" title = "Opening a CATIA V4 Session in DMU Navigator"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0104.htm" reference = "yes" title = "Saving Version 5 CATProduct Documents As CATIA Version 4 Sessions (UNIX only)"/>
+  </ITEM>
+  <ITEM href = "../xomugdmn_C2/xomugdmnxm0200.htm" reference = "yes" title = "Interoperability between DMU Navigator and ENOVIAVPM">
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0201.htm" reference = "yes" title = "Saving DMU Applicative Data in ENOVIA VPM"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0202.htm" reference = "yes" title = "Creating a New Container Using Applicative Data from an Existing Container"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0203.htm" reference = "yes" title = "Recuperating a Context"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0204.htm" reference = "yes" title = "Working with ENOVIAVPM: Optimal PLM Usability with DMU Navigator"/>
+  </ITEM>
+  <ITEM href = "../xomugdmn_C2/xomugdmnxm0300.htm" reference = "yes" title = "Interoperability between DMU Navigator and ENOVIA 3d com">
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0301.htm" reference = "yes" title = "Loading Products from ENOVIA 3d com into DMU Navigator"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0302.htm" reference = "yes" title = "Viewing and Manipulating Products"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0303.htm" reference = "yes" title = "Saving Products"/>
+  </ITEM>
+  <ITEM href = "../xomugdmn_C2/xomugdmnxm0400.htm" reference = "yes" title = "Interoperability between DMU Navigator and ENOVIA V5 VPM">
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0402.htm" reference = "yes" title = "Creating a Technological Package"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0403.htm" reference = "yes" title = "Changing the Current Technological Package"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0404.htm" reference = "yes" title = "Creating a DMU Review in Tech Pack Context"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0405.htm" reference = "yes" title = "Saving a DMU Review in Tech Pack Context"/>
+   <ITEM href = "../xomugdmn_C2/xomugdmnxm0401.htm" reference = "yes" title = "Working with ENOVIA V5 VPM: Optimal PLM Usability with DMU Navigator"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "dmnugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "dmnugwd0100.htm" reference = "yes" title = "DMU Navigator Menu Bar"/>
+  <ITEM href = "dmnugwd0201.htm" reference = "yes" title = "DMU Review Creation Toolbar"/>
+  <ITEM href = "dmnugwd0202.htm" reference = "yes" title = "DMU Viewing Toolbar"/>
+  <ITEM href = "dmnugwd0206.htm" reference = "yes" title = "View Toolbar"/>
+  <ITEM href = "dmnugwd0203.htm" reference = "yes" title = "DMU 2D Marker Toolbar"/>
+  <ITEM href = "dmnugwd0205.htm" reference = "yes" title = "DMU Review Navigation Toolbar"/>
+  <ITEM href = "dmnugwd0210.htm" reference = "yes" title = "DMU Move Toolbar"/>
+  <ITEM href = "dmnugwd0204.htm" reference = "yes" title = "DMU Generic Animation Toolbar"/>
+  <ITEM href = "dmnugwd0212.htm" reference = "yes" title = "Automatic Clash Detection Toolbar"/>
+  <ITEM href = "dmnugwd0209.htm" reference = "yes" title = "Viewpoint Animation Toolbar"/>
+  <ITEM href = "dmnugwd0208.htm" reference = "yes" title = "Publishing Tools Toolbar"/>
+  <ITEM href = "dmnugwd0207.htm" reference = "yes" title = "DMU 2D Tools Toolbar"/>
+  <ITEM href = "dmnugwd0214.htm" reference = "yes" title = "DMU 2D Annotated Views Toolbar"/>
+  <ITEM href = "dmnugwd0215.htm" reference = "yes" title = "DMU 2D Viewing Toolbar"/>
+  <ITEM href = "dmnugwd0216.htm" reference = "yes" title = "DMU 2D Move Toolbar"/>
+  <ITEM href = "dmnugwd0211.htm" reference = "yes" title = "DMU Measure Toolbar"/>
+  <ITEM href = "dmnugwd0217.htm" reference = "yes" title = "DMU Geometry Creation Toolbar"/>
+  <ITEM href = "dmnugwd0218.htm" reference = "yes" title = "Cumulative Snap Toolbar"/>
+  <ITEM href = "dmnugwd0213.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "dmnugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascudmn_C2/bascudmn0700.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../bascudmn_C2/bascudmn0100.htm" reference = "yes" title = "DMU Navigator"/>
+  <ITEM href = "../bascudmn_C2/bascudmn0300.htm" reference = "yes" title = "DMU Marker"/>
+  <ITEM href = "../bascudmn_C2/bascudmn0500.htm" reference = "yes" title = "Multiprocess Settings"/>
+  <ITEM href = "../bascudmn_C2/bascudmn0200.htm" reference = "yes" title = "Overlay Settings"/>
+  <ITEM href = "../bascudmn_C2/bascudmn0600.htm" reference = "yes" title = "DMU 2D Workshop"/>
+  <ITEM href = "../bascupst_C2/bascupst0100.htm" reference = "yes" title = "Cache Management"/>
+  <ITEM href = "../bascupst_C2/bascupst0800.htm" reference = "yes" title = "Cgr Management"/>
+  <ITEM href = "../bascupst_C2/bascupst0600.htm" reference = "yes" title = "Product Visualization"/>
+  <ITEM href = "../bascupst_C2/bascupst0400.htm" reference = "yes" title = "Product Structure"/>
+  <ITEM href = "../bascugen_C2/bascudisplay0600.htm" reference = "yes" title = "Visualization"/>
+  <ITEM href = "../bascugen_C2/bascudisplay0200.htm" reference = "yes" title = "Navigation"/>
+  <ITEM href = "../bascugen_C2/bascucompatibility0700.htm" reference = "yes" title = "External Formats"/>
+  <ITEM href = "../bascugen_C2/bascucompatibility0100.htm" reference = "yes" title = "3D XML"/>
+ </ITEM>
+ <ITEM href = "dmnuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "dmnugix.htm" reference = "yes" title = "Index"/>
+</Root>

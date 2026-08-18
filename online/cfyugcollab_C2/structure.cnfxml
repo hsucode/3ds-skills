@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugcollab0000.htm" reference = "yes" title = "Instant Collaboration">
+  <ITEM href = "cfyugcollab0013.htm" reference = "yes" title = "About Instant Collaboration"/>
+  <ITEM href = "cfyugcollab0014.htm" reference = "yes" title = "Accessing Instant Collaboration"/>
+  <ITEM href = "cfyugcollab1000.htm" reference = "yes" title = "Peer-to-Peer Collaboration">
+   <ITEM href = "cfyugcollab0001.htm" reference = "yes" title = "Creating a Business Card"/>
+   <ITEM href = "cfyugcollab0002.htm" reference = "yes" title = "Connecting to the Community"/>
+   <ITEM href = "cfyugcollab0003.htm" reference = "yes" title = "Searching for People in the Community"/>
+   <ITEM href = "cfyugcollab0004.htm" reference = "yes" title = "Creating a Group"/>
+   <ITEM href = "cfyugcollab0005.htm" reference = "yes" title = "Joining a Group"/>
+   <ITEM href = "cfyugcollab0006.htm" reference = "yes" title = "Inviting other People to Join a Group"/>
+   <ITEM href = "cfyugcollab0021.htm" reference = "yes" title = "Declaring your Availability Status"/>
+   <ITEM href = "cfyugcollab0022.htm" reference = "yes" title = "Chatting with another Person"/>
+   <ITEM href = "cfyugcollab0023.htm" reference = "yes" title = "Creating a 3D Conference"/>
+   <ITEM href = "cfyugcollab0024.htm" reference = "yes" title = "Joining a 3D Conference"/>
+   <ITEM href = "cfyugcollab0007.htm" reference = "yes" title = "Chatting with other People"/>
+   <ITEM href = "cfyugcollab0008.htm" reference = "yes" title = "Publishing Viewpoints"/>
+   <ITEM href = "cfyugcollab0009.htm" reference = "yes" title = "Receiving Viewpoints"/>
+   <ITEM href = "cfyugcollab0010.htm" reference = "yes" title = "Sharing Documents"/>
+   <ITEM href = "cfyugcollab0011.htm" reference = "yes" title = "Receiving Documents"/>
+   <ITEM href = "cfyugcollab0012.htm" reference = "yes" title = "Publishing Snapshots"/>
+   <ITEM href = "cfyugcollab1201.htm" reference = "yes" title = "Sharing the Mouse Pointer"/>
+   <ITEM href = "cfyugcollab1202.htm" reference = "yes" title = "Sharing Your Session"/>
+   <ITEM href = "cfyugcollab1203.htm" reference = "yes" title = "Sharing Annotated Views"/>
+  </ITEM>
+  <ITEM href = "cfyugcollab2000.htm" reference = "yes" title = "Client/Server Collaboration">
+   <ITEM href = "cfyugcollab2111.htm" reference = "yes" title = "Connecting to the Community"/>
+   <ITEM href = "cfyugcollab2116.htm" reference = "yes" title = "Disconnecting from the Community"/>
+   <ITEM href = "cfyugcollab2113.htm" reference = "yes" title = "Adding a Group to your Community"/>
+   <ITEM href = "cfyugcollab2114.htm" reference = "yes" title = "Adding Users to a Group"/>
+   <ITEM href = "cfyugcollab2101.htm" reference = "yes" title = "Declaring Your Availability Status"/>
+   <ITEM href = "cfyugcollab2102.htm" reference = "yes" title = "Checking Availability of other People"/>
+   <ITEM href = "cfyugcollab2103.htm" reference = "yes" title = "Chatting with another Person"/>
+   <ITEM href = "cfyugcollab2107.htm" reference = "yes" title = "Creating a Collaboration Meeting"/>
+   <ITEM href = "cfyugcollab2108.htm" reference = "yes" title = "Joining a Collaboration Meeting"/>
+   <ITEM href = "cfyugcollab3000.htm" reference = "yes" title = "Working in a Collaboration Meeting"/>
+   <ITEM href = "cfyugcollab2109.htm" reference = "yes" title = "Creating a 3d Conference"/>
+   <ITEM href = "cfyugcollab2110.htm" reference = "yes" title = "Joining a 3d Conference"/>
+   <ITEM href = "cfyugcollab2117.htm" reference = "yes" title = "Inviting More People to the Current 3d Conference"/>
+   <ITEM href = "cfyugcollab2118.htm" reference = "yes" title = "Leaving the Current 3D Conference"/>
+   <ITEM href = "cfyugcollab2204.htm" reference = "yes" title = "Chatting with other People"/>
+   <ITEM href = "cfyugcollab2205.htm" reference = "yes" title = "Publishing Viewpoints"/>
+   <ITEM href = "cfyugcollab2206.htm" reference = "yes" title = "Receiving Viewpoints"/>
+   <ITEM href = "cfyugcollab2201.htm" reference = "yes" title = "Sharing the Mouse Pointer"/>
+   <ITEM href = "cfyugcollab2202.htm" reference = "yes" title = "Sharing Your Session"/>
+   <ITEM href = "cfyugcollab2203.htm" reference = "yes" title = "Sharing Annotated Views"/>
+  </ITEM>
+  <ITEM href = "cfyugcollabwd0000.htm" reference = "yes" title = "Toolbars Description"/>
+ </ITEM>
+</Root>

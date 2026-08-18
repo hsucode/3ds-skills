@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "sr1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "sr1ugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "sr1ugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "sr1uggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "sr1uggs02.htm" reference = "yes" title = "Setting Up Your Session"/>
+  <ITEM href = "sr1uggs03.htm" reference = "yes" title = "Creating Shapes on Existing Supports"/>
+  <ITEM href = "sr1uggs04.htm" reference = "yes" title = "Creating Point-to-Point Shapes"/>
+  <ITEM href = "sr1uggs05.htm" reference = "yes" title = "Creating Plates"/>
+  <ITEM href = "sr1uggs06.htm" reference = "yes" title = "Placing Cutouts"/>
+  <ITEM href = "sr1uggs07.htm" reference = "yes" title = "Placing Contextual Endcuts"/>
+  <ITEM href = "sr1uggs08.htm" reference = "yes" title = "Placing Small Assemblies"/>
+  <ITEM href = "../ucfug_C2/ucfuggs12.htm" reference = "yes" title = "Saving Documents"/>
+ </ITEM>
+ <ITEM href = "sr1ugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "sr1ugbt0100.htm" reference = "yes" title = "Creating Plates and Shapes">
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0101.htm" reference = "yes" title = "Creating Plates"/>
+   <ITEM href = "sr1ugbt0104.htm" reference = "yes" title = "Creating End Plates"/>
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0102.htm" reference = "yes" title = "Creating Shapes"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7001.htm" reference = "yes" title = "Using Section Manipulators"/>
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0103.htm" reference = "yes" title = "Creating Small Assemblies"/>
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1at0105.htm" reference = "yes" title = "Rules and Recommendations"/>
+  </ITEM>
+  <ITEM href = "sr1ugat1700.htm" reference = "yes" title = "Piece Parts">
+   <ITEM href = "sr1ugat1701.htm" reference = "yes" title = "Generating Piece Parts"/>
+   <ITEM href = "sr1ugat1702.htm" reference = "yes" title = "Attribute Transfer for Part Generation"/>
+   <ITEM href = "sr1uggat1703.htm" reference = "yes" title = "About Manage Piece Part"/>
+   <ITEM href = "sr1uggat1704.htm" reference = "yes" title = "Managing Piece Parts"/>
+   <ITEM href = "sr1uggat1705.htm" reference = "yes" title = "More about Manage Piece Part Command"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt0200.htm" reference = "yes" title = "Placing Features">
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0201.htm" reference = "yes" title = "Placing and Modifying Standard End Cuts"/>
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0202.htm" reference = "yes" title = "Placing Contextual End Cuts"/>
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0203.htm" reference = "yes" title = "Placing and Modifying Standard Slots"/>
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0206.htm" reference = "yes" title = "Placing Contextual Slots"/>
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0204.htm" reference = "yes" title = "Placing Cutouts"/>
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0205.htm" reference = "yes" title = "Removing and Modifying Cutouts"/>
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0207.htm" reference = "yes" title = "Coping Plates and Shapes"/>
+   <ITEM href = "sr1ugbt0208.htm" reference = "yes" title = "Modifying and Deleting Coping"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt0300.htm" reference = "yes" title = "Modifying Plates and Shapes">
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1bt0301.htm" reference = "yes" title = "Defining Cutback"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuresplit.htm" reference = "yes" title = "Splitting Plates and Shapes"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuremerge.htm" reference = "yes" title = "Merging Plates and Shapes"/>
+   <ITEM href = "sr1ugbt0302.htm" reference = "yes" title = "Modifying Shapes"/>
+   <ITEM href = "sr1ugbt0303.htm" reference = "yes" title = "Modifying Designs"/>
+   <ITEM href = "sr1ugbt0304.htm" reference = "yes" title = "Modifying Plates"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt0400.htm" reference = "yes" title = "Converting Profiles and Tagged Profiles">
+   <ITEM href = "sr1ugbt0401.htm" reference = "yes" title = "Converting Profiles"/>
+   <ITEM href = "sr1ugbt0403.htm" reference = "yes" title = "Creating Tagged Profile"/>
+   <ITEM href = "sr1ugbt0402.htm" reference = "yes" title = "Converting Tagged Profiles"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt0901.htm" reference = "yes" title = "Replacing User Defined Features"/>
+  <ITEM href = "../cfyugstructure_C2/cfyugstructuregrid.htm" reference = "yes" title = "Creating a Grid"/>
+  <ITEM href = "sr1ugat0100.htm" reference = "yes" title = "Managing Sections">
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuresectionprofile.htm" reference = "yes" title = "Sketching Profiles for User Sections"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuresectionnamechar.htm" reference = "yes" title = "Naming Section Characteristics"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuresectionanchor.htm" reference = "yes" title = "Defining Anchor Points for User Sections"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuredetailrep.htm" reference = "yes" title = "Creating a Detailed Representation"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuresectionparam.htm" reference = "yes" title = "Section Parameters Explained"/>
+   <ITEM href = "../ucfug_C2/ucfugat0410.htm" reference = "yes" title = "Generating Resolved Parts from Parametric Parts"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt0700.htm" reference = "yes" title = "Small Assemblies">
+   <ITEM href = "../cfyugsr1_C2/cfyugsr1at0103.htm" reference = "yes" title = "Defining Small Assemblies"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt0800.htm" reference = "yes" title = "Defining Detail Features">
+   <ITEM href = "../ucfug_C2/ucfugbt7101.htm" reference = "yes" title = "Defining Endcuts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt7102.htm" reference = "yes" title = "Defining Slots"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt0500.htm" reference = "yes" title = "Material Management">
+   <ITEM href = "../ucfug_C2/ucfugbt6001.htm" reference = "yes" title = "Defining Material for Profiles"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6002.htm" reference = "yes" title = "Defining Material for Plates"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6003.htm" reference = "yes" title = "Editing Material for Profiles"/>
+   <ITEM href = "../ucfug_C2/ucfugbt6004.htm" reference = "yes" title = "Editing Material for Plates"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt2200.htm" reference = "yes" title = "Managing Compartment Membership">
+   <ITEM href = "../ucfug_C2/ucfugbt2201.htm" reference = "yes" title = "Updating Compartment Membership"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2202.htm" reference = "yes" title = "Resolving Membership Conflicts"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2203.htm" reference = "yes" title = "Querying Compartment Membership"/>
+   <ITEM href = "../ucfug_C2/ucfugbt2204.htm" reference = "yes" title = "Locking Compartment Membership"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt1600.htm" reference = "yes" title = "Drawing Production">
+   <ITEM href = "../cfyugstructure_C2/cfyugstructuregengrid.htm" reference = "yes" title = "Generating Drawings Using Generative View Styles"/>
+   <ITEM href = "../cfyugstructure_C2/cfyugstructureoptions.htm" reference = "yes" title = "Generating Grid Visualization"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt0600.htm" reference = "yes" title = "Custom Attributes">
+   <ITEM href = "sr1ugbt0601.htm" reference = "yes" title = "Adding/Modifying Custom Attributes"/>
+  </ITEM>
+  <ITEM href = "sr1ugbt1500.htm" reference = "yes" title = "Catalogs">
+   <ITEM href = "sr1ugbt1501.htm" reference = "yes" title = "Resolved Sections Catalog: Overview"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0411.htm" reference = "yes" title = "Creating a Specifications Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0418.htm" reference = "yes" title = "Creating a Standard Opening Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0417.htm" reference = "yes" title = "Creating a Structure Detailing Features Catalog"/>
+   <ITEM href = "../ucfug_C2/ucfugcu0416.htm" reference = "yes" title = "Adding Detailing Features to a Catalog"/>
+  </ITEM>
+  <ITEM href = "sr1ugat0200.htm" reference = "yes" title = "Managing Your Project">
+   <ITEM href = "../cfyugstructure_C2/cfyugstructurecache.htm" reference = "yes" title = "Working with a Cache System"/>
+   <ITEM href = "sr1ugat0201.htm" reference = "yes" title = "Managing Project Resources">
+    <ITEM href = "../ucfug_C2/ucfugcu0701.htm" reference = "yes" title = "Using the PRM Command"/>
+    <ITEM href = "../ucfug_C2/ucfugcu0702.htm" reference = "yes" title = "Checking a PRM File for Errors"/>
+    <ITEM href = "../ucfug_C2/ucfugcu0703.htm" reference = "yes" title = "Understanding Project Resource Management"/>
+    <ITEM href = "../ucfug_C2/ucfugcu0706.htm" reference = "yes" title = "List of PRM Resources"/>
+   </ITEM>
+   <ITEM href = "sr1ugut0400.htm" reference = "yes" title = "About the Feature Dictionary"/>
+   <ITEM href = "sr1ugut1801.htm" reference = "yes" title = "Importing and Exporting SDNF files">
+    <ITEM href = "sr1ugat0801.htm" reference = "yes" title = "Exporting SDNF"/>
+    <ITEM href = "sr1ugat0802.htm" reference = "yes" title = "Importing SDNF"/>
+   </ITEM>
+   <ITEM href = "sr1ugut1800.htm" reference = "yes" title = "Querying or Modifying Properties of an Object">
+    <ITEM href = "sr1ugbt1801.htm" reference = "yes" title = "Edit or Display Properties of an Object"/>
+    <ITEM href = "../ucfug_C2/ucfugbt1802.htm" reference = "yes" title = "Filter Shown Properties of an Object"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "sr1ugat0600.htm" reference = "yes" title = "Exporting Structure Skeletons"/>
+  <ITEM href = "sr1ugat0400.htm" reference = "yes" title = "Using Older Shapes and Plates in Release 11 Onwards"/>
+  <ITEM href = "sr1ugat0300.htm" reference = "yes" title = "Migrating V4 Structure Elements">
+   <ITEM href = "sr1ugat0301.htm" reference = "yes" title = "Updating the Mapping Table"/>
+   <ITEM href = "sr1ugat0302.htm" reference = "yes" title = "Migrating the V4 Structure Model"/>
+   <ITEM href = "sr1ugat0303.htm" reference = "yes" title = "Copying a V4 Section Geometry"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "sr1ugbt3000.htm" reference = "yes" title = "Interoperability with ENOVIA LCA">
+  <ITEM href = "sr1ugbt3100.htm" reference = "yes" title = "Working with ENOVIA LCA: Optimal CATIA PLM Usability"/>
+  <ITEM href = "../ucfug_C2/ucfugbt3001.htm" reference = "yes" title = "Creating a Product"/>
+  <ITEM href = "../ucfug_C2/ucfugbt3002.htm" reference = "yes" title = "Importing a Product"/>
+  <ITEM href = "../ucfug_C2/ucfugbt3005.htm" reference = "yes" title = "Using Work Packages"/>
+  <ITEM href = "../ucfug_C2/ucfugbt3006.htm" reference = "yes" title = "Saving a Work Package"/>
+  <ITEM href = "../ucfug_C2/ucfugbt3007.htm" reference = "yes" title = "Organizing Work Packages"/>
+  <ITEM href = "sr1ugbt4000.htm" reference = "yes" title = "Customizing for ENOVIA">
+   <ITEM href = "../ucfug_C2/ucfugcu4001.htm" reference = "yes" title = "Setup for Enovia"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "sr1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "sr1ugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "sr1ugwd0200.htm" reference = "yes" title = "Physical Plates and Shapes">
+   <ITEM href = "../ucfug_C2/ucfugcu4005.htm" reference = "yes" title = "Using Catalogs"/>
+  </ITEM>
+  <ITEM href = "sr1ugwd0300.htm" reference = "yes" title = "Tools"/>
+  <ITEM href = "sr1ugwd0400.htm" reference = "yes" title = "Miscellaneous"/>
+  <ITEM href = "sr1ugwd0500.htm" reference = "yes" title = "SDNF Translator"/>
+ </ITEM>
+ <ITEM href = "sr1ugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascusr1_C2/bascusr10000.htm" reference = "yes" title = "General"/>
+  <ITEM href = "../cfyugstructure_C2/cfyugstructuresettings.htm" reference = "yes" title = "Managing Structure Settings via a VB Macro"/>
+ </ITEM>
+ <ITEM href = "sr1uggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "sr1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

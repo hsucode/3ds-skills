@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cclugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cclugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "cclugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "cclugut0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "cclugut0001.htm" reference = "yes" title = "About the Design-Analysis Process"/>
+  <ITEM href = "cclugut0002.htm" reference = "yes" title = "About Zones"/>
+  <ITEM href = "cclugut0003.htm" reference = "yes" title = "About Analysis Plies"/>
+  <ITEM href = "cclugut0100.htm" reference = "yes" title = "Importing the Initial Model in CATIA"/>
+  <ITEM href = "cclugut0200.htm" reference = "yes" title = "Exporting to the Analysis Environment">
+   <ITEM href = "cclugut0210.htm" reference = "yes" title = "Exporting Plies"/>
+   <ITEM href = "cclugut0220.htm" reference = "yes" title = "Creating Layup Files"/>
+   <ITEM href = "cclugut0201.htm" reference = "yes" title = "Nastran Export Options"/>
+   <ITEM href = "cclugut0202.htm" reference = "yes" title = "ANSYS Export Options"/>
+   <ITEM href = "cclugut0203.htm" reference = "yes" title = "ANSYS XML Export"/>
+  </ITEM>
+  <ITEM href = "cclugut0300.htm" reference = "yes" title = "Importing Updated Model in CATIA">
+   <ITEM href = "cclugut0310.htm" reference = "yes" title = "Importing Contours"/>
+   <ITEM href = "cclugut0320.htm" reference = "yes" title = "Importing Plies"/>
+  </ITEM>
+  <ITEM href = "cclugut0400.htm" reference = "yes" title = "Batch Mode: Export"/>
+ </ITEM>
+ <ITEM href = "cclugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "cclugwd0101.htm" reference = "yes" title = "Composites Link Menu Bar"/>
+  <ITEM href = "cclugwd0201.htm" reference = "yes" title = "Composites Link Toolbar"/>
+ </ITEM>
+ <ITEM href = "cclugix.htm" reference = "yes" title = "Index"/>
+</Root>

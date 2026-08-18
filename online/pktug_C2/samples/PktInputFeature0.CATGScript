@@ -1,0 +1,40 @@
+Line isa CATPart
+{
+        Line isa Part
+        {
+                OBody isa OpenBodyFeature
+                {
+                        Po1 isa  GSMPoint
+                        {
+                                PointType = 0;
+                                TypeObject isa GSMPointCoord
+                                {
+                                        X = 50mm;               
+                                        Y = 100mm;
+                                        Z = 150mm;
+                                }
+                        }
+                        Po2 isa  GSMPoint
+                        {
+                                PointType = 0;
+                                TypeObject isa GSMPointCoord
+                                {
+                                        X = 50mm;
+                                        Y = 0mm;
+                                        Z = 150mm;
+                                }
+                        }  
+                      /*
+                      L isa GSMLine
+                        {
+                                LineType = 0;
+                                TypeObject isa GSMLinePtPt
+                                {
+                                        FirstPoint = object: Input : Feature "Select the first point of the line";
+                                       SecondPoint = object : ..\..\Po2;
+                                }
+                        } 
+                        */         
+                }
+        }
+}

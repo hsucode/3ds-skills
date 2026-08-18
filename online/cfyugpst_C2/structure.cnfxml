@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugpst0100.htm" reference = "yes" title = "Displaying the Bill of Material (BOM)"/>
+ <ITEM href = "cfyugpstsymbol3.htm" reference = "yes" title = "Product Structure Symbols">
+  <ITEM href = "cfyugpstkwxproductpackage.htm" reference = "yes" title = "Product Structure Package"/>
+ </ITEM>
+</Root>

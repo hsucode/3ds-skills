@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "pstugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "pstugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "pstugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "pstugbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "pstugbt0334.htm" reference = "yes" title = "Entering the Product Structure Workbench"/>
+  <ITEM href = "pstugbt0345.htm" reference = "yes" title = "About Modified Status when editing a CATProduct"/>
+  <ITEM href = "pstugbt0329.htm" reference = "yes" title = "Selecting Products only"/>
+  <ITEM href = "pstugbt0331.htm" reference = "yes" title = "Selecting Modes"/>
+  <ITEM href = "pstugbt0302.htm" reference = "yes" title = "Inserting a New Component"/>
+  <ITEM href = "pstugbt0303.htm" reference = "yes" title = "Inserting a New Part"/>
+  <ITEM href = "pstugbt0311.htm" reference = "yes" title = "Inserting a New Product"/>
+  <ITEM href = "pstugbt0304.htm" reference = "yes" title = "Inserting Existing Components"/>
+  <ITEM href = "pstugbt0321.htm" reference = "yes" title = "Inserting CATPart/CATProduct Documents from a Catalog"/>
+  <ITEM href = "pstugbt0315.htm" reference = "yes" title = "Loading Components"/>
+  <ITEM href = "pstugbt0305.htm" reference = "yes" title = "Unloading Components"/>
+  <ITEM href = "pstugbt0318.htm" reference = "yes" title = "Using the Selective Load">
+   <ITEM href = "pstugbt0339.htm" reference = "yes" title = "Specifying the Depth Level when opening Product Structure"/>
+  </ITEM>
+  <ITEM href = "pstugbt0316.htm" reference = "yes" title = "Setting up the Design Mode"/>
+  <ITEM href = "pstugbt0309.htm" reference = "yes" title = "Setting up the Visualization Mode"/>
+  <ITEM href = "pstugbt0312.htm" reference = "yes" title = "Deactivating / Activating Node"/>
+  <ITEM href = "pstugbt0313.htm" reference = "yes" title = "Deactivating / Activating a Terminal Node">
+   <ITEM href = "pstugbt0338.htm" reference = "yes" title = "Activating a Terminal Node with a Progress Bar"/>
+  </ITEM>
+  <ITEM href = "pstugbt0310.htm" reference = "yes" title = "Managing Representations"/>
+  <ITEM href = "pstugbt0317.htm" reference = "yes" title = "Reordering the Tree"/>
+  <ITEM href = "pstugbt0323.htm" reference = "yes" title = "Isolating Part"/>
+  <ITEM href = "pstugbt0330.htm" reference = "yes" title = "Deactivating / Activating a Component"/>
+  <ITEM href = "pstugbt0325.htm" reference = "yes" title = "Defining Contextual Links">
+   <ITEM href = "pstugbt0336.htm" reference = "yes" title = "Defining Contextual Links"/>
+  </ITEM>
+  <ITEM href = "pstugbt0320.htm" reference = "yes" title = "Using Flexible Sub-Products"/>
+  <ITEM href = "pstugbt0333.htm" reference = "yes" title = "Moving the Components of a Sub-Product in the Parent Product"/>
+  <ITEM href = "pstugbt0332.htm" reference = "yes" title = "Applying Overload Position on Reference during &quot;Rigidification&quot; command"/>
+  <ITEM href = "pstugbt0342.htm" reference = "yes" title = "Reusing your Product Structure">
+   <ITEM href = "pstugbt0343.htm" reference = "yes" title = "Cutting\, Copying\, Pasting Objects"/>
+   <ITEM href = "pstugbt0344.htm" reference = "yes" title = "Paste Special"/>
+  </ITEM>
+  <ITEM href = "pstugbt0308.htm" reference = "yes" title = "Replacing a Component">
+   <ITEM href = "pstugbt0322.htm" reference = "yes" title = "Replacing on a Specific Instance or All Instances"/>
+  </ITEM>
+  <ITEM href = "pstugbt0306.htm" reference = "yes" title = "Editing Components"/>
+  <ITEM href = "pstugbt0307.htm" reference = "yes" title = "Modifying Component Properties"/>
+  <ITEM href = "pstugbt0341.htm" reference = "yes" title = "Managing Graphic Properties in products"/>
+  <ITEM href = "pstugbt0301.htm" reference = "yes" title = "Naming or Renaming a product"/>
+  <ITEM href = "pstugbt0319.htm" reference = "yes" title = "Generating Numbering"/>
+  <ITEM href = "pstugbt0340.htm" reference = "yes" title = "Saving a CATProduct As Text"/>
+  <ITEM href = "../cfyugpst_C2/cfyugpst0100.htm" reference = "yes" title = "Displaying the Bill Of Material (BOM)"/>
+  <ITEM href = "pstugbt0328.htm" reference = "yes" title = "Managing the BOM"/>
+  <ITEM href = "pstugbt0326.htm" reference = "yes" title = "Capacity not to take into account a component in BOM Extraction"/>
+  <ITEM href = "pstugbt0324.htm" reference = "yes" title = "Searching on BOM Attributes"/>
+  <ITEM href = "pstugbt0327.htm" reference = "yes" title = "Managing a Resource thanks to Resource Modeler"/>
+  <ITEM href = "pstugbt0400.htm" reference = "yes" title = "Interoperability with Knowledge Expert">
+   <ITEM href = "../cfyugpst_C2/cfyugpstkwxproductpackage.htm" reference = "yes" title = "Product Structure Package"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "../xomugpst_C2/xomugpstxm0000.htm" reference = "yes" title = "Product Structure Infrastructure Interoperability">
+  <ITEM href = "../xomugpst_C2/xomugpstxm0100.htm" reference = "yes" title = "ENOVIA LCA Interoperability">
+   <ITEM href = "../xomugpst_C2/xomugpstxm0101.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Product Structure">
+    <ITEM href = "../xomugpst_C2/xomugpstxm0102.htm" reference = "yes" title = "Special Rules for Saving CATIA V5 Data into ENOVIA LCA"/>
+    <ITEM href = "../xomugpst_C2/xomugpstxm0106.htm" reference = "yes" title = "Unloading Components from the ENOVIA LCA toolbar or ENOVIA VPM Toolbar (Unload Branch)"/>
+    <ITEM href = "../xomugpst_C2/xomugpstxm0103.htm" reference = "yes" title = "Contextual Link Rules in CATIA V5 and ENOVIA LCA"/>
+    <ITEM href = "../xomugpst_C2/xomugpstxm0107.htm" reference = "yes" title = "Managing Shapes"/>
+    <ITEM href = "../xomugpst_C2/xomugpstxm0105.htm" reference = "yes" title = "Copying / Pasting an ENOVIA LCA Product on a File Product"/>
+   </ITEM>
+   <ITEM href = "../xomugpst_C2/xomugpstxm0104.htm" reference = "yes" title = "Work Breakdown Structure (WBS)"/>
+  </ITEM>
+  <ITEM href = "../xomugpst_C2/xomugpstxm0300.htm" reference = "yes" title = "ENOVIA VPM Interoperability">
+   <ITEM href = "../xomugpst_C2/xomugpstxm0303.htm" reference = "yes" title = "Optimal CATIA PLM Usability for Product Structure">
+    <ITEM href = "../xomugpst_C2/xomugpstxm0304.htm" reference = "yes" title = "Contextual Link Rules in CATIA V5 and ENOVIA VPM"/>
+   </ITEM>
+   <ITEM href = "../xomugpst_C2/xomugpstxm0301.htm" reference = "yes" title = "Replacing a Reference to an Instance"/>
+   <ITEM href = "../xomugpst_C2/xomugpstxm0302.htm" reference = "yes" title = "Unloading References"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "pstugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "pstugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "pstugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "pstugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "../bascupst_C2/bascupst0000.htm" reference = "yes" title = "Product Structure">
+  <ITEM href = "../bascupst_C2/bascupst0100.htm" reference = "yes" title = "Cache Management"/>
+  <ITEM href = "../bascupst_C2/bascupst0800.htm" reference = "yes" title = "Cgr Management"/>
+  <ITEM href = "../bascupst_C2/bascupst0200.htm" reference = "yes" title = "ENOVIA VPM"/>
+  <ITEM href = "../bascupst_C2/bascupst0300.htm" reference = "yes" title = "Nodes Customization"/>
+  <ITEM href = "../bascupst_C2/bascupst0400.htm" reference = "yes" title = "Product Structure"/>
+  <ITEM href = "../bascupst_C2/bascupst0600.htm" reference = "yes" title = "Product Visualization"/>
+  <ITEM href = "../bascupst_C2/bascupst0700.htm" reference = "yes" title = "Reconciliation"/>
+  <ITEM href = "../bascupst_C2/bascupst0500.htm" reference = "yes" title = "Tree Customization"/>
+  <ITEM href = "../bascupst_C2/bascupst1100.htm" reference = "yes" title = "WorkPackage Managemet"/>
+ </ITEM>
+ <ITEM href = "pstuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "pstugix.htm" reference = "yes" title = "Index"/>
+</Root>

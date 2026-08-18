@@ -1,0 +1,15 @@
+Language="VBSCRIPT"
+
+Sub CATMain()
+
+InputFile="E:\users\Catalogs\BatchCatalog.csv"
+OutputFile="E:\users\Catalogs\Catalog_Result.catalog"
+
+Dim Catalog As Document
+set Catalog=CATIA.Documents.Add("CatalogDocument")
+
+Catalog.CreateCatalogFromcsv InputFile, OutputFile
+
+Catalog.Close
+
+End Sub

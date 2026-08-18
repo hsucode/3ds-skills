@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugactmgmtut0000.htm" reference = "yes" title = "Common Activity Management Functionalities">
+  <ITEM href = "cfyugactmgmtrevproc.htm" reference = "yes" title = "Reversing the Process"/>
+  <ITEM href = "cfyugactmgmtut0100.htm" reference = "yes" title = "Loading Products and Resources"/>
+  <ITEM href = "cfyugactmgmtreordrprdres.htm" reference = "yes" title = "Reordering Product or Resource Lists"/>
+  <ITEM href = "cfyugactmgmtut0105.htm" reference = "yes" title = "Adding a Process Library File to Use for the Current Process"/>
+  <ITEM href = "cfyugactmgmtut0110.htm" reference = "yes" title = "Adding Activities to a Process"/>
+  <ITEM href = "cfyugactmgmtut0115.htm" reference = "yes" title = "Linking Activities"/>
+  <ITEM href = "cfyugactmgmtut0116.htm" reference = "yes" title = "Synchronizing the End and Start Times for Processes"/>
+  <ITEM href = "cfyugactmgmtut0120.htm" reference = "yes" title = "Creating a Basic Process Library">
+   <ITEM href = "cfyugactmgmtut0121.htm" reference = "yes" title = "Adding Attributes to an Activity"/>
+   <ITEM href = "cfyugactmgmtut0122.htm" reference = "yes" title = "Synchronizing the Attributes of an Activity Subtype"/>
+   <ITEM href = "cfyugactmgmtut0123.htm" reference = "yes" title = "Setting the Associated Operator for an Activity"/>
+  </ITEM>
+  <ITEM href = "cfyugactmgmtut0125.htm" reference = "yes" title = "Assigning Products and Resources"/>
+  <ITEM href = "cfyugactmgmtut0135.htm" reference = "yes" title = "Specify Attribute Values"/>
+  <ITEM href = "cfyugactmgmtut0130.htm" reference = "yes" title = "Deleting Relations in the Process Hierarchy"/>
+  <ITEM href = "cfyugactmgmtut0407.htm" reference = "yes" title = "Assigning an Output Product to an Activity"/>
+  <ITEM href = "cfyugactmgmtut0409.htm" reference = "yes" title = "Assigning Products as Process First Processes Product"/>
+  <ITEM href = "cfyugactmgmtut0600.htm" reference = "yes" title = "Altering PERT Chart Layout"/>
+  <ITEM href = "cfyugactmgmtut0701.htm" reference = "yes" title = "Managing Hyperlinks Associated with an Activity"/>
+  <ITEM href = "cfyugactmgmtut0702.htm" reference = "yes" title = "Going to Hyperlinks"/>
+  <ITEM href = "cfyugactmgmtut1300.htm" reference = "yes" title = "Creating the Camera within a Product"/>
+  <ITEM href = "cfyugactmgmtut1700.htm" reference = "yes" title = "Viewing and Exporting an MBOM"/>
+  <ITEM href = "cfyugactmgmtut1701.htm" reference = "yes" title = "Remove relation for MBOM viewer"/>
+  <ITEM href = "cfyugactmgmtut800.htm" reference = "yes" title = "Precedence Constraints Management"/>
+  <ITEM href = "cfyugactmgmtut815.htm" reference = "yes" title = "Using Process Constraint Verification for the Display of Products and Resources">
+   <ITEM href = "cfyugactmgmtut820.htm" reference = "yes" title = "Assigning a Process ID Using VB Script Processes"/>
+  </ITEM>
+  <ITEM href = "cfyugactmgmtut825.htm" reference = "yes" title = "Cross-Highlighting Assigned Objects"/>
+  <ITEM href = "cfyugactmgmtut830.htm" reference = "yes" title = "Adding Images to Activities"/>
+ </ITEM>
+</Root>

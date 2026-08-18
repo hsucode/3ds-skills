@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugelecadaptativepart.htm" reference = "yes" title = "Creating an Adaptative Part"/>
+ <ITEM href = "cfyugelecretainerrouting.htm" reference = "yes" title = "Routing Bundle Segments through Retainers"/>
+ <ITEM href = "cfyugelecselectiveloading.htm" reference = "yes" title = "Selective Loading in Electrical Products"/>
+ <ITEM href = "cfyugelecnetworkassistant.htm" reference = "yes" title = "Using the Network Assistant"/>
+ <ITEM href = "cfyugElecExternaldata01.htm" reference = "yes" title = "Electrical Integration from External Data">
+  <ITEM href = "cfyugElecExternaldata02.htm" reference = "yes" title = "Environment Settings"/>
+  <ITEM href = "cfyugElecExternaldata03.htm" reference = "yes" title = "Setting up the Electrical Process Interfacing"/>
+  <ITEM href = "cfyugElecExternaldata04.htm" reference = "yes" title = "Selecting Systems from External Data"/>
+  <ITEM href = "cfyugElecExternaldata05.htm" reference = "yes" title = "Placing Devices from External Data"/>
+  <ITEM href = "cfyugElecExternaldata06.htm" reference = "yes" title = "Creating the Cable Harness"/>
+  <ITEM href = "cfyugElecExternaldata07.htm" reference = "yes" title = "Placing Internal Splices"/>
+  <ITEM href = "cfyugElecExternaldata08.htm" reference = "yes" title = "Automatic Routing"/>
+  <ITEM href = "cfyugElecExternaldata09.htm" reference = "yes" title = "Exporting Data from CATIA"/>
+ </ITEM>
+ <ITEM href = "cfyugElecExternaldata10.htm" reference = "yes" title = "Electrical Data Exchange Format">
+  <ITEM href = "cfyugElecExternaldata11.htm" reference = "yes" title = "Describing the iXF Electrical Schema"/>
+  <ITEM href = "cfyugElecExternaldata12.htm" reference = "yes" title = "Considering the iXF Schema in Greater Depth"/>
+ </ITEM>
+ <ITEM href = "cfyugElecExternaldata13.htm" reference = "yes" title = "Considering External Data Routing in Greater Depth"/>
+ <ITEM href = "cfyugelecHmt0000.htm" reference = "yes" title = "Protective Coverings of Given Length - Methodology">
+  <ITEM href = "cfyugelecHmt0100.htm" reference = "yes" title = "Creating a Protective Covering of Given Length"/>
+  <ITEM href = "cfyugelecHmt0200.htm" reference = "yes" title = "Instantiating a Protective Covering of Given Length"/>
+ </ITEM>
+ <ITEM href = "cfyugelecint0001.htm" reference = "yes" title = "V4/V5 Electrical Data Migration">
+  <ITEM href = "cfyugelecint0002.htm" reference = "yes" title = "Methodology"/>
+  <ITEM href = "cfyugelecint0003.htm" reference = "yes" title = "Migrating Step by Step..."/>
+  <ITEM href = "cfyugelecint0004.htm" reference = "yes" title = "V4 - V5 Mapping"/>
+  <ITEM href = "cfyugelecint0006.htm" reference = "yes" title = "Reference Information"/>
+  <ITEM href = "cfyugelecint0005.htm" reference = "yes" title = "Frequently Asked Questions"/>
+ </ITEM>
+ <ITEM href = "cfyugElecFiltering01.htm" reference = "yes" title = "Filtering Wires Based on External Configuration System"/>
+ <ITEM href = "cfyugelecspectree.htm" reference = "yes" title = "Electrical Workbench Specification Tree"/>
+ <ITEM href = "cfyugelecrelatedobjects.htm" reference = "yes" title = "Viewing Related Objects"/>
+ <ITEM href = "cfyugelecproperties.htm" reference = "yes" title = "Editing Electrical Properties"/>
+ <ITEM href = "cfyugelecreport0203.htm" reference = "yes" title = "Defining the Report Format"/>
+ <ITEM href = "cfyugelecreport0204.htm" reference = "yes" title = "Generating a Report"/>
+</Root>

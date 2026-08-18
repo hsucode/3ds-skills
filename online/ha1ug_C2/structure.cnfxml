@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "ha1ugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "ha1ugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "ha1ugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "ha1uggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "ha1uggs02.htm" reference = "yes" title = "Opening the File"/>
+  <ITEM href = "ha1uggs03.htm" reference = "yes" title = "Checking the Topology of the Part"/>
+  <ITEM href = "ha1uggs04.htm" reference = "yes" title = "Checking the Geometry"/>
+  <ITEM href = "ha1uggs05.htm" reference = "yes" title = "Repairing the Part"/>
+  <ITEM href = "ha1uggs06.htm" reference = "yes" title = "Creating the Join"/>
+  <ITEM href = "ha1uggs07.htm" reference = "yes" title = "Creating a Closed Surface"/>
+ </ITEM>
+ <ITEM href = "ha1ugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "ha1ugbt0100.htm" reference = "yes" title = "Checking the Topology of Faces"/>
+  <ITEM href = "ha1ugbt0700.htm" reference = "yes" title = "Checking the Orientation of Faces"/>
+  <ITEM href = "ha1ugbt0200.htm" reference = "yes" title = "Checking Connections between Surfaces"/>
+  <ITEM href = "ha1ugbt0900.htm" reference = "yes" title = "Comparing Parts">
+   <ITEM href = "ha1ugbt0901.htm" reference = "yes" title = "Comparing Parts with the Quick Method"/>
+   <ITEM href = "ha1ugbt0902.htm" reference = "yes" title = "Comparing Parts with the Detailed Method"/>
+  </ITEM>
+  <ITEM href = "ha1ugbt0903.htm" reference = "yes" title = "Comparing and Reviewing Parts"/>
+  <ITEM href = "ha1ugbt0300.htm" reference = "yes" title = "Performing a Local Join"/>
+  <ITEM href = "ha1ugbt0400.htm" reference = "yes" title = "Performing a Local Healing"/>
+  <ITEM href = "ha1ugbt0500.htm" reference = "yes" title = "Smoothing Face Boundaries"/>
+  <ITEM href = "ha1ugbt0600.htm" reference = "yes" title = "Displaying or Hiding Surface Boundaries"/>
+  <ITEM href = "ha1ugbt0800.htm" reference = "yes" title = "Applying the Geometrical Display"/>
+ </ITEM>
+ <ITEM href = "ha1ugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "ha1ugwd0100.htm" reference = "yes" title = "Menu Bar Description"/>
+  <ITEM href = "ha1ugwd0200.htm" reference = "yes" title = "Tool Bars"/>
+  <ITEM href = "ha1ugwd0300.htm" reference = "yes" title = "Specification Tree"/>
+ </ITEM>
+ <ITEM href = "ha1ugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "ha1ugrf0200.htm" reference = "yes" title = "Face Checker Parameters"/>
+  <ITEM href = "ha1ugrf0300.htm" reference = "yes" title = "Face Orientation Parameters"/>
+  <ITEM href = "ha1ugrf0100.htm" reference = "yes" title = "Surface Connection Checker Parameters"/>
+  <ITEM href = "ha1ugrf0400.htm" reference = "yes" title = "Local Join Parameters"/>
+  <ITEM href = "ha1ugrf0500.htm" reference = "yes" title = "Local Healing Parameters"/>
+  <ITEM href = "ha1ugrf0600.htm" reference = "yes" title = "Face Smoothing Parameters"/>
+ </ITEM>
+ <ITEM href = "ha1uggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "ha1ugix.htm" reference = "yes" title = "Index"/>
+</Root>

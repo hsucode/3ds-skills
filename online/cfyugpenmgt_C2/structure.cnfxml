@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugat1200.htm" reference = "yes" title = "Penetration Management">
+  <ITEM href = "cfyugpenmgtat1201.htm" reference = "yes" title = "Querying for Penetrations"/>
+  <ITEM href = "cfyugpenmgtat1202.htm" reference = "yes" title = "Creating a Cutout Sketch"/>
+  <ITEM href = "cfyugpenmgtat1204.htm" reference = "yes" title = "Adding an Object to a Penetration"/>
+  <ITEM href = "cfyugpenmgtat1205.htm" reference = "yes" title = "Adding Clash to a Penetration"/>
+  <ITEM href = "cfyugpenmgtat1206.htm" reference = "yes" title = "Creating a Penetration"/>
+  <ITEM href = "cfyugpenmgtat1207.htm" reference = "yes" title = "Creating a Penetration with Workflow"/>
+  <ITEM href = "cfyugpenmgtat1208.htm" reference = "yes" title = "Viewing and Editing Penetration Properties"/>
+  <ITEM href = "cfyugpenmgtat1209.htm" reference = "yes" title = "Showing Cutouts"/>
+  <ITEM href = "cfyugpenmgtat1210.htm" reference = "yes" title = "Validating and Updating a Penetration"/>
+  <ITEM href = "cfyugpenmgtcu1501.htm" reference = "yes" title = "Penetration Management Setup"/>
+ </ITEM>
+</Root>

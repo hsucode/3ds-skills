@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dulugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dulugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "dulugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "dulugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dulugbt0100.htm" reference = "yes" title = "Requirements"/>
+  <ITEM href = "dulugbt0200.htm" reference = "yes" title = "Methodologies and Advice"/>
+  <ITEM href = "dulugbt0300.htm" reference = "yes" title = "Initializing the Environment">
+   <ITEM href = "dulugbt0302.htm" reference = "yes" title = "Initializing the Environment for Direct Mode"/>
+  </ITEM>
+  <ITEM href = "dulugbt0400.htm" reference = "yes" title = "Importing UG Data">
+   <ITEM href = "dulugbt0401.htm" reference = "yes" title = "Importing Part or Assembly Files Interactively"/>
+   <ITEM href = "dulugbt0402.htm" reference = "yes" title = "Importing UG Data Interactively in 3d com"/>
+   <ITEM href = "dulugbt0403.htm" reference = "yes" title = "Loading a UG file Interactively into DMU via 3dcom"/>
+  </ITEM>
+  <ITEM href = "dulugbt0500.htm" reference = "yes" title = "Translating UG files from the Command Line"/>
+  <ITEM href = "dulugbt0600.htm" reference = "yes" title = "Improved Associativity Support on MultiCAD Data"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxsnap.htm" reference = "yes" title = "Snapping Imported Components"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxcheckupdate.htm" reference = "yes" title = "Checking and Updating the Status of Assemblies"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxreplacelink.htm" reference = "yes" title = "Replacing MultiCAD Links"/>
+  <ITEM href = "../cfyugcax_C2/cfyugtroubleshooting.htm" reference = "yes" title = "Trouble Shooting"/>
+  <ITEM href = "../cfyugcax_C2/cfyugcaxreport.htm" reference = "yes" title = "About Report and Error Files"/>
+ </ITEM>
+ <ITEM href = "dulugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascugen_C2/bascucompatibility0700.htm" reference = "yes" title = "External Formats"/>
+ </ITEM>
+ <ITEM href = "duluggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "dulugix.htm" reference = "yes" title = "Index"/>
+</Root>

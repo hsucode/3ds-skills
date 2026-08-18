@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfougssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "cfougpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "cfougwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "cfouggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "cfouggs02.htm" reference = "yes" title = "Accessing the Cast and Forged Part Optimizer Capabilities"/>
+  <ITEM href = "cfouggs03.htm" reference = "yes" title = "Using the Sew Surface Capability"/>
+  <ITEM href = "cfouggs04.htm" reference = "yes" title = "Using the Advanced Draft Capability"/>
+  <ITEM href = "cfouggs05.htm" reference = "yes" title = "Filleting While Keeping an Edge"/>
+ </ITEM>
+ <ITEM href = "cfougbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "../cfyugprt_C2/cfyugprtautofillet.htm" reference = "yes" title = "Autofilleting"/>
+  <ITEM href = "cfougbt0400.htm" reference = "yes" title = "Autodrafting"/>
+  <ITEM href = "cfougbt0200.htm" reference = "yes" title = "Creating Both Sides Drafts"/>
+  <ITEM href = "cfougbt0300.htm" reference = "yes" title = "Creating Edge Fillets Using a Parting Element"/>
+  <ITEM href = "../cfyugprt_C2/cfyugint0025.htm" reference = "yes" title = "About Analyzing Wall Thicknesses"/>
+  <ITEM href = "../cfyugprt_C2/cfyugint0026.htm" reference = "yes" title = "Analyzing Wall Thicknesses"/>
+ </ITEM>
+ <ITEM href = "cfougwd0000.htm" reference = "yes" title = "Cast and Forged Part Optimizer Icons and Commands"/>
+ <ITEM href = "cfouggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "cfougix.htm" reference = "yes" title = "Index"/>
+</Root>

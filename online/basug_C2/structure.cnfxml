@@ -1,0 +1,866 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "basugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "basugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "basugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "basugbt0000.htm" reference = "yes" title = "Basic Tasks">
+  <ITEM href = "basugbt0100.htm" reference = "yes" title = "Starting and Exiting Version 5">
+   <ITEM href = "basugbt0101.htm" reference = "yes" title = "Starting a Session on Windows"/>
+   <ITEM href = "basugbt0102.htm" reference = "yes" title = "Starting a Session on UNIX"/>
+   <ITEM href = "basugbt0103.htm" reference = "yes" title = "Starting a Session Using Document Icons"/>
+   <ITEM href = "basugbt0104.htm" reference = "yes" title = "Starting a Session in a Language Other than English on Windows"/>
+   <ITEM href = "basugbt0105.htm" reference = "yes" title = "Starting a Session in a Language Other than English on UNIX"/>
+   <ITEM href = "basugbt0106.htm" reference = "yes" title = "Exiting Version 5"/>
+  </ITEM>
+  <ITEM href = "basugbt0200.htm" reference = "yes" title = "Getting Help">
+   <ITEM href = "basugbt0201.htm" reference = "yes" title = "Displaying Tooltips and Help Messages"/>
+   <ITEM href = "basugbt0202.htm" reference = "yes" title = "Using the What's This? Command"/>
+   <ITEM href = "basugbt0203.htm" reference = "yes" title = "Accessing the Online Help Library"/>
+   <ITEM href = "basugbt0207.htm" reference = "yes" title = "Searching the Online Help Library"/>
+   <ITEM href = "basugbt0204.htm" reference = "yes" title = "Getting Contextual Help"/>
+   <ITEM href = "basugbt0209.htm" reference = "yes" title = "Displaying Easy Warnings"/>
+   <ITEM href = "basugbt0206.htm" reference = "yes" title = "Displaying Copyright Information"/>
+   <ITEM href = "basugbt0208.htm" reference = "yes" title = "Accessing Sample Documents"/>
+   <ITEM href = "basugbt0210.htm" reference = "yes" title = "How to Use the Navigation Compass"/>
+  </ITEM>
+  <ITEM href = "basugbt0300.htm" reference = "yes" title = "Editing in Context Within the Product Structure">
+   <ITEM href = "basugbt0301.htm" reference = "yes" title = "What Is the Product Structure?"/>
+   <ITEM href = "basugbt0302.htm" reference = "yes" title = "Accessing the Navigation Tools"/>
+   <ITEM href = "basugbt0303.htm" reference = "yes" title = "Creating a New Workbench Document in the Product Structure"/>
+   <ITEM href = "basugbt0304.htm" reference = "yes" title = "Activating a Different Workbench in the Product Structure"/>
+   <ITEM href = "basugbt0305.htm" reference = "yes" title = "Creating a New Document for a Different Workbench"/>
+  </ITEM>
+  <ITEM href = "basugbt0400.htm" reference = "yes" title = "Creating\, Opening\, and Saving Documents">
+   <ITEM href = "basugbt0401.htm" reference = "yes" title = "About Data Sharing Between Windows and UNIX"/>
+   <ITEM href = "basugbt0402.htm" reference = "yes" title = "About Filenames"/>
+   <ITEM href = "basugbt0403.htm" reference = "yes" title = "Creating New Documents"/>
+   <ITEM href = "basugbt0411.htm" reference = "yes" title = "Creating a New Document from an Existing One"/>
+   <ITEM href = "basugbt0404.htm" reference = "yes" title = "Opening Existing Documents"/>
+   <ITEM href = "../cfyugbas_C2/cfyugbasbrowsewindow.htm" reference = "yes" title = "Opening Existing Documents Using the Browse Window"/>
+   <ITEM href = "basugbt0405.htm" reference = "yes" title = "Opening Most Recently Used Objects"/>
+   <ITEM href = "basugbt0406.htm" reference = "yes" title = "Closing Documents"/>
+   <ITEM href = "basugbt0407.htm" reference = "yes" title = "Saving Documents For the First Time or Under Another Name"/>
+   <ITEM href = "basugbt0408.htm" reference = "yes" title = "Saving Existing Documents"/>
+   <ITEM href = "basugbt0409.htm" reference = "yes" title = "Saving Documents In Other Formats"/>
+   <ITEM href = "basugbt0410.htm" reference = "yes" title = "Saving All Documents"/>
+   <ITEM href = "basugbt0412.htm" reference = "yes" title = "Managing Document Save"/>
+   <ITEM href = "basugbt0415.htm" reference = "yes" title = "Displaying Document Properties"/>
+  </ITEM>
+  <ITEM href = "basugbt2600.htm" reference = "yes" title = "Accessing Part Supply">
+   <ITEM href = "basugbt2601.htm" reference = "yes" title = "Using 3DEXPERIENCE Platform Panel"/>
+   <ITEM href = "basugbt2602.htm" reference = "yes" title = "Using Doc-chooser"/>
+   <ITEM href = "basugbt2603.htm" reference = "yes" title = "Accessing Make"/>
+   <ITEM href = "basugbt2604.htm" reference = "yes" title = "Finding Similar Parts"/>
+  </ITEM>
+  <ITEM href = "basugbt0500.htm" reference = "yes" title = "Viewing the Specification Tree and the Geometry Area">
+   <ITEM href = "basugbt0501.htm" reference = "yes" title = "About the Specification Tree and Geometry Area"/>
+   <ITEM href = "basugbt0502.htm" reference = "yes" title = "Setting Document Window Layout Preferences"/>
+   <ITEM href = "basugbt0504.htm" reference = "yes" title = "Using the Full Screen"/>
+   <ITEM href = "basugbt0505.htm" reference = "yes" title = "Using Document Windows"/>
+   <ITEM href = "basugbt0506.htm" reference = "yes" title = "Using the Specification Tree Overview"/>
+   <ITEM href = "basugbt0507.htm" reference = "yes" title = "Using the Geometry Overview"/>
+   <ITEM href = "basugbt0508.htm" reference = "yes" title = "Expanding and Collapsing the Specification Tree"/>
+   <ITEM href = "basugbt0510.htm" reference = "yes" title = "Finding an Object in the Tree"/>
+   <ITEM href = "basugbt0503.htm" reference = "yes" title = "Opening Sub-Trees"/>
+   <ITEM href = "basugbt0509.htm" reference = "yes" title = "Viewing Sub-Trees"/>
+  </ITEM>
+  <ITEM href = "basugbt0600.htm" reference = "yes" title = "Selecting Objects">
+   <ITEM href = "basugbt0601.htm" reference = "yes" title = "Preselecting and Selecting Using the Pointer"/>
+   <ITEM href = "basugbt0602.htm" reference = "yes" title = "Selecting Using the Selection Traps"/>
+   <ITEM href = "basugbt0603.htm" reference = "yes" title = "Selecting Using the Preselection Navigator"/>
+   <ITEM href = "basugbt0604.htm" reference = "yes" title = "Selecting Using the Other Selections... Command"/>
+   <ITEM href = "basugbt0605.htm" reference = "yes" title = "Selecting Using the Search... Command (General Mode)"/>
+   <ITEM href = "basugbt0607.htm" reference = "yes" title = "Selecting Using the Search... Command (Favorites Mode)"/>
+   <ITEM href = "basugbt0609.htm" reference = "yes" title = "Selecting Using the Search... Command (Advanced Mode)"/>
+   <ITEM href = "basugbt0606.htm" reference = "yes" title = "Storing Selections Using Selection Sets"/>
+   <ITEM href = "basugbt0608.htm" reference = "yes" title = "Selecting Using Selection Sets"/>
+   <ITEM href = "basugbt0611.htm" reference = "yes" title = "Finding Owning Selection Sets"/>
+   <ITEM href = "basugbt0610.htm" reference = "yes" title = "Selecting Using a Filter"/>
+  </ITEM>
+  <ITEM href = "basugbt0700.htm" reference = "yes" title = "Manipulating Objects">
+   <ITEM href = "basugbt0701.htm" reference = "yes" title = "Reversing Actions"/>
+   <ITEM href = "basugbt0702.htm" reference = "yes" title = "Recovering and Repeating Actions"/>
+   <ITEM href = "basugbt0703.htm" reference = "yes" title = "Cutting and Pasting Objects"/>
+   <ITEM href = "basugbt0704.htm" reference = "yes" title = "Copying and Pasting Objects"/>
+   <ITEM href = "basugbt0708.htm" reference = "yes" title = "Using the Paste Special... Command"/>
+   <ITEM href = "basugbt0705.htm" reference = "yes" title = "Deleting Objects"/>
+   <ITEM href = "basugbt0711.htm" reference = "yes" title = "About the Properties Command"/>
+   <ITEM href = "basugbt0706.htm" reference = "yes" title = "Displaying and Editing Graphic Properties"/>
+   <ITEM href = "basugbt0709.htm" reference = "yes" title = "Using the Graphic Properties Toolbar"/>
+   <ITEM href = "basugbt0710.htm" reference = "yes" title = "Using the Graphic Properties Wizard"/>
+   <ITEM href = "basugbt0707.htm" reference = "yes" title = "Scaling the Plane"/>
+  </ITEM>
+  <ITEM href = "basugbt0800.htm" reference = "yes" title = "Moving Objects Using the 3D Compass">
+   <ITEM href = "basugbt0801.htm" reference = "yes" title = "About the 3D Compass"/>
+   <ITEM href = "basugbt0802.htm" reference = "yes" title = "Manipulating Viewpoints Using the Mouse and Compass"/>
+   <ITEM href = "basugbt0803.htm" reference = "yes" title = "Manipulating Objects Using the Mouse and Compass"/>
+   <ITEM href = "basugbt0804.htm" reference = "yes" title = "Manipulating Objects Using the Edit... Command"/>
+   <ITEM href = "basugbt0805.htm" reference = "yes" title = "Snapping the Compass to Selected Objects Automatically"/>
+   <ITEM href = "basugbt0809.htm" reference = "yes" title = "Locking the Current Compass Orientation"/>
+   <ITEM href = "basugbt0806.htm" reference = "yes" title = "Locking the Privileged Plane Parallel to the Screen"/>
+   <ITEM href = "basugbt0810.htm" reference = "yes" title = "Locking the Compass to the Local Axis System"/>
+   <ITEM href = "basugbt0808.htm" reference = "yes" title = "Swapping the Privileged Plane"/>
+   <ITEM href = "basugbt0807.htm" reference = "yes" title = "Keeping the Privileged Plane the Most Visible during Viewpoint Manipulations"/>
+  </ITEM>
+  <ITEM href = "basugbt1600.htm" reference = "yes" title = "Measuring">
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween03.htm" reference = "yes" title = "Measuring Distances between Geometrical Entities"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomize.htm" reference = "yes" title = "Customizing Measure Between"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurebetween02.htm" reference = "yes" title = "Measuring Angles"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecursors.htm" reference = "yes" title = "Measure Cursors"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasuredialogbox.htm" reference = "yes" title = "More about the Measure Between Dialog Box"/>
+   </ITEM>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitem.htm" reference = "yes" title = "Measuring Properties">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureproperties.htm" reference = "yes" title = "Measuring Properties"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasurecustomizeitem.htm" reference = "yes" title = "Customizing Measure Item"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureitmedialogbox.htm" reference = "yes" title = "More about the Measure Item Dialog Box"/>
+   </ITEM>
+   <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia01.htm" reference = "yes" title = "Measuring Inertia">
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia2D.htm" reference = "yes" title = "Measuring 2D Inertia"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia10.htm" reference = "yes" title = "Exporting Measure Inertia Results"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia09.htm" reference = "yes" title = "Notations Used"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia07.htm" reference = "yes" title = "Inertia Equivalents"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia08.htm" reference = "yes" title = "Principal Axes"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia03.htm" reference = "yes" title = "Inertia Matrix with respect to the Origin O"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia04.htm" reference = "yes" title = "Inertia Matrix with respect to a Point P"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia05.htm" reference = "yes" title = "Inertia Matrix with respect to an Axis System"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia06.htm" reference = "yes" title = "Moment of Inertia about an Axis"/>
+    <ITEM href = "../cfyugmeasure_C2/cfyugmeasureinertia02.htm" reference = "yes" title = "3D Inertia Properties of a Surface"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "basugbt0900.htm" reference = "yes" title = "Dragging and Dropping Icons and Objects">
+   <ITEM href = "basugbt0901.htm" reference = "yes" title = "Dragging and Dropping Icons onto Objects"/>
+   <ITEM href = "basugbt0902.htm" reference = "yes" title = "Dragging and Dropping Objects Onto Objects"/>
+  </ITEM>
+  <ITEM href = "basugbt1000.htm" reference = "yes" title = "Printing Documents">
+   <ITEM href = "basugbt1001.htm" reference = "yes" title = "About Printing\, Capturing Images and the Album"/>
+   <ITEM href = "basugbt1002.htm" reference = "yes" title = "Printing a Document Quickly"/>
+   <ITEM href = "basugbt1006.htm" reference = "yes" title = "Printing the Specification Tree"/>
+   <ITEM href = "basugbt1003.htm" reference = "yes" title = "Previewing Documents Prior to Printing"/>
+   <ITEM href = "basugbt1004.htm" reference = "yes" title = "Customizing Print Settings"/>
+   <ITEM href = "basugbt1005.htm" reference = "yes" title = "Printing to a File"/>
+   <ITEM href = "basugbt1007.htm" reference = "yes" title = "Printing Documents with Multiple Sheets"/>
+  </ITEM>
+  <ITEM href = "basugbt1100.htm" reference = "yes" title = "Capturing and Managing Images for the Album">
+   <ITEM href = "basugbt1101.htm" reference = "yes" title = "Capturing Simple Images"/>
+   <ITEM href = "basugbt1102.htm" reference = "yes" title = "Capturing Selected Areas of Images"/>
+   <ITEM href = "basugbt1112.htm" reference = "yes" title = "Capturing Images in a Multi-View Configuration"/>
+   <ITEM href = "basugbt1103.htm" reference = "yes" title = "Previewing Images in the Album"/>
+   <ITEM href = "basugbt1110.htm" reference = "yes" title = "Editing Images in the Album"/>
+   <ITEM href = "basugbt1104.htm" reference = "yes" title = "Renaming Images in the Album"/>
+   <ITEM href = "basugbt1105.htm" reference = "yes" title = "Deleting Images from the Album"/>
+   <ITEM href = "basugbt1106.htm" reference = "yes" title = "Copying Images to the Clipboard (Windows Only)"/>
+   <ITEM href = "basugbt1107.htm" reference = "yes" title = "Saving Images In Other Formats"/>
+   <ITEM href = "basugbt1108.htm" reference = "yes" title = "Printing Images from the Album"/>
+   <ITEM href = "basugbt1111.htm" reference = "yes" title = "Replaying Videos from the Album"/>
+   <ITEM href = "basugbt1109.htm" reference = "yes" title = "Recording Interactions in Video Format"/>
+  </ITEM>
+  <ITEM href = "basugbt1200.htm" reference = "yes" title = "Viewing Objects">
+   <ITEM href = "basugbt1202.htm" reference = "yes" title = "Fitting All Geometry in the Geometry Area"/>
+   <ITEM href = "basugbt1203.htm" reference = "yes" title = "Panning"/>
+   <ITEM href = "basugbt1204.htm" reference = "yes" title = "Zooming In"/>
+   <ITEM href = "basugbt1205.htm" reference = "yes" title = "Zooming Out"/>
+   <ITEM href = "basugbt1206.htm" reference = "yes" title = "Zooming In On An Area"/>
+   <ITEM href = "basugbt1217.htm" reference = "yes" title = "Reframing On an Object"/>
+   <ITEM href = "basugbt1207.htm" reference = "yes" title = "Viewing Along a Normal To a Plane"/>
+   <ITEM href = "basugbt1208.htm" reference = "yes" title = "Rotating"/>
+   <ITEM href = "basugbt1210.htm" reference = "yes" title = "Editing the View Angle"/>
+   <ITEM href = "basugbt1213.htm" reference = "yes" title = "Creating a Multi-View: Automatic Configuration"/>
+   <ITEM href = "basugbt1212.htm" reference = "yes" title = "Creating a Multi-View: Manual Configuration"/>
+   <ITEM href = "basugbt1214.htm" reference = "yes" title = "Creating a Multi-View: Standard Views' Customization"/>
+   <ITEM href = "basugbt1211.htm" reference = "yes" title = "Defining the Level of Detail and the Pixel Culling"/>
+   <ITEM href = "basugbt1209.htm" reference = "yes" title = "Testing the Visualization Performance"/>
+   <ITEM href = "basugbt1215.htm" reference = "yes" title = "Testing the Visualization Time"/>
+   <ITEM href = "basugbt1216.htm" reference = "yes" title = "Triangle Counting"/>
+  </ITEM>
+  <ITEM href = "basugbt1300.htm" reference = "yes" title = "Navigating">
+   <ITEM href = "basugbt1301.htm" reference = "yes" title = "Navigating in Examine Mode"/>
+   <ITEM href = "basugbt1302.htm" reference = "yes" title = "Navigating in Walk Mode"/>
+   <ITEM href = "basugbt1303.htm" reference = "yes" title = "Navigating in Fly Mode"/>
+   <ITEM href = "basugbt1304.htm" reference = "yes" title = "Changing Views"/>
+   <ITEM href = "basugbt1305.htm" reference = "yes" title = "Viewing Objects against the Ground"/>
+   <ITEM href = "basugbt1306.htm" reference = "yes" title = "Magnifying"/>
+   <ITEM href = "basugbt1307.htm" reference = "yes" title = "Looking At Objects"/>
+   <ITEM href = "basugbt1308.htm" reference = "yes" title = "Turning Your Head To View An Object"/>
+   <ITEM href = "basugbt1309.htm" reference = "yes" title = "Snapping the Viewpoint"/>
+   <ITEM href = "basugbt1310.htm" reference = "yes" title = "Aligning the Viewpoint"/>
+  </ITEM>
+  <ITEM href = "basugbt1400.htm" reference = "yes" title = "Hiding and Showing Objects">
+   <ITEM href = "basugbt1401.htm" reference = "yes" title = "Hiding Objects"/>
+   <ITEM href = "basugbt1402.htm" reference = "yes" title = "Displaying Hidden Objects"/>
+  </ITEM>
+  <ITEM href = "basugbt1500.htm" reference = "yes" title = "Using Rendering Styles">
+   <ITEM href = "basugbt1504.htm" reference = "yes" title = "Shading (SHD)"/>
+   <ITEM href = "basugbt1505.htm" reference = "yes" title = "Shading with Edges"/>
+   <ITEM href = "basugbt1506.htm" reference = "yes" title = "Shading with Edges without Smooth Edges"/>
+   <ITEM href = "basugbt1502.htm" reference = "yes" title = "Shading with Edges and Hidden Edges"/>
+   <ITEM href = "basugbt1503.htm" reference = "yes" title = "Shading with Material"/>
+   <ITEM href = "basugbt1501.htm" reference = "yes" title = "Wireframe (NHR)"/>
+   <ITEM href = "basugbt1509.htm" reference = "yes" title = "Rendering Style per Object"/>
+   <ITEM href = "basugbt1508.htm" reference = "yes" title = "Customizing the View Mode"/>
+   <ITEM href = "basugbt1507.htm" reference = "yes" title = "Displaying Perspective and Parallel Views"/>
+  </ITEM>
+  <ITEM href = "basugbt1700.htm" reference = "yes" title = "Setting Lighting and Depth Effects">
+   <ITEM href = "basugbt1701.htm" reference = "yes" title = "Setting Lighting Effects"/>
+   <ITEM href = "basugbt1702.htm" reference = "yes" title = "Setting Depth Effects"/>
+  </ITEM>
+  <ITEM href = "basugbt1800.htm" reference = "yes" title = "Using Standard and User-defined Views">
+   <ITEM href = "basugbt1801.htm" reference = "yes" title = "Using Standard Views"/>
+   <ITEM href = "basugbt1802.htm" reference = "yes" title = "Creating\, Modifying and Deleting User-defined Views"/>
+  </ITEM>
+  <ITEM href = "basugbt2400.htm" reference = "yes" title = "Using Layers and Layer Filters">
+   <ITEM href = "basugbt2401.htm" reference = "yes" title = "Assigning Objects To Layers"/>
+   <ITEM href = "basugbt2403.htm" reference = "yes" title = "Adding and Naming Layers"/>
+   <ITEM href = "basugbt2402.htm" reference = "yes" title = "Using Visualization Filters"/>
+  </ITEM>
+  <ITEM href = "basugbt1900.htm" reference = "yes" title = "Recording\, Running\, and Editing Macros">
+   <ITEM href = "basugbt1901.htm" reference = "yes" title = "Automating Repetitive Tasks Using Macros"/>
+   <ITEM href = "basugbt1902.htm" reference = "yes" title = "Recording a Macro"/>
+   <ITEM href = "basugbt1903.htm" reference = "yes" title = "Running a Macro"/>
+   <ITEM href = "basugbt1904.htm" reference = "yes" title = "Editing a Macro"/>
+   <ITEM href = "basugbt1905.htm" reference = "yes" title = "Creating a Macro From Scratch"/>
+  </ITEM>
+  <ITEM href = "basugbt2000.htm" reference = "yes" title = "Using V5 Data and OLE-Compliant Applications">
+   <ITEM href = "basugbt2001.htm" reference = "yes" title = "About Object Linking and Embedding (OLE)"/>
+   <ITEM href = "basugbt2002.htm" reference = "yes" title = "Embedding Existing V5 Data in OLE-Container Applications"/>
+   <ITEM href = "basugbt2003.htm" reference = "yes" title = "Creating V5 Data in OLE-Container Applications"/>
+   <ITEM href = "basugbt2004.htm" reference = "yes" title = "Copying V5 Images to OLE-Compliant Applications"/>
+   <ITEM href = "basugbt2005.htm" reference = "yes" title = "Inserting Objects from OLE-Compliant Applications"/>
+  </ITEM>
+  <ITEM href = "basugbt2200.htm" reference = "yes" title = "Transferring Version 5 Data">
+   <ITEM href = "basugbt2201.htm" reference = "yes" title = "Sending Version 5 Data In the Mail (on Windows Only)"/>
+   <ITEM href = "basugbt2202.htm" reference = "yes" title = "Copying Version 5 Data To a Directory or Diskette"/>
+  </ITEM>
+  <ITEM href = "basugbt2100.htm" reference = "yes" title = "Managing Document Links in Version 5">
+   <ITEM href = "basugbt2101.htm" reference = "yes" title = "Using the FileDesk Workbench"/>
+   <ITEM href = "basugbt2102.htm" reference = "yes" title = "Displaying Document Links"/>
+   <ITEM href = "basugbt2103.htm" reference = "yes" title = "Editing Document Links"/>
+  </ITEM>
+  <ITEM href = "basugbt2300.htm" reference = "yes" title = "Running Batches">
+   <ITEM href = "basugbt2301.htm" reference = "yes" title = "Running Batches Using the Batch Monitor"/>
+   <ITEM href = "basugbt0413.htm" reference = "yes" title = "Running the Downward Compatibility Batch"/>
+   <ITEM href = "basugbt1008.htm" reference = "yes" title = "Running the PrintBatch"/>
+   <ITEM href = "../cfyugcatdua_C2/cfyugcatdua00.htm" reference = "yes" title = "Using the CATDUA V5">
+    <ITEM href = "../cfyugcatdua_C2/cfyugcatdua01.htm" reference = "yes" title = "Running CATDUA V5 from a V5 Session"/>
+    <ITEM href = "../cfyugcatdua_C2/cfyugcatdua02.htm" reference = "yes" title = "Running CATDUA V5 in Batch Mode"/>
+    <ITEM href = "../cfyugcatdua_C2/cfyugcatdua04.htm" reference = "yes" title = "Viewing the Results of CATDUA V5 Execution"/>
+    <ITEM href = "../cfyugcatdua_C2/cfyugcatdua05.htm" reference = "yes" title = "Table of Detected Return Codes"/>
+    <ITEM href = "../cfyugcatdua_C2/cfyugcatdua06.htm" reference = "yes" title = "List of Detected Return Codes"/>
+    <ITEM href = "../cfyugcatdua_C2/cfyugcatdua07.htm" reference = "yes" title = "Administering the Error List"/>
+   </ITEM>
+   <ITEM href = "basugbt2306.htm" reference = "yes" title = "Running the Generic Batch"/>
+   <ITEM href = "basugbt2307.htm" reference = "yes" title = "Running the CATBatchStarter Utility"/>
+   <ITEM href = "basugbt2304.htm" reference = "yes" title = "Searching for File Documents"/>
+  </ITEM>
+  <ITEM href = "basugbt2500.htm" reference = "yes" title = "Working With Technological Packages"/>
+  <ITEM href = "basugrf0105.htm" reference = "yes" title = "Accessing Make"/>
+ </ITEM>
+ <ITEM href = "basugat0000.htm" reference = "yes" title = "Advanced Tasks">
+  <ITEM href = "basugat0500.htm" reference = "yes" title = "Setting Up Printers on UNIX and Windows">
+   <ITEM href = "basugat0501.htm" reference = "yes" title = "About Setting Up Printers on UNIX and Windows"/>
+   <ITEM href = "basugat0502.htm" reference = "yes" title = "Adding a Printer"/>
+   <ITEM href = "basugat0503.htm" reference = "yes" title = "Removing a Printer"/>
+   <ITEM href = "basugat0504.htm" reference = "yes" title = "Configuring an Existing Printer"/>
+   <ITEM href = "basugat0505.htm" reference = "yes" title = "Testing the Printer"/>
+   <ITEM href = "basugat0506.htm" reference = "yes" title = "Customizing Print Driver Plug-Ins"/>
+  </ITEM>
+  <ITEM href = "basugat0600.htm" reference = "yes" title = "Using Power Input Mode">
+   <ITEM href = "basugat0601.htm" reference = "yes" title = "About Power Input Mode"/>
+   <ITEM href = "basugat0602.htm" reference = "yes" title = "Entering Data"/>
+   <ITEM href = "basugat0603.htm" reference = "yes" title = "Running Commands"/>
+   <ITEM href = "basugat0604.htm" reference = "yes" title = "Using the Search Language"/>
+  </ITEM>
+  <ITEM href = "../cfyugvr_C2/cfyugvrut0100.htm" reference = "yes" title = "Virtual Reality Configurations">
+   <ITEM href = "../cfyugvr_C2/cfyugvrut0101.htm" reference = "yes" title = "About Virtual Reality Support in Version 5"/>
+   <ITEM href = "../cfyugvr_C2/cfyugvrut0102.htm" reference = "yes" title = "Stereoscopic Viewing"/>
+   <ITEM href = "../cfyugvr_C2/cfyugvrut0103.htm" reference = "yes" title = "Running a Multipiped Version 5 Session"/>
+   <ITEM href = "../cfyugvr_C2/cfyugvrut0104.htm" reference = "yes" title = "Working with the Immersive System Assistant"/>
+   <ITEM href = "../cfyugvr_C2/cfyugvrut0105.htm" reference = "yes" title = "Using Head and Hand Tracking Devices in Version 5"/>
+   <ITEM href = "../cfyugvr_C2/cfyugvrut0106.htm" reference = "yes" title = "Using the Joystick Control Panel"/>
+   <ITEM href = "../cfyugvr_C2/cfyugvrut0107.htm" reference = "yes" title = "Navigating in Examine Mode"/>
+   <ITEM href = "../cfyugvr_C2/cfyugvrut0108.htm" reference = "yes" title = "Navigating in Fly Mode"/>
+   <ITEM href = "../cfyugvr_C2/cfyugvrut0109.htm" reference = "yes" title = "Working with Clusters"/>
+  </ITEM>
+  <ITEM href = "basugat0700.htm" reference = "yes" title = "Using and Customizing Fonts">
+   <ITEM href = "basugat0701.htm" reference = "yes" title = "About Fonts"/>
+   <ITEM href = "basugat0702.htm" reference = "yes" title = "Customizing User Interface Fonts on Windows"/>
+   <ITEM href = "basugat0703.htm" reference = "yes" title = "Customizing User Interface Fonts on UNIX"/>
+   <ITEM href = "basugat0704.htm" reference = "yes" title = "Customizing Fonts for Displaying Texts"/>
+   <ITEM href = "basugat0705.htm" reference = "yes" title = "Customizing Fonts for Displaying Geometry Area Texts"/>
+   <ITEM href = "basugat0706.htm" reference = "yes" title = "Adding Extra PostScript Fonts"/>
+   <ITEM href = "basugat0707.htm" reference = "yes" title = "Understanding Differences Between Font Display and Printed Output"/>
+   <ITEM href = "basugat0708.htm" reference = "yes" title = "Recovering Custom Fonts Developed Using CATIA V4"/>
+  </ITEM>
+  <ITEM href = "basugat3000.htm" reference = "yes" title = "Using Knowledgeware Capabilities">
+   <ITEM href = "basugat3100.htm" reference = "yes" title = "Parameters">
+    <ITEM href = "../cfyugkwr_C2/cfyugkwr3003.htm" reference = "yes" title = "About Parameters"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0001.htm" reference = "yes" title = "Creating a Parameter"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0011.htm" reference = "yes" title = "Copy/Pasting Parameters"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0003.htm" reference = "yes" title = "Specifying a Parameter Value as a Measure"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0004.htm" reference = "yes" title = "Importing Parameters"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0002.htm" reference = "yes" title = "Specifying the Material Parameter"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0005.htm" reference = "yes" title = "Creating Points\, Lines... as Parameters"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0006.htm" reference = "yes" title = "Applying Ranges to Parameters"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0009.htm" reference = "yes" title = "Using Relations based on Publications at the Product Level"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0008.htm" reference = "yes" title = "Creating an Associative Link Between Measures and Parameters"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0010.htm" reference = "yes" title = "Publishing Parameters"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0007.htm" reference = "yes" title = "Activating and Deactivating a Component"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0015.htm" reference = "yes" title = "Creating an External Parameter"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0014.htm" reference = "yes" title = "Deactivating and Activating External Parameters"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwr3002.htm" reference = "yes" title = "CATIA Knowledgeware"/>
+   </ITEM>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrurl.htm" reference = "yes" title = "URLs"/>
+   <ITEM href = "basugat3600.htm" reference = "yes" title = "Relations">
+    <ITEM href = "basugat3200.htm" reference = "yes" title = "Formulas">
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3004.htm" reference = "yes" title = "About Formulas"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3400.htm" reference = "yes" title = "About the Formula Editor"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3210.htm" reference = "yes" title = "Creating a Formula"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0004.htm" reference = "yes" title = "Creating Formulas based on Publications"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3211.htm" reference = "yes" title = "Specifying a Measure in a Formula"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0008.htm" reference = "yes" title = "Using Geometry to Create a Formula"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3212.htm" reference = "yes" title = "Referring to External Parameters in a Formula"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0001.htm" reference = "yes" title = "Using the Equivalent Dimensions Feature"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0002.htm" reference = "yes" title = "About the Equivalent Dimensions Interface"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrformula0003.htm" reference = "yes" title = "Controlling Relations Update"/>
+    </ITEM>
+    <ITEM href = "basugat3300.htm" reference = "yes" title = "Design Tables">
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3005.htm" reference = "yes" title = "About Design Tables"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3006.htm" reference = "yes" title = "About the Design Table Dialog Box"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3310.htm" reference = "yes" title = "Creating a Design Table from the Current Parameters Values"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3320.htm" reference = "yes" title = "Creating a Design Table from a Pre-existing File"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3330.htm" reference = "yes" title = "Interactively Adding a Row To a Design Table External File"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrdesigntable0014.htm" reference = "yes" title = "Generating a File From a Design Table"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwr3340.htm" reference = "yes" title = "Controlling Design Tables Synchronization"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrdesigntable0013.htm" reference = "yes" title = "Storing a Design Table in a PowerCopy"/>
+    </ITEM>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrlaw0001.htm" reference = "yes" title = "Law"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwr3007.htm" reference = "yes" title = "About Knowlegeware Relations and Linear Containers"/>
+    <ITEM href = "../cfyugkwr_C2/cfyugkwr3009.htm" reference = "yes" title = "Knowledgeware Feature and Linear Containers: Special Cases"/>
+   </ITEM>
+   <ITEM href = "baspgpr0000.htm" reference = "yes" title = "Knowledgeware Language"/>
+   <ITEM href = "basugat3500.htm" reference = "yes" title = "Knowledge Resources">
+    <ITEM href = "../cfyugkwr_C2/cfyugkwrarm0001.htm" reference = "yes" title = "Using the Knowledgeware Index">
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrarm0011.htm" reference = "yes" title = "About the Knowledgeware Index"/>
+    </ITEM>
+    <ITEM href = "basugat3501.htm" reference = "yes" title = "Managing Knowledge Applications Resources">
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrarm0007.htm" reference = "yes" title = "About RADE Tools"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrarm0008.htm" reference = "yes" title = "About the Knowledge Environment Variable and Setting"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrarm0005.htm" reference = "yes" title = "Creating\, Managing and Deploying Knowledge Applications Resources"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrarm0006.htm" reference = "yes" title = "Creating\, Managing and Deploying Knowledge Applications Resources Using RADE Tools and SCM"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrarm0009.htm" reference = "yes" title = "Advanced Example"/>
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrarm0010.htm" reference = "yes" title = "Frequently Asked Questions"/>
+    </ITEM>
+    <ITEM href = "basugat3502.htm" reference = "yes" title = "About Application Resources Management (ARM)">
+     <ITEM href = "../cfyugkwr_C2/cfyugkwrarm0003.htm" reference = "yes" title = "Creating an ARM Catalog"/>
+    </ITEM>
+   </ITEM>
+   <ITEM href = "basugat3900.htm" reference = "yes" title = "Working Through the Knowledgeware Capabilities: Use Case">
+    <ITEM href = "basugat3901.htm" reference = "yes" title = "Introduction - The Design Intent"/>
+    <ITEM href = "basugat3904.htm" reference = "yes" title = "Calculating and Checking a Volume"/>
+    <ITEM href = "basugat3905.htm" reference = "yes" title = "Working with a Design Table"/>
+    <ITEM href = "basugat3906.htm" reference = "yes" title = "About Rule Firing"/>
+    <ITEM href = "basugat3907.htm" reference = "yes" title = "About Automation"/>
+    <ITEM href = "basugat3908.htm" reference = "yes" title = "Optimizing a Volume"/>
+    <ITEM href = "basugat3999.htm" reference = "yes" title = "Appendix: Creating a Deformable Revolution Body"/>
+   </ITEM>
+   <ITEM href = "basugat3400.htm" reference = "yes" title = "Integration with Enovia V5"/>
+   <ITEM href = "../cfyugkwr_C2/cfyugkwrparameters0012.htm" reference = "yes" title = "Useful Tips"/>
+  </ITEM>
+  <ITEM href = "basugat1300.htm" reference = "yes" title = "Using the Feature Dictionary Editor"/>
+  <ITEM href = "../cfyugconf_C2/cfyugconf1000.htm" reference = "yes" title = "Conferencing">
+   <ITEM href = "../cfyugconf_C2/cfyugconf0001.htm" reference = "yes" title = "Initializing a Conference on UNIX using the Backbone Driver"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0002.htm" reference = "yes" title = "Initializing a Conference on Windows using the Backbone Driver"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0003.htm" reference = "yes" title = "Initializing a Conference on Windows using the NetMeeting Driver"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0015.htm" reference = "yes" title = "Launching a Conference as Host"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0016.htm" reference = "yes" title = "Joining a Conference as Guest"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0004.htm" reference = "yes" title = "Leading a Conference"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0006.htm" reference = "yes" title = "Sharing Documents with other Conference Members"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0007.htm" reference = "yes" title = "Transferring Files"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0010.htm" reference = "yes" title = "Sending Messages to other Conference Members"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0009.htm" reference = "yes" title = "Customizing Conference Options"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0008.htm" reference = "yes" title = "Consulting Conference History"/>
+   <ITEM href = "../cfyugconf_C2/cfyugconf0011.htm" reference = "yes" title = "Leaving a Conference"/>
+  </ITEM>
+  <ITEM href = "basugat0800.htm" reference = "yes" title = "Digital Rights Management">
+   <ITEM href = "basugat0801.htm" reference = "yes" title = "About DRM"/>
+   <ITEM href = "basugat0802.htm" reference = "yes" title = "Producing a Cipher File"/>
+   <ITEM href = "basugat0803.htm" reference = "yes" title = "Consuming a Cipher File"/>
+   <ITEM href = "basugat0804.htm" reference = "yes" title = "Consuming a 3D XML Cipher File"/>
+   <ITEM href = "basugat0805.htm" reference = "yes" title = "Displaying Document's Information"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "basugxm0000.htm" reference = "yes" title = "Knowledgeware Applications Interoperability">
+  <ITEM href = "basugxm0100.htm" reference = "yes" title = "ENOVIA LCA Interoperability">
+   <ITEM href = "../xomugkwr_C2/xomugkwrxm0504.htm" reference = "yes" title = "Recommended Methodology for Working with ENOVIA LCA"/>
+   <ITEM href = "../xomugkwr_C2/xomugkwrxm0505.htm" reference = "yes" title = "Recommended Methodology for Working with ENOVIA LCA and VPM Navigator"/>
+   <ITEM href = "../xomugkwr_C2/xomugkwrxm0501.htm" reference = "yes" title = "Working with Technological Packages">
+    <ITEM href = "../xomugkwr_C2/xomugkwrxm0402.htm" reference = "yes" title = "About Technological Packages"/>
+   </ITEM>
+   <ITEM href = "../xomugkwr_C2/xomugkwrxm0503.htm" reference = "yes" title = "Working with Relations in ENOVIA LCA: Partial Loading"/>
+   <ITEM href = "../xomugkwr_C2/xomugkwrxm0502.htm" reference = "yes" title = "Working with Relations in ENOVIA LCA: Replacing a Component"/>
+   <ITEM href = "../xomugkwr_C2/xomugkwrxm0101.htm" reference = "yes" title = "Working with Design Tables in ENOVIA LCA">
+    <ITEM href = "../xomugkwr_C2/xomugkwrxm0102.htm" reference = "yes" title = "Saving a Design Table in ENOVIA V5 VPM"/>
+    <ITEM href = "../xomugkwr_C2/xomugkwrxm0103.htm" reference = "yes" title = "Using a Design Table Saved in ENOVIA V5 VPM in Another Part"/>
+    <ITEM href = "../xomugkwr_C2/xomugkwrxm0104.htm" reference = "yes" title = "Versioning a Design Table External File"/>
+   </ITEM>
+   <ITEM href = "../xomugkwr_C2/xomugkwrxm0301.htm" reference = "yes" title = "Working with Design Tables in ENOVIA LCA Using VPM Navigator">
+    <ITEM href = "../xomugkwr_C2/xomugkwrxm0106.htm" reference = "yes" title = "Saving a Design Table in ENOVIA V5 VPM Using VPM Navigator"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "basugxm0200.htm" reference = "yes" title = "ENOVIAvpm Interoperability">
+   <ITEM href = "../xomugkwr_C2/xomugkwrxm0201.htm" reference = "yes" title = "ENOVIAVPM-CATIA V5 Knowledgeware Integration">
+    <ITEM href = "../xomugkwr_C2/xomugkwrxm0202.htm" reference = "yes" title = "Creating and Storing a Knowledgeware Relation"/>
+    <ITEM href = "../xomugkwr_C2/xomugkwrxm0203.htm" reference = "yes" title = "Useful Tips"/>
+   </ITEM>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "basugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "basugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "basugwd0201.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "../cfyugprt_C2/cfyugprtsymbol1.htm" reference = "yes" title = "Specification Tree">
+   <ITEM href = "../cfyugprt_C2/cfyugprtsymbol2.htm" reference = "yes" title = "Miscellaneous Symbols"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtsymbol4.htm" reference = "yes" title = "Symbols Reflecting an Incident in the Geometry Building"/>
+   <ITEM href = "../cfyugprt_C2/cfyugprtsymbol6.htm" reference = "yes" title = "Referenced Geometry"/>
+  </ITEM>
+  <ITEM href = "basugwd0204.htm" reference = "yes" title = "Viewing and Hiding Toolbars"/>
+  <ITEM href = "basugwd0206.htm" reference = "yes" title = "Viewing the Commands List"/>
+  <ITEM href = "basugwd0205.htm" reference = "yes" title = "Keyboard Shortcuts"/>
+ </ITEM>
+ <ITEM href = "basugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "basugcu0100.htm" reference = "yes" title = "Customizing Toolbars">
+   <ITEM href = "basugcu0101.htm" reference = "yes" title = "Customizing a Toolbar by Dragging and Dropping"/>
+   <ITEM href = "basugcu0102.htm" reference = "yes" title = "Managing User-defined Toolbars"/>
+   <ITEM href = "basugcu0105.htm" reference = "yes" title = "Creating User-Defined Workbenches"/>
+   <ITEM href = "basugcu0108.htm" reference = "yes" title = "Administering the Workbench List"/>
+   <ITEM href = "basugcu0103.htm" reference = "yes" title = "Customizing Command Properties"/>
+   <ITEM href = "basugcu0104.htm" reference = "yes" title = "Customizing Options"/>
+   <ITEM href = "basugcu0106.htm" reference = "yes" title = "Customizing Buttons Using the 3Dx Device Toolbar"/>
+   <ITEM href = "basugcu0107.htm" reference = "yes" title = "Using the Tools Palette"/>
+  </ITEM>
+  <ITEM href = "basugcu0300.htm" reference = "yes" title = "Customizing Standards">
+   <ITEM href = "basugcu0301.htm" reference = "yes" title = "About Standards"/>
+   <ITEM href = "basugcu0302.htm" reference = "yes" title = "Customizing Standards for Layers and Filters"/>
+  </ITEM>
+  <ITEM href = "basugcu0200.htm" reference = "yes" title = "Customizing Settings">
+   <ITEM href = "../basil_C2/basilAboutSettings.htm" reference = "yes" title = "About Settings"/>
+   <ITEM href = "../bascugen_C2/bascugeneral0000.htm" reference = "yes" title = "General">
+    <ITEM href = "../bascugen_C2/bascugeneral0100.htm" reference = "yes" title = "General"/>
+    <ITEM href = "../bascugen_C2/bascuhelp0000.htm" reference = "yes" title = "Help"/>
+    <ITEM href = "../bascugen_C2/bascushareable0000.htm" reference = "yes" title = "Shareable Products"/>
+    <ITEM href = "../bascugen_C2/basculicensing0000.htm" reference = "yes" title = "Licensing"/>
+    <ITEM href = "../bascugen_C2/bascudocument0000.htm" reference = "yes" title = "Document"/>
+    <ITEM href = "../bascugen_C2/bascumacros0000.htm" reference = "yes" title = "Macros"/>
+    <ITEM href = "../bascugen_C2/bascuperformances0000.htm" reference = "yes" title = "PCS"/>
+    <ITEM href = "../bascugen_C2/bascuprinters0000.htm" reference = "yes" title = "Printers"/>
+    <ITEM href = "../bascugen_C2/bascusearch0000.htm" reference = "yes" title = "Search"/>
+    <ITEM href = "../bascugen_C2/bascuservermanager0100.htm" reference = "yes" title = "Server Manager"/>
+    <ITEM href = "../bascugen_C2/bascustatistics0000.htm" reference = "yes" title = "Statistics"/>
+    <ITEM href = "../bascugen_C2/bascudisplay0000.htm" reference = "yes" title = "Display">
+     <ITEM href = "../bascugen_C2/bascudisplay0500.htm" reference = "yes" title = "Tree Appearance"/>
+     <ITEM href = "../bascugen_C2/bascudisplay0800.htm" reference = "yes" title = "Tree Manipulation"/>
+     <ITEM href = "../bascugen_C2/bascudisplay0200.htm" reference = "yes" title = "Navigation"/>
+     <ITEM href = "../bascugen_C2/bascudisplay0300.htm" reference = "yes" title = "Performance"/>
+     <ITEM href = "../bascugen_C2/bascudisplay0600.htm" reference = "yes" title = "Visualization"/>
+     <ITEM href = "../bascugen_C2/bascudisplay0700.htm" reference = "yes" title = "Layer Filter"/>
+     <ITEM href = "../bascugen_C2/bascudisplay0400.htm" reference = "yes" title = "Thickness and Font"/>
+     <ITEM href = "../bascugen_C2/bascudisplay0100.htm" reference = "yes" title = "Linetype"/>
+    </ITEM>
+    <ITEM href = "../bascugen_C2/bascucompatibility0000.htm" reference = "yes" title = "Compatibility">
+     <ITEM href = "../bascuint_C2/bascuint0100.htm" reference = "yes" title = "V4 Data Reading"/>
+     <ITEM href = "../bascuint_C2/bascuint0200.htm" reference = "yes" title = "Saving as V4 Data"/>
+     <ITEM href = "../bascuint_C2/bascuint0300.htm" reference = "yes" title = "V4/V5 DRAW"/>
+     <ITEM href = "../bascuint_C2/bascuint0400.htm" reference = "yes" title = "V4/V5 SPACE"/>
+     <ITEM href = "../bascuint_C2/bascuint0500.htm" reference = "yes" title = "V4/V5 SPEC"/>
+     <ITEM href = "../bascuint_C2/bascuint0700.htm" reference = "yes" title = "V4/V5 TUBING"/>
+     <ITEM href = "../bascuint_C2/bascuint0600.htm" reference = "yes" title = "Migration Batch"/>
+     <ITEM href = "../bascugen_C2/bascucompatibility0100.htm" reference = "yes" title = "3D XML"/>
+     <ITEM href = "../bascuddl_C2/bascuddl0100.htm" reference = "yes" title = "DELMIA D5"/>
+     <ITEM href = "../bascuitf_C2/bascuitf0300.htm" reference = "yes" title = "DXF"/>
+     <ITEM href = "../bascugen_C2/bascucompatibility1100.htm" reference = "yes" title = "Electrical Migration"/>
+     <ITEM href = "../bascugen_C2/bascucompatibility1500.htm" reference = "yes" title = "ENOVIA V5"/>
+     <ITEM href = "../bascugen_C2/bascucompatibility0700.htm" reference = "yes" title = "External Formats"/>
+     <ITEM href = "../bascugen_C2/bascucompatibility1000.htm" reference = "yes" title = "Graphics Formats"/>
+     <ITEM href = "../bascuitf_C2/bascuitf0400.htm" reference = "yes" title = "IGES"/>
+     <ITEM href = "../bascuitf_C2/bascuitf0200.htm" reference = "yes" title = "IGES 2D"/>
+     <ITEM href = "../bascucwi_C2/bascucwi0100.htm" reference = "yes" title = "SMARTEAM (CWI)"/>
+     <ITEM href = "../bascuitf_C2/bascuitf0100.htm" reference = "yes" title = "STEP"/>
+     <ITEM href = "../bascugen_C2/bascucompatibility0600.htm" reference = "yes" title = "VRML"/>
+     <ITEM href = "../bascugen_C2/bascucompatibility1600.htm" reference = "yes" title = "ICEM External I/O"/>
+     <ITEM href = "../bascugen_C2/bascucompatibility1800.htm" reference = "yes" title = "ENOVIAV6 /3DEXPERIENCE"/>
+    </ITEM>
+    <ITEM href = "../bascugen_C2/bascuparameasure0000.htm" reference = "yes" title = "Parameters and Measure">
+     <ITEM href = "../bascukwr_C2/bascuparameasure0100.htm" reference = "yes" title = "Knowledge"/>
+     <ITEM href = "../bascugen_C2/bascuscale0000.htm" reference = "yes" title = "Scale"/>
+     <ITEM href = "../bascukwr_C2/bascuparameasure0400.htm" reference = "yes" title = "Units"/>
+     <ITEM href = "../bascukwr_C2/bascuparameasure0600.htm" reference = "yes" title = "Knowledge Environment"/>
+     <ITEM href = "../bascukwr_C2/bascuparameasure0700.htm" reference = "yes" title = "Report Generation"/>
+     <ITEM href = "../bascukwr_C2/bascuparameasure0200.htm" reference = "yes" title = "Parameter Tolerance"/>
+     <ITEM href = "../bascugen_C2/bascuparameasure0500.htm" reference = "yes" title = "Measure Tools"/>
+     <ITEM href = "../bascugen_C2/bascuparameasure0300.htm" reference = "yes" title = "Constraints and Dimensions"/>
+    </ITEM>
+    <ITEM href = "../bascugen_C2/bascudevicesvr0000.htm" reference = "yes" title = "Devices and Virtual Reality">
+     <ITEM href = "../bascugen_C2/bascudevicesvr0200.htm" reference = "yes" title = "Devices"/>
+     <ITEM href = "../bascugen_C2/bascudevicesvr0100.htm" reference = "yes" title = "Tablet Support"/>
+    </ITEM>
+   </ITEM>
+   <ITEM href = "basugcu_Infrastructure.htm" reference = "yes" title = "Infrastructure">
+    <ITEM href = "../bascupst_C2/bascupst0000.htm" reference = "yes" title = "Customizing">
+     <ITEM href = "../bascupst_C2/bascupst0100.htm" reference = "yes" title = "Cache Management"/>
+     <ITEM href = "../bascupst_C2/bascupst0800.htm" reference = "yes" title = "Cgr Management"/>
+     <ITEM href = "../bascupst_C2/bascupst0200.htm" reference = "yes" title = "ENOVIA VPM"/>
+     <ITEM href = "../bascupst_C2/bascupst0300.htm" reference = "yes" title = "Nodes Customization"/>
+     <ITEM href = "../bascupst_C2/bascupst0400.htm" reference = "yes" title = "Product Structure"/>
+     <ITEM href = "../bascupst_C2/bascupst0600.htm" reference = "yes" title = "Product Visualization"/>
+     <ITEM href = "../bascupst_C2/bascupst0700.htm" reference = "yes" title = "Reconciliation"/>
+     <ITEM href = "../bascupst_C2/bascupst0500.htm" reference = "yes" title = "Tree Customization"/>
+     <ITEM href = "../bascupst_C2/bascupst1100.htm" reference = "yes" title = "WorkPackage Managemet"/>
+    </ITEM>
+    <ITEM href = "../bascurt1_C2/bascurt10101.htm" reference = "yes" title = "Material"/>
+    <ITEM href = "../bascuctg_C2/bascuctg0000.htm" reference = "yes" title = "Catalog Editor"/>
+    <ITEM href = "../bascuphs_C2/bascuphs0000.htm" reference = "yes" title = "Photo Studio">
+     <ITEM href = "../bascuphs_C2/bascuphs0100.htm" reference = "yes" title = "Display"/>
+     <ITEM href = "../bascuphs_C2/bascuphs0500.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascuphs_C2/bascuphs0200.htm" reference = "yes" title = "Output"/>
+     <ITEM href = "../bascuphs_C2/bascuphs0400.htm" reference = "yes" title = "Satellites"/>
+     <ITEM href = "../bascuphs_C2/bascuphs0300.htm" reference = "yes" title = "Stickers"/>
+    </ITEM>
+    <ITEM href = "../bascurt1_C2/bascurt10000.htm" reference = "yes" title = "Real Time Rendering">
+     <ITEM href = "../bascurt1_C2/bascurt10300.htm" reference = "yes" title = "Display"/>
+     <ITEM href = "../bascurt1_C2/bascurt10302.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascurt1_C2/bascurt10301.htm" reference = "yes" title = "Stickers"/>
+    </ITEM>
+    <ITEM href = "../bascuprt_C2/bascuprt0000.htm" reference = "yes" title = "Part Infrastructure">
+     <ITEM href = "../bascuprt_C2/bascuprt0500.htm" reference = "yes" title = "Part Design"/>
+     <ITEM href = "../bascuprt_C2/bascuprt0100.htm" reference = "yes" title = "Tree and Geometry View"/>
+     <ITEM href = "../bascuprt_C2/bascuprt0200.htm" reference = "yes" title = "General Settings"/>
+     <ITEM href = "../bascuprt_C2/bascuprt0400.htm" reference = "yes" title = "CATPart Document"/>
+    </ITEM>
+    <ITEM href = "../bascufdt_C2/bascufdtinf0000.htm" reference = "yes" title = "3D Annotations Infrastructure">
+     <ITEM href = "../bascufdt_C2/bascufdtinf0100.htm" reference = "yes" title = "Tolerancing"/>
+     <ITEM href = "../bascufdt_C2/bascufdtinf0200.htm" reference = "yes" title = "Display"/>
+     <ITEM href = "../bascufdt_C2/bascufdtinf0300.htm" reference = "yes" title = "Manipulators"/>
+     <ITEM href = "../bascufdt_C2/bascufdtinf0400.htm" reference = "yes" title = "Annotation"/>
+     <ITEM href = "../bascufdt_C2/bascufdtinf0500.htm" reference = "yes" title = "View/Annotation Plane"/>
+    </ITEM>
+    <ITEM href = "../bascucollab_C2/bascucollab0000.htm" reference = "yes" title = "VPM Instant Collaboration">
+     <ITEM href = "../bascucollab_C2/bascucollab0100.htm" reference = "yes" title = "Network"/>
+     <ITEM href = "../bascucollab_C2/bascucollab0200.htm" reference = "yes" title = "Identification"/>
+     <ITEM href = "../bascucollab_C2/bascucollab0300.htm" reference = "yes" title = "Connectivity"/>
+     <ITEM href = "../bascucollab_C2/bascucollab0400.htm" reference = "yes" title = "Collaborative Design"/>
+    </ITEM>
+    <ITEM href = "../bascudmr_C2/bascudmr0000.htm" reference = "yes" title = "Customizing for DELMIA Infrastructure">
+     <ITEM href = "../bascudmr_C2/bascudmr0100.htm" reference = "yes" title = "Simulation"/>
+     <ITEM href = "../bascudmr_C2/bascudmr0200.htm" reference = "yes" title = "Analysis"/>
+     <ITEM href = "../bascudmr_C2/bascudmr0300.htm" reference = "yes" title = "Device Analysis"/>
+     <ITEM href = "../bascudmr_C2/bascudmr0400.htm" reference = "yes" title = "Robot Analysis"/>
+     <ITEM href = "../bascudmr_C2/bascudmr0500.htm" reference = "yes" title = "IO Analysis"/>
+     <ITEM href = "../bascudmr_C2/bascudmr0600.htm" reference = "yes" title = "Simulation Trace"/>
+    </ITEM>
+   </ITEM>
+   <ITEM href = "basugcu_Mechanical_Design.htm" reference = "yes" title = "Mechanical Design">
+    <ITEM href = "../bascuasm_C2/bascuasm0000.htm" reference = "yes" title = "Assembly Design">
+     <ITEM href = "../bascuasm_C2/bascuasm0100.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascuasm_C2/bascuasm0200.htm" reference = "yes" title = "Constraints"/>
+    </ITEM>
+    <ITEM href = "../bascudys_C2/bascudys0000.htm" reference = "yes" title = "Sketcher">
+     <ITEM href = "../bascudys_C2/bascudys0100.htm" reference = "yes" title = "Sketcher"/>
+    </ITEM>
+    <ITEM href = "../bascumtd_C2/bascumtd0000.htm" reference = "yes" title = "Mold Tooling Design">
+     <ITEM href = "../bascumtd_C2/bascumtd0100.htm" reference = "yes" title = "Catalogs"/>
+     <ITEM href = "../bascumtd_C2/bascumtd0300.htm" reference = "yes" title = "Add/Remove"/>
+     <ITEM href = "../bascumtd_C2/bascumtd0200.htm" reference = "yes" title = "Component"/>
+     <ITEM href = "../bascumtd_C2/bascumtd0500.htm" reference = "yes" title = "Miscellaneous"/>
+     <ITEM href = "../bascumtd_C2/bascumtd0400.htm" reference = "yes" title = "Split"/>
+     <ITEM href = "../bascumtd_C2/bascumtd0600.htm" reference = "yes" title = "Viewer Mapping"/>
+    </ITEM>
+    <ITEM href = "../bascusr1_C2/bascusr10000.htm" reference = "yes" title = "Structure Design"/>
+    <ITEM href = "../basculo1_C2/basculo10000theme.htm" reference = "yes" title = "2D Layout for 3D Design"/>
+    <ITEM href = "../bascudr_C2/bascudr0000.htm" reference = "yes" title = "Drafting">
+     <ITEM href = "../bascudr_C2/bascudr0002.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascudr_C2/bascudr0005.htm" reference = "yes" title = "Layout"/>
+     <ITEM href = "../bascudr_C2/bascudr0009.htm" reference = "yes" title = "View"/>
+     <ITEM href = "../bascudr_C2/bascudr0003.htm" reference = "yes" title = "Generation"/>
+     <ITEM href = "../bascudr_C2/bascudr0004.htm" reference = "yes" title = "Geometry"/>
+     <ITEM href = "../bascudr_C2/bascudr0001.htm" reference = "yes" title = "Dimension"/>
+     <ITEM href = "../bascudr_C2/bascudr0006.htm" reference = "yes" title = "Manipulators"/>
+     <ITEM href = "../bascudr_C2/bascudr0007.htm" reference = "yes" title = "Annotation and Dress-Up"/>
+     <ITEM href = "../bascudr_C2/bascudr0008.htm" reference = "yes" title = "Administration"/>
+    </ITEM>
+    <ITEM href = "../bascutdf_C2/bascutdf0000.htm" reference = "yes" title = "Die Face Design"/>
+    <ITEM href = "../bascuasl_C2/bascuasl0000.htm" reference = "yes" title = "Aerospace Sheet Metal Design">
+     <ITEM href = "../bascuasl_C2/bascuasl0001.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascuasl_C2/bascuasl0002.htm" reference = "yes" title = "Display"/>
+    </ITEM>
+    <ITEM href = "../bascucpd_C2/bascucpd0100.htm" reference = "yes" title = "Composites Design"/>
+    <ITEM href = "../bascusmd_C2/bascusmd0000.htm" reference = "yes" title = "Generative Sheet Metal Design"/>
+    <ITEM href = "../bascufdt_C2/bascufdt0000.htm" reference = "yes" title = "Functional Tolerancing and Annotation">
+     <ITEM href = "../bascufdt_C2/bascufdt0300.htm" reference = "yes" title = "Tolerancing"/>
+     <ITEM href = "../bascufdt_C2/bascufdt0400.htm" reference = "yes" title = "Display"/>
+     <ITEM href = "../bascufdt_C2/bascufdt0700.htm" reference = "yes" title = "Constructed Geometry"/>
+     <ITEM href = "../bascufdt_C2/bascufdt0200.htm" reference = "yes" title = "Manipulators"/>
+     <ITEM href = "../bascufdt_C2/bascufdt0100.htm" reference = "yes" title = "Dimension"/>
+     <ITEM href = "../bascufdt_C2/bascufdt0500.htm" reference = "yes" title = "Annotation"/>
+     <ITEM href = "../bascufdt_C2/bascufdt0600.htm" reference = "yes" title = "Tolerances"/>
+     <ITEM href = "../bascufdt_C2/bascufdt0800.htm" reference = "yes" title = "View/Annotation Plane"/>
+     <ITEM href = "../bascufdt_C2/bascufdt0900.htm" reference = "yes" title = "Administration"/>
+    </ITEM>
+   </ITEM>
+   <ITEM href = "basugcu_Shape.htm" reference = "yes" title = "Shape">
+    <ITEM href = "../bascufss_C2/bascufss0000.htm" reference = "yes" title = "FreeStyle Shaper\, Optimizer &amp; Profiler">
+     <ITEM href = "../bascufss_C2/bascufss0100.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascufss_C2/bascufss0200.htm" reference = "yes" title = "Freeform"/>
+    </ITEM>
+    <ITEM href = "../bascuabf_C2/bascuabf0000.htm" reference = "yes" title = "Automotive Body In White Fastening">
+     <ITEM href = "../bascuabf_C2/bascuabf0300.htm" reference = "yes" title = "General Settings"/>
+     <ITEM href = "../bascuabf_C2/bascuabf0400.htm" reference = "yes" title = "BiW Fastening Application Display User Settings"/>
+    </ITEM>
+    <ITEM href = "../bascusdg_C2/bascusdg0000.htm" reference = "yes" title = "Generative Shape Design">
+     <ITEM href = "../bascusdg_C2/bascusdg0100.htm" reference = "yes" title = "General Settings"/>
+     <ITEM href = "../bascusdg_C2/bascusdg0200.htm" reference = "yes" title = "Working with a Support"/>
+    </ITEM>
+    <ITEM href = "../bascudss_C2/bascudss0000.htm" reference = "yes" title = "Shape Sculptor"/>
+    <ITEM href = "../bascudse_C2/bascudse0000.htm" reference = "yes" title = "Digitized Shape Editor"/>
+    <ITEM href = "../bascuicm_C2/bascuicm0000.htm" reference = "yes" title = "ICEM Shape Design">
+     <ITEM href = "../bascuicm_C2/bascuicm0100.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascuicm_C2/bascuicm0600.htm" reference = "yes" title = "Approximation"/>
+     <ITEM href = "../bascuicm_C2/bascuicm0400.htm" reference = "yes" title = "Associativity"/>
+     <ITEM href = "../bascuicm_C2/bascuicm0200.htm" reference = "yes" title = "Manipulators"/>
+     <ITEM href = "../bascuicm_C2/bascuicm0300.htm" reference = "yes" title = "Tolerance"/>
+     <ITEM href = "../bascuicm_C2/bascuicm0500.htm" reference = "yes" title = "Topology"/>
+    </ITEM>
+   </ITEM>
+   <ITEM href = "basugcu_Analysis.htm" reference = "yes" title = "Analysis and Simulation">
+    <ITEM href = "../bascuest_C2/bascuest0100.htm" reference = "yes" title = "General"/>
+    <ITEM href = "../bascuest_C2/bascuest0101.htm" reference = "yes" title = "Graphics"/>
+    <ITEM href = "../bascuest_C2/bascuest0104.htm" reference = "yes" title = "Post Processing"/>
+    <ITEM href = "../bascuest_C2/bascuest0102.htm" reference = "yes" title = "Quality"/>
+    <ITEM href = "../bascuest_C2/bascuest0103.htm" reference = "yes" title = "External Storage"/>
+    <ITEM href = "../bascuest_C2/bascuest0105.htm" reference = "yes" title = "Reporting"/>
+   </ITEM>
+   <ITEM href = "basugcu_Manufacturing.htm" reference = "yes" title = "Machining">
+    <ITEM href = "../bascumfg_C2/bascumfg0001.htm" reference = "yes" title = "General"/>
+    <ITEM href = "../bascumfg_C2/bascumfg0002.htm" reference = "yes" title = "Resources"/>
+    <ITEM href = "../bascumfg_C2/bascumfg0003.htm" reference = "yes" title = "Operation"/>
+    <ITEM href = "../bascumfg_C2/bascumfg0004.htm" reference = "yes" title = "Output"/>
+    <ITEM href = "../bascumfg_C2/bascumfg0005.htm" reference = "yes" title = "Program"/>
+    <ITEM href = "../bascumfg_C2/bascumfg0006.htm" reference = "yes" title = "Photo/Video"/>
+   </ITEM>
+   <ITEM href = "basugcu_DigitalMockup.htm" reference = "yes" title = "Digital Mockup">
+    <ITEM href = "../bascudmn_C2/bascudmn0000.htm" reference = "yes" title = "Customizing for DMU Navigator">
+     <ITEM href = "../bascudmn_C2/bascudmn0700.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascudmn_C2/bascudmn0100.htm" reference = "yes" title = "DMU Navigator"/>
+     <ITEM href = "../bascudmn_C2/bascudmn0300.htm" reference = "yes" title = "DMU Marker"/>
+     <ITEM href = "../bascudmn_C2/bascudmn0500.htm" reference = "yes" title = "Multiprocess Settings"/>
+     <ITEM href = "../bascudmn_C2/bascudmn0200.htm" reference = "yes" title = "Overlay Settings"/>
+     <ITEM href = "../bascudmn_C2/bascudmn0600.htm" reference = "yes" title = "DMU 2D Workshop"/>
+    </ITEM>
+    <ITEM href = "../bascuspe_C2/bascuspe0000.htm" reference = "yes" title = "DMU Space Engineering"/>
+    <ITEM href = "../bascuspa_C2/bascuspa0000.htm" reference = "yes" title = "DMU Space Analysis">
+     <ITEM href = "../bascuspa_C2/bascuspa0300.htm" reference = "yes" title = "DMU Clash"/>
+     <ITEM href = "../bascuspa_C2/bascuspa0500.htm" reference = "yes" title = "DMU Clash - Detailed Computation"/>
+     <ITEM href = "../bascuspa_C2/bascuspa0800.htm" reference = "yes" title = "DMU Clash - Penetration"/>
+     <ITEM href = "../bascuspa_C2/bascuspa0700.htm" reference = "yes" title = "DMU Clash - Rule"/>
+     <ITEM href = "../bascuspa_C2/bascuspa0400.htm" reference = "yes" title = "DMU Clash - Process"/>
+     <ITEM href = "../bascuspa_C2/bascuspa0200.htm" reference = "yes" title = "DMU Sectioning"/>
+     <ITEM href = "../bascuspa_C2/bascuspa0600.htm" reference = "yes" title = "DMU Distance"/>
+     <ITEM href = "../bascuspa_C2/bascuspa0900.htm" reference = "yes" title = "Penetration"/>
+    </ITEM>
+    <ITEM href = "../bascufit_C2/bascufit0000.htm" reference = "yes" title = "DMU Fitting Simulator">
+     <ITEM href = "../bascufit_C2/bascufit0100.htm" reference = "yes" title = "DMU Fitting Settings"/>
+     <ITEM href = "../bascufit_C2/bascufit0200.htm" reference = "yes" title = "DMU Manipulation Settings"/>
+    </ITEM>
+    <ITEM href = "../bascufar_C2/bascufar0000.htm" reference = "yes" title = "DMU Fastening Review"/>
+    <ITEM href = "../bascudu3_C2/bascudu30000.htm" reference = "yes" title = "DMU Immersive Review">
+     <ITEM href = "../bascudu3_C2/bascudu30100.htm" reference = "yes" title = "DMU Immersive Review"/>
+     <ITEM href = "../bascudu3_C2/bascudu30200.htm" reference = "yes" title = "Customizing 3D Joystick Buttons"/>
+    </ITEM>
+    <ITEM href = "../bascudmo_C2/bascudmo0000.htm" reference = "yes" title = "DMU Optimizer">
+     <ITEM href = "../bascudmo_C2/bascudmo0100.htm" reference = "yes" title = "DMU Optimizer"/>
+    </ITEM>
+    <ITEM href = "../bascudt1_C2/bascudt10100.htm" reference = "yes" title = "DMU Tolerancing"/>
+   </ITEM>
+   <ITEM href = "basugcu_EquipandSystem.htm" reference = "yes" title = "Equipment and Systems">
+    <ITEM href = "../bascuE-S_C2/bascugeneral0803.htm" reference = "yes" title = "General"/>
+    <ITEM href = "../bascuE-S_C2/bascudisplay0801.htm" reference = "yes" title = "Display"/>
+    <ITEM href = "../bascuE-S_C2/bascudiagrams.htm" reference = "yes" title = "Diagrams"/>
+    <ITEM href = "../bascuE-S_C2/bascuelecmapping.htm" reference = "yes" title = "Electrical Mapping"/>
+    <ITEM href = "../bascuE-S_C2/bascucriteria0802.htm" reference = "yes" title = "Design Criteria"/>
+    <ITEM href = "../bascuE-S_C2/bascuelecexternaldata.htm" reference = "yes" title = "Electrical Process Interfacing"/>
+    <ITEM href = "../bascuE-S_C2/bascustandards0804.htm" reference = "yes" title = "Standards"/>
+    <ITEM href = "../bascuE-S_C2/bascustructurecustomdwg.htm" reference = "yes" title = "Structure Drawing"/>
+    <ITEM href = "../bascueld_C2/bascueld0000.htm" reference = "yes" title = "Electrical Connectivity Diagrams">
+     <ITEM href = "../bascueld_C2/bascueld0100.htm" reference = "yes" title = "Feature Dictionary Settings"/>
+    </ITEM>
+    <ITEM href = "../bascuecr_C2/bascuecr0000.htm" reference = "yes" title = "Electrical Cableway Routing">
+     <ITEM href = "../bascuecr_C2/bascuecr0100.htm" reference = "yes" title = "Electrical Cableway Routing Tab"/>
+    </ITEM>
+    <ITEM href = "../bascuelb_C2/bascuelb0000.htm" reference = "yes" title = "Electrical Assembly Design">
+     <ITEM href = "../bascuelb_C2/bascuelb0001.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascuelb_C2/bascuelb0002.htm" reference = "yes" title = "Electrical Library Access"/>
+    </ITEM>
+    <ITEM href = "../bascuehi_C2/bascuehi0001.htm" reference = "yes" title = "Electrical Harness Installation"/>
+    <ITEM href = "../bascuewr_C2/bascuewr0000.htm" reference = "yes" title = "Electrical Wire Routing"/>
+    <ITEM href = "../bascuehf_C2/bascuehf0000.htm" reference = "yes" title = "Electrical Harness Flattening"/>
+    <ITEM href = "../bascuec1_C2/bascuec10000.htm" reference = "yes" title = "Electrical 3D Design Assembly">
+     <ITEM href = "../bascuec1_C2/bascuec10001.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascuec1_C2/bascuec10002.htm" reference = "yes" title = "Harness Flattening"/>
+     <ITEM href = "../bascuec1_C2/bascuec10003.htm" reference = "yes" title = "Harness Management"/>
+     <ITEM href = "../bascuec1_C2/bascuec10004.htm" reference = "yes" title = "Wire Routing"/>
+    </ITEM>
+    <ITEM href = "../bascuehs_C2/bascuehs0100.htm" reference = "yes" title = "Electrical Harness Simulation"/>
+    <ITEM href = "../bascuspl_C2/bascuspl0000.htm" reference = "yes" title = "Structure Preliminary Layout">
+     <ITEM href = "../bascuspl_C2/bascuspl0200.htm" reference = "yes" title = "Design"/>
+     <ITEM href = "../bascuspl_C2/bascuspl0400.htm" reference = "yes" title = "Drafting"/>
+     <ITEM href = "../bascuspl_C2/bascuspl0300.htm" reference = "yes" title = "Offset Data"/>
+    </ITEM>
+    <ITEM href = "../bascumar_C2/bascumar0805.htm" reference = "yes" title = "Compartment and Access"/>
+    <ITEM href = "../bascuess_C2/bascuess0000.htm" reference = "yes" title = "Equipment Support Structures"/>
+    <ITEM href = "../bascucbd_C2/bascucbd0000.htm" reference = "yes" title = "Circuit Board Design">
+     <ITEM href = "../bascucbd_C2/bascucbd0100.htm" reference = "yes" title = "Graphic"/>
+     <ITEM href = "../bascucbd_C2/bascucbd0200.htm" reference = "yes" title = "Components"/>
+    </ITEM>
+    <ITEM href = "../bascusfd_C2/bascusfd0000.htm" reference = "yes" title = "Structure Functional Design">
+     <ITEM href = "../bascusfd_C2/bascusfd0300.htm" reference = "yes" title = "General"/>
+    </ITEM>
+   </ITEM>
+   <ITEM href = "basugcu_Knowledgeware.htm" reference = "yes" title = "Knowledgeware">
+    <ITEM href = "../bascukwr_C2/bascukwr0001.htm" reference = "yes" title = "Business Process Knowledge Template"/>
+    <ITEM href = "../bascukwr_C2/bascukwr0008.htm" reference = "yes" title = "Product Function Optimization"/>
+    <ITEM href = "../bascukwr_C2/bascukwr0003.htm" reference = "yes" title = "Product Functional Definition"/>
+   </ITEM>
+   <ITEM href = "basugcu_ENOVIA.htm" reference = "yes" title = "ENOVIA V5 VPM">
+    <ITEM href = "../bascuews_C2/bascuews0100.htm" reference = "yes" title = "ENOVIA V5 VPM Logon"/>
+    <ITEM href = "../bascuews_C2/bascuews0200.htm" reference = "yes" title = "VPM Search"/>
+    <ITEM href = "../bascuews_C2/bascuews0300.htm" reference = "yes" title = "VPM Navigator"/>
+   </ITEM>
+   <ITEM href = "basugcu_DPM.htm" reference = "yes" title = "Digital Process for Manufacturing">
+    <ITEM href = "../bascuprp_C2/bascuprp0000.htm" reference = "yes" title = "Digital Process for Manufacturing">
+     <ITEM href = "../bascuprp_C2/bascuprp0100.htm" reference = "yes" title = "Tree"/>
+     <ITEM href = "../bascuprp_C2/bascuprp0200.htm" reference = "yes" title = "Libraries"/>
+     <ITEM href = "../bascuprp_C2/bascuprp0900.htm" reference = "yes" title = "Compare Tool"/>
+     <ITEM href = "../bascuprp_C2/bascuprp0300.htm" reference = "yes" title = "Gantt Chart"/>
+     <ITEM href = "../bascuprp_C2/bascuprp0500.htm" reference = "yes" title = "Manufacturing Hub"/>
+     <ITEM href = "../bascuprp_C2/bascuprp0800.htm" reference = "yes" title = "MBOM"/>
+     <ITEM href = "../bascuprp_C2/bascuprp1000.htm" reference = "yes" title = "Part Consumption"/>
+     <ITEM href = "../bascuprp_C2/bascuprp0400.htm" reference = "yes" title = "PERT Chart"/>
+     <ITEM href = "../bascuprp_C2/bascuprp1200.htm" reference = "yes" title = "PPR Navigator"/>
+     <ITEM href = "../bascuprp_C2/bascuprp0700.htm" reference = "yes" title = "Product Flow Editor"/>
+     <ITEM href = "../bascuprp_C2/bascuprp1100.htm" reference = "yes" title = "State Management"/>
+     <ITEM href = "../bascuprp_C2/bascuprp0600.htm" reference = "yes" title = "Verification"/>
+    </ITEM>
+    <ITEM href = "../bascubwp_C2/bascubwp0000.htm" reference = "yes" title = "DPM - Fastening Process Planner">
+     <ITEM href = "../bascubwp_C2/bascubwp0100.htm" reference = "yes" title = "Commands"/>
+     <ITEM href = "../bascubwp_C2/bascubwp0300.htm" reference = "yes" title = "Fastener Attributes"/>
+     <ITEM href = "../bascubwp_C2/bascubwp0200.htm" reference = "yes" title = "Fastener Visualization"/>
+     <ITEM href = "../bascubwp_C2/bascubwp0500.htm" reference = "yes" title = "Tool Selection Assistant"/>
+    </ITEM>
+    <ITEM href = "../bascuapn_C2/bascuapn0000.htm" reference = "yes" title = "DPM - Assembly Process Planner">
+     <ITEM href = "../bascuapn_C2/bascuapn0100.htm" reference = "yes" title = "Commands"/>
+    </ITEM>
+    <ITEM href = "../bascumsd_C2/bascumsd0000.htm" reference = "yes" title = "Manufacturing System Definition">
+     <ITEM href = "../bascumsd_C2/bascumsd0100.htm" reference = "yes" title = "General"/>
+    </ITEM>
+    <ITEM href = "../bascuwki_C2/bascuwki0000.htm" reference = "yes" title = "DPM - Work Instructions">
+     <ITEM href = "../bascuwki_C2/bascuwki0100.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascuwki_C2/bascuwki0200.htm" reference = "yes" title = "Plug-Map View Settings"/>
+     <ITEM href = "../bascuwki_C2/bascuwki0300.htm" reference = "yes" title = "Work Instruction Text 3D Display"/>
+    </ITEM>
+    <ITEM href = "../bascuptp_C2/bascuptp0100.htm" reference = "yes" title = "Commands"/>
+    <ITEM href = "../bascushf_C2/bascushf0000.htm" reference = "yes" title = "DPM - Shop Assistant">
+     <ITEM href = "../bascushf_C2/bascushf0100.htm" reference = "yes" title = "Selecting the Icon Size"/>
+    </ITEM>
+    <ITEM href = "../bascusor_C2/bascusor0000.htm" reference = "yes" title = "DPM - Shop Order Release">
+     <ITEM href = "../bascusor_C2/bascusor0100.htm" reference = "yes" title = "Order Create Settings"/>
+     <ITEM href = "../bascusor_C2/bascusor0200.htm" reference = "yes" title = "Image Capture Settings"/>
+    </ITEM>
+    <ITEM href = "../bascudst_C2/bascudst0000.htm" reference = "yes" title = "DPM - Structure Lofting">
+     <ITEM href = "../bascudst_C2/bascudst0100.htm" reference = "yes" title = "Activities"/>
+     <ITEM href = "../bascudst_C2/bascudst0200.htm" reference = "yes" title = "Features"/>
+     <ITEM href = "../bascudst_C2/bascudst0300.htm" reference = "yes" title = "Templates"/>
+    </ITEM>
+   </ITEM>
+   <ITEM href = "basugcu_MachiningSimulation.htm" reference = "yes" title = "Machining Simulation">
+    <ITEM href = "../bascumps_C2/bascumps0100.htm" reference = "yes" title = "General"/>
+    <ITEM href = "../bascumps_C2/bascumps0200.htm" reference = "yes" title = "Simulation"/>
+   </ITEM>
+   <ITEM href = "basugcu_IGRIP.htm" reference = "yes" title = "Resource Simulation">
+    <ITEM href = "../bascuwsu_C2/bascuwsu0500.htm" reference = "yes" title = "2D Graph"/>
+    <ITEM href = "../bascuwsu_C2/bascuwsu0600.htm" reference = "yes" title = "Action Libraries"/>
+    <ITEM href = "../bascuwsu_C2/bascuwsu0100.htm" reference = "yes" title = "Frames Visualization"/>
+    <ITEM href = "../bascuwsu_C2/bascuwsu0800.htm" reference = "yes" title = "Graphic Reporting"/>
+    <ITEM href = "../bascuwsu_C2/bascuwsu0400.htm" reference = "yes" title = "Offline Programming"/>
+    <ITEM href = "../bascuwsu_C2/bascuwsu0900.htm" reference = "yes" title = "Reconcile"/>
+    <ITEM href = "../bascuwsu_C2/bascuwsu0200.htm" reference = "yes" title = "Robot Task Display"/>
+    <ITEM href = "../bascuwsu_C2/bascuwsu0700.htm" reference = "yes" title = "RRS"/>
+    <ITEM href = "../bascuwsu_C2/bascuwsu0300.htm" reference = "yes" title = "Teach Dialog Settings"/>
+   </ITEM>
+   <ITEM href = "basugcu_Ergonomics.htm" reference = "yes" title = "Ergonomics Design and Analysis">
+    <ITEM href = "../bascuhme_C2/bascuhme0000.htm" reference = "yes" title = "Human Measurements Editor"/>
+    <ITEM href = "../bascuhaa_C2/bascuhaa0000.htm" reference = "yes" title = "Human Activity Analysis"/>
+    <ITEM href = "../bascuhbr_C2/bascuhbr0000.htm" reference = "yes" title = "Human Builder">
+     <ITEM href = "../bascuhbr_C2/bascuhbr0001.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascuhbr_C2/bascuhbr0002.htm" reference = "yes" title = "Display"/>
+     <ITEM href = "../bascuhbr_C2/bascuhbr0003.htm" reference = "yes" title = "Vehicle Occupant Accommodation">
+      <ITEM href = "../bascuhbr_C2/bascuhbr0013.htm" reference = "yes" title = "Adding a User Defined Method Based on Cascade"/>
+      <ITEM href = "../bascuhbr_C2/bascuhbr0023.htm" reference = "yes" title = "Adding a User-Defined Method Based on Optimization Using Seat Back Angle"/>
+      <ITEM href = "../bascuhbr_C2/bascuhbr0033.htm" reference = "yes" title = "Adding a User-Defined Method     Based on Optimization Using Thoracic and   Lumbar Angle"/>
+     </ITEM>
+    </ITEM>
+    <ITEM href = "../bascuhpa_C2/bascuhpa0000.htm" reference = "yes" title = "Human Posture Analysis"/>
+    <ITEM href = "../bascumht_C2/bascumht0000.htm" reference = "yes" title = "Human Task Simulation">
+     <ITEM href = "../bascumht_C2/bascumht0100.htm" reference = "yes" title = "General"/>
+     <ITEM href = "../bascumht_C2/bascumht0200.htm" reference = "yes" title = "Cut Copy Paste"/>
+     <ITEM href = "../bascumht_C2/bascumht0300.htm" reference = "yes" title = "Human Task Display"/>
+     <ITEM href = "../bascumht_C2/bascumht0400.htm" reference = "yes" title = "Joint Speed"/>
+    </ITEM>
+   </ITEM>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "basugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "basugrf0100.htm" reference = "yes" title = "About Printing and Capturing">
+   <ITEM href = "basugmt0101.htm" reference = "yes" title = "Basic Printing Concepts"/>
+   <ITEM href = "basugrf0108.htm" reference = "yes" title = "Print Settings"/>
+   <ITEM href = "../cfyugbas_C2/cfyugbashlr.htm" reference = "yes" title = "HLR"/>
+   <ITEM href = "basugrf0701.htm" reference = "yes" title = "Large Files and High Memory Usage"/>
+   <ITEM href = "basugrf0105.htm" reference = "yes" title = "Graphics Formats">
+    <ITEM href = "basugrf0300.htm" reference = "yes" title = "3D XML Format"/>
+    <ITEM href = "basugrf0112.htm" reference = "yes" title = "Vector Format">
+     <ITEM href = "basugrf0101.htm" reference = "yes" title = "SVG">
+      <ITEM href = "basugrf0102.htm" reference = "yes" title = "SVG Interpreter"/>
+      <ITEM href = "basugrf0103.htm" reference = "yes" title = "Test Suite"/>
+     </ITEM>
+     <ITEM href = "basugrf0114.htm" reference = "yes" title = "PDF"/>
+    </ITEM>
+    <ITEM href = "basugrf0106.htm" reference = "yes" title = "Raster Format"/>
+    <ITEM href = "basugrf0110.htm" reference = "yes" title = "Primitive Information">
+     <ITEM href = "basugrf0104.htm" reference = "yes" title = "Bitmap Images"/>
+     <ITEM href = "basugrf0202.htm" reference = "yes" title = "Clipping"/>
+     <ITEM href = "basugrf0111.htm" reference = "yes" title = "Circles\, Ellipses\, Nurbs"/>
+    </ITEM>
+    <ITEM href = "basugrf0107.htm" reference = "yes" title = "Opening 2D Graphics Formats"/>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "basugrf0200.htm" reference = "yes" title = "Visualization">
+   <ITEM href = "basugbt1201.htm" reference = "yes" title = "Activating Viewing Tools"/>
+   <ITEM href = "basugrf0109.htm" reference = "yes" title = "Rendering Styles"/>
+   <ITEM href = "basugrf0303.htm" reference = "yes" title = "Layers and Visualization Filters"/>
+   <ITEM href = "basugrf0400.htm" reference = "yes" title = "Layers and Layer Filters for Dittos"/>
+   <ITEM href = "basugbt1510.htm" reference = "yes" title = "About Stitching (or Z Fighting) Effect"/>
+   <ITEM href = "basugrf0800.htm" reference = "yes" title = "Lighting"/>
+   <ITEM href = "basugrf0201.htm" reference = "yes" title = "Color Palette"/>
+  </ITEM>
+  <ITEM href = "basugrf0500.htm" reference = "yes" title = "Toolbar Icons"/>
+  <ITEM href = "basugrf0600.htm" reference = "yes" title = "Model Size and CATIA Infinite"/>
+ </ITEM>
+ <ITEM href = "basugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "basugmt0100.htm" reference = "yes" title = "About Printing">
+   <ITEM href = "basugmt0103.htm" reference = "yes" title = "Three Printing Scenarios"/>
+   <ITEM href = "basugmt0102.htm" reference = "yes" title = "Configuration Scenarios for Printer Drivers"/>
+   <ITEM href = "basugmt0104.htm" reference = "yes" title = "Scenario for Printer Administration"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "basuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "basugix.htm" reference = "yes" title = "Index"/>
+</Root>

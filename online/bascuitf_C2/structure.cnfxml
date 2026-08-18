@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascuitf0000.htm" reference = "yes" title = "Data Exchange Interfaces">
+  <ITEM href = "bascuitf0500.htm" reference = "yes" title = "About DXF Standards"/>
+  <ITEM href = "bascuitf0300.htm" reference = "yes" title = "DXF"/>
+  <ITEM href = "bascuitf0200.htm" reference = "yes" title = "IGES 2D"/>
+  <ITEM href = "bascuitf0400.htm" reference = "yes" title = "IGES"/>
+  <ITEM href = "bascuitf0100.htm" reference = "yes" title = "STEP"/>
+ </ITEM>
+</Root>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "bascubwp0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "bascubwp0100.htm" reference = "yes" title = "Commands"/>
+  <ITEM href = "bascubwp0300.htm" reference = "yes" title = "Fastener Attributes"/>
+  <ITEM href = "bascubwp0200.htm" reference = "yes" title = "Fastener Visualization"/>
+  <ITEM href = "bascubwp0500.htm" reference = "yes" title = "Tool Selection Assistant"/>
+ </ITEM>
+</Root>

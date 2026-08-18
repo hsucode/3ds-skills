@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "cfyugdmu0100.htm" reference = "yes" title = "Common DMU Functionalities">
+  <ITEM href = "cfyugdmu0001.htm" reference = "yes" title = "Creating Scenes"/>
+  <ITEM href = "cfyugdmu0008.htm" reference = "yes" title = "Reordering Applicative Data"/>
+  <ITEM href = "cfyugdmu0011.htm" reference = "yes" title = "Working with CGRs in DMU"/>
+  <ITEM href = "cfyugdmu0012.htm" reference = "yes" title = "About Working with a Cache System"/>
+  <ITEM href = "cfyugdmu0013.htm" reference = "yes" title = "Defining Groups"/>
+  <ITEM href = "cfyugdmu0014.htm" reference = "yes" title = "Generating a Video Using DMU Dedicated Tool"/>
+  <ITEM href = "../cfyugmeasure_C2/cfyugmeasure2ddmu.htm" reference = "yes" title = "Measuring Distance\, Angle and Radius on 2D Documents"/>
+  <ITEM href = "cfyugdmu0016.htm" reference = "yes" title = "Publishing"/>
+  <ITEM href = "cfyugdmu0017.htm" reference = "yes" title = "More About Swept Volume"/>
+ </ITEM>
+</Root>

@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "ewrugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "ewrugpr01.htm" reference = "yes" title = "Overview">
+  <ITEM href = "../icons_C2/conventions.htm" reference = "yes" title = "Conventions"/>
+ </ITEM>
+ <ITEM href = "ewrugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "ewruggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "ewruggs02.htm" reference = "yes" title = "Accessing the Workbench"/>
+  <ITEM href = "ewruggs03.htm" reference = "yes" title = "Creating the Bundle"/>
+  <ITEM href = "ewruggs04.htm" reference = "yes" title = "Selecting Systems with External Data"/>
+  <ITEM href = "ewruggs05.htm" reference = "yes" title = "Routing Wires from External Data"/>
+ </ITEM>
+ <ITEM href = "ewrugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "ewrugbt0100.htm" reference = "yes" title = "Starting with Electrical Wire Routing"/>
+  <ITEM href = "ewrugbt0900.htm" reference = "yes" title = "Creating the Session"/>
+  <ITEM href = "ewrugbt0201.htm" reference = "yes" title = "Creating an Electrical Bundle"/>
+  <ITEM href = "ewrugbt0200.htm" reference = "yes" title = "Routing">
+   <ITEM href = "ewrugbt0210.htm" reference = "yes" title = "Working with External Data">
+    <ITEM href = "ewrugbt0211.htm" reference = "yes" title = "Selecting Systems"/>
+    <ITEM href = "ewrugbt0302.htm" reference = "yes" title = "Automatically Routing Wires and Wire Groups"/>
+    <ITEM href = "ewrugbt0800.htm" reference = "yes" title = "Automatically Routing Equipotentials"/>
+    <ITEM href = "ewrugbt0212.htm" reference = "yes" title = "Computing Bundle Segment Diameter"/>
+   </ITEM>
+   <ITEM href = "ewrugbt0220.htm" reference = "yes" title = "Working with Electrical Functional Definition">
+    <ITEM href = "ewrugbt0202.htm" reference = "yes" title = "Selecting the Signal"/>
+    <ITEM href = "ewrugbt0301.htm" reference = "yes" title = "Manually Creating Wires"/>
+    <ITEM href = "ewrugbt0305.htm" reference = "yes" title = "Automatically Routing Wires"/>
+    <ITEM href = "ewrugbt0304.htm" reference = "yes" title = "Modifying a Wire Route"/>
+    <ITEM href = "ewrugbt0303.htm" reference = "yes" title = "Deleting a Wire"/>
+    <ITEM href = "ewrugbt0400.htm" reference = "yes" title = "Working with Signal Routes">
+     <ITEM href = "ewrugbt0404.htm" reference = "yes" title = "Reconciling Objects"/>
+     <ITEM href = "ewrugbt0401.htm" reference = "yes" title = "Creating a Signal Route"/>
+     <ITEM href = "ewrugbt0402.htm" reference = "yes" title = "Deleting a Signal Route"/>
+    </ITEM>
+   </ITEM>
+  </ITEM>
+  <ITEM href = "ewrugbt0500.htm" reference = "yes" title = "Working with Wire Connections">
+   <ITEM href = "ewrugbt0501.htm" reference = "yes" title = "Manually Creating a Wire Connection"/>
+   <ITEM href = "ewrugbt0502.htm" reference = "yes" title = "Moving a Wire Connection"/>
+   <ITEM href = "ewrugbt0503.htm" reference = "yes" title = "Deleting a Wire Connection"/>
+   <ITEM href = "ewrugat0101.htm" reference = "yes" title = "Merging Wire Connections"/>
+   <ITEM href = "ewrugat0102.htm" reference = "yes" title = "Splitting a Wire Connection"/>
+  </ITEM>
+  <ITEM href = "ewrugbt0600.htm" reference = "yes" title = "Accessing Data From Catalog Using Electrical Library">
+   <ITEM href = "ewrugbt0601.htm" reference = "yes" title = "Getting Wire References"/>
+   <ITEM href = "ewrugbt0602.htm" reference = "yes" title = "Resolving Internal Splices"/>
+  </ITEM>
+  <ITEM href = "ewrugbt1000.htm" reference = "yes" title = "Exporting Wires and Wire Groups"/>
+  <ITEM href = "ewrugat0200.htm" reference = "yes" title = "Managing the Wire Extremities"/>
+  <ITEM href = "ewrugat0300.htm" reference = "yes" title = "Simulating the Routing"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecnetworkassistant.htm" reference = "yes" title = "Using the Network Assistant"/>
+  <ITEM href = "ewrugat0400.htm" reference = "yes" title = "Managing Signal Compatibility with Knowledgeware"/>
+  <ITEM href = "../cfyugelec_C2/cfyugElecFiltering01.htm" reference = "yes" title = "Filtering Wires Based on External Configuration System"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecproperties.htm" reference = "yes" title = "Editing Electrical Properties"/>
+  <ITEM href = "../cfyugelec_C2/cfyugelecrelatedobjects.htm" reference = "yes" title = "Viewing Related Objects"/>
+  <ITEM href = "../cfyugelecK_C2/cfyugelecK0000.htm" reference = "yes" title = "Electrical and Knowledge">
+   <ITEM href = "../cfyugelecK_C2/cfyugelecKUserFunctions.htm" reference = "yes" title = "Electrical User Functions"/>
+   <ITEM href = "../cfyugelecK_C2/cfyugelecKPackage.htm" reference = "yes" title = "Electrical Package in Knowledge Expert"/>
+  </ITEM>
+  <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata01.htm" reference = "yes" title = "Electrical Integration from External Data">
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata02.htm" reference = "yes" title = "Environment Settings"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata03.htm" reference = "yes" title = "Setting up the Electrical Process Interfacing"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata04.htm" reference = "yes" title = "Selecting Systems from External Data"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata05.htm" reference = "yes" title = "Placing Devices from External Data"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata06.htm" reference = "yes" title = "Creating the Cable Harness"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata07.htm" reference = "yes" title = "Placing Internal Splices"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata08.htm" reference = "yes" title = "Automatic Routing"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata09.htm" reference = "yes" title = "Exporting Data from CATIA"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "ewrugxm0000.htm" reference = "yes" title = "Interoperability">
+  <ITEM href = "../xomugelec_C2/xomugelecxm0100.htm" reference = "yes" title = "ENOVIA V5 Interoperability Using VPM Navigator">
+   <ITEM href = "../xomugelec_C2/xomugelecxm0101.htm" reference = "yes" title = "Working with Electrical Data"/>
+   <ITEM href = "../xomugelec_C2/xomugelecxm0102.htm" reference = "yes" title = "Optimal CATIA PLM Usability"/>
+   <ITEM href = "../xomugelec_C2/xomugelecxm0103.htm" reference = "yes" title = "Updating Bundle Segment-to-Support Link"/>
+  </ITEM>
+  <ITEM href = "../xomugelec_C2/xomugelecxm0200.htm" reference = "yes" title = "Using ENOVIA Catalogs for Electrical Mapping"/>
+  <ITEM href = "../xomugelec_C2/xomugelecxm0300.htm" reference = "yes" title = "Loading an iXF Document with VPM Navigator"/>
+ </ITEM>
+ <ITEM href = "ewrugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "ewrugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "ewrugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "ewrugwd0300.htm" reference = "yes" title = "Specification Tree">
+   <ITEM href = "../cfyugelec_C2/cfyugelecspectree.htm" reference = "yes" title = "Electrical Workbench Specification Tree"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "ewrugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascuewr_C2/bascuewr0000.htm" reference = "yes" title = "Electrical Wire Routing"/>
+  <ITEM href = "../bascuE-S_C2/bascuelecmapping.htm" reference = "yes" title = "Electrical Mapping"/>
+  <ITEM href = "../bascuE-S_C2/bascuelecexternaldata.htm" reference = "yes" title = "Electrical Process Interfacing"/>
+  <ITEM href = "ewrugcu0001.htm" reference = "yes" title = "Using Compatibility Table"/>
+  <ITEM href = "ewrugcu0003.htm" reference = "yes" title = "Cache Management"/>
+  <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata10.htm" reference = "yes" title = "Electrical Data Exchange Format">
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata11.htm" reference = "yes" title = "Describing the iXF Electrical Schema"/>
+   <ITEM href = "../cfyugelec_C2/cfyugElecExternaldata12.htm" reference = "yes" title = "Considering the iXF Schema in Greater Depth"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "ewruggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "ewrugix.htm" reference = "yes" title = "Index"/>
+</Root>

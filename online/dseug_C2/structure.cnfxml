@@ -1,0 +1,124 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<Root>
+ <ITEM href = "dseugssm.htm" reference = "no" title = "Site Map"/>
+ <ITEM href = "dseugpr01.htm" reference = "yes" title = "Overview"/>
+ <ITEM href = "dseugwn.htm" reference = "yes" title = "What's New?"/>
+ <ITEM href = "dseuggs01.htm" reference = "yes" title = "Getting Started">
+  <ITEM href = "dseuggs02.htm" reference = "yes" title = "Starting the Digitized Shape Editor Workbench"/>
+  <ITEM href = "dseuggs03.htm" reference = "yes" title = "Importing a File"/>
+  <ITEM href = "dseuggs04.htm" reference = "yes" title = "Meshing the Cloud of Points"/>
+  <ITEM href = "dseuggs07.htm" reference = "yes" title = "Checking the Quality of the Mesh"/>
+  <ITEM href = "dseuggs06.htm" reference = "yes" title = "Creating Curves"/>
+ </ITEM>
+ <ITEM href = "dseugbt0000.htm" reference = "yes" title = "User Tasks">
+  <ITEM href = "dseugbt0100.htm" reference = "yes" title = "Using the Keyboard"/>
+  <ITEM href = "dseugbt0200.htm" reference = "yes" title = "Importing Files">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscloudimport.htm" reference = "yes" title = "Importing One Digit File"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscloudimportmultiple.htm" reference = "yes" title = "Importing Several Digit Files"/>
+  </ITEM>
+  <ITEM href = "dseugbt0800.htm" reference = "yes" title = "Exporting Clouds of Points or Meshes">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvssaveAMF.htm" reference = "yes" title = "Saving as AMF file"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsexport.htm" reference = "yes" title = "Exporting Clouds of Points or Meshes"/>
+  </ITEM>
+  <ITEM href = "dseugbt0600.htm" reference = "yes" title = "Editing Clouds">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscldactivate.htm" reference = "yes" title = "Activating a Portion of a Cloud"/>
+   <ITEM href = "dseugbt1001.htm" reference = "yes" title = "Homogeneous Filtering"/>
+   <ITEM href = "dseugbt1002.htm" reference = "yes" title = "Adaptive Filtering"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsremovefromcloud.htm" reference = "yes" title = "Removing Elements from a Cloud of Points"/>
+   <ITEM href = "dseugbt0602.htm" reference = "yes" title = "Protecting Characteristic Lines"/>
+  </ITEM>
+  <ITEM href = "dseugat0100.htm" reference = "yes" title = "Aligning Clouds">
+   <ITEM href = "dseugat0105.htm" reference = "yes" title = "Aligning by Fast Alignment"/>
+   <ITEM href = "dseugat0108.htm" reference = "yes" title = "Aligning using the Compass"/>
+   <ITEM href = "dseugat0101.htm" reference = "yes" title = "Aligning by Best Fit"/>
+   <ITEM href = "dseugat0107.htm" reference = "yes" title = "Aligning Clouds with Constraints"/>
+   <ITEM href = "dseugat0104.htm" reference = "yes" title = "Aligning with RPS"/>
+   <ITEM href = "dseugat0102.htm" reference = "yes" title = "Aligning Clouds using Spheres"/>
+   <ITEM href = "dseugat0103.htm" reference = "yes" title = "Aligning a Cloud using the Previous Transformation"/>
+  </ITEM>
+  <ITEM href = "dseugbt0400.htm" reference = "yes" title = "Creating Meshes">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvstessellation.htm" reference = "yes" title = "Creating a Mesh"/>
+   <ITEM href = "dseugbt0402.htm" reference = "yes" title = "Offsetting a Mesh"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsfuzzyoffset.htm" reference = "yes" title = "Creating a Rough Offset"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsflipedges.htm" reference = "yes" title = "Flipping Edges"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvssmoothpolygon.htm" reference = "yes" title = "Smoothing Meshes"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshcleaner.htm" reference = "yes" title = "Cleaning a Mesh"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsfillholes.htm" reference = "yes" title = "Filling Holes on Meshes"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscreatetriangles.htm" reference = "yes" title = "Creating Triangles Interactively"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsdecimate.htm" reference = "yes" title = "Decimating Meshes"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsoptimizepolygon.htm" reference = "yes" title = "Optimizing Meshes"/>
+  </ITEM>
+  <ITEM href = "dseugbt0700.htm" reference = "yes" title = "Operations">
+   <ITEM href = "dseugbt0705.htm" reference = "yes" title = "Merging Cloud of Points"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshmerge.htm" reference = "yes" title = "Merging Meshes"/>
+   <ITEM href = "dseugbt0701.htm" reference = "yes" title = "Extracting Data from a Cloud of Points"/>
+   <ITEM href = "dseugbt0702.htm" reference = "yes" title = "Disassembling Data from a Cloud of Points"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvssplitpolygon.htm" reference = "yes" title = "Splitting Meshes"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshstrimsplit.htm" reference = "yes" title = "Trimming or Splitting a Mesh"/>
+   <ITEM href = "dseugbt0706.htm" reference = "yes" title = "Projecting a Mesh on a Plane"/>
+   <ITEM href = "dseugbt0707.htm" reference = "yes" title = "Creating Clouds/Points"/>
+  </ITEM>
+  <ITEM href = "dseugbt0500.htm" reference = "yes" title = "Creating or Editing Scans">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscurvesoncloud.htm" reference = "yes" title = "Projecting Curves"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsplanarsections.htm" reference = "yes" title = "Creating Planar Sections"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsplanarsectionsXYZ.htm" reference = "yes" title = "Creating Automatic Planar Sections"/>
+   <ITEM href = "dseugbt0503.htm" reference = "yes" title = "Creating Scans"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsfreeedges.htm" reference = "yes" title = "Creating Free Edges"/>
+   <ITEM href = "dseugbt0501.htm" reference = "yes" title = "Discretizing Curves"/>
+   <ITEM href = "dseugbt0502.htm" reference = "yes" title = "Editing Scans"/>
+  </ITEM>
+  <ITEM href = "dseugbt1400.htm" reference = "yes" title = "Editing Meshes">
+   <ITEM href = "dseugbt1401.htm" reference = "yes" title = "Adding Points"/>
+   <ITEM href = "dseugbt1402.htm" reference = "yes" title = "Moving Points"/>
+   <ITEM href = "dseugbt1403.htm" reference = "yes" title = "Removing Elements"/>
+   <ITEM href = "dseugbt1404.htm" reference = "yes" title = "Collapsing Elements"/>
+   <ITEM href = "dseugbt1405.htm" reference = "yes" title = "Flipping Edges"/>
+  </ITEM>
+  <ITEM href = "dseugbt1100.htm" reference = "yes" title = "Creating or Editing Curves">
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0203.htm" reference = "yes" title = "Creating Associative 3D Curves on a Scan"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0202.htm" reference = "yes" title = "Creating Associative 3D Curves"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscurveonmesh.htm" reference = "yes" title = "Creating a Curve on Mesh"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscurvesfromscan.htm" reference = "yes" title = "Creating Curves from Scans"/>
+   <ITEM href = "../cfyugfss_C2/cfyugfssut0304.htm" reference = "yes" title = "Performing a Curvature Analysis"/>
+  </ITEM>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsclouddisplayoptions.htm" reference = "yes" title = "Applying Display Modes"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsmodifycellproperties.htm" reference = "yes" title = "Modifying Cell Properties"/>
+  <ITEM href = "dseugbt0900.htm" reference = "yes" title = "Cloud Analysis">
+   <ITEM href = "../cfyugrvs_C2/cfyugrvscloudinfo.htm" reference = "yes" title = "Displaying Information"/>
+   <ITEM href = "../cfyugrvs_C2/cfyugrvsdeviationanalysis.htm" reference = "yes" title = "Performing a Deviation Analysis"/>
+  </ITEM>
+  <ITEM href = "dseugbt1300.htm" reference = "yes" title = "Transformations">
+   <ITEM href = "../cfyug_C2/cfyugsymmetryGSD.htm" reference = "yes" title = "Performing a Symmetry on Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugtranslateGSD.htm" reference = "yes" title = "Translating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugrotateGSD.htm" reference = "yes" title = "Rotating Geometry"/>
+   <ITEM href = "../cfyug_C2/cfyugscaling.htm" reference = "yes" title = "Transforming Geometry by Scaling"/>
+   <ITEM href = "../cfyug_C2/cfyugaffinity.htm" reference = "yes" title = "Transforming Geometry by Affinity"/>
+   <ITEM href = "../cfyug_C2/cfyugaxistoaxis.htm" reference = "yes" title = "Transforming Elements From an Axis to Another"/>
+  </ITEM>
+ </ITEM>
+ <ITEM href = "dseugwd0000.htm" reference = "yes" title = "Workbench Description">
+  <ITEM href = "dseugwd0100.htm" reference = "yes" title = "Menu Bar"/>
+  <ITEM href = "dseugwd0200.htm" reference = "yes" title = "Toolbars"/>
+  <ITEM href = "dseugwd0400.htm" reference = "yes" title = "Specification Tree"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsproperties.htm" reference = "yes" title = "Properties"/>
+ </ITEM>
+ <ITEM href = "dseugcu0000.htm" reference = "yes" title = "Customizing">
+  <ITEM href = "../bascudse_C2/bascudse0000.htm" reference = "yes" title = "Digitized Shape Editor"/>
+ </ITEM>
+ <ITEM href = "dseugad0000.htm" reference = "yes" title = "Administration Tasks">
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsMeshDraftinggvs.htm" reference = "yes" title = "Setting GVS Parameters for Mesh Drawings"/>
+ </ITEM>
+ <ITEM href = "dseugrf0000.htm" reference = "yes" title = "Reference Information">
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscldselectionparam.htm" reference = "yes" title = "Parameters for the Activate\, Remove and Split dialog boxes"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscurvesfromscanparam.htm" reference = "yes" title = "Parameters for Curve from Scan"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscurvesonmeshparam.htm" reference = "yes" title = "Parameters for Curve On Mesh"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvscloudimportparameters.htm" reference = "yes" title = "Parameters for the Import of Digit Files"/>
+ </ITEM>
+ <ITEM href = "dseugmt0000.htm" reference = "yes" title = "Methodology">
+  <ITEM href = "dseugmt0100.htm" reference = "yes" title = "Aligning Clouds"/>
+  <ITEM href = "dseugmt0200.htm" reference = "yes" title = "Using Points in Generative Shape Design"/>
+  <ITEM href = "../cfyugrvs_C2/cfyugrvsmeshdrawing.htm" reference = "yes" title = "Creating a Drawing from Meshes"/>
+ </ITEM>
+ <ITEM href = "dseuggl.htm" reference = "yes" title = "Glossary"/>
+ <ITEM href = "dseugix.htm" reference = "yes" title = "Index"/>
+</Root>

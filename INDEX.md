@@ -398,92 +398,293 @@
 | `xomugstru_C2` | 4 |  |
 | `xomugwfs_C2` | 2 | Optimal CATIA PLM Usability for Wireframe and Surface |
 
-## 附录 A：API 接口库（interfaces/，共 82 个）
+## 附录 A：API 接口库详细索引（interfaces/，共 82 个）
 
-```
-_index
-ABQAutomationItf
-CAACompositesItf
-CAT3DXmlInterfaces
-CATAnalysisInterfaces
-CATArrangementInterfaces
-CATAssemblyInterfaces
-CATBehaviorInterfaces
-CATDdeSettingsInterfaces
-CATFunctSystemItf
-CATGSMIDLItf
-CATIAV4Interfaces
-CATIdeSettingsInterfaces
-CATIPDAdapterInterfaces
-CATMatInterfaces
-CATMultiCADInterfaces
-CATOBMInterfaces
-CATPlantShipInterfaces
-CATRdgInterfaces
-CATReporterInterfaces
-CATRmaInterfaces
-CATRscInterfaces
-CATSchPlatformInterfaces
-CATSdeSettingInterfaces
-CATSmarTeamIntegInterfaces
-CATSmInterfaces
-CATStrFunctionalInterfaces
-CATTPSInterfaces
-CDMAInteroperability
-ComponentsCatalogsInterfaces
-DMAPSInterfaces
-DNBAsyActivityInterfaces
-DNBD5IInterfaces
-DNBDeviceActivityInterfaces
-DNBDeviceInterfaces
-DNBDpmInterfaces
-DNBEHMInterfaces
-DNBEHSInterfaces
-DNBEKPInterfaces
-DNBFastenerInterfaces
-DNBGraphEditor
-DNBHumanModelingInterfaces
-DNBHumanSimInterfaces
-DNBIgpArcCommands
-DNBIgpOlpUI
-DNBIgpSetupInterfaces
-DNBManufacturingLayoutItf
-DNBMHIInterfaces
-DNBReportingInterfaces
-DNBResourceProgramInterfaces
-DNBRobotInterfaces
-DNBSimActivityInterfaces
-DNBSimulationInterfaces
-DNBSORInterfaces
-DNBStateInterfaces
-DNBWorkInterfaces
-Drafting2DLInterfaces
-DraftingInterfaces
-ElecSchematicItf
-ENOCD5Interfaces
-FittingInterfaces
-GenKnowledgeInterfaces
-index
-InfInterfaces
-KinematicsInterfaces
-KnowledgeInterfaces
-ManufacturingInterfaces
-MecModInterfaces
-NavigatorInterfaces
-OSMInterfaces
-PartInterfaces
-PCBoardBase
-PPRInterfaces
-PrismaticMachiningInterfaces
-ProductStructureInterfaces
-SimulationInterfaces
-SketcherInterfaces
-SMTInterfaces
-SpaceAnalysisInterfaces
-StructureInterfaces
-SurfaceMachiningInterfaces
-System
-```
+> 每个接口库文件夹对应一个自动化类型库；下文按文件夹列出其中的接口类（`interface_*`）与枚举（`enum_*`），类名即检索关键词。
+> 文档路径示例：`online/interfaces/PartInterfaces/interface_Pad_13505.htm`
+
+### _index  —  0 项
+
+### ABQAutomationItf  —  109 项
+- 接口类: ABQAnalysisCase, ABQAnalysisCases, ABQAnalysisModel, ABQAnalyticalRigidSurface, ABQBoundaryCondition, ABQBoundaryConditions, ABQClampBC, ABQConcentratedForce, ABQDamperConnectionProperty, ABQDataOutputRequest, ABQDataOutputRequests, ABQDisplacementBC, ABQDisplayGroup, ABQDisplayGroups, ABQExplicitDynamicsStep, ABQFastenedConnectionEnhancement, ABQFastenedPair, ABQFHOutputRequest, ABQFieldOutputRequest, ABQFieldOutputRequests, ABQFields, ABQFilmCondition, ABQFrequencyStep, ABQGasketProperty, ABQGeneralStaticStep, ABQGlobalElementAssignment, ABQGravity, ABQHeatTransferStep, ABQHistoryOutputRequest, ABQHistoryOutputRequests, ABQIAABQBaseMotionVB, ABQIAABQFrequencyLoadingVB, ABQIAABQSteadyStateLinDynStepBasicVB, ABQIAABQSteadyStateLinDynStepModalVB, ABQIAABQSteadyStateLinDynStepSubspaceVB, ABQImageQuery, ABQInitialStep, ABQInitialTemperature, ABQInteraction, ABQInteractions, ABQJob, ABQJobs, ABQLoad, ABQLoads, ABQMassScaling, ABQMassScalings, ABQMechConnBehavior, ABQOutputRequest, ABQOutputRequests, ABQPressure, ABQPretensionProperty, ABQProperties, ABQProperty, ABQRigidBodyConstraint, ABQRigidCoupling, ABQSmoothCoupling, ABQSmoothStepAmplitude, ABQSolutionCase, ABQSolutionCaseImages, ABQSolutionStep, ABQSolutionStepImages, ABQSolutionSteps, ABQSpringConnectionProperty, ABQStep, ABQSteps, ABQSurfaceToSurfaceContact, ABQTabularAmplitude, ABQTemperature, ABQTemperatureBC, ABQTemperatureHistory, ABQThermalConnBehavior
+- 枚举: ABQConcForceLoad_Type, ABQDatOutputVarType, ABQEntityType, ABQLocalCsysType, AbqMsFrequencyType, AbqMsTargetMethod, ABQOutputAtSecPts, ABQOutputRequestType, ABQOutputVariableType, ABQRequestedModesOption, ABQRestartOption, ABQRestartReadOption, ABQRestartReadStepSelOption, AdjustMethod_Type, AutoTimeIncrementMethod, ContactStiffness_Type, Distribution_Type, elemBehavEnum, elemIDEnum, FixedTimeIncrementMethod, Formulation_Type, FormulationOption_Type, Incrementation_Type, InitialThickness_Type, Job_Type, MaxStiffness_Type, MemoryUnit_Type, ParallelMethodStd_Type, PositionTolerance_Type, PressureOverclosure_Type, Response_Type, Sliding_Type, SpringDef_Type, SpringDof_Type, SpringType_Type, Stabilization_Type, StabilizationStiffness_Type, TimeSpan_Type
+
+### CAACompositesItf  —  3 项
+- 接口类: CompositesMaterial, CompositesServices
+- 枚举: CATCompositesTypeEnum
+
+### CAT3DXmlInterfaces  —  3 项
+- 接口类: Export3DXmlSettingAtt
+- 枚举: Cat3DXmlGeomRepresentationType, Cat3DXmlPPRSaveConfig
+
+### CATAnalysisInterfaces  —  43 项
+- 接口类: AnalysisAdaptivityManager, AnalysisCase, AnalysisCases, AnalysisColorMap, AnalysisDocument, AnalysisEntities, AnalysisEntity, AnalysisExport, AnalysisGeneralSettingAtt, AnalysisGlobalSensor, AnalysisImage, AnalysisImages, AnalysisImport, AnalysisLinkedDocuments, AnalysisLocalEntities, AnalysisLocalEntity, AnalysisLocalSensor, AnalysisManager, AnalysisMeshElement, AnalysisMeshLocalSpecification, AnalysisMeshLocalSpecifications, AnalysisMeshManager, AnalysisMeshNode, AnalysisMeshPart, AnalysisMeshParts, AnalysisModel, AnalysisModels, AnalysisOutputEntities, AnalysisPostManager, AnalysisPostProANRSettingAtt, AnalysisPostProSettingAtt, AnalysisReportingSettingAtt, AnalysisSensor, AnalysisSet, AnalysisSets, AnalysisSupports, AnalysisV4Services, BasicComponent, BasicComponents
+- 枚举: CATAnalysisSetSearchType, CATAnalysisSetType, CATAxisOrientationType, SPMDistributionMode
+
+### CATArrangementInterfaces  —  28 项
+- 接口类: ArrangementArea, ArrangementAreas, ArrangementBoundaries, ArrangementBoundary, ArrangementContour, ArrangementContours, ArrangementItemReservation, ArrangementItemReservations, ArrangementNode, ArrangementNodes, ArrangementPathway, ArrangementPathways, ArrangementProduct, ArrangementRectangle, ArrangementRectangles, ArrangementRun, ArrangementRuns, ArrBendableString, ArrBOMReport, ArrNomenclature, ArrNomenclatures, ArrNomenclatureTree, ArrSystemLineProduct, ArrWorkbench
+- 枚举: CATArrangementAreaVisuMode, CATArrangementItemResVisuMode, CATArrangementRouteSection, CATArrangementRouteVisuMode
+
+### CATAssemblyInterfaces  —  16 项
+- 接口类: AsmConstraintSettingAtt, AsmGeneralSettingAtt, AssemblyBoolean, AssemblyFeature, AssemblyFeatures, AssemblyHole, AssemblyPocket, AssemblySplit
+- 枚举: CatAsmAutoSwitchToDesignMode, CatAsmConstraintCreationMode, CatAsmExtendMoveToFixT, CatAsmPasteComponentMode, CatAsmQuickConstraintMode, CatAsmRedundancyMode, CatAsmUpdateMode, CatAsmUpdateStatusComputeMode
+
+### CATBehaviorInterfaces  —  4 项
+- 接口类: Behavior, BehaviorExtension, Behaviors, BehaviorVBScript
+
+### CATDdeSettingsInterfaces  —  15 项
+- 接口类: DxfSettingAtt, Ig2SettingAtt
+- 枚举: CatDxfExportBlocksEnum, CatDxfExportModeEnum, CatDxfExportSheetsEnum, CatDxfExportVersionEnum, CatDxfImportCreateEndPointsEnum, CatDxfImportDimensionsEnum, CatDxfImportUnitEnum, CatIg2ExportModeEnum, CatIg2ExportSheetsEnum, CatIg2ImportCreateEndPointsEnum, CatIg2ImportDestinationViewEnum, CatIg2ImportDimensionsEnum, CatIg2ImportUnitEnum
+
+### CATFunctSystemItf  —  25 项
+- 接口类: FunctActionsGroup, FunctActionsGroups, FunctAssociation, FunctAssociations, FunctFacetManagers, FunctGenScriptMgr, FunctionalAction, FunctionalActions, FunctionalDescription, FunctionalDocument, FunctionalElement, FunctionalFacet, FunctionalFacetMgr, FunctionalObject, FunctionalObjectProxy, FunctionalObjects, FunctionalPosition, FunctionalSystemSettingAtt, FunctionalVariant, FunctionalVariants, FunctMultiRepMgr, FunctNodeGraphLayout, FunctScript, FunctScripts
+- 枚举: CATFunctOrientationDirection
+
+### CATGSMIDLItf  —  111 项
+- 接口类: HybridShape3DCurveOffset, HybridShapeAffinity, HybridShapeAssemble, HybridShapeAxisLine, HybridShapeAxisToAxis, HybridShapeBlend, HybridShapeBoundary, HybridShapeBump, HybridShapeCircle, HybridShapeCircle2PointsRad, HybridShapeCircle3Points, HybridShapeCircleBitangentPoint, HybridShapeCircleBitangentRadius, HybridShapeCircleCenterAxis, HybridShapeCircleCenterTangent, HybridShapeCircleCtrPt, HybridShapeCircleCtrRad, HybridShapeCircleExplicit, HybridShapeCircleTritangent, HybridShapeCombine, HybridShapeConic, HybridShapeConnect, HybridShapeCorner, HybridShapeCurveExplicit, HybridShapeCurvePar, HybridShapeCurveSmooth, HybridShapeCylinder, HybridShapeDevelop, HybridShapeDirection, HybridShapeExtract, HybridShapeExtractMulti, HybridShapeExtrapol, HybridShapeExtremum, HybridShapeExtremumPolar, HybridShapeExtrude, HybridShapeFactory, HybridShapeFill, HybridShapeFilletBiTangent, HybridShapeFilletTriTangent, HybridShapeHealing, HybridShapeHelix, HybridShapeIntegratedLaw, HybridShapeIntersection, HybridShapeInverse, HybridShapeLawDistProj, HybridShapeLineAngle, HybridShapeLineBisecting, HybridShapeLineBiTangent, HybridShapeLineExplicit, HybridShapeLineNormal, HybridShapeLinePtDir, HybridShapeLinePtPt, HybridShapeLineTangency, HybridShapeLoft, HybridShapeMidSurface, HybridShapeNear, HybridShapeOffset, HybridShapePlane1Curve, HybridShapePlane1Line1Pt, HybridShapePlane2Lines, HybridShapePlane3Points, HybridShapePlaneAngle, HybridShapePlaneBetween, HybridShapePlaneEquation, HybridShapePlaneExplicit, HybridShapePlaneMean, HybridShapePlaneNormal, HybridShapePlaneOffset, HybridShapePlaneOffsetPt, HybridShapePlaneTangent, HybridShapePointBetween, HybridShapePointCenter, HybridShapePointCoord, HybridShapePointExplicit, HybridShapePointOnCurve, HybridShapePointOnPlane, HybridShapePointOnSurface, HybridShapePointTangent, HybridShapePolyline, HybridShapePositionTransfo, HybridShapeProject, HybridShapeReflectLine, HybridShapeRevol, HybridShapeRollingOffset, HybridShapeRotate, HybridShapeScaling, HybridShapeSection, HybridShapeSphere, HybridShapeSpine, HybridShapeSpiral, HybridShapeSpline, HybridShapeSplit, HybridShapeSurfaceExplicit, HybridShapeSweep, HybridShapeSweepCircle, HybridShapeSweepConic, HybridShapeSweepExplicit, HybridShapeSweepLine, HybridShapeSymmetry, HybridShapeThickness, HybridShapeTransfer, HybridShapeTranslate, HybridShapeTrim, HybridShapeUnfold, HybridShapeVolumeExplicit, HybridShapeWrapCurve, HybridShapeWrapSurface, Line, Plane, Point, ShapeDesignWorkbench
+
+### CATIAV4Interfaces  —  9 项
+- 接口类: InteropSettingAtt, MigrBatchSettingAtt, SpecV4SettingAtt, V4V5SpaceSettingAtt, V4WritingSettingAtt
+- 枚举: CATV4IV4V5SpecDraftMigrationEnum, CATV4IV5V4AssociativityModeEnum, CATV4IV5V4ErrorFeatureCreationEnum, CATV4IV5V4InternalCurveCreationEnum
+
+### CATIdeSettingsInterfaces  —  1 项
+- 接口类: IgesSettingAtt
+
+### CATIPDAdapterInterfaces  —  4 项
+- 接口类: E5Property, IPDTemplateProperty, MfgHubSettingAtt, MHIRelationManagement
+
+### CATMatInterfaces  —  8 项
+- 接口类: AnalysisMaterial, Material, MaterialDocument, MaterialFamilies, MaterialFamily, MaterialManager, Materials, PositionedMaterial
+
+### CATMultiCADInterfaces  —  1 项
+- 接口类: MultiCADSettingAtt
+
+### CATOBMInterfaces  —  1 项
+- 接口类: BehaviorSettingAtt
+
+### CATPlantShipInterfaces  —  38 项
+- 接口类: PspAppFactory, PspApplication, PspAttribute, PspAttributeReport, PspBuildPart, PspClass, PspCntrFlow, PspConnectable, PspConnector, PspFunctional, PspGroup, PspGroupable, PspID, PspLightBend, PspLightConnector, PspLightPart, PspListOfBSTRs, PspListOfDoubles, PspListOfLongs, PspListOfObjects, PspLogicalLine, PspObject, PspPartConnector, PspPhsyicalProduct, PspPhysical, PspPlacePart, PspResource, PspSpatial, PspStretchableData, PspTempListFactory, PspWorkbench
+- 枚举: CatPspIDLApplicationID, CatPspIDLAttrDataType, CatPspIDLDomainID, CatPspIDLFlowCapability, CatPspIDLFlowReality, CatPspIDLFunctionStatus, CatPspIDLPartConnectorType
+
+### CATRdgInterfaces  —  1 项
+- 接口类: RenderingSettingAtt
+
+### CATReporterInterfaces  —  1 项
+- 接口类: RpmReport
+
+### CATRmaInterfaces  —  1 项
+- 接口类: RenderingMaterial
+
+### CATRscInterfaces  —  7 项
+- 接口类: RenderingEnvironment, RenderingEnvironments, RenderingEnvironmentWall, RenderingLight, RenderingLights, RenderingShooting, RenderingShootings
+
+### CATSchPlatformInterfaces  —  103 项
+- 接口类: SchAnnotationBreak, SchApp2DZoneFrom3DZone, SchAppClass, SchAppCntrColor, SchAppCntrData, SchAppCntrDocLink, SchAppCntrFlow, SchAppCntrName, SchAppCntrShow, SchAppCompatible, SchAppComponent, SchAppConnectable, SchAppConnection, SchAppConnector, SchAppDeleteCheck, SchAppDeleteCheck2, SchAppEnvironment, SchAppGapPriority, SchAppGroup, SchAppModelInit, SchAppMultiImage, SchAppMultiImageMaster, SchAppObjectFactory, SchAppObjectFactory2, SchAppReplace, SchAppRoute, SchAppRoute2, SchAppScalingRule, SchAppZone, SchArrowDisplay, SchBaseFactory, SchBoundaryElem, SchCatalogComponent, SchCatalogRoute, SchCntrConnect, SchCntrDocLink, SchCntrGraphic, SchCntrLocation, SchCompatible, SchCompConnector, SchCompFlow, SchCompGraphic, SchCompGroupExt, SchComponent, SchComponent2, SchComponentGroup, SchConnectable, SchDropOffView, SchematicExtension, SchematicRoot, SchFrameInfo, SchGapDisplay, SchGRR, SchGRRCntr, SchGRRComp, SchGRRFactory, SchGRRRoute, SchGRRRoute2, SchGRRRouteAlternate, SchGRRRouteEllipse, SchGRRZone, SchInternalFlow, SchListOfBSTRs, SchListOfDoubles, SchListOfLongs, SchListOfObjects, SchMovable, SchMovable2, SchNetworkAnalysis, SchObsoleteModel, SchPostReplace, SchReplace, SchRoute, SchRouteAlternateGraphic, SchRouteGraphic, SchRouteSymbol, SchSession, SchTempListFactory, SchUpdateInstances, SchWorkbench, SchZone, SchZoneGraphic, SchZoneMembership
+- 枚举: CatSchIDLApplicationID, CatSchIDLArrowFrequency, CatSchIDLArrowPosition, CatSchIDLArrowStyle, CatSchIDLCntrFlowCapability, CatSchIDLCntrFlowReality, CatSchIDLCntrSymbolType, CatSchIDLDisplayMode, CatSchIDLExtensionType, CatSchIDLGapPriority, CatSchIDLGapStyle, CatSchIDLGRRRouteReshapeMode, CatSchIDLInternalFlowStatus, CatSchIDLInternalFlowType, CatSchIDLMultiImageStatus, CatSchIDLRouteAlternateGraphicStyle, CatSchIDLRouteCompressMode, CatSchIDLRouteMode, CatSchIDLRouteSymbolUpdateMode, CatSchIDLRouteUnsetGapsMode
+
+### CATSdeSettingInterfaces  —  1 项
+- 接口类: StepSettingAtt
+
+### CATSmarTeamIntegInterfaces  —  3 项
+- 接口类: StiDBChildren, StiDBItem, StiEngine
+
+### CATSmInterfaces  —  2 项
+- 接口类: CatalogSHMObjectSettingAtt, ViewCharacteristicCurvesSettingAtt
+
+### CATStrFunctionalInterfaces  —  36 项
+- 接口类: EndCutESSObjectSettingAtt, SddProduct, SfdProduct, SfmConnectionParameters, SfmEndcut, SfmEndcutManager, SfmFactory, SfmFunctionFactory, SfmManager, SfmMember, SfmMember2Points, SfmMemberCurve, SfmMemberPlane2Curves, SfmMemberPointLength, SfmMemberPointUpToLimit, SfmMemberSurfSurf, SfmObject, SfmObjectExt, SfmOpening, SfmOpeningContoursMgr, SfmOperationFactory, SfmPositioningStrategyManager, SfmProfile, SfmReferences, SfmSlot, SfmSlots, SfmSplitPlate, SfmSplitPlates, SfmStandardContourParameters, SfmStandardOpening, SfmStandardPosStrategyParameters, SfmStiffener, SfmStiffenerOnFreeEdge, SfmSuperPlate, SfmWeld, SfmWelds
+
+### CATTPSInterfaces  —  62 项
+- 接口类: Annotation, Annotation2, AnnotationFactory, AnnotationFactory2, Annotations, AnnotationSet, AnnotationSets, AnnotationSetTmpNOAIsolating, AnnotationSetTransformIntoAssemblySet, AssemblyAnnotationSets, AssociatedRefFrame, Capture, CaptureFactory, Captures, CompositeTolerance, ControledRadius, CoordDim, DatumSimple, DatumTarget, DefaultAnnotation, Dimension3D, DimensionLimit, DimensionPattern, DMUTolSettingAtt, EnvelopCondition, FlagNote, FreeState, FTAInfraSettingAtt, FTASettingAtt, MaterialCondition, MedianFeature, Noa, NonSemanticDatum, NonSemanticDatumTarget, NonSemanticDimension, NonSemanticGDT, NumericalDisplayFormat, ParticularTolElem, ProjectedToleranceZone, ReferenceFrame, Roughness, SemanticGDT, SemanticGDTCommonZone, SemanticGDTFrameExtension, SemanticGDTNxDisplay, ShiftedProfileTolerance, TangentPlane, Text, TolerancePerUnitBasisRestrictiveValue, ToleranceUnitBasisValue, ToleranceZone, TPSParallelOnScreen, TPSView, TPSViewFactory, TPSViews, UserSurface, UserSurfaces, Weld
+- 枚举: CatAnnotationSetType, CATFTADimConfigureSnapping, CATFTADimCreateOn, CATFTALeaderAssociativity
+
+### CDMAInteroperability  —  1 项
+- 接口类: CDMASettingAtt
+
+### ComponentsCatalogsInterfaces  —  1 项
+- 接口类: CatalogDocument
+
+### DMAPSInterfaces  —  13 项
+- 接口类: Activities, Activity, Item, Items, LibTabSettingAtt, Outputs, ProcessDocument, Resource, ResourceCollection, Resources, TreeTabSettingAtt, VerifTabSettingAtt
+- 枚举: ItemAssignmentType
+
+### DNBAsyActivityInterfaces  —  1 项
+- 接口类: AsySimActivity
+
+### DNBD5IInterfaces  —  2 项
+- 接口类: ImportD5SettingAtt
+- 枚举: FrameVisibility
+
+### DNBDeviceActivityInterfaces  —  2 项
+- 接口类: MoveHomeAct, MoveJointsAct
+
+### DNBDeviceInterfaces  —  7 项
+- 接口类: BasicDevice, D5Device, DevAnalysisSettingAtt, DeviceJointRelations, DeviceSim, DOFState, HomePosition
+
+### DNBDpmInterfaces  —  3 项
+- 接口类: MfgAssembly, MfgAssemblyFactory
+- 枚举: DNBIAMfgAssemblyType
+
+### DNBEHMInterfaces  —  2 项
+- 接口类: EHMInsertionActPlugMapViewData, PlugMapViewSettingAtt
+
+### DNBEHSInterfaces  —  1 项
+- 接口类: EHSUpdateSmoothnessFactor
+
+### DNBEKPInterfaces  —  1 项
+- 接口类: EKPServices
+
+### DNBFastenerInterfaces  —  11 项
+- 接口类: CurveFastener, DNBFastenerItemServices, DNBFastenerManagement, DNBFastenerNewMfgPosServices, Fastener, FastenerGroup, FastenerSet, FastenerWorkBench, PointFastener
+- 枚举: DNBAssignStatus, DNBPPRRemoveStatus
+
+### DNBGraphEditor  —  1 项
+- 接口类: PertNode
+
+### DNBHumanModelingInterfaces  —  22 项
+- 接口类: SWKAnthro, SWKAnthroVariable, SWKBody, SWKBodyElement, SWKCenterOfGravity, SWKDOF, SWKErgo, SWKErgoCarry, SWKErgoLiftLower, SWKErgoPushPull, SWKErgoRULA, SWKIKConstraint, SWKIKManager, SWKLineOfSight, SWKLineOfSightNode, SWKManikin, SWKManikinPart, SWKNode, SWKSegment, SWKSegmentNode, SWKVision
+- 枚举: SWKPostureSpec
+
+### DNBHumanSimInterfaces  —  29 项
+- 接口类: AutoWalkActivity, CollisionFreeWalk, HtsCCPSettingAtt, HtsGeneralSettingAtt, HtsJointSpeedSettingsAtt, HtsTaskDisplaySettingAtt, HumanActivityGroup, HumanActivityGroupFactory, HumanActsFactory, HumanCallTask, HumanProgram, HumanTask, HumanTaskList, MoveToPostureActivity, PickActivity, PlaceActivity, WalkActivity, WorkerActivity
+- 枚举: HTSActivityGroupMotionBasis, HTSBodyPoseOptions, HTSEndEffector, HTSHand, HTSManikinReferential, HTSMotionBasis, HTSPickType, HTSSearchIntensity, HTSStrideOptions, HTSSwingOptions, HTSWalkMotionBasis
+
+### DNBIgpArcCommands  —  4 项
+- 接口类: AMPPath, AMPTag, ARCTag, ARCTagGroup
+
+### DNBIgpOlpUI  —  2 项
+- 接口类: IgpOlpSettingAtt, OLPTranslator
+
+### DNBIgpSetupInterfaces  —  20 项
+- 接口类: CallRobotTaskActivity, DeviceTask, DeviceTaskFactory, GenericAction, GenericActionFactory, MountActivity, MountManager, MoveActionActivity, Operation, OperationProfile, RobotMotion, RobotTask, RobotTaskCloneFactory, RobotTaskFactory, Tag, TagFactory, TagGroup, TagGroupFactory, TCPTraceActivity, UnmountActivity
+
+### DNBManufacturingLayoutItf  —  3 项
+- 接口类: AttachmentCont, DNBAttachment, DNBAttachmentFactory
+
+### DNBMHIInterfaces  —  3 项
+- 接口类: MHILoadParameters, MHIOpenAccess, MHISaveAccess
+
+### DNBReportingInterfaces  —  1 项
+- 接口类: FASReportingSettingAtt
+
+### DNBResourceProgramInterfaces  —  3 项
+- 接口类: ActiveTask, ResourceProgramManager, Task
+
+### DNBRobotInterfaces  —  21 项
+- 接口类: AuxDevicesMgt, CalibOffsets, GenericAccuracyProfile, GenericMotionProfile, GenericObjFrameProfile, GenericToolProfile, ParameterProfiles, ParameterProfilesFactory, RobAnalysisHeartBeatUsageSettingAtt, RobAnalysisSettingAtt, RobControllerFactory, RobGenericController, RRSSettingAtt, TCPTrace, TCPTraceManager, TCPTraceManagerGraphics
+- 枚举: AccuracyType, DNBAuxilliaryDeviceType, DNBTCPTraceLegends, DNBTCPTraceReps, MotionBasis
+
+### DNBSimActivityInterfaces  —  3 项
+- 接口类: DelayAct, GrabAct, ReleaseAct
+
+### DNBSimulationInterfaces  —  11 项
+- 接口类: AnalysisSettingAtt, SimTraceSettingAtt, SimulationInitState, SimulationSettingAtt
+- 枚举: DNBActBehaviorType, DNBAnalysisLevel, DNBHlnkBehaviorType, DNBSimGraphUpdateMode, DNBSimInitStateAttr, DNBSimNavigationMode, DNBVisualizationMode
+
+### DNBSORInterfaces  —  1 项
+- 接口类: OrderGenerator
+
+### DNBStateInterfaces  —  3 项
+- 接口类: DNB3DState, DNB3DStateManagement, DNB3DStates
+
+### DNBWorkInterfaces  —  6 项
+- 接口类: WIBuyOff, WIChangeNotification, WIDataCollection, WIText, WITextAccessEI, WorkGeneralSettingAtt
+
+### Drafting2DLInterfaces  —  17 项
+- 接口类: Layout2DFactory, Layout2DRoot, Layout2DSettingAtt, Layout2DSheet, Layout2DSheets, Layout2DView, Layout2DViews
+- 枚举: CatClippingFrameReframeOnMode, CatDedicatedFilterType, CatInsureViewNamesUniquenessScope, CatView2DModeVisu, CatViewBackgroundMode, CatViewFilterCreationMode, CatViewSide, CatViewType, CatVisuBackgroundMode, CatVisuIn3DMode
+
+### DraftingInterfaces  —  86 项
+- 接口类: DraftingSettingAtt, DrawingArrow, DrawingArrows, DrawingComponent, DrawingComponents, DrawingCoordDim, DrawingCoordDims, DrawingDimension, DrawingDimensions, DrawingDimExtLine, DrawingDimLine, DrawingDimValue, DrawingDocument, DrawingGDT, DrawingGDTs, DrawingLeader, DrawingLeaders, DrawingPageSetup, DrawingPicture, DrawingPictures, DrawingRoot, DrawingSheet, DrawingSheets, DrawingTable, DrawingTables, DrawingText, DrawingTextProperties, DrawingTextRange, DrawingTexts, DrawingThread, DrawingThreads, DrawingView, DrawingViewGenerativeBehavior, DrawingViewGenerativeLinks, DrawingViews, DrawingWelding, DrawingWeldings, PrintArea
+- 枚举: Cat3DColorInheritanceMode, CatBlankingMode, CatDftWeldFinishSymbol, CatDftWeldingTail, CatDimAnalyse, CatDimDualDisplay, CatDimFake, CatDimFrame, CatDimFramedElement, CatDimFramedGroup, CatDimLineGraphRep, CatDimLineRep, CatDimMode, CatDimOrientation, CatDimReference, CatDimScore, CatDimSymbols, CatDimType, CatDrawingStandard, CatDrawingViewType, CatDrwNewSheetFrom, CatFilletRepresentation, CatHiddenLineMode, CatImageViewMode, CatJustification, CatPictureFormat, CatPointsProjectionMode, CatProjViewType, CatRepresentationMode, CatSheetGenViewsPosMode, CatSheetProjectionMethod, CatSymbolType, CatTableBorderType, CatTableComputeMode, CatTableInvertMode, CatTablePosition, CatTextAnchorPosition, CatTextFlipMode, CatTextFrameType, CatTextProperty, CatThreadLinkedTo, CatThreadType, CatWeldAdditionalSymbol, CatWelding, CatWeldingField, CatWeldingSide, CatWeldingSymbol, RasterLevelOfDetail
+
+### ElecSchematicItf  —  2 项
+- 接口类: ElecSchematicObject, ElecSchWire
+
+### ENOCD5Interfaces  —  17 项
+- 接口类: CD5Engine, CD5EngineV6R2014x, CD5EngineV6R2015, CD5ID, CD5IDs, CD5Properties, CD5Property, CD5SaveItem, CD5SaveItems, CD5SaveOperation, CD5Structure, CD5Template, CD5Templates, CD5TemplateType, CD5TemplateTypes
+- 枚举: CD5SaveItem_Status, CD5SaveOperation_Scope
+
+### FittingInterfaces  —  19 项
+- 接口类: FittingSettingAtt, ManipSettingAtt, Sampled, Sampleds, SampledsNode, Shot, Shots, Shuttle, Shuttles, Track, Tracks
+- 枚举: CATFittingShuttleVector, CATManipAutoInsertMode, CATManipClashMode, CatSampledAnalysisMode, CatSampledSplitType, CatShuttleMoveMode, CatShuttleVector, DMUTrackMoveMode
+
+### GenKnowledgeInterfaces  —  18 项
+- 接口类: ExpertCheck, ExpertCheckRuntime, ExpertReportObject, ExpertReportObjects, ExpertRule, ExpertRuleBase, ExpertRuleBaseComponentRuntime, ExpertRuleBaseComponentRuntimes, ExpertRuleBaseRuntime, ExpertRuleRuntime, ExpertRuleSet, ExpertRuleSetRuntime, KWECorrectFunction
+- 枚举: CatDescriptionLengthType, CatOutPutFormatType, CatShowResultType, CatSolveType, CatVisualizationType
+
+### index  —  0 项
+
+### InfInterfaces  —  90 项
+- 接口类: Application, Camera, Camera2D, Camera3D, Cameras, CGRAdhesionSettingAtt, Document, DocumentationSettingAtt, Documents, DraftingPageSetup, File, FileComponent, Files, FileSystem, Folder, Folders, GeneralSessionSettingAtt, LightSource, LightSources, MacrosSettingAtt, Move, PageSetup, Position, Printer, Printers, PrintersSettingAtt, Reference, References, SearchSettingAtt, SelectedElement, Selection, SelectionSets, SendToService, SettingControllers, SpecsAndGeomWindow, SpecsViewer, SystemConfiguration, TextStream, TreeVizManipSettingAtt, Viewer, Viewer2D, Viewer3D, Viewers, Viewpoint2D, Viewpoint3D, VisPropertySet, VisualizationSettingAtt, VrmlSettingAtt, Window, Windows, Workbench
+- 枚举: CatArrangeStyle, CATBackFaceCullingMode, CatBannerPosition, CatCameraType, CatCaptureFormat, CatClippingMode, CATDocContextualPriority, CatFileSelectionMode, CATFullSceneAntiAliasingMode, CATGenConferencing, CATGenDataSave, CATGenUIStyle, CatImageRotation, CatLightingMode, CATMultiSelectionMode, CatNavigationStyle, CatPaperOrientation, CatPaperSize, CatPrintColor, CatPrinterDirState, CatPrintLineCap, CatPrintLineSpecification, CatPrintQuality, CatPrintRenderingMode, CatProjectionMode, CatRenderingMode, CATSearchContextScope, CATSelectionFilter, CatSpecsAndGeomWindowLayout, CatSpecsLayout, CatTreeOrientationEnum, CatTreeSizeTypeEnum, CatTreeTypeEnum, CatVisLayerType, CatVisPropertyPick, CatVisPropertyShow, CatVisPropertyStatus, CatVisPropertyType, CatWindowState
+
+### KinematicsInterfaces  —  9 项
+- 接口类: Dressup, Dressups, Joint, Joints, KinematicsWorkbench, Mechanism, MechanismCommand, MechanismCommands, Mechanisms
+
+### KnowledgeInterfaces  —  42 项
+- 接口类: Angle, BoolParam, Check, ConstraintSatisfaction, DesignTable, Dimension, EnumParam, FeatureGenerator, Formula, FreeParameter, FreeParameters, IntParam, KnowledgeActivateObject, KnowledgeObject, KnowledgeSheetSettingAtt, LanguageSheetSettingAtt, Law, Length, List, ListParameter, Loop, Optimization, OptimizationConstraint, OptimizationConstraints, Optimizations, Parameter, Parameters, ParameterSet, ParameterSets, RealParam, Relation, Relations, ReportGenerationSheetSettingAtt, Rule, SetOfEquation, StrParam, ToleranceSheetSettingAtt, Unit, Units, UnitsSheetSettingAtt
+- 枚举: CatAlgorithmType, CatOptimizationType
+
+### ManufacturingInterfaces  —  48 项
+- 接口类: MachiningProcess, ManufacturingActivity, ManufacturingActivitySyntax, ManufacturingActivitySyntax2, ManufacturingActivityToolPath, ManufacturingAPTGenerator, ManufacturingComputePMAParameters, ManufacturingCopyTransformation, ManufacturingFactories, ManufacturingFeature, ManufacturingFeatureFactory, ManufacturingFeatures, ManufacturingGeneratorData, ManufacturingHole, ManufacturingInsert, ManufacturingMachinableArea, ManufacturingMachinableAreaMngt, ManufacturingMachinableFeature, ManufacturingMachinableGeometry, ManufacturingMachine, ManufacturingMachiningAxis, ManufacturingOperation, ManufacturingOutput, ManufacturingOutputGenerator, ManufacturingParameter, ManufacturingPattern, ManufacturingPattern2, ManufacturingPrecedence, ManufacturingPrecedences, ManufacturingProcess, ManufacturingProgram, ManufacturingProgram2, ManufacturingProgram3, ManufacturingResourceFactory, ManufacturingSetup, ManufacturingSetup2, ManufacturingSetup3, ManufacturingTool, ManufacturingToolAssembly, ManufacturingToolAssembly2, ManufacturingToolCorrector, ManufacturingToolMotion, ManufacturingUserRepresentation, ManufacturingView, MfgActivities, MfgActivityStrategyParameters, MfgToolMotions
+- 枚举: CatManufacturingPrecedenceType
+
+### MecModInterfaces  —  59 项
+- 接口类: AxisSystem, AxisSystems, BiDimFeatEdge, Bodies, Body, Boundary, Constraint, Constraints, CylindricalFace, Edge, Face, Factory, FixTogether, FixTogethers, GeometricElements, HybridBodies, HybridBody, HybridShape, HybridShapeInstance, HybridShapes, InstanceFactory, MonoDimFeatEdge, NotWireBoundaryMonoDimFeatVertex, OrderedGeometricalSet, OrderedGeometricalSets, OriginElements, Part, PartDocument, PartInfrastructureSettingAtt, PartServices, PlanarFace, RectilinearBiDimFeatEdge, RectilinearMonoDimFeatEdge, RectilinearTriDimFeatEdge, Shape, ShapeInstance, Shapes, Sketches, Solid, TriDimFeatEdge, TriDimFeatVertexOrBiDimFeatVertex, Vertex, ZeroDimFeatVertexOrWireBoundaryMonoDimFeatVertex
+- 枚举: CATAxisSystemAxisType, CATAxisSystemMainType, CATAxisSystemOriginType, CatConstraintAngleSector, CatConstraintDistConfig, CatConstraintDistDirection, CatConstraintMode, CatConstraintOrientation, CatConstraintRefAxis, CatConstraintRefType, CatConstraintSide, CatConstraintStatus, CatConstraintType, CatPartElementsNamingMode, CatPartSurfaceElementsLocation, CatPartUpdateMode
+
+### NavigatorInterfaces  —  22 项
+- 接口类: AnnotatedView, AnnotatedViews, DMUDataFlow, DMUReview, DMUReviews, Group, Groups, Hyperlink, Hyperlinks, Marker2D, Marker2Ds, Marker3D, Marker3Ds, MarkerSettingAtt, N4DNavigatorSettingAtt, NavigatorWorkbench
+- 枚举: CatAnnotatedViewBehavior, CatDMUGroupPreviewHiddenObjectsDisplayMode, CatMarker2DType, CatMarker3DType, CatMarkerTextOrientation, CatSacSettingsEnum
+
+### OSMInterfaces  —  7 项
+- 接口类: ProductScene, ProductScenes, Scene, SceneProductData, Scenes, SceneWorkbench
+- 枚举: CatSceneType
+
+### PartInterfaces  —  100 项
+- 接口类: Add, Affinity, AngularRepartition, Assemble, AutoDraft, AutoFillet, AxisToAxis, BooleanShape, Chamfer, CircPattern, CloseSurface, ConstRadEdgeFillet, Defeaturing, DefeaturingFilletFilter, DefeaturingFilter, DefeaturingFilters, DefeaturingFilterWithRange, DefeaturingHoleFilter, Draft, DraftDomain, DraftDomains, DressUpShape, EdgeFillet, FaceFillet, Fillet, Groove, Hole, Intersect, Limit, LinearRepartition, Loft, Mirror, MultiHole, MultiPad, Pad, Pattern, Pocket, Prism, RectPattern, Remove, RemoveFace, Repartition, ReplaceFace, Revolution, Rib, Rotate, Scaling, Scaling2, SewSurface, Shaft, ShapeFactory, Shell, SketchBasedShape, Slot, SolidCombine, Split, Stiffener, SurfaceBasedShape, Sweep, Symmetry, Thickness, ThickSurface, Thread, TransformationShape, Translate, Trim, TritangentFillet, UserPattern, UserRepartition, VarRadEdgeFillet
+- 枚举: CatCDHoleMode, CatChamferMode, CatChamferOrientation, CatChamferPropagation, CatCircularPatternParameters, CatCSHoleMode, CatDraftMode, CatDraftMultiselectionMode, CatDraftNeutralPropagationMode, CatFilletBitangencyType, CatFilletBoundaryRelimitation, CatFilletEdgePropagation, CatFilletTrimSupport, CatFilletVariation, CatHoleAnchorMode, CatHoleBottomType, CatHoleThreadingMode, CatHoleThreadSide, CatHoleThreadStandard, CatHoleType, CatLimitMode, CatMergeMode, CatPrismExtrusionDirection, CatPrismOrientation, CatRectangularPatternParameters, CatSewingIntersectionMode, CatSplitSide, CatThreadPolarity, CatThreadSide, CatThreadStandard
+
+### PCBoardBase  —  7 项
+- 接口类: PCBArea, PCBBoard, PCBComponent, PCBHoleAndPattern, PCBObject, PCBWorkbench
+- 枚举: CatElectronicType
+
+### PPRInterfaces  —  3 项
+- 接口类: PPRActivity, PPRDocument, PPRProducts
+
+### PrismaticMachiningInterfaces  —  1 项
+- 接口类: ManufacturingPrismaticMachiningArea
+
+### ProductStructureInterfaces  —  11 项
+- 接口类: Analyze, AssemblyConvertor, Product, ProductDocument, Products, Publication, Publications
+- 枚举: CatFileType, CatProductSource, CatRepType, CatWorkModeType
+
+### SimulationInterfaces  —  1 项
+- 接口类: Replay
+
+### SketcherInterfaces  —  15 项
+- 接口类: Axis2D, Circle2D, ControlPoint2D, Curve2D, Ellipse2D, Factory2D, GeometricElement, Geometry2D, Hyperbola2D, Line2D, Parabola2D, Point2D, Sketch, Spline2D
+- 枚举: CatGeometricType
+
+### SMTInterfaces  —  19 项
+- 接口类: DMOOffset, DMOOffsets, DMOThickness, DMOThicknesses, FreeSpace, FreeSpaces, Merges, OptimizerWorkBench, PartComp, PartComps, Silhouette, Silhouettes, Simplifications, SweptVolume, SweptVolumes, ThreeDCuts, VibrationVolumes, Wrapping, Wrappings
+
+### SpaceAnalysisInterfaces  —  34 项
+- 接口类: Clash, Clashes, ClashResult, ClashResults, Conflict, Conflicts, Distance, Distances, Inertia, Inertias, Measurable, MeasureSettingAtt, Section, SectioningSettingAtt, Sections, SPAWorkbench
+- 枚举: CatClashComputationType, CatClashExportType, CatClashImportType, CatClashInterferenceType, CatConflictComparison, CatConflictStatus, CatConflictType, CatDistanceComputationType, CatDistanceMeasureType, CatGridPositionMode, CatMeasurableName, CatSectionBehavior, CatSectionClippingMode, CatSectionGridStyle, CatSectionPlaneNormal, CatSectionPlaneOrigin, CatSectionType, CatSecWindowOpenMode
+
+### StructureInterfaces  —  33 项
+- 接口类: ColorESSObjectSettingAtt, ColorSTDObjectSettingAtt, MaterialESSObjectSettingAtt, PathESSRessourcesSettingAtt, PPGExecLogSettingAtt, StrAnchorPoint, StrAnchorPoints, StrComputeServices, StrCutback, StrCutoutFeature, StrFeatureFactory, StrFoundation, StrFoundations, StrMember, StrMemberExtremity, StrMembers, StrNibblingFeature, StrObject, StrObjectExt, StrObjectFactory, StrPlate, StrPlates, StrSection, StrWorkbench, TypeESSObjectSettingAtt
+- 枚举: CatStrCreationMode, CatStrCutbackType, CatStrLinkMode, CatStrMaterialOrientation, CatStrMemberExtremity, CatStrPlacementPoint, CatStrPlaneMode, CATStrSectionProperties
+
+### SurfaceMachiningInterfaces  —  2 项
+- 接口类: ManufacturingSurfaceGeomArea, ManufacturingSurfaceMachiningArea
+
+### System  —  27 项
+- 接口类: AccesslogStatisticsSettingAtt, AnyObject, CacheSettingAtt, CATBaseDispatch, CATBaseUnknown, Collection, CommandStatisticsSettingAtt, DisconnectionSettingAtt, DLNameSettingAtt, DynLicenseSettingAtt, ErrorlogStatisticsSettingAtt, FileAccessStatisticsSettingAtt, GeneralStatisticsSettingAtt, GlobalStatisticsSettingAtt, IDispatch, IUnknown, LicenseSettingAtt, MemoryWarningSettingAtt, PCSStatisticsSettingAtt, ServerStatisticsSettingAtt, SessionStatisticsSettingAtt, SettingController, SettingRepository, SystemService, WorkbenchStatisticsSettingAtt
+- 枚举: CATScriptLanguage, CatScriptLibraryType
+
 
 ## 附录 B：CAA 文档集（CAAScd*，共 51 个）
 

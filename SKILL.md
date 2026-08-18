@@ -22,7 +22,7 @@ description: CATIA V5机械设计模块API参考与代码示例。涵盖零件�
 - `examples/`：待补充的示例脚本目录（当前为空）。
 
 ## 文档库资源
-原始离线文档位于: `d:\SYNC\DS-SKILLS\catia-v5-skills\online\`
+原始离线文档位于: `.\online\`
 - 用户指南: `prtug_C2`(Part), `asmug_C2`(Assembly), `draug_C2`(Drafting), `dysug_C2`(Sketcher)
 - API接口: `interfaces\PartInterfaces\`, `interfaces\CATAssemblyInterfaces\`, `interfaces\MecModInterfaces\`, `interfaces\DraftingInterfaces\`, `interfaces\SketcherInterfaces\`
 - 宏脚本: `CAAScdPriUseCases\macros\`, `CAAScdAsmUseCases\macros\`, `CAAScdDriUseCases\macros\`, `CAAScdInfUseCases\macros\`, `CAAScdGsiUseCases\macros\`

@@ -1,0 +1,25 @@
+ # DNBRobotInterfaces Framework
+## Object Index 
+ - [AuxDevicesMgt](DNBRobotInterfaces/interface_AuxDevicesMgt_27531.md)
+ - [CalibOffsets](DNBRobotInterfaces/interface_CalibOffsets_26510.md)
+ - [GenericAccuracyProfile](DNBRobotInterfaces/interface_GenericAccuracyProfile_43444.md)
+ - [GenericMotionProfile](DNBRobotInterfaces/interface_GenericMotionProfile_39357.md)
+ - [GenericObjFrameProfile](DNBRobotInterfaces/interface_GenericObjFrameProfile_42977.md)
+ - [GenericToolProfile](DNBRobotInterfaces/interface_GenericToolProfile_35408.md)
+ - [ParameterProfiles](DNBRobotInterfaces/interface_ParameterProfiles_33924.md)
+ - [ParameterProfilesFactory](DNBRobotInterfaces/interface_ParameterProfilesFactory_48683.md)
+ - [RRSSettingAtt](DNBRobotInterfaces/interface_RRSSettingAtt_27552.md)
+ - [RobAnalysisHeartBeatUsageSettingAtt](DNBRobotInterfaces/interface_RobAnalysisHeartBeatUsageSettingAtt_80289.md)
+ - [RobAnalysisSettingAtt](DNBRobotInterfaces/interface_RobAnalysisSettingAtt_41489.md)
+ - [RobControllerFactory](DNBRobotInterfaces/interface_RobControllerFactory_39777.md)
+ - [RobGenericController](DNBRobotInterfaces/interface_RobGenericController_39652.md)
+ - [TCPTrace](DNBRobotInterfaces/interface_TCPTrace_22236.md)
+ - [TCPTraceManager](DNBRobotInterfaces/interface_TCPTraceManager_30037.md)
+ - [TCPTraceManagerGraphics](DNBRobotInterfaces/interface_TCPTraceManagerGraphics_45276.md)
+
+## Enumerated Index 
+ - [AccuracyType](DNBRobotInterfaces/enum_AccuracyType_23514.md)
+ - [DNBAuxilliaryDeviceType](DNBRobotInterfaces/enum_DNBAuxilliaryDeviceType_42675.md)
+ - [DNBTCPTraceLegends](DNBRobotInterfaces/enum_DNBTCPTraceLegends_31607.md)
+ - [DNBTCPTraceReps](DNBRobotInterfaces/enum_DNBTCPTraceReps_26781.md)
+ - [MotionBasis](DNBRobotInterfaces/enum_MotionBasis_22234.md)

@@ -1,0 +1,20 @@
+# CATScriptLanguage (Enumeration)
+
+*** Types of macro libraries defined in the V5 architecture.***  
+
+   **Values:**
+
+     CATVBScriptLanguage
+    VB Script language.
+ 
+     CATVBALanguage
+    VBA language.
+ 
+     CATBasicScriptLanguage
+    BasicScript language.
+ 
+     CATJavaLanguage
+    Java language.
+ 
+     CATJScriptLanguage
+    JScript language. (reserved for future use)
